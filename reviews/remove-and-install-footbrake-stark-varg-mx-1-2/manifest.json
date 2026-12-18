@@ -152,7 +152,8 @@
       "component": "Brake pedal sway bolt",
       "torque_nm": 20,
       "torque_reference": "02.018.01 p. 4 and MX 1.2 Rev. 2 p. 62",
-      "section": "Refit the bracket and pedal"
+      "section": "Refit the bracket and pedal",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_15_return-the-caliper-and-hose",
@@ -180,7 +181,8 @@
       "component": "Foot brake master cylinder bolts",
       "torque_nm": 10,
       "torque_reference": "02.027.01 p. 4 and MX 1.2 Rev. 2 p. 63",
-      "section": "Refit the brake"
+      "section": "Refit the brake",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4"
     },
     {
       "name": "step_18_assemble-the-pedal-link",
@@ -200,7 +202,8 @@
       "component": "Pedal link bolt",
       "torque_nm": 10,
       "torque_reference": "02.027.01 p. 4 and MX 1.2 Rev. 2 p. 62",
-      "section": "Refit the brake"
+      "section": "Refit the brake",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4"
     },
     {
       "name": "step_20_prepare-the-rear-axle",
@@ -253,7 +256,8 @@
       "component": "Rear wheel axle lock bolt",
       "torque_nm": 80,
       "torque_reference": "09.015.01 p. 5 and MX 1.2 Rev. 2 p. 63",
-      "section": "Refit the wheel"
+      "section": "Refit the wheel",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
     },
     {
       "name": "step_26_remove-the-cloth",
@@ -276,6 +280,7 @@
   "status": "draft",
   "source_sha256": "f02b0a48e71875ec99dd0a0b4a989d7b69f406901d0f0b28282bda1475cfac67",
   "preparation": [
+    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
     "MX 1.2 foot brake only. Switch off and disconnect the charger. Secure the motorcycle on a stand with the rear tire clear. Wear protective gear. Keep hands clear of the chain and sprocket.",
     "Prepare TRX 30, HEX 8, ALN 10, HEX 13, suitable torque wrenches, clean cloths, lithium grease and threadlocker. Record the pedal stop position. Confirm the specified adjustment before service.",
     "Identify the master cylinder mount and separate frame bracket before starting. The caption at 02:47 names the cylinder although the footage shows it already off the bike."

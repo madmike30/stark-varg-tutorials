@@ -284,7 +284,7 @@ function reader() {
   video.target="_blank";video.rel="noopener";
   const references=box("flex wrap source",video);
   if (s.torque_source==="manual") {
-    const doc = g.references?.find(url=>url.includes(s.torque_reference.split(" ")[0]+"_EN.pdf"));
+    const doc = s.torque_url || g.references?.find(url=>url.includes(s.torque_reference.split(" ")[0]+"_EN.pdf"));
     if (doc) references.append(link("Manual",doc));
   }
   for (const r of s.related || []) {

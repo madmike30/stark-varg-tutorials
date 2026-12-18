@@ -18,7 +18,8 @@
   "source_sha256": "a8938fdcafba6e03bf6229852dae1992fc01ff8b8c51f4f78ddaaa256f13dc95",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=71"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=71",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf"
   ],
   "preparation": [
     "Original Stark VARG MX archival video. Check applicability to your firmware before use.",

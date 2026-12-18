@@ -19,15 +19,16 @@
   "title": "DRAFT - Rear brake caliper maintenance - MX 1.2",
   "source_sha256": "28eb5356452d24371b1b420075e77bc94fe9f4005152fa8b9b0dfbcb99b40044",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=92",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=93",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=94",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=92",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.024.01_EN.pdf#page=4"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "Keep the bike stable with the rear wheel clear of the ground. Prepare brake cleaner, clean cloths, suitable guide grease and a torque wrench. Keep grease off braking surfaces."
+    "Switch off and disconnect the charger. Keep the bike stable with the rear wheel clear of the ground. Prepare brake cleaner, clean cloths, suitable guide grease and a torque wrench. Keep grease off braking surfaces."
   ],
   "critical_checks": [
     "Confirm the rear wheel turns correctly and check chain tension and brake operation before riding. The closing image is not a functional test."
@@ -42,7 +43,7 @@
       "related": [
         {
           "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
         }
       ],
       "section": "Removal"
@@ -123,9 +124,16 @@
       "name": "step_11_align-the-rear-wheel",
       "timestamp": 312.04,
       "title": "Align the rear wheel",
-      "body": "Align the wheel with the swingarm and guide the disc into the caliper.",
+      "body": "First clean the axle and apply lithium grease. This preparation is off camera. Align the wheel with the swingarm and guide the disc into the caliper.",
       "reviewed": true,
-      "section": "Installation"
+      "section": "Installation",
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Rear axle preparation",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=4"
+        }
+      ]
     },
     {
       "name": "step_12_seat-the-chain",
@@ -161,7 +169,8 @@
       "torque_reference": "MX 1.2 manual p. 63",
       "torque_nm": 80,
       "component": "Rear wheel axle lock nut",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
     },
     {
       "name": "step_16_remove-the-cloth-and-check-operation",

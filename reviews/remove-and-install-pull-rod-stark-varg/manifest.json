@@ -21,6 +21,7 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf"
   ],
   "preparation": [
+    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
     "Original MX only. Turn the bike off and disconnect the charger. Secure it on a suitable stand. Do not release loaded suspension hardware. The film omits the support setup. Verify it with Stark before proceeding.",
     "Prepare TRX 30 and HEX 13 for the brake pedal, a new master link, chain breaker, correct adapters, and calibrated torque tools. Confirm socket sizes and chain specifications for the bike.",
     "The MX owner manual p. 73 specifies the pull rod nuts. See 03.011.01 pp. 3-6 for master link tooling and rivet limits and 02.018.01 pp. 3-4 for the brake pedal."
@@ -152,7 +153,8 @@
       "torque_source": "manual",
       "component": "Both pull rod nuts",
       "torque_nm": 60,
-      "torque_reference": "MX owner manual Rev 9 p. 73"
+      "torque_reference": "MX owner manual Rev 9 p. 73",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73"
     },
     {
       "name": "step_13_tighten-the-chain-protector-bolt",
@@ -201,7 +203,7 @@
     {
       "name": "step_17_rivet-both-pins",
       "title": "Rivet both pins",
-      "body": "Use the riveting tip on each pin. Verify the finished dimensions against page 6 of 03.011.01 before use.",
+      "body": "Stop until the fitted chain and joining specification are confirmed. The recording does not show a dimensional check of the finished rivets.",
       "timestamp": 150.0,
       "section": "Reconnect the chain",
       "reviewed": true,
@@ -237,7 +239,8 @@
       "torque_source": "manual",
       "component": "Pedal sway bolt",
       "torque_nm": 20,
-      "torque_reference": "02.018.01 p. 4"
+      "torque_reference": "02.018.01 p. 4",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_20_assemble-the-pedal-link",
@@ -257,7 +260,8 @@
       "torque_source": "manual",
       "component": "Pedal link bolt",
       "torque_nm": 10,
-      "torque_reference": "02.018.01 p. 4"
+      "torque_reference": "02.018.01 p. 4",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_22_check-brake-operation",

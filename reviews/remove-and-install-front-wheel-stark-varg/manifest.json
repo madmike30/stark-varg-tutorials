@@ -109,7 +109,7 @@
       "timestamp": 60.2,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Right clamps \u00b7 temporary",
+      "component": "Right clamps · temporary",
       "torque_nm": 5,
       "torque_reference": "09.001.01 (2023-06), p. 5",
       "annotation": {
@@ -117,7 +117,8 @@
         "y": 0.5,
         "label": "Clamp bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
     },
     {
       "name": "step_11_torque-the-axle-lock-bolt",
@@ -134,7 +135,8 @@
         "y": 0.51,
         "label": "Lock bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
     },
     {
       "name": "step_12_release-both-right-clamp-bolts",
@@ -164,10 +166,11 @@
       "timestamp": 94.0,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "All four clamps \u00b7 final",
+      "component": "All four clamps · final",
       "torque_nm": 15,
       "torque_reference": "09.001.01 (2023-06), p. 5",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
     },
     {
       "name": "step_15_check-brake-operation",

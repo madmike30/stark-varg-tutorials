@@ -19,10 +19,11 @@
   "title": "DRAFT - VCU evidence - blocked - MX 1.2",
   "source_sha256": "71395f278e715184046f0bcbf4a56d66165907dde0e12c968e7435cebaaa06a8",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
@@ -43,7 +44,7 @@
       "related": [
         {
           "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
         }
       ]
     },
@@ -223,5 +224,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Carbon fiber spoiler frame bolt conflict at 05:32 vs MX 1.2 manual p. 62. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+  "block_reason": "VCU side fasteners at 03:32 match the MX 1.2 table p. 64 but differ from 04.025.01 p. 6. Carbon fiber spoiler frame bolt conflict at 05:32 vs MX 1.2 manual p. 62. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
 }

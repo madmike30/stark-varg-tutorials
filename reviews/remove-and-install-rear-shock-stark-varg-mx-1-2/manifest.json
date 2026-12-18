@@ -19,8 +19,8 @@
   "title": "DRAFT - Rear shock - MX 1.2",
   "source_sha256": "1fe1b9ebc7aeca06d49232a42a08650a98379e3d06e35272541ee2e396862f61",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
   ],
@@ -42,7 +42,7 @@
       "related": [
         {
           "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
         }
       ]
     },

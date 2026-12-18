@@ -139,7 +139,8 @@
       "component": "Drain plug",
       "torque_nm": 15,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Drain and flush"
+      "section": "Drain and flush",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4"
     },
     {
       "name": "step_12_remove-the-oil-level-bolt",
@@ -193,7 +194,8 @@
       "component": "Oil level bolt",
       "torque_nm": 5,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Fill and close"
+      "section": "Fill and close",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4"
     },
     {
       "name": "step_17_refit-the-filler-cap",
@@ -210,7 +212,8 @@
       "component": "Right motor cover cap",
       "torque_nm": 5,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Fill and close"
+      "section": "Fill and close",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4"
     },
     {
       "name": "step_18_clean-the-motor-housing",
@@ -252,7 +255,8 @@
       "component": "Four skid plate bolts",
       "torque_nm": 15,
       "torque_reference": "05.041.01 (2023-06), p. 4",
-      "section": "Refit the skid plate"
+      "section": "Refit the skid plate",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4"
     },
     {
       "name": "step_22_return-the-bike-to-the-stand",

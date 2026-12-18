@@ -94,7 +94,8 @@
         "y": 0.51,
         "label": "Plate bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf#page=4"
     }
   ],
   "status": "draft",

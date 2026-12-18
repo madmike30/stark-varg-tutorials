@@ -19,10 +19,10 @@
   "title": "DRAFT - Rear wheel - MX 1.2",
   "source_sha256": "47f83106c3945627a56129527b312fccc26a454a7464d698f073640c8f461537",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=92",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=93",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=94",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=92",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
   ],
   "preparation": [
@@ -42,7 +42,7 @@
       "related": [
         {
           "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
         }
       ]
     },
@@ -78,8 +78,15 @@
       "name": "step_06_align-the-wheel",
       "timestamp": 64.52,
       "title": "Align the wheel",
-      "body": "Guide the disc between the brake pads and align the hub with the swingarm.",
-      "reviewed": true
+      "body": "First clean the axle and apply lithium grease. This preparation is off camera. Guide the disc between the brake pads and align the hub with the swingarm.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Rear axle preparation",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=4"
+        }
+      ]
     },
     {
       "name": "step_07_seat-the-chain",
@@ -116,9 +123,10 @@
       "body": "Tighten to **80 Nm**.",
       "reviewed": true,
       "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 63 and 09.015.01 p. 5",
+      "torque_reference": "09.015.01 p. 5 and MX 1.2 manual p. 63",
       "torque_nm": 80,
-      "component": "Rear axle lock nut"
+      "component": "Rear axle lock nut",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
     },
     {
       "name": "step_12_remove-the-cloth-and-check-operation",

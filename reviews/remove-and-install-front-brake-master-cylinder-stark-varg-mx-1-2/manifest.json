@@ -85,7 +85,8 @@
       "component": "Front master cylinder bridge bolts",
       "torque_nm": 6,
       "torque_reference": "02.009.01 p. 5 and MX 1.2 Owners Manual Rev. 2 p. 63",
-      "section": "Replacement"
+      "section": "Replacement",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5"
     },
     {
       "name": "step_09_refit-the-hose",
@@ -176,6 +177,7 @@
   "status": "draft",
   "source_sha256": "87edcaae2936accea922e511b12e5114e1903905c37cbf510b6b9b605faf9bfa",
   "preparation": [
+    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
     "MX 1.2 only. Switch off, disconnect the charger and secure the motorcycle. Wear eye protection and gloves. Keep brake fluid off pads and discs. Have a drain container, hose and new copper washers ready.",
     "The linked procedure covers the mount. The hydraulic sequence and banjo torque come from the official film. Confirm the fluid grade, level and bleeder setting with Stark before work. Never reuse drained fluid.",
     "Prepare HEX 8 for the clamp, a suitable bleed wrench and torque wrenches for the specified settings."

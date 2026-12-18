@@ -15,7 +15,8 @@
   "pdf_output": "output/pdf/how-to-charge-the-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=6"
   ],
   "frames": [
     {
@@ -25,7 +26,13 @@
       "timestamp": 5.0,
       "reviewed": true,
       "reference_view": true,
-      "section": "Connect"
+      "section": "Connect",
+      "related": [
+        {
+          "title": "MX indicator guide",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=6"
+        }
+      ]
     },
     {
       "name": "step_02_remove-the-charging-cap",

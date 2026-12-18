@@ -149,7 +149,8 @@
         "y": 0.697,
         "label": "Lock bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
     },
     {
       "name": "step_14_remove-the-cloth",

@@ -73,7 +73,8 @@
         "y": 0.54,
         "label": "Pin"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf#page=5"
     },
     {
       "name": "step_06_seat-the-left-peg-and-spring",
@@ -98,7 +99,8 @@
         "y": 0.716,
         "label": "Pin"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf#page=5"
     }
   ],
   "status": "draft",

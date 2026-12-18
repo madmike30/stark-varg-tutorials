@@ -71,7 +71,8 @@
         "y": 0.59,
         "label": "Sway bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_06_refit-the-pedal-link",
@@ -96,7 +97,8 @@
         "y": 0.55,
         "label": "Link bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_08_test-the-rear-brake",

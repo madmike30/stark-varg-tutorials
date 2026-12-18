@@ -62,7 +62,8 @@
       "component": "Both clamp bolts",
       "torque_nm": 6,
       "torque_reference": "02.009.01 (2024-10), p. 5",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5"
     },
     {
       "name": "step_06_check-the-brake",

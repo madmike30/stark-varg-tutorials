@@ -20,7 +20,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
   ],
   "preparation": [
     "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
@@ -36,13 +37,19 @@
       "title": "Hold the red power button",
       "body": "Hold for two seconds, until the indicator lights, then release.",
       "reviewed": true,
-      "section": "Power on"
+      "section": "Power on",
+      "related": [
+        {
+          "title": "MX indicator guide",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
+        }
+      ]
     },
     {
       "name": "step_02_verify-neutral",
       "timestamp": 8.4,
       "title": "Verify neutral",
-      "body": "Watch for repeated green flashes. A single photo cannot show the blinking pattern.",
+      "body": "For the normal startup shown, check for a fast green flash. Yellow or magenta can signal an update. Check the indicator guide before proceeding. A still image cannot establish the flash pattern.",
       "reviewed": true,
       "section": "Power on"
     }

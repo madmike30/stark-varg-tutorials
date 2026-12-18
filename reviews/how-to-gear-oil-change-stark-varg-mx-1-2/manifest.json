@@ -19,13 +19,13 @@
   "title": "DRAFT - Gear oil change - MX 1.2",
   "source_sha256": "a3d3b19122daedd2a7537e5b9a6d8da6cbac898d18e2a471bfe724cfb27113d4",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=33",
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "These 2023 technical PDFs do not explicitly establish MX 1.2 applicability. Matching numbers alone cannot establish the same procedure.",
+    "Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure.",
     "The 2023 manual 07.019.06 p. 4 uses a level port instead of the measured fill shown on this MX 1.2. Confirm the exact hardware before use. The two shared fastener settings agree, but the filling procedures are not interchangeable.",
     "Power off, charger disconnected. Allow the bike to cool before service.",
     "Use SAE 75W-90 gear oil (MX 1.2 owner manual p. 33), a new copper drain washer, a suitable oil container, syringe and torque wrench. The video uses a rear paddock stand."
@@ -43,7 +43,7 @@
       "related": [
         {
           "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=33"
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33"
         }
       ]
     },
@@ -296,5 +296,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Volume fill in the MX 1.2 clip versus level port fill in 07.019.06. Variant applicability is not established. These 2023 technical PDFs do not explicitly establish MX 1.2 applicability. Matching numbers alone cannot establish the same procedure."
+  "block_reason": "Volume fill in the MX 1.2 clip versus level port fill in 07.019.06. Variant applicability is not established. Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure."
 }

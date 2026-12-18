@@ -86,7 +86,8 @@
       "component": "Front brake caliper mounting bolts",
       "torque_nm": 25,
       "torque_reference": "02.005.01 p. 4 and MX 1.2 Owners Manual Rev. 2 p. 63",
-      "section": "Replacement"
+      "section": "Replacement",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf#page=4"
     },
     {
       "name": "step_09_refit-the-brake-hose",
@@ -177,6 +178,7 @@
   "status": "draft",
   "source_sha256": "627223ed70d83869f9b71ffb5a42a472feda4ac68c6215f996d48d4b599a6d2f",
   "preparation": [
+    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
     "MX 1.2 only. Switch off, disconnect the charger and secure the motorcycle. Wear eye protection and gloves. Keep brake fluid off pads and discs. Have a drain container, hose and new copper washers ready.",
     "The linked procedure covers the mount. The hydraulic sequence and banjo torque come from the official film. Confirm the fluid grade, level and bleeder setting with Stark before work. Never reuse drained fluid.",
     "Prepare TRX 45, a suitable bleed wrench, torque wrench and medium-strength threadlocker."

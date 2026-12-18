@@ -84,7 +84,8 @@
       "component": "Four skid plate bolts",
       "torque_nm": 15,
       "torque_reference": "05.041.01 (2023-06), p. 4",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4"
     }
   ],
   "status": "draft",

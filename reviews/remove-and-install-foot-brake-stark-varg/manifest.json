@@ -127,14 +127,21 @@
     {
       "name": "step_13_secure-the-cylinder",
       "title": "Secure the cylinder",
-      "body": "Tighten both cylinder mounting bolts to **10 Nm** each.",
+      "body": "Tighten both cylinder mounting bolts to **10 Nm** each. The caption names the link too early. The pedal link comes later.",
       "timestamp": 85.0,
       "reviewed": true,
       "torque_source": "manual",
       "component": "Both cylinder bolts",
       "torque_nm": 10,
       "torque_reference": "02.027.01 (2023-07), p. 4",
-      "section": "Install the brake assembly"
+      "section": "Install the brake assembly",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4",
+      "annotation": {
+        "x": 0.7,
+        "y": 0.43,
+        "label": "Cylinder mount"
+      },
+      "reference_view": true
     },
     {
       "name": "step_14_refit-the-pedal-link",
@@ -155,7 +162,8 @@
       "component": "Pedal link bolt",
       "torque_source": "manual",
       "torque_reference": "02.027.01 (2023-07), p. 4",
-      "torque_nm": 10
+      "torque_nm": 10,
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4"
     },
     {
       "name": "step_16_prepare-the-axle",
@@ -209,7 +217,8 @@
       "component": "Rear axle lock bolt",
       "torque_nm": 80,
       "torque_reference": "09.015.01 (2023-06), p. 5",
-      "section": "Install the rear wheel"
+      "section": "Install the rear wheel",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
     },
     {
       "name": "step_22_remove-the-cloth",

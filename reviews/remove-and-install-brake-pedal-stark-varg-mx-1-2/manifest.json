@@ -19,7 +19,7 @@
   "title": "DRAFT - Rear foot brake pedal - MX 1.2",
   "source_sha256": "8abaa218e4ff59badbb527566a36d7fe5d61a9abba31ce6efe669fd81486c89c",
   "references": [
-    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
@@ -71,7 +71,8 @@
       "torque_reference": "MX 1.2 owner manual p. 62",
       "torque_nm": 20,
       "component": "Brake pedal sway bolt",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
     },
     {
       "name": "step_06_reassemble-the-link",
@@ -91,7 +92,8 @@
       "torque_reference": "MX 1.2 owner manual p. 62",
       "torque_nm": 10,
       "component": "Brake pedal link bolt",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
     },
     {
       "name": "step_08_brake-operation",

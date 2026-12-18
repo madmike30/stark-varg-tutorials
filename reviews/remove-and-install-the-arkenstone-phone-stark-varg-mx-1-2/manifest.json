@@ -28,7 +28,7 @@
     {
       "name": "step_01_phone",
       "title": "Release the dock",
-      "body": "If secured, undo the TX10 locking bolt first (manual p. 53). Press down on the top release pad.",
+      "body": "Unfasten the docking station locking bolt (TX10, manual p. 53) before pressing the release lever. Support the phone as you release it.",
       "reviewed": true,
       "timestamp": 5.2,
       "reference_view": true,

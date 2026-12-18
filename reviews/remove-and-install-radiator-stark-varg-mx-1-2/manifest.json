@@ -440,5 +440,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. Cooling assembly document 10.010.01 calls for subframe removal. Film shows in-place work. Bleeding procedure 10.003.05 not indexed. Verify radiator cap torque, purge sequence and pump operation."
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. Cooling assembly document 10.010.01 calls for subframe removal. Film shows in-place work. The portal limits 10.003.05 to MX. Verify radiator cap torque, purge sequence and pump operation."
 }

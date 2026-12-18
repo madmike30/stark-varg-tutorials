@@ -160,7 +160,8 @@ def frame_notes(frame: dict, video_url: str) -> str:
             "manual": "Manual-matched",
             "video": "Video-sourced",
         }[source]
-        notes.append(f"<b>Torque source</b> - {description}" + (" - " + html.escape(reference) if reference else ""))
+        citation = pdf_link(frame["torque_url"], reference) if frame.get("torque_url") else html.escape(reference)
+        notes.append(f"<b>Torque source</b> - {description}" + (" - " + citation if citation else ""))
     if video_url:
         seconds = int(frame["timestamp"])
         if frame["timestamp"] < 0:

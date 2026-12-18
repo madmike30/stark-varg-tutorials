@@ -77,7 +77,8 @@
         "y": 0.565,
         "label": "Lower left"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf#page=4"
     }
   ],
   "status": "draft",

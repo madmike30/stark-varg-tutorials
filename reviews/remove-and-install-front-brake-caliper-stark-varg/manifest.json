@@ -80,7 +80,8 @@
         "y": 0.636,
         "label": "Lower bolt"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf#page=4"
     },
     {
       "name": "step_07_check-the-front-brake",

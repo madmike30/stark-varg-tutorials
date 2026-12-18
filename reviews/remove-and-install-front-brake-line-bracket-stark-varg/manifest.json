@@ -53,7 +53,8 @@
       "component": "Front brake line bracket screws",
       "torque_nm": 3,
       "torque_reference": "02.011.01 (2023-06), p. 4",
-      "section": "Installation"
+      "section": "Installation",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf#page=4"
     },
     {
       "name": "step_05_check-the-brakes",
