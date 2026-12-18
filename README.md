@@ -170,3 +170,9 @@ MX 1.2-derived procedures are marked `MX 1.2 / EX` where the same service steps 
 - [How to unbox (EX)](videos/how-to-unbox-the-stark-varg-ex/output/pdf/how-to-unbox-the-stark-varg-ex.pdf)
 
 For a standalone offline review copy run `python scripts/bundle_workshop.py tmp/compact tmp/Workshop.html`. Only rebuilt drafts matching the review records are embedded. Keep the file private. Manufacturer links still need a connection.
+
+### Source verification
+
+See [draft findings](DRAFT_VERIFICATION.md) for the image review and [source discrepancies](STARK_CONFLICTS.md) for timestamped differences. Review records preserve the findings at intake. Use the comparison for later corrections to model applicability.
+
+To generate private evidence for held videos run `python scripts/build_evidence.py reviews tmp/review-sources tmp/held-evidence` with the reviewed MP4 files. Use the slug as the filename for original MX and the YouTube ID for later models. Each video must match its recorded SHA-256. Use a fresh output folder. Observation indexes are chronological and intentionally excluded from Workshop and the public library. A repeated image or a partial observation cannot establish a missing operation. Never infer a service setting from a similar part.

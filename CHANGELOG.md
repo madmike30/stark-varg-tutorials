@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Compare film captions with model-specific manual pages and separate confirmed differences from scope questions.
+- Correct MX control cues and MX 1.2 axle preparation, link manual torque pages and flag video-only settings.
+- Extract images and timestamped Markdown for blocked videos outside service guides.
 - Review footage independently and consolidate repeated fasteners into practical workshop steps.
 - Track official service and owner manual revisions, review holds and fastener evidence in WORKSHOP_REVIEW.md.
 - Add offline guide packs, model and full-text filtering, saved progress and a manual-only torque lookup.
