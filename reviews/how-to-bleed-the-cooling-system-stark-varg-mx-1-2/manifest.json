@@ -1,255 +1,189 @@
 {
+  "legacy_blocked": true,
   "slug": "how-to-bleed-the-cooling-system-stark-varg-mx-1-2",
+  "title": "LIMITED DRAFT - Gen 2 coolant change - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=iItNWwhdmEQ",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/how-to-bleed-the-cooling-system-stark-varg-mx-1-2.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
     "MX 1.2"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
-  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
-  "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "blocked",
-  "title": "DRAFT - Bleed the cooling system - MX 1.2",
-  "source_sha256": "fcd11ad747a7e13c3230f949e23b7913a20f544c5ffe6ef125132dec7fe6ca58",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-bleed-the-cooling-system-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://starkfuture.com/parts-and-accessories/product/radiator-bleeding-nozzle"
-  ],
-  "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure.",
-    "The cap value at 05:20 differs from an MX-only sheet (10.003.05 p. 4). The 2023 manual also describes flange bleeding absent from the MX 1.2 video. Confirm hardware applicability.",
-    "Power off, charger disconnected. Allow the bike to cool before service.",
-    "Use glycol-based coolant (MX 1.2 manual p. 33), a new copper drain washer, a catch container, a funnel and a torque wrench. Confirm that the cooling system is cold before opening it.",
-    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
-  ],
-  "critical_checks": [
-    "Check that all caps and fasteners are secured and inspect for leaks. The video does not show a pressure test.",
-    "Manual 10.002.04 p. 6 requires smooth pump operation and leak inspection. Technical manual 10.003.01 covers pump replacement only."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_release-the-side-panels",
-      "timestamp": 9.84,
-      "title": "Release the side panels",
-      "body": "Remove the side bolts on both sides of the spoiler.",
+      "name": "step_01_expose-the-radiator",
+      "timestamp": 72.0,
+      "title": "Expose the radiator",
+      "body": "Remove the outer panels and seat as a unit using the linked procedure.",
+      "section": "Drain",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33"
+          "title": "Remove and Install Spoiler",
+          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
+        },
+        {
+          "title": "Stark part SMX1-CL-G2-KT",
+          "url": "https://starkfuture.com/parts-and-accessories/product/gen-1-to-gen-2-cooling-system-conversion-kit"
         }
       ]
     },
     {
-      "name": "step_02_remove-the-rear-center-bolt",
-      "timestamp": 31.0,
-      "title": "Remove the rear center bolt",
-      "body": "Access the seat base fixing under the rear fender.",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.47,
-        "y": 0.44,
-        "label": "Seat bolt"
-      }
-    },
-    {
-      "name": "step_03_remove-the-four-front-bolts",
-      "timestamp": 47.64,
-      "title": "Remove the four front bolts",
-      "body": "Release the front spoiler fixings on both sides of the fork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_remove-the-bodywork",
-      "timestamp": 72.0,
-      "title": "Remove the bodywork",
-      "body": "Slide the complete assembly back and lift it clear.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_support-the-bike",
-      "timestamp": 74.28,
-      "title": "Support the bike",
-      "body": "The video uses a rear stand to leave the underside clear.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_release-the-skid-plate-sides",
-      "timestamp": 79.96,
-      "title": "Release the skid plate sides",
-      "body": "Remove the side fasteners.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_remove-the-lower-screws",
-      "timestamp": 88.2,
-      "title": "Remove the lower screws",
-      "body": "Support the plate as the remaining underside screws come out. There are four fasteners in total.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_remove-the-skid-plate",
+      "name": "step_02_remove-the-skid-plate",
       "timestamp": 119.0,
       "title": "Remove the skid plate",
-      "body": "Lower it carefully away from the battery.",
+      "body": "Support the plate, undo both side and both lower bolts and lower it clear of the battery.",
+      "section": "Drain",
       "reviewed": true
     },
     {
-      "name": "step_09_position-a-catch-container",
-      "timestamp": 129.0,
-      "title": "Position a catch container",
-      "body": "Place the container under the coolant drain point.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_remove-the-drain-bolt",
+      "name": "step_03_open-the-drain",
       "timestamp": 148.08,
-      "title": "Remove the drain bolt",
-      "body": "Unscrew the coolant drain bolt and discard the used copper washer.",
-      "reviewed": true
+      "title": "Open the drain",
+      "body": "Place the pan below the coolant drain, remove the bolt and discard its copper washer.",
+      "section": "Drain",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "10.002.04 p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf#page=3"
+        }
+      ]
     },
     {
-      "name": "step_11_loosen-the-radiator-cap",
+      "name": "step_04_vent-the-cold-radiator",
       "timestamp": 170.0,
-      "title": "Loosen the radiator cap",
-      "body": "Allow the coolant to drain into the container.",
+      "title": "Vent the cold radiator",
+      "body": "Loosen and remove the radiator cap. Allow the coolant to drain fully. Collect it for proper disposal.",
+      "section": "Drain",
       "reviewed": true
     },
     {
-      "name": "step_12_collect-the-coolant",
-      "timestamp": 186.96,
-      "title": "Collect the coolant",
-      "body": "Keep the container under the outlet until draining finishes.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_fit-a-new-washer",
-      "timestamp": 225.52,
-      "title": "Fit a new washer",
-      "body": "Replace the copper washer on the drain bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_tighten-the-drain-bolt",
+      "name": "step_05_seal-the-drain",
       "timestamp": 242.92,
-      "title": "Tighten the drain bolt",
-      "body": "Tighten to **5 Nm** (video).",
+      "title": "Seal the drain",
+      "body": "Fit a new copper washer and tighten the drain bolt to **5 Nm**.",
+      "section": "Drain",
       "reviewed": true,
-      "torque_source": "video",
-      "torque_reference": "10.002.04 p. 4 (2023), matches MX 1.2 video (2023 PDF model scope uncertain)",
+      "component": "Coolant drain bolt",
       "torque_nm": 5,
-      "component": "Coolant drain bolt"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf#page=4",
+      "torque_reference": "10.002.04 p. 4"
     },
     {
-      "name": "step_15_position-the-funnel",
-      "timestamp": 272.08,
-      "title": "Position the funnel",
-      "body": "Place it in the filler neck.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_fill-the-cooling-system",
-      "timestamp": 285.92,
-      "title": "Fill the cooling system",
-      "body": "Fill to the top with glycol-based coolant.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_circulate-the-coolant",
-      "timestamp": 305.96,
-      "title": "Circulate the coolant",
-      "body": "The video cycles power on and off as needed to run the pump and purge air. The switch action is not visible.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_18_check-the-level",
-      "timestamp": 311.0,
-      "title": "Check the level",
-      "body": "Inspect the coolant level at the filler neck.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_tighten-the-radiator-cap",
-      "timestamp": 324.8,
-      "title": "Tighten the radiator cap",
-      "body": "The radiator cap torque in the clip conflicts with the linked manual. No setting is approved here.",
-      "reviewed": true,
-      "torque_source": "unresolved",
-      "torque_reference": "10.003.05 p. 4 vs MX 1.2 caption 05:20",
-      "component": "Radiator cap"
-    },
-    {
-      "name": "step_20_refit-the-skid-plate",
-      "timestamp": 339.44,
-      "title": "Refit the skid plate",
-      "body": "Hold it against the underside and align its mounting holes.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_fasten-the-skid-plate",
+      "name": "step_06_restore-the-skid-plate",
       "timestamp": 382.56,
-      "title": "Fasten the skid plate",
-      "body": "Install all four screws and tighten each to **15 Nm**.",
+      "title": "Restore the skid plate",
+      "body": "Use the order in 10.002.04 p. 4. Start all four fasteners and tighten to **15 Nm**. The image comes from later in the film.",
+      "section": "Drain",
       "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 64",
+      "reference_view": true,
+      "component": "Skid plate bolts",
       "torque_nm": 15,
-      "component": "Skid plate bolts"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64",
+      "related": [
+        {
+          "title": "10.002.04 p. 4",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf#page=4"
+        }
+      ]
     },
     {
-      "name": "step_22_refit-the-spoiler",
-      "timestamp": 415.16,
-      "title": "Refit the spoiler",
-      "body": "Slide the assembly forward and down.",
+      "name": "step_07_fill-slowly",
+      "timestamp": 281,
+      "title": "Fill slowly",
+      "body": "Use the radiator opening. Let air escape while filling to the top as specified in the sheet. Check the return hose before circulation.",
+      "section": "Refill",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "10.002.04 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf#page=5"
+        },
+        {
+          "title": "Stark part SMX1-CL-HS-05",
+          "url": "https://starkfuture.com/parts-and-accessories/product/coolant-return-pipe"
+        }
+      ]
+    },
+    {
+      "name": "step_08_verify-the-circulation-procedure",
+      "timestamp": 305.96,
+      "title": "Verify the circulation procedure",
+      "body": "The film cycles power to circulate fluid. Confirm the safe Gen 2 pump procedure before energizing. Do not use the legacy flange bleed or run the pump dry.",
+      "section": "Refill",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark part SMX1-CL-WP-02",
+          "url": "https://starkfuture.com/parts-and-accessories/product/gen-2-water-pump"
+        }
+      ]
+    },
+    {
+      "name": "step_09_check-the-cold-level",
+      "timestamp": 313,
+      "title": "Check the cold level",
+      "body": "With the system off and cold, check for trapped air and restore the prescribed level. Stop if the pump will not circulate coolant.",
+      "section": "Refill",
       "reviewed": true
     },
     {
-      "name": "step_23_tighten-the-four-front-bolts",
-      "timestamp": 422.44,
-      "title": "Tighten the four front bolts",
-      "body": "Tighten each to **5 Nm**.",
+      "name": "step_10_identify-the-cap",
+      "timestamp": 324.8,
+      "title": "Identify the cap",
+      "body": "The MX 1.2 recording gives **7 Nm** for this cap. Confirm the exact cap and setting before tightening.",
+      "section": "Refill",
       "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 64",
-      "torque_nm": 5,
-      "component": "Front spoiler bolts"
+      "reference_view": true,
+      "torque_source": "video",
+      "torque_nm": 7,
+      "component": "Gen 2 radiator cap",
+      "torque_reference": "Video 05:20"
     },
     {
-      "name": "step_24_tighten-the-seat-base-bolt",
-      "timestamp": 470.72,
-      "title": "Tighten the seat base bolt",
-      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "name": "step_11_restore-the-bodywork",
+      "timestamp": 415.16,
+      "title": "Restore the bodywork",
+      "body": "After the system is verified sealed, restore all seven outer fasteners using the linked guide.",
+      "section": "Refill",
       "reviewed": true,
-      "torque_source": "unresolved",
-      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64",
-      "component": "Seat base center bolt"
-    },
-    {
-      "name": "step_25_tighten-the-side-bolts",
-      "timestamp": 499.6,
-      "title": "Tighten the side bolts",
-      "body": "Tighten each spoiler side panel bolt to **20 Nm**.",
-      "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 64",
-      "torque_nm": 20,
-      "component": "Spoiler side bolts"
+      "related": [
+        {
+          "title": "Remove and Install Spoiler",
+          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "10.003.05 is indexed only for MX. The shared 10.002.04 p. 6 refers to it. No matching MX 1.2 bleed procedure confirms the cap or pump sequence. The nozzle fits flat-top radiators with an external expansion tank only. Pump operation and cap setting remain unverified for the filmed version."
+  "status": "draft",
+  "source_sha256": "fcd11ad747a7e13c3230f949e23b7913a20f544c5ffe6ef125132dec7fe6ca58",
+  "preparation": [
+    "Scope: MX 1.2 with the Gen 2 return path only. Verify cap specification and pump activation protocol before draining. The film alone documents the powered stage.",
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Work cold with the motorcycle secured. Use gloves, a catch pan and the specified compatible coolant. Keep the charger disconnected. Do not open a hot or pressurized cooling system.",
+    "Confirm the pump return hose reaches the radiator. The MX flange-bleed procedure is for a different layout. The film replaces the skid plate after filling. The service sheet places it before filling."
+  ],
+  "critical_checks": [
+    "Check circulation, coolant level when cold and absence of leaks. Stop for loss of flow, persistent bubbles or abnormal temperature."
+  ],
+  "scope_limit": "MX 1.2 with the Gen 2 return path only.",
+  "remaining_hold": "Verify cap specification and pump activation protocol before draining. The film alone documents the powered stage."
 }

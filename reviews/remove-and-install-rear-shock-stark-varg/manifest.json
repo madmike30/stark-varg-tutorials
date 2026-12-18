@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-rear-shock-stark-varg",
+  "title": "LIMITED DRAFT - Rear shock mounting sequence - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=s-pQVWsXvz0",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,364 +15,191 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-rear-shock-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Rear shock evidence - blocked - Original MX",
-  "source_sha256": "6ed8d38163c894b63369d05f899e05ba125868ca451294117fabca9d8f45b840",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival evidence. Not approved for service.",
-    "Do not service from this recording. The spoiler bolt overlay conflicts with both current 01.007.01 and MX manual p. 74. The bike must be off and the charger disconnected."
-  ],
-  "critical_checks": [
-    "The shock mounting nuts and the spoiler panel screws are separate components. Resolve the spoiler discrepancy before using any procedure."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.010.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_front-mounting-points",
-      "timestamp": 6.0,
-      "title": "Front mounting points",
-      "body": "The technician accesses the front of the spoiler from beside the fork.",
+      "name": "step_01_expose-the-shock",
+      "timestamp": 30.0,
+      "title": "Expose the shock",
+      "body": "Remove the outer body unit with the linked guide. Support the subframe before disturbing the shock mounts.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+          "title": "Remove and Install Spoiler Assembly",
+          "slug": "remove-and-install-spoiler-assembly-stark-varg",
+          "url": "https://www.youtube.com/watch?v=VXPgR7LWs-s"
         }
       ]
     },
     {
-      "name": "step_02_front-bolt-removal",
-      "timestamp": 8.0,
-      "title": "Front bolt removal",
-      "body": "The socket engages a front fastener. Section 01.007.01 p. 3 identifies two per side. The recording does not isolate all four.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_rear-center-bolt",
-      "timestamp": 13.0,
-      "title": "Rear center bolt",
-      "body": "The driver is placed under the rear of the seat.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_center-bolt-removal",
-      "timestamp": 15.0,
-      "title": "Center bolt removal",
-      "body": "The central fastener is released from below. The two adjacent holes are separate.",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.52,
-        "y": 0.38,
-        "label": "Rear center"
-      }
-    },
-    {
-      "name": "step_05_side-mounting-point",
-      "timestamp": 18.0,
-      "title": "Side mounting point",
-      "body": "The wrench engages the lower tip of the red panel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_side-bolt-removal",
-      "timestamp": 23.0,
-      "title": "Side bolt removal",
-      "body": "The side fastener is withdrawn. Manual 01.007.01 identifies one on each side. Only the near side is clear.",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.5,
-        "y": 0.5,
-        "label": "Panel bolt"
-      }
-    },
-    {
-      "name": "step_07_panel-release",
-      "timestamp": 27.0,
-      "title": "Panel release",
-      "body": "The operator pulls the side panel outward to disengage the clip.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_assembly-lift",
-      "timestamp": 29.0,
-      "title": "Assembly lift",
-      "body": "The seat and spoiler move backward and upward together.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_assembly-removal",
-      "timestamp": 30.0,
-      "title": "Assembly removal",
-      "body": "The unit clears the exposed subframe.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_lower-rear-fender-access",
-      "timestamp": 33.0,
-      "title": "Lower rear fender access",
-      "body": "The operator reaches under the exposed rear bodywork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_lower-fender-side-fasteners",
-      "timestamp": 35.0,
-      "title": "Lower fender side fasteners",
-      "body": "The driver is applied to a mounting point at the side.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_lower-fender-underside",
-      "timestamp": 43.0,
-      "title": "Lower fender underside",
-      "body": "A fastener is removed from beneath the fender.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_lower-fender-removal",
+      "name": "step_02_remove-the-lower-rear-fender",
       "timestamp": 48.0,
-      "title": "Lower fender removal",
-      "body": "The lower fender separates from the frame.",
-      "reviewed": true
+      "title": "Remove the lower rear fender",
+      "body": "Support the fender and release its four bolts. Free the wiring without pulling it. Remove the fender with its mud flap.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "01.010.01 p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.010.01_EN.pdf#page=3"
+        }
+      ]
     },
     {
-      "name": "step_14_upper-shock-mount",
-      "timestamp": 53.0,
-      "title": "Upper shock mount",
-      "body": "The wrench loosens the upper lock nut below the routed lines.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_lower-shock-mount",
+      "name": "step_03_unload-both-mounts",
       "timestamp": 60.0,
-      "title": "Lower shock mount",
-      "body": "The tool is repositioned at the lower linkage fastener.",
-      "reviewed": true
+      "title": "Unload both mounts",
+      "body": "Support the wheel to take the load off the shafts. Loosen the upper mount and remove the lower locknut. Keep both bolts in place for now.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "08.058.01 p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=3"
+        }
+      ]
     },
     {
-      "name": "step_16_upper-lock-nut-removal",
-      "timestamp": 63.0,
-      "title": "Upper lock nut removal",
-      "body": "The operator removes hardware from the upper mount.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_upper-bolt-release",
+      "name": "step_04_release-the-upper-mount",
       "timestamp": 65.0,
-      "title": "Upper bolt release",
-      "body": "The shock eye becomes free of its upper mounting bolt.",
-      "reviewed": true
+      "title": "Release the upper mount",
+      "body": "Hold the shock. Remove the upper nut and withdraw the top bolt without allowing the subframe to drop.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "name": "step_18_lower-lock-nut-removal",
-      "timestamp": 68.0,
-      "title": "Lower lock nut removal",
-      "body": "The technician reaches behind the linkage for the lower hardware.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_lower-bolt-removal",
+      "name": "step_05_withdraw-the-lower-bolt",
       "timestamp": 73.0,
-      "title": "Lower bolt removal",
-      "body": "The camera shows the exposed bore at the lower mount.",
-      "reviewed": true
+      "title": "Withdraw the lower bolt",
+      "body": "Control wheel height while easing the unloaded bolt out of the linkage. Do not force a loaded bolt.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "name": "step_20_subframe-clearance",
-      "timestamp": 75.0,
-      "title": "Subframe clearance",
-      "body": "The technician moves the subframe aside and supports it.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_shock-removal",
+      "name": "step_06_lift-out-the-shock",
       "timestamp": 77.0,
-      "title": "Shock removal",
-      "body": "The shock is withdrawn through the cleared opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_subframe-position",
-      "timestamp": 80.0,
-      "title": "Subframe position",
-      "body": "The caption calls for the subframe to rest in its slots. The contact points are not visible.",
+      "title": "Lift out the shock",
+      "body": "Remove the shock while supporting the subframe. Check the subframe sits in its slots.",
+      "section": "Remove",
       "reviewed": true,
       "reference_view": true
     },
     {
-      "name": "step_23_subframe-clearance",
-      "timestamp": 85.0,
-      "title": "Subframe clearance",
-      "body": "The technician supports the subframe away from the shock opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_shock-positioning",
+      "name": "step_07_position-the-shock",
       "timestamp": 93.0,
-      "title": "Shock positioning",
-      "body": "The upper shock eye is brought into line with the frame mount.",
-      "reviewed": true
+      "title": "Position the shock",
+      "body": "Clean and grease the bolts with lithium grease per the sheet. Hold the subframe clear and guide the shock into position.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "08.058.01 p. 4",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4"
+        }
+      ]
     },
     {
-      "name": "step_25_upper-shock-bolt",
+      "name": "step_08_start-the-upper-mount",
       "timestamp": 98.0,
-      "title": "Upper shock bolt",
-      "body": "The bolt is inserted at the top of the shock.",
+      "title": "Start the upper mount",
+      "body": "Insert the top bolt and fit its nut without final tightening. Leave the lower end free to align.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_26_upper-shock-lock-nut",
-      "timestamp": 100.0,
-      "title": "Upper shock lock nut",
-      "body": "The tool engages the upper fastener with the cables above it.",
-      "reviewed": true
-    },
-    {
-      "name": "step_27_upper-shock-tightening",
-      "timestamp": 103.0,
-      "title": "Upper shock tightening",
-      "body": "The wrench tightens the upper lock nut.",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_lower-shock-bolt",
+      "name": "step_09_fit-the-lower-mount",
       "timestamp": 108.0,
-      "title": "Lower shock bolt",
-      "body": "The operator reaches under the motorcycle to install the bottom bolt.",
+      "title": "Fit the lower mount",
+      "body": "Adjust rear wheel height to align the lower eye with the rocker. Insert the lower bolt and nut. Both mounts must be retained before loading.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_29_lower-shock-lock-nut",
-      "timestamp": 113.0,
-      "title": "Lower shock lock nut",
-      "body": "The lock nut is positioned at the linkage.",
-      "reviewed": true
+      "name": "step_10_load-before-final-tightening",
+      "timestamp": 103.0,
+      "title": "Load before final tightening",
+      "body": "With both mounts installed, the sheet calls for the bike to rest under its own weight on the ground. Only in that condition does it specify **40 Nm** for the upper nut. Do not copy the stand shot.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Loaded upper shock nut",
+      "torque_nm": 40,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4",
+      "torque_reference": "08.058.01 p. 4"
     },
     {
-      "name": "step_30_lower-shock-tightening",
+      "name": "step_11_secure-the-lower-mount",
       "timestamp": 115.0,
-      "title": "Lower shock tightening",
-      "body": "The wrench tightens the bottom lock nut.",
-      "reviewed": true
+      "title": "Secure the lower mount",
+      "body": "Under the same load, the lower shock nut follows at **40 Nm**. Then return the motorcycle to its stand. The image identifies the lower mount only.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Loaded lower shock nut",
+      "torque_nm": 40,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4",
+      "torque_reference": "08.058.01 p. 4",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-RA-10",
+          "url": "https://starkfuture.com/parts-and-accessories/product/bottom-shock-shaft"
+        }
+      ]
     },
     {
-      "name": "step_31_lower-fender-placement",
-      "timestamp": 118.0,
-      "title": "Lower fender placement",
-      "body": "The technician brings the lower rear fender to the seat frame.",
-      "reviewed": true
-    },
-    {
-      "name": "step_32_lower-fender-alignment",
-      "timestamp": 121.0,
-      "title": "Lower fender alignment",
-      "body": "The red fender is aligned with its mounts.",
-      "reviewed": true
-    },
-    {
-      "name": "step_33_side-attachment",
-      "timestamp": 123.0,
-      "title": "Side attachment",
-      "body": "The driver engages the side fixing point.",
-      "reviewed": true
-    },
-    {
-      "name": "step_34_underside-fastening",
+      "name": "step_12_restore-the-lower-fender",
       "timestamp": 128.0,
-      "title": "Underside fastening",
-      "body": "The tool reaches the fasteners beneath the rear fender.",
-      "reviewed": true
+      "title": "Restore the lower fender",
+      "body": "Keep wiring clear. Hand-start the inside bolts, then tighten all four lower fender bolts to **5 Nm**.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Lower rear fender bolts",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.010.01_EN.pdf#page=4",
+      "torque_reference": "01.010.01 p. 4"
     },
     {
-      "name": "step_35_lower-fender-seated",
-      "timestamp": 133.0,
-      "title": "Lower fender seated",
-      "body": "The operator finishes the lower fender work before the seat returns.",
-      "reviewed": true
-    },
-    {
-      "name": "step_36_assembly-placement",
+      "name": "step_13_restore-the-outer-panels",
       "timestamp": 135.0,
-      "title": "Assembly placement",
-      "body": "The seat and panels are moved over the frame. Manual 01.007.01 p. 4 specifies checking for trapped wiring and debris first.",
-      "reviewed": true
-    },
-    {
-      "name": "step_37_seat-alignment",
-      "timestamp": 136.0,
-      "title": "Seat alignment",
-      "body": "The unit slides forward and down toward its mounting points.",
-      "reviewed": true
-    },
-    {
-      "name": "step_38_rear-hole-alignment",
-      "timestamp": 138.0,
-      "title": "Rear hole alignment",
-      "body": "The technician presses on the seat to align the holes.",
-      "reviewed": true
-    },
-    {
-      "name": "step_39_rear-center-bolt-installation",
-      "timestamp": 141.0,
-      "title": "Rear center bolt installation",
-      "body": "The fastener is started from below at the central rear hole.",
-      "reviewed": true
-    },
-    {
-      "name": "step_40_side-bolt-installation",
-      "timestamp": 144.0,
-      "title": "Side bolt installation",
-      "body": "The driver engages the tip of the red side panel. The opposite side is outside the shot.",
-      "reviewed": true
-    },
-    {
-      "name": "step_41_front-bolt-installation",
-      "timestamp": 147.0,
-      "title": "Front bolt installation",
-      "body": "The operator positions the front hardware beside the fork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_42_front-hardware-seating",
-      "timestamp": 150.0,
-      "title": "Front hardware seating",
-      "body": "The camera shows one fastener behind the fork tube. The four front bolts are not individually documented.",
-      "reviewed": true
-    },
-    {
-      "name": "step_43_rear-center-tightening",
-      "timestamp": 153.0,
-      "title": "Rear center tightening",
-      "body": "The wrench is on the center fastener beneath the seat. This is separate from the side bolts.",
-      "reviewed": true
-    },
-    {
-      "name": "step_44_disputed-side-bolt-tightening",
-      "timestamp": 157.0,
-      "title": "Disputed side bolt tightening",
-      "body": "The video overlay conflicts with the MX owner table on p. 74 and 01.007.01 p. 4. The tool contacts the red spoiler panel bolt, not the lower metal side plate fastener.",
+      "title": "Restore the outer panels",
+      "body": "Refit the outer unit using the linked model-specific panel sequence. Verify the rear seat fixing separately.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved"
-    },
-    {
-      "name": "step_45_front-bolt-tightening",
-      "timestamp": 162.0,
-      "title": "Front bolt tightening",
-      "body": "The socket engages one of the front mounts. The camera does not show each individual bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_46_assembled-view",
-      "timestamp": 168.0,
-      "title": "Assembled view",
-      "body": "The completed bodywork is shown, without independent evidence for every fastener.",
-      "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Spoiler Assembly",
+          "slug": "remove-and-install-spoiler-assembly-stark-varg",
+          "url": "https://www.youtube.com/watch?v=VXPgR7LWs-s"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "08.058.01 p. 4 requires both shock bolts in place and suspension under the weight of the bike on the ground before tightening. The upper nut is tightened at 01:43 before the lower bolt is fitted at 01:48. The page header names a different component."
+  "status": "draft",
+  "source_sha256": "6ed8d38163c894b63369d05f899e05ba125868ca451294117fabca9d8f45b840",
+  "preparation": [
+    "Scope: Shock mounts per 08.058.01 pp. 3-4. Verify the support, access and loaded tightening sequence for this bike before disassembly. Neither film demonstrates the specified loaded finish.",
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Qualified suspension work. Support the chassis, rear wheel and subframe independently. Keep clear of the linkage. The linked PDF has an incorrect pump header. Its cover, illustrated shock steps and portal entry identify the shock.",
+    "The film tightens the upper nut too early. The written sequence below follows the shock sheet. Hardware images are location views and do not show the specified load."
+  ],
+  "critical_checks": [
+    "Check both mounting locations, subframe seating and hardware retention. Check clearance, hose routing and suspension movement before return to service."
+  ],
+  "scope_limit": "Shock mounts per 08.058.01 pp. 3-4.",
+  "remaining_hold": "Verify the support, access and loaded tightening sequence for this bike before disassembly. Neither film demonstrates the specified loaded finish."
 }

@@ -1,144 +1,107 @@
 {
+  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-front-indicators-on-your-stark-varg-ex",
+  "title": "LIMITED DRAFT - Integrated front indicator inserts - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=J5YUXsPOPCE",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/how-to-remove-and-install-the-front-indicators-on-your-stark-varg-ex.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "EX",
   "applicability_label": "EX",
   "applicable_models": [
     "EX"
   ],
   "playlist_title": "Stark VARG EX Tutorials",
-  "ex_review": "EX source family. Market and hardware revision require confirmation.",
-  "source_scope": "Visual review only. The local file has no timed text or audio track.",
-  "status": "blocked",
-  "title": "DRAFT - Front indicator evidence - blocked - EX",
-  "source_sha256": "99265b1aff7fd1bcf885c340102f0fb3138e223b43862b537862c269cfa996b6",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-front-indicators-on-your-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=32",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70"
-  ],
-  "preparation": [
-    "Stark VARG EX visual review. Video-only draft. Not approved for service.",
-    "EX owner manual p. 32 distinguishes front lighting configurations. The recording alone does not establish the correct market-specific parts or wiring."
-  ],
-  "critical_checks": [
-    "Confirm indicator variant, wiring identification, mounting settings and the functional check for the exact motorcycle before service."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_front-light-assembly",
-      "timestamp": 14.12,
-      "title": "Front light assembly",
-      "body": "The opening view shows the headlamp and front bodywork.",
+      "name": "step_01_unplug-the-insert",
+      "timestamp": 47,
+      "title": "Unplug the insert",
+      "body": "Rest the mask lens down on a padded surface. Trace the selected strip to its socket, record its position and release the plug by its housing.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=32"
+          "title": "Stark part SEX1-FR-L-81",
+          "url": "https://starkfuture.com/parts-and-accessories/product/integrated-front-indicator"
         }
       ]
     },
     {
-      "name": "step_02_upper-mounting-area",
-      "timestamp": 23.32,
-      "title": "Upper mounting area",
-      "body": "The technician releases hardware beneath the phone dock.",
+      "name": "step_02_release-the-lead",
+      "timestamp": 55,
+      "title": "Release the lead",
+      "body": "Ease the wire out of the molded retainers. Keep the plug clear of the lamp body.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_03_headlamp-removal",
-      "timestamp": 34.52,
-      "title": "Headlamp removal",
-      "body": "The assembly is moved forward to expose the rear wiring.",
+      "name": "step_03_slide-out-the-strip",
+      "timestamp": 61,
+      "title": "Slide out the strip",
+      "body": "Ease the flexible insert sideways out of its seat, drawing its lead through the opening. Repeat on the other side only if needed.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_04_bench-placement",
-      "timestamp": 44.48,
-      "title": "Bench placement",
-      "body": "The lamp is supported face down on a protected surface.",
+      "name": "step_04_feed-the-new-lead",
+      "timestamp": 85,
+      "title": "Feed the new lead",
+      "body": "Pass the plug from the outer edge through the matching slot. Check that the cable is free of twists.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_05_first-indicator-lead",
-      "timestamp": 56.76,
-      "title": "First indicator lead",
-      "body": "The harness is released from the molded channel on one side.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_other-indicator-lead",
-      "timestamp": 69.56,
-      "title": "Other indicator lead",
-      "body": "The second lead is freed from its retaining features.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_connector-group",
-      "timestamp": 94.56,
-      "title": "Connector group",
-      "body": "The operator works at the connectors beside the lamp housing. Pin assignments are not visible.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_replacement-indicator",
-      "timestamp": 106.2,
-      "title": "Replacement indicator",
-      "body": "A new indicator lead is threaded through the housing.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_wire-seating",
-      "timestamp": 118.04,
-      "title": "Wire seating",
-      "body": "The operator presses the lead into the molded retainers.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_electrical-connection",
-      "timestamp": 129.2,
-      "title": "Electrical connection",
-      "body": "The connector is seated at the rear of the lamp.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_harness-return",
-      "timestamp": 141.8,
-      "title": "Harness return",
-      "body": "The operator brings the lamp back to the bike and reconnects the front wiring.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_lamp-alignment",
-      "timestamp": 154.04,
-      "title": "Lamp alignment",
-      "body": "The shell is held against the front mounts.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_upper-hardware",
-      "timestamp": 164.36,
-      "title": "Upper hardware",
-      "body": "The fastener is secured at the top clamp. The setting is not visible.",
+      "name": "step_05_seat-the-strip",
+      "timestamp": 91,
+      "title": "Seat the strip",
+      "body": "Press the full edge into its recess and lay the lead back into its guide.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "annotation": {
+        "x": 0.16,
+        "y": 0.44,
+        "label": "Insert"
+      }
     },
     {
-      "name": "step_14_dock-return",
-      "timestamp": 203.04,
-      "title": "Dock return",
-      "body": "The phone cradle is back on the handlebar. The image cannot verify indicator operation.",
+      "name": "step_06_reconnect-to-the-original-socket",
+      "timestamp": 94,
+      "title": "Reconnect to the original socket",
+      "body": "Latch the plug and check retention by the housing. Match the recorded position, even if the mask is turned over.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_check-the-opposite-side",
+      "timestamp": 128,
+      "title": "Check the opposite side",
+      "body": "If replacing both strips, seat the second lead and reconnect it. Check both routes for pinched wires before returning the mask.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "annotation": {
+        "x": 0.42,
+        "y": 0.36,
+        "label": "Connector"
+      }
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Market-specific lighting configuration, wiring and fastening requirements unresolved."
+  "status": "draft",
+  "source_sha256": "99265b1aff7fd1bcf885c340102f0fb3138e223b43862b537862c269cfa996b6",
+  "preparation": [
+    "Scope: Detached EX mask with integrated strips only. Mask fastener and separate market-specific stalk installation are excluded.",
+    "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Check the original market equipment on EX pp. 32-33. External homologation indicators can disable the built-in pair. Preserve the approved configuration."
+  ],
+  "critical_checks": [
+    "Once the mask has been refitted to its verified specification, test both sides separately. Confirm correct left and right operation and cable slack at both steering stops."
+  ],
+  "scope_limit": "Detached EX mask with integrated strips only.",
+  "remaining_hold": "Mask fastener and separate market-specific stalk installation are excluded."
 }

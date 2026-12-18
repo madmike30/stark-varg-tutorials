@@ -19,7 +19,9 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.08_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.08_EN.pdf#page=6",
+    "https://starkfuture.com/parts-and-accessories/product/gen-1-to-gen-2-powertrain-unit-conversion-kit"
   ],
   "preparation": [
     "Not for service."
@@ -430,5 +432,6 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "High voltage work. The recording is incomplete for isolation, powertrain generation and post-installation checks. Confirm the exact unit against 07.001.01 and 07.001.08."
+  "block_reason": "Determine separate or integrated charge port and whether the job is a conversion. Isolation, compatibility and return-to-service checks are not established by the footage.",
+  "review_moment": "https://www.youtube.com/watch?v=wKgq2c-WlFs&t=591s"
 }

@@ -28,6 +28,10 @@ def report():
         title = f'[{clean(item["title"])}]({item["video_url"]})'
         frames = review.get("frames", [])
         evidence = f"[{status}](reviews/{slug}/manifest.json)" if review else status
+        if review.get("scope_limit"):
+            tally["limited"] += 1
+            evidence += " (limited)"
+            holds.append(f'| {model} | {title} | {clean(review["remaining_hold"])} | {evidence} |')
         count = len(frames) if status in {"draft", "approved"} else "—"
         table.append(f"| {model} | {title} | {evidence} | {count} |")
         if status == "blocked":
@@ -71,6 +75,7 @@ def report():
         f'{tally["steps"]} draft and approved steps, {tally["annotations"]} annotations and {tally["reference"]} partial or reference views. Torque entries by source include {tally["manual"]} manual references, {tally["part"]} parts catalog references and {tally["video"]} video-only references.', "",
         "The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.", "",
         "See the [conflict comparison](STARK_CONFLICTS.md) and [draft verification](DRAFT_VERIFICATION.md) for model-specific findings.", "",
+        f'{tally["limited"]} of the drafts are limited reviews. Their remaining holds are included below. All limited reviews are excluded from torque search.', "",
         "## Holds", "", "| Model | Video | Reason for review | References |", "|---|---|---|---|", *holds, "",
         "## Reviewed fasteners", "", "Values below are draft records. Verify the exact fastener, stage and model. A temporary setting must never be used as the final setting.", "",
         "| Model | Procedure | Step and video | Fastener | Nm | Evidence |", "|---|---|---:|---|---:|---|", *fasteners, "",

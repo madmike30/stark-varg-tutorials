@@ -19,7 +19,9 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
-    "https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut"
+    "https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5",
+    "https://starkfuture.com/parts-and-accessories/product/m8x35-front-wheel-shaft-clamp-bolt"
   ],
   "frames": [
     {
@@ -232,5 +234,6 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Stark 09.001.01 p. 5 gives 5 Nm for preliminary right clamp tightening and calls for wheel rotation and brake application. The film specifies 10 Nm on the outer bolt and shows suspension compression. Confirm version and sequence. The shared nut page also differs from the dedicated front-wheel procedure. Do not transfer the rear setting."
+  "block_reason": "One outer bolt at 10 in the film versus both right bolts at 5 in the sheet for temporary alignment. Compression versus spin and brake also differs. Final clamp agreement at 15 does not settle this.",
+  "review_moment": "https://www.youtube.com/watch?v=GLvPtIIWlus&t=100s"
 }

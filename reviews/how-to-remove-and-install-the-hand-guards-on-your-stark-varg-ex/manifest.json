@@ -3,7 +3,7 @@
   "source_sha256": "0d9a3902c796c2ee65f20cbcf4381b3702750f4a54c1ddf0605dedcd33a88106",
   "status": "blocked",
   "publication_blocked": true,
-  "block_reason": "The guard uses hardware next to the lever pivot. No hand guard fastening specification in the EX tables pp. 68-70. Do not infer the value from master cylinder clamp bolts. No published captions. The top pivot listing gives 9 Nm. The separate underside retainer and its adjustment are not covered.",
+  "block_reason": "The matched top pivot gives 9. Separate underside retention appears at 02:21 and 02:33. Neither lever adjustment nor the lower fastener can be inferred from the top bolt.",
   "title": "How to remove and install the Hand Guards",
   "applicable_models": [
     "EX"
@@ -12,7 +12,8 @@
   "video_url": "https://www.youtube.com/watch?v=L_xPYdc5tjw",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
-    "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt"
+    "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69"
   ],
   "frames": [
     {
@@ -59,5 +60,6 @@
       "timestamp": 202,
       "title": "Final position"
     }
-  ]
+  ],
+  "review_moment": "https://www.youtube.com/watch?v=L_xPYdc5tjw&t=141s"
 }

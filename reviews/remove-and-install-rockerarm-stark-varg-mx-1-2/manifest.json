@@ -1,280 +1,258 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-rockerarm-stark-varg-mx-1-2",
+  "title": "LIMITED DRAFT - Rocker arm pivots - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=0FoKLSbUFF4",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/remove-and-install-rockerarm-stark-varg-mx-1-2.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
     "MX 1.2"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
-  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
-  "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "blocked",
-  "title": "DRAFT - Rocker arm evidence - blocked - MX 1.2",
-  "source_sha256": "86dea0d4adeb02510c5f23bf9508639efb0907c0ac320b7d2c64d8f8b4d8e1b0",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rockerarm-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
-  ],
-  "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "The seat base fastener specification requires model confirmation. The linkage includes a reverse-threaded insert. This timeline is not a service procedure.",
-    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
-  ],
-  "critical_checks": [
-    "Verify the linkage and shock mounting hardware independently and resolve the bodywork discrepancy before use."
   ],
   "frames": [
     {
-      "name": "step_01_remove-the-side-bolts",
-      "timestamp": 17.24,
-      "title": "Remove the side bolts",
-      "body": "Release both red side panels at their lower corners.",
+      "name": "step_01_expose-the-linkage",
+      "timestamp": 74.04,
+      "title": "Expose the linkage",
+      "body": "Remove the bodywork as shown in the linked spoiler procedure. Secure the unloaded assembly before releasing any joint.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
+          "title": "Remove and Install Spoiler",
+          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
         }
       ]
     },
     {
-      "name": "step_02_remove-the-center-bolt",
-      "timestamp": 31.52,
-      "title": "Remove the center bolt",
-      "body": "Undo the seat base fastener under the rear fender.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_remove-the-front-hardware",
-      "timestamp": 54.48,
-      "title": "Remove the front hardware",
-      "body": "Remove both front spoiler bolts on each side.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_lift-off-the-spoiler",
-      "timestamp": 74.04,
-      "title": "Lift off the spoiler",
-      "body": "Slide the assembly backward to release it from the frame.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_lower-shock-nut",
-      "timestamp": 85.96,
-      "title": "Lower shock nut",
-      "body": "The operator loosens the nut under the rear suspension.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_rocker-shaft-nut",
+      "name": "step_02_identify-the-pull-rod-joint",
       "timestamp": 98.12,
-      "title": "Rocker shaft nut",
-      "body": "The rocker fastener is released separately.",
-      "reviewed": true
+      "title": "Identify the pull rod joint",
+      "body": "Locate the nut joining the pull rod to the rocker below the swingarm. Release the nut with the linkage supported. Keep this shaft distinct from the rear wheel axle.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-RA-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-to-pull-rod-shaft"
+        }
+      ]
     },
     {
-      "name": "step_07_lower-shaft-withdrawal",
-      "timestamp": 108.08,
-      "title": "Lower shaft withdrawal",
-      "body": "The operator raises the wheel slightly to free the shaft and lowers it carefully.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_upper-nut-release",
-      "timestamp": 123.24,
-      "title": "Upper nut release",
-      "body": "The wrench engages the shock mount at the subframe.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_upper-shaft-withdrawal",
-      "timestamp": 135.76,
-      "title": "Upper shaft withdrawal",
-      "body": "The technician holds the shock while withdrawing the shaft.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_shock-removal",
+      "name": "step_03_clear-the-rear-shock",
       "timestamp": 142.0,
-      "title": "Shock removal",
-      "body": "The shock is removed from the opening.",
-      "reviewed": true
+      "title": "Clear the rear shock",
+      "body": "Follow the separate shock guide for the supported removal order. Control wheel height and keep the chassis supported throughout.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Shock",
+          "slug": "remove-and-install-rear-shock-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=xsRjWXCPaLc"
+        }
+      ]
     },
     {
-      "name": "step_11_left-swingarm-cap",
-      "timestamp": 152.8,
-      "title": "Left swingarm cap",
-      "body": "The operator releases the left spindle cap.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_right-swingarm-cap",
+      "name": "step_04_remove-the-two-covers",
       "timestamp": 161.76,
-      "title": "Right swingarm cap",
-      "body": "The opposite opening is visible after cap removal.",
+      "title": "Remove the two covers",
+      "body": "Remove the left and right swingarm pivot caps. Keep the caps and threaded insert separate.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_13_rocker-spindle",
-      "timestamp": 180.24,
-      "title": "Rocker spindle",
-      "body": "The spindle is loosened from the side.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_right-insert",
+      "name": "step_05_release-the-reverse-thread",
       "timestamp": 199.84,
-      "title": "Right insert",
-      "body": "The caption identifies a reverse thread on the right insert.",
-      "reviewed": true
+      "title": "Release the reverse thread",
+      "body": "Loosen the rocker spindle. Identify the right-side reverse-threaded insert before releasing it. Do not force it in the conventional direction.",
+      "section": "Remove",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.51,
+        "label": "Insert"
+      },
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-S-02",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-arm-swingarm-threaded-insert"
+        }
+      ]
     },
     {
-      "name": "step_15_spindle-extraction",
+      "name": "step_06_withdraw-the-upper-spindle",
       "timestamp": 207.64,
-      "title": "Spindle extraction",
-      "body": "The spindle is pushed through with a pin punch.",
+      "title": "Withdraw the upper spindle",
+      "body": "Support the rocker. Use a suitable pin punch to move the released spindle clear, protecting the threads.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_16_rocker-removal",
+      "name": "step_07_remove-the-rocker",
       "timestamp": 214.04,
-      "title": "Rocker removal",
-      "body": "The shaft and rocker are withdrawn.",
+      "title": "Remove the rocker",
+      "body": "Withdraw the shaft through the pull rod joint. Lift the rocker out and retain both sets of spacers.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_17_hardware-preparation",
+      "name": "step_08_prepare-the-pivots",
       "timestamp": 251.04,
-      "title": "Hardware preparation",
-      "body": "The operator cleans the parts. The caption calls for grease and thread locker but does not specify the exact application surfaces.",
-      "reviewed": true
+      "title": "Prepare the pivots",
+      "body": "Clean the shafts and inspect the threads. Apply grease and threadlocker only to the separately verified surfaces. Stop if the locations are uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "name": "step_18_rocker-shaft-alignment",
+      "name": "step_09_join-rocker-and-pull-rod",
       "timestamp": 276.8,
-      "title": "Rocker shaft alignment",
-      "body": "The shaft passes through the pull rod and rocker.",
-      "reviewed": true
+      "title": "Join rocker and pull rod",
+      "body": "Align the rocker with the pull rod. Restore the spacers, insert the connecting shaft and retain the joint pending final tightening.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-RA-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-to-pull-rod-shaft"
+        }
+      ]
     },
     {
-      "name": "step_19_spindle-seating",
+      "name": "step_10_fit-the-upper-spindle",
       "timestamp": 287.56,
-      "title": "Spindle seating",
-      "body": "The spindle is inserted from the side.",
+      "title": "Fit the upper spindle",
+      "body": "Align the swingarm pivot and guide the spindle through without damaging the bearings.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_20_threaded-insert",
+      "name": "step_11_seat-the-right-insert",
       "timestamp": 302.84,
-      "title": "Threaded insert",
-      "body": "The reverse-threaded insert is refitted.",
-      "reviewed": true
+      "title": "Seat the right insert",
+      "body": "Start the reverse thread carefully. The right insert is specified at **20 Nm**.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Rocker reverse lock nut",
+      "torque_nm": 20,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-S-02",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-arm-swingarm-threaded-insert"
+        }
+      ]
     },
     {
-      "name": "step_21_spindle-fastening",
-      "timestamp": 318.4,
-      "title": "Spindle fastening",
-      "body": "The wrench is applied to the spindle.",
-      "reviewed": true
+      "name": "step_12_secure-the-upper-spindle",
+      "timestamp": 319,
+      "title": "Secure the upper spindle",
+      "body": "Tighten the rocker main shaft to **60 Nm**. This is separate from the front swingarm axle.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Rocker main shaft",
+      "torque_nm": 60,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-S-04",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-arm-top-shaft"
+        }
+      ]
     },
     {
-      "name": "step_22_cap-cleaning",
-      "timestamp": 332.04,
-      "title": "Cap cleaning",
-      "body": "Both swingarm caps are cleaned before installation.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_cap-fitting",
+      "name": "step_13_restore-the-covers",
       "timestamp": 392.04,
-      "title": "Cap fitting",
-      "body": "The threads are cleaned and the caps refitted.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_shock-placement",
-      "timestamp": 411.76,
-      "title": "Shock placement",
-      "body": "The shock returns to the frame.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_upper-shaft-alignment",
-      "timestamp": 424.84,
-      "title": "Upper shaft alignment",
-      "body": "The upper shaft seats in the subframe.",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_upper-shock-nut",
-      "timestamp": 442.0,
-      "title": "Upper shock nut",
-      "body": "The upper mounting nut is secured. The fastener is obscured.",
+      "title": "Restore the covers",
+      "body": "Clean both cap threads. Start by hand and tighten each shaft lid to **5 Nm**.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "component": "Rocker shaft lids",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63"
     },
     {
-      "name": "step_27_lower-shaft-alignment",
+      "name": "step_14_restore-both-shock-shafts",
       "timestamp": 454.52,
-      "title": "Lower shaft alignment",
-      "body": "The wheel is lifted slightly to align the shock and rocker arm.",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_lower-shock-nut",
-      "timestamp": 472.0,
-      "title": "Lower shock nut",
-      "body": "The operator tightens the bottom mounting hardware.",
+      "title": "Restore both shock shafts",
+      "body": "Fit both shock bolts and nuts before any final shock tightening. Keep the linkage supported. Do not lower onto an unsecured linkage.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Shock",
+          "slug": "remove-and-install-rear-shock-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=xsRjWXCPaLc"
+        }
+      ]
     },
     {
-      "name": "step_29_rocker-shaft-nut",
-      "timestamp": 506.84,
-      "title": "Rocker shaft nut",
-      "body": "The shaft nut is secured separately from the spindle.",
-      "reviewed": true
+      "name": "step_15_check-the-rocker-joint",
+      "timestamp": 510,
+      "title": "Check the rocker joint",
+      "body": "The pull rod to rocker joint is specified at **60 Nm**. Check the nut under the swingarm. The intervening wide shot at the rear wheel does not identify this joint.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Pull rod to rocker joint",
+      "torque_nm": 60,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-RA-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rocker-to-pull-rod-shaft"
+        }
+      ]
     },
     {
-      "name": "step_30_spoiler-return",
+      "name": "step_16_complete-the-loaded-check",
       "timestamp": 522.36,
-      "title": "Spoiler return",
-      "body": "The bodywork slides forward and down.",
-      "reviewed": true
-    },
-    {
-      "name": "step_31_front-bolts",
-      "timestamp": 556.08,
-      "title": "Front bolts",
-      "body": "The operator fastens the outer front hardware.",
-      "reviewed": true
-    },
-    {
-      "name": "step_32_rear-center-discrepancy",
-      "timestamp": 582.04,
-      "title": "Rear center discrepancy",
-      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "title": "Complete the loaded check",
+      "body": "Follow the linked shock procedure for the loaded nut sequence, then restore the fender and bodywork. The film does not show the complete loaded check.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved",
-      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64"
-    },
-    {
-      "name": "step_33_side-bolts",
-      "timestamp": 612.0,
-      "title": "Side bolts",
-      "body": "The side panel bolts are secured.",
-      "reviewed": true
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Shock",
+          "slug": "remove-and-install-rear-shock-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=xsRjWXCPaLc"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "08.058.01 p. 4 requires both shock bolts in place and suspension under the weight of the bike on the ground before tightening. The film shows the stand during the shock sequence. Confirm how the rocker spindle, insert and caps map to the MX 1.2 owner table."
+  "status": "draft",
+  "source_sha256": "86dea0d4adeb02510c5f23bf9508639efb0907c0ac320b7d2c64d8f8b4d8e1b0",
+  "preparation": [
+    "Scope: MX 1.2 linkage identification and pivot hardware. Shock loading differs from the film. Confirm the assembly support, compound placement and final tightening order before work.",
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Support the frame and rear wheel independently. Photograph the bearing seals, bushings and spacers. Keep left and right hardware separate.",
+    "The video calls for grease and threadlocker. Verify product grades and application surfaces first. Never mix them on the same threads."
+  ],
+  "critical_checks": [
+    "Require independent verification of linkage retention, shock loading and free movement. Verify all spacers and seals, chain clearance and rear brake operation."
+  ],
+  "scope_limit": "MX 1.2 linkage identification and pivot hardware.",
+  "remaining_hold": "Shock loading differs from the film. Confirm the assembly support, compound placement and final tightening order before work."
 }

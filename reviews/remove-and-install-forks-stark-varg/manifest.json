@@ -1,6 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-forks-stark-varg",
-  "title": "DRAFT - Remove and install a fork leg - Stark VARG MX",
+  "title": "LIMITED DRAFT - Fork legs in the triple clamps - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=g8WfkgsCqBI",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -16,598 +17,104 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_left-fork-find-the-brake-line-bracket",
-      "title": "Left fork - find the brake line bracket",
-      "body": "Locate the line guide on the fork protector. Follow Stark 02.011.01.",
-      "timestamp": 7.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_left-fork-undo-the-bracket-screws",
-      "title": "Left fork - undo the bracket screws",
-      "body": "Support the bracket and remove each screw using a TRX 25 tool.",
-      "timestamp": 9.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.52,
-        "y": 0.485,
-        "label": "Bracket"
-      }
-    },
-    {
-      "name": "step_03_left-fork-remove-the-bracket",
-      "title": "Left fork - remove the bracket",
-      "body": "Lift the bracket away without pulling on the line.",
-      "timestamp": 11.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_04_left-fork-loosen-the-lower-caliper-bolt",
-      "title": "Left fork - loosen the lower caliper bolt",
-      "body": "Use a TRX 45 tool on the lower mounting bolt. Follow 02.005.01.",
-      "timestamp": 13.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_left-fork-loosen-the-upper-caliper-bolt",
-      "title": "Left fork - loosen the upper caliper bolt",
-      "body": "Undo the upper mounting bolt while keeping the caliper supported.",
-      "timestamp": 15.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_left-fork-remove-the-lower-bolt",
-      "title": "Left fork - remove the lower bolt",
-      "body": "Withdraw the loosened lower fastener.",
-      "timestamp": 20.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.58,
-        "y": 0.642,
-        "label": "Lower mount"
-      }
-    },
-    {
-      "name": "step_07_left-fork-remove-the-upper-bolt",
-      "title": "Left fork - remove the upper bolt",
-      "body": "Take out the upper bolt. The edit does not isolate the final withdrawal.",
-      "timestamp": 21.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_08_left-fork-remove-the-caliper",
-      "title": "Left fork - remove the caliper",
-      "body": "Slide the caliper off the disc and support it without straining the hose. The shot shows the empty mounting points.",
-      "timestamp": 22.3,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_09_loosen-one-left-axle-clamp-bolt",
-      "title": "Loosen one left axle clamp bolt",
-      "body": "Release one axle clamp bolt on the brake disc side. See 09.001.01 p. 3.",
-      "timestamp": 23.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_loosen-the-second-left-axle-clamp-bolt",
-      "title": "Loosen the second left axle clamp bolt",
-      "body": "Release the remaining bolt on this axle clamp.",
-      "timestamp": 25.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_loosen-the-axle-lock-bolt",
-      "title": "Loosen the axle lock bolt",
-      "body": "Break the front axle lock bolt free. Leave it engaged.",
-      "timestamp": 27.2,
-      "reviewed": true
-    },
-    {
-      "name": "step_12_loosen-one-right-axle-clamp-bolt",
-      "title": "Loosen one right axle clamp bolt",
-      "body": "Loosen one bolt at the opposite fork bottom.",
-      "timestamp": 33.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_loosen-the-other-right-axle-clamp-bolt",
-      "title": "Loosen the other right axle clamp bolt",
-      "body": "Release the remaining clamp bolt on the right.",
-      "timestamp": 35.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_push-the-lock-bolt-inward",
-      "title": "Push the lock bolt inward",
-      "body": "Back the lock bolt out partway and press it toward the hub to expose the opposite axle end.",
-      "timestamp": 37.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_remove-the-axle-lock-bolt",
-      "title": "Remove the axle lock bolt",
-      "body": "Take out the bolt completely.",
-      "timestamp": 41.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_lift-the-front",
-      "title": "Lift the front",
-      "body": "Raise the front until the rear tire rests on the floor. The close-up does not show rear contact.",
-      "timestamp": 43.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_17_hold-the-front-wheel",
-      "title": "Hold the front wheel",
-      "body": "Support the tire so the wheel cannot drop.",
-      "timestamp": 44.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_18_remove-the-axle",
-      "title": "Remove the axle",
-      "body": "Pull out the axle while holding the wheel. The action on the far side is partly hidden.",
-      "timestamp": 45.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_19_remove-the-wheel",
-      "title": "Remove the wheel",
-      "body": "Slide the wheel clear of both forks.",
-      "timestamp": 48.3,
-      "reviewed": true
-    },
-    {
-      "name": "step_20_loosen-one-lower-triple-clamp-bolt",
-      "title": "Loosen one lower triple clamp bolt",
-      "body": "Release one bolt in the lower triple clamp at the selected leg.",
+      "name": "step_01_release-the-lower-pair",
       "timestamp": 53.0,
+      "title": "Release the lower pair",
+      "body": "Loosen the two lower triple clamp bolts on the selected side. Leave the other leg retained.",
+      "section": "Release",
       "reviewed": true,
-      "annotation": {
-        "x": 0.51,
-        "y": 0.5,
-        "label": "Lower clamp"
-      }
+      "related": [
+        {
+          "title": "08.022.01 p. 4",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf#page=4"
+        }
+      ]
     },
     {
-      "name": "step_21_loosen-the-second-lower-clamp-bolt",
-      "title": "Loosen the second lower clamp bolt",
-      "body": "Release the other bolt on this lower triple clamp.",
-      "timestamp": 57.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.536,
-        "y": 0.384,
-        "label": "Upper screw"
-      }
-    },
-    {
-      "name": "step_22_loosen-one-upper-triple-clamp-bolt",
-      "title": "Loosen one upper triple clamp bolt",
-      "body": "Loosen one of the two bolts at the top triple clamp.",
-      "timestamp": 60.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_23_support-the-fork-leg",
-      "title": "Support the fork leg",
-      "body": "Grip the fork leg securely before loosening the last fastener. It can fall under its own weight.",
+      "name": "step_02_support-the-leg",
       "timestamp": 62.0,
+      "title": "Support the leg",
+      "body": "Support the weight of the tube before releasing the last of its two upper clamp bolts. Keep hands clear of pinch points.",
+      "section": "Release",
       "reviewed": true
     },
     {
-      "name": "step_24_loosen-the-final-upper-bolt",
-      "title": "Loosen the final upper bolt",
-      "body": "Hold the fork and release the remaining upper clamp bolt.",
-      "timestamp": 65.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_25_slide-the-fork-down",
-      "title": "Slide the fork down",
-      "body": "Ease the tube down through the triple clamps.",
+      "name": "step_03_withdraw-the-leg",
       "timestamp": 68.3,
+      "title": "Withdraw the leg",
+      "body": "Slide straight down until clear of the lower clamp. Protect the tube and keep left and right parts identified.",
+      "section": "Release",
       "reviewed": true
     },
     {
-      "name": "step_26_clear-the-lower-clamp",
-      "title": "Clear the lower clamp",
-      "body": "Keep the fork supported as it leaves the lower clamp.",
-      "timestamp": 70.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_27_insert-the-fork-from-below",
-      "title": "Insert the fork from below",
-      "body": "Guide the tube upward through the lower triple clamp.",
+      "name": "step_04_guide-the-leg-back-up",
       "timestamp": 75.0,
+      "title": "Guide the leg back up",
+      "body": "Feed the tube through the lower and upper clamps without forcing it. Keep supporting it throughout alignment.",
+      "section": "Refit",
       "reviewed": true
     },
     {
-      "name": "step_28_guide-the-fork-into-the-top-clamp",
-      "title": "Guide the fork into the top clamp",
-      "body": "Keep hold of the fork as it enters the upper clamp.",
-      "timestamp": 78.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_29_orient-the-bleed-screw",
-      "title": "Orient the bleed screw",
-      "body": "Turn the fork so its bleeder faces the front of the bike as required on page 5.",
-      "timestamp": 82.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.478,
-        "y": 0.414,
-        "label": "Bleeder"
-      }
-    },
-    {
-      "name": "step_30_align-the-fork-height",
-      "title": "Align the fork height",
-      "body": "Check the fork height against the applicable setup. The film does not establish a universal height.",
+      "name": "step_05_match-height-and-direction",
       "timestamp": 84.0,
-      "reviewed": true
+      "title": "Match height and direction",
+      "body": "Restore the specified reference line and point the bleeder forward. Hold the leg until at least one bolt securely retains it.",
+      "section": "Refit",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "08.022.01 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf#page=5"
+        }
+      ]
     },
     {
-      "name": "step_31_secure-the-fork-before-releasing-it",
-      "title": "Secure the fork before releasing it",
-      "body": "Hold the leg and tighten at least one triple clamp bolt until the fork is retained.",
-      "timestamp": 87.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_32_check-fork-retention",
-      "title": "Check fork retention",
-      "body": "Do not release the leg until it holds in place.",
-      "timestamp": 89.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_33_torque-one-lower-triple-clamp-bolt",
-      "title": "Torque one lower triple clamp bolt",
-      "body": "Use the torque engraved on the actual part. Stop if the marking cannot be read. The shot shows a hand tool. The engraved number and final torque are not visible.",
+      "name": "step_06_secure-the-lower-pair",
       "timestamp": 90.0,
+      "title": "Secure the lower pair",
+      "body": "Read the lower clamp engraving. Tighten both bolts to the value marked there, alternating between them. Stop if the marking is unclear. The image identifies the location only.",
+      "section": "Refit",
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "related": [
+        {
+          "title": "08.022.01 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf#page=5"
+        }
+      ]
     },
     {
-      "name": "step_34_torque-the-other-lower-clamp-bolt",
-      "title": "Torque the other lower clamp bolt",
-      "body": "Use the value on the lower triple clamp. The shot shows hand tightening for orientation only.",
-      "timestamp": 91.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_35_torque-one-upper-triple-clamp-bolt",
-      "title": "Torque one upper triple clamp bolt",
-      "body": "Read and use the value engraved on the upper triple clamp.",
+      "name": "step_07_secure-the-upper-pair",
       "timestamp": 102.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.356,
-        "y": 0.637,
-        "label": "Clamp bolt"
-      }
-    },
-    {
-      "name": "step_36_torque-the-second-upper-clamp-bolt",
-      "title": "Torque the second upper clamp bolt",
-      "body": "Use the applicable engraved value for the remaining top clamp bolt.",
-      "timestamp": 105.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_37_left-fork-clean-the-caliper-bolts",
-      "title": "Left fork - clean the caliper bolts",
-      "body": "Clean the threads before fitting the caliper, per 02.005.01 p. 4. Cleaning is omitted.",
-      "timestamp": 142.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_38_left-fork-apply-threadlocker",
-      "title": "Left fork - apply threadlocker",
-      "body": "Apply medium-strength threadlocker to both cleaned caliper bolts. This is a location view only.",
-      "timestamp": 145.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_39_left-fork-position-the-caliper",
-      "title": "Left fork - position the caliper",
-      "body": "08.022.01 p. 6 lists this before the wheel. The film shows the disc already fitted. Resolve this discrepancy before assembly.",
-      "timestamp": 137.3,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_40_left-fork-start-the-upper-bolt",
-      "title": "Left fork - start the upper bolt",
-      "body": "Hand-start the upper caliper bolt. The wheel shown here is already installed in the film.",
-      "timestamp": 138.2,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_41_left-fork-start-the-lower-bolt",
-      "title": "Left fork - start the lower bolt",
-      "body": "Hand-tighten the lower bolt until the caliper is retained. The image illustrates the location only.",
-      "timestamp": 147.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_42_left-fork-torque-the-lower-bolt",
-      "title": "Left fork - torque the lower bolt",
-      "body": "Tighten the lower caliper bolt to **25 Nm**. The manual and film differ on wheel timing.",
-      "timestamp": 149.5,
+      "title": "Secure the upper pair",
+      "body": "Read the upper clamp engraving. Tighten both bolts to the value marked there, alternating between them. Stop if the marking is unclear. The image identifies the location only.",
+      "section": "Refit",
       "reviewed": true,
       "reference_view": true,
-      "torque_source": "manual",
-      "component": "Lower front brake caliper bolt",
-      "torque_nm": 25,
-      "torque_reference": "02.005.01 (2023-06), p. 4"
-    },
-    {
-      "name": "step_43_left-fork-torque-the-upper-bolt",
-      "title": "Left fork - torque the upper bolt",
-      "body": "Tighten the upper caliper bolt to **25 Nm**. The image illustrates the bolt only.",
-      "timestamp": 153.0,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Upper front brake caliper bolt",
-      "torque_nm": 25,
-      "torque_reference": "02.005.01 (2023-06), p. 4"
-    },
-    {
-      "name": "step_44_left-fork-fit-the-line-bracket",
-      "title": "Left fork - fit the line bracket",
-      "body": "Place the brake line inside the bracket. The film shows this after wheel installation.",
-      "timestamp": 188.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_45_left-fork-align-the-line",
-      "title": "Left fork - align the line",
-      "body": "Check the hose is seated correctly and cannot be crushed. The film uses a different sequence.",
-      "timestamp": 190.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_46_left-fork-start-the-bracket-screws",
-      "title": "Left fork - start the bracket screws",
-      "body": "Fit the screws while holding the bracket. See 02.011.01 p. 4.",
-      "timestamp": 192.3,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_47_left-fork-torque-the-bracket-screws",
-      "title": "Left fork - torque the bracket screws",
-      "body": "Tighten each bracket screw to **3 Nm**. This is the manual value. The clip shows the wheel already fitted.",
-      "timestamp": 195.0,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Front brake line bracket screws",
-      "torque_nm": 3,
-      "torque_reference": "02.011.01 (2023-06), p. 4"
-    },
-    {
-      "name": "step_48_clean-the-front-axle",
-      "title": "Clean the front axle",
-      "body": "Remove debris from the front axle according to 09.001.01 p. 4. Cleaning is not shown.",
-      "timestamp": 115.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_49_grease-the-axle",
-      "title": "Grease the axle",
-      "body": "Apply lithium grease before insertion. This is a location view only.",
-      "timestamp": 117.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_50_slide-the-wheel-between-the-forks",
-      "title": "Slide the wheel between the forks",
-      "body": "The manual calls for the wheel after the brake hardware. The clip shows the wheel first. Stop pending clarification.",
-      "timestamp": 110.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_51_align-the-brake-disc",
-      "title": "Align the brake disc",
-      "body": "09.001.01 p. 4 calls for the disc to pass between the pads. This frame does not show that arrangement.",
-      "timestamp": 112.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_52_align-the-hub-and-fork-holes",
-      "title": "Align the hub and fork holes",
-      "body": "Align the hub with both fork bottoms. The image only identifies the axle bore.",
-      "timestamp": 121.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_53_insert-the-axle-from-the-right",
-      "title": "Insert the axle from the right",
-      "body": "Push the axle into the fork and hub, moving the wheel gently if necessary. The photo is for orientation only.",
-      "timestamp": 118.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_54_lower-the-front-gently",
-      "title": "Lower the front gently",
-      "body": "Guard against the weight tipping the bike forward.",
-      "timestamp": 120.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_55_start-the-axle-lock-bolt",
-      "title": "Start the axle lock bolt",
-      "body": "Fit the front axle lock bolt at the left fork bottom.",
-      "timestamp": 123.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_56_take-up-axle-play-by-hand",
-      "title": "Take up axle play by hand",
-      "body": "Turn the lock bolt by hand until the play is gone.",
-      "timestamp": 125.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_57_temporarily-tighten-one-right-axle-clamp-bolt",
-      "title": "Temporarily tighten one right axle clamp bolt",
-      "body": "Apply **5 Nm** to one right axle clamp bolt as specified in 09.001.01 p. 5.",
-      "timestamp": 130.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 1 (temporary)",
-      "torque_nm": 5,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_58_temporarily-tighten-the-other-right-bolt",
-      "title": "Temporarily tighten the other right bolt",
-      "body": "Use **5 Nm** for the second right axle clamp bolt. This is temporary.",
-      "timestamp": 135.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 2 (temporary)",
-      "torque_nm": 5,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_59_torque-the-front-axle-lock-bolt",
-      "title": "Torque the front axle lock bolt",
-      "body": "Tighten the axle lock bolt to **35 Nm**.",
-      "timestamp": 157.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Front axle lock bolt",
-      "torque_nm": 35,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_60_release-one-right-axle-clamp-bolt",
-      "title": "Release one right axle clamp bolt",
-      "body": "Loosen one temporarily tightened right axle clamp bolt.",
-      "timestamp": 161.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_61_release-the-second-right-axle-clamp-bolt",
-      "title": "Release the second right axle clamp bolt",
-      "body": "Loosen the remaining right axle clamp bolt.",
-      "timestamp": 165.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_62_spin-the-wheel-by-hand",
-      "title": "Spin the wheel by hand",
-      "body": "Turn the wheel by hand several times.",
-      "timestamp": 168.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_63_apply-the-front-brake",
-      "title": "Apply the front brake",
-      "body": "Squeeze the front brake lever before tightening the axle clamps.",
-      "timestamp": 170.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_64_torque-the-first-left-axle-clamp-bolt",
-      "title": "Torque the first left axle clamp bolt",
-      "body": "Tighten one left axle clamp bolt to **15 Nm**.",
-      "timestamp": 175.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Left axle clamp bolt 1",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_65_torque-the-second-left-axle-clamp-bolt",
-      "title": "Torque the second left axle clamp bolt",
-      "body": "Tighten the remaining left axle clamp bolt to **15 Nm**.",
-      "timestamp": 180.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Left axle clamp bolt 2",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_66_torque-the-first-right-axle-clamp-bolt",
-      "title": "Torque the first right axle clamp bolt",
-      "body": "Tighten one right axle clamp bolt to **15 Nm**.",
-      "timestamp": 183.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 1 (final)",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_67_torque-the-second-right-axle-clamp-bolt",
-      "title": "Torque the second right axle clamp bolt",
-      "body": "Tighten the other right axle clamp bolt to **15 Nm**.",
-      "timestamp": 185.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 2 (final)",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_68_verify-brake-function",
-      "title": "Verify brake function",
-      "body": "The caption requires a functional check. The test is not demonstrated. This draft remains blocked pending assembly order clarification.",
-      "timestamp": 200.0,
-      "reviewed": true,
-      "reference_view": true
+      "related": [
+        {
+          "title": "08.022.01 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf#page=5"
+        }
+      ]
     }
   ],
-  "status": "blocked",
+  "status": "draft",
   "source_sha256": "2026e2d27571182b15f756957e484d43927f9e5e38d80632ad61421b20491898",
   "preparation": [
-    "BLOCKED DRAFT. Do not use for service until Stark confirms the order. The film puts the wheel back before the caliper and bracket. This draft follows 08.022.01 (July 2023), p. 6, which lists the caliper and bracket first. Conflicting views are for part identification only.",
-    "Original MX. This sequence covers one fork leg. Brake line bracket and caliper removal and installation apply to the left leg only. Apply the separate wheel procedure 09.001.01 in full.",
-    "Switch the bike off and disconnect the charger. Secure the motorcycle. Support the heavy fork before the last bolt is loosened and keep control of the bike as its balance changes. Wear protective equipment.",
-    "Prepare TRX 45, TRX 25 and ALN 10 tools, suitable torque wrenches, lithium grease, cleaning supplies and medium-strength threadlocker for the caliper bolts. Check the torque markings on the actual triple clamps."
+    "Scope: One fork leg at a time with the wheel and brake already clear. Wheel and brake refitting order remains unresolved. The film alone does not establish the clamp settings for a different part.",
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Secure the chassis with the front unloaded. Start only after the wheel has been removed and the brake and hose bracket safely cleared. Support the caliper independently and keep the lever untouched.",
+    "Record each tube height and orientation. Read the upper and lower clamp engravings before loosening anything. Stop for unreadable markings or unknown height."
   ],
   "critical_checks": [
-    "Confirm fork height and orientation, bleeders facing forward, and all four triple clamp bolts set to the markings on the parts. Never transfer the axle clamp setting to the triple clamps.",
-    "Confirm brake line routing, caliper retention and axle hardware. Verify brake operation before riding. Resolve the sequence discrepancy first."
+    "Verify equal height at the specified reference lines, forward bleeders and retention of every clamp bolt. Complete wheel and brake installation using a verified sequence and test brake operation before use."
   ],
-  "review_blockers": [
-    "Installation order differs between Stark video and manual 08.022.01 page 6. Verify the sequence before use."
-  ],
-  "publication_blocked": true,
-  "block_reason": "08.022.01 (2023-07), p. 6 requires caliper, line bracket, then wheel. Video g8WfkgsCqBI installs the wheel at 110 s, caliper at 137 s and line bracket at 188 s. Resolve the order with Stark before use."
+  "scope_limit": "One fork leg at a time with the wheel and brake already clear.",
+  "remaining_hold": "Wheel and brake refitting order remains unresolved. The film alone does not establish the clamp settings for a different part."
 }

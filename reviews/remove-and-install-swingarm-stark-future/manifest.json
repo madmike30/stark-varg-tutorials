@@ -1,14 +1,14 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-swingarm-stark-future",
-  "title": "DRAFT - Evidence only - Original MX",
+  "title": "LIMITED DRAFT - Swingarm pivot and pull rod - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=CerLvHreJ-Q",
   "source_family": "MX",
   "applicability_label": "MX",
   "applicable_models": [
     "MX"
   ],
-  "video_url": "https://www.youtube.com/watch?v=CerLvHreJ-Q",
-  "source_sha256": "3d752121b66557aa7210f354bed8cfbb8e33e8378fc8a20d7843bdc043fe3fd6",
-  "status": "blocked",
+  "playlist_title": "Remove and Install Swingarm - Stark Future",
   "tutorial_markdown": "tutorial.md",
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",
@@ -16,483 +16,220 @@
   "pdf_output": "output/pdf/remove-and-install-swingarm-stark-future.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf"
-  ],
-  "preparation": [
-    "Not for service."
-  ],
-  "critical_checks": [
-    "Resolve conflicting evidence."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_chain-tool",
-      "title": "Chain tool",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 12.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_02_link-pin",
-      "title": "Link pin",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 18.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_second-pin",
-      "title": "Second pin",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 24.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_master-link",
-      "title": "Master link",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 30.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_rear-sprocket",
-      "title": "Rear sprocket",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 36.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_lower-chain",
-      "title": "Lower chain",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 42.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_axle-nut",
-      "title": "Axle nut",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 48.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_axle-inward",
-      "title": "Axle inward",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 54.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_axle-withdrawal",
-      "title": "Axle withdrawal",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 60.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_wheel-removal",
-      "title": "Wheel removal",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 66.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_pedal-spring",
-      "title": "Pedal spring",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 72.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_brake-pump-bolts",
-      "title": "Brake pump bolts",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 78.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_brake-assembly",
-      "title": "Brake assembly",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 84.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_brake-hose",
-      "title": "Brake hose",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 90.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_mud-flap-screws",
-      "title": "Mud flap screws",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 96.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_flap-slides-forward",
-      "title": "Flap slides forward",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_01_clear-the-mud-flap",
       "timestamp": 102.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Clear the mud flap",
+      "body": "Remove the two screws and slide the flap forward out of its tracks. See the linked flap procedure for the disputed setting.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Mud Flap",
+          "slug": "remove-and-install-rear-mud-flap-stark-varg",
+          "url": "https://www.youtube.com/watch?v=9CoUnXaVy3Q"
+        }
+      ]
     },
     {
-      "name": "step_17_protector",
-      "title": "Protector",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 108.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_protector-tool",
-      "title": "Protector tool",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_02_free-the-protector",
       "timestamp": 114.0,
-      "section": "Preparation",
+      "title": "Free the protector",
+      "body": "Release the chain protector fixing. Retain the hardware and note its position.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_19_pull-rod-nuts",
-      "title": "Pull rod nuts",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 120.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_20_opposite-side",
-      "title": "Opposite side",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_03_support-the-linkage",
       "timestamp": 126.0,
-      "section": "Preparation",
+      "title": "Support the linkage",
+      "body": "Support the swingarm and release the two pull rod nuts. Keep each shaft with its original nut.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_21_link-pivot",
-      "title": "Link pivot",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 132.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_second-pivot",
-      "title": "Second pivot",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_04_separate-the-pivots",
       "timestamp": 138.0,
-      "section": "Preparation",
+      "title": "Separate the pivots",
+      "body": "Control the arm height and withdraw the two unloaded linkage bolts. Lower the supported arm just enough for access.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_23_swingarm-lowered",
-      "title": "Swingarm lowered",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 144.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_clamp-bolt",
-      "title": "Clamp bolt",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_05_release-the-clamp",
       "timestamp": 150.0,
-      "section": "Preparation",
+      "title": "Release the clamp",
+      "body": "Loosen the swingarm pivot clamp bolt. Keep the arm supported while releasing the main shaft.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_25_swingarm-axle",
-      "title": "Swingarm axle",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 156.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_swingarm-removal",
-      "title": "Swingarm removal",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_06_withdraw-the-swingarm",
       "timestamp": 162.0,
-      "section": "Preparation",
+      "title": "Withdraw the swingarm",
+      "body": "Remove the pivot axle. Guide the arm clear while retaining the spacers and seals in order.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_27_swingarm-alignment",
-      "title": "Swingarm alignment",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 174.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_axle-insertion",
-      "title": "Axle insertion",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_07_insert-the-pivot-axle",
       "timestamp": 180.0,
-      "section": "Preparation",
+      "title": "Insert the pivot axle",
+      "body": "Align the swingarm with the original spacers and seals. Guide the shaft through without forcing it.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_29_axle-torque",
-      "title": "Axle torque",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_08_secure-the-swingarm-axle",
       "timestamp": 186.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Secure the swingarm axle",
+      "body": "Tighten the swingarm axle to **45 Nm**. This is the forward swingarm pivot.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Swingarm axle",
+      "torque_nm": 45,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+      "torque_reference": "MX owner manual p. 74",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-S-10",
+          "url": "https://starkfuture.com/parts-and-accessories/product/swingarm-shaft"
+        }
+      ]
     },
     {
-      "name": "step_30_clamp-torque",
-      "title": "Clamp torque",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_09_secure-the-pivot-clamp",
       "timestamp": 192.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Secure the pivot clamp",
+      "body": "For the original MX only, tighten the pivot clamp bolt to **35 Nm**.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Swingarm clamp bolt",
+      "torque_nm": 35,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+      "torque_reference": "MX owner manual p. 74"
     },
     {
-      "name": "step_31_link-alignment",
-      "title": "Link alignment",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 198.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_32_pivot-bolt",
-      "title": "Pivot bolt",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_10_restore-the-linkage",
       "timestamp": 204.0,
-      "section": "Preparation",
+      "title": "Restore the linkage",
+      "body": "Support the arm at the correct height. Align both pivots and install each bolt and nut in its original location.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_33_nut-fitting",
-      "title": "Nut fitting",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 210.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_34_lower-pivot",
-      "title": "Lower pivot",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 216.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_35_nut-torque",
-      "title": "Nut torque",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_11_secure-the-pull-rod",
       "timestamp": 222.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Secure the pull rod",
+      "body": "Tighten both pull rod nuts to **60 Nm**. Check each joint individually.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Pull rod nuts",
+      "torque_nm": 60,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
+      "torque_reference": "MX owner manual p. 73",
+      "related": [
+        {
+          "title": "Stark part STD-NU-0002",
+          "url": "https://starkfuture.com/parts-and-accessories/product/pull-rod-nut"
+        }
+      ]
     },
     {
-      "name": "step_36_second-nut",
-      "title": "Second nut",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 228.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_37_chain-protector",
-      "title": "Chain protector",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_12_restore-the-protector",
       "timestamp": 234.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Restore the protector",
+      "body": "The original MX recording specifies **5 Nm** for this chain protector bolt. Verify the exact fixing before tightening.",
+      "section": "Install",
+      "reviewed": true,
+      "torque_source": "video",
+      "torque_nm": 5,
+      "component": "Original MX chain protector bolt",
+      "torque_reference": "Video 03:54"
     },
     {
-      "name": "step_38_mud-flap-return",
-      "title": "Mud flap return",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_13_refit-the-flap",
       "timestamp": 240.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Refit the flap",
+      "body": "Engage both edges in the grooves, slide it rearward and check the fasteners against the linked guide.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Mud Flap",
+          "slug": "remove-and-install-rear-mud-flap-stark-varg",
+          "url": "https://www.youtube.com/watch?v=9CoUnXaVy3Q"
+        }
+      ]
     },
     {
-      "name": "step_39_screw-positioning",
-      "title": "Screw positioning",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 246.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_40_disputed-mud-flap-caption",
-      "title": "Disputed mud flap caption",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 252.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_41_brake-line-bracket",
-      "title": "Brake line bracket",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 258.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_42_hose-routing",
-      "title": "Hose routing",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 264.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_43_master-cylinder",
-      "title": "Master cylinder",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_14_restore-the-rear-brake",
       "timestamp": 270.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Restore the rear brake",
+      "body": "Restore the hose guide and clips, master cylinder and linkage with the verified foot brake procedure. Ensure full suspension travel cannot strain the hose.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Foot Brake",
+          "slug": "remove-and-install-foot-brake-stark-varg",
+          "url": "https://www.youtube.com/watch?v=2k2su-4IE58"
+        }
+      ]
     },
     {
-      "name": "step_44_cylinder-bolts",
-      "title": "Cylinder bolts",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 276.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_45_second-fastener",
-      "title": "Second fastener",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 282.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_46_pedal-link",
-      "title": "Pedal link",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 288.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_47_link-bolt",
-      "title": "Link bolt",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 294.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_48_wheel",
-      "title": "Wheel",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 300.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_49_axle",
-      "title": "Axle",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_15_restore-the-rear-wheel",
       "timestamp": 306.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Restore the rear wheel",
+      "body": "Use the wheel procedure for spacers, adjusters and axle retention. Complete the chain installation before final tension checks.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Wheel",
+          "slug": "remove-and-install-rear-wheel-stark-varg",
+          "url": "https://www.youtube.com/watch?v=A4FPF4G-vMA"
+        }
+      ]
     },
     {
-      "name": "step_50_adjuster",
-      "title": "Adjuster",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 312.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_51_nut-seating",
-      "title": "Nut seating",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 318.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_52_chain-routing",
-      "title": "Chain routing",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 324.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_53_master-link",
-      "title": "Master link",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 330.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_54_tool-press",
-      "title": "Tool press",
-      "body": "Video evidence only. See review hold.",
+      "name": "step_16_check-the-chain-connection",
       "timestamp": 336.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_55_cloth",
-      "title": "Cloth",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 342.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_56_axle-torque",
-      "title": "Axle torque",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 348.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_57_cloth-removal",
-      "title": "Cloth removal",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 354.0,
-      "section": "Preparation",
-      "reviewed": true
-    },
-    {
-      "name": "step_58_brake-check-reminder",
-      "title": "Brake check reminder",
-      "body": "Video evidence only. See review hold.",
-      "timestamp": 360.0,
-      "section": "Preparation",
-      "reviewed": true
+      "title": "Check the chain connection",
+      "body": "Use the chain guide only for a matched rivet link. Verify both pins, slack, wheel retention and brake operation before use.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and installing chain",
+          "slug": "remove-and-installing-chain",
+          "url": "https://www.youtube.com/watch?v=zD5KW3tjKPg"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Rear mud flap torque caption at 04:12 differs from 01.012.01 p. 3. The MX owner table p. 73 agrees with the film. Resolve the specific hardware before service."
+  "status": "draft",
+  "source_sha256": "3d752121b66557aa7210f354bed8cfbb8e33e8378fc8a20d7843bdc043fe3fd6",
+  "preparation": [
+    "Scope: Original MX pivot work only. Chain joining, brake and wheel procedures are separate. Stop if the mud flap or chain protector hardware cannot be identified.",
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Qualified workshop only. Secure chassis and swingarm independently. Record shaft orientation, spacers, bushing and seal positions. Verify thread preparation and all support points before work.",
+    "Start with the rear wheel, chain and brake assembly already cleared. Keep the hydraulic circuit closed and supported. Confirm the correct chain link, hose route and mud flap hardware first."
+  ],
+  "critical_checks": [
+    "Check pivot retention, free movement, linkage alignment and brake hose clearance. Complete chain, wheel and brake verification before use."
+  ],
+  "scope_limit": "Original MX pivot work only.",
+  "remaining_hold": "Chain joining, brake and wheel procedures are separate. Stop if the mud flap or chain protector hardware cannot be identified."
 }

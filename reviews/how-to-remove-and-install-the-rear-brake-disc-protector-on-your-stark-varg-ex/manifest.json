@@ -3,7 +3,7 @@
   "source_sha256": "01e4d412c67e23763553c44450c75887a37d0c9eb26e10e350a80f898f8a9166",
   "status": "blocked",
   "publication_blocked": true,
-  "block_reason": "No dedicated EX rear disc protector fastener value in the portal or the owner manual pp. 68–70. Brake disc bolts are different hardware. Verify carrier alignment and retention before drafting. The protector replaces the caliper carrier. Disc fastener settings cannot be substituted.",
+  "block_reason": "Guard replaces the caliper carrier. Hardware transfer and compound are visible. No verified pin, retainer or compound specification. Brake disc values do not apply.",
   "title": "How to remove and install the Rear Brake Disc Protector",
   "applicable_models": [
     "EX"
@@ -12,7 +12,8 @@
   "video_url": "https://www.youtube.com/watch?v=SSy8KthLilc",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
-    "https://starkfuture.com/parts-and-accessories/product/rear-disc-guard"
+    "https://starkfuture.com/parts-and-accessories/product/rear-disc-guard",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.024.01_EN.pdf#page=4"
   ],
   "frames": [
     {
@@ -63,5 +64,6 @@
       "timestamp": 353,
       "title": "Axle end"
     }
-  ]
+  ],
+  "review_moment": "https://www.youtube.com/watch?v=SSy8KthLilc&t=150s"
 }

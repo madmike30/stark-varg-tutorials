@@ -57,6 +57,13 @@ class WorkshopTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             workshop(self.folder, self.manifest)
 
+    def test_partial_procedure_is_preview_only(self):
+        self.manifest.update(scope_limit="Bench only", status="draft")
+        self.assertTrue(workshop(self.folder, self.manifest, True)["limited"])
+        self.manifest["status"] = "approved"
+        with self.assertRaisesRegex(ValueError, "Limited"):
+            workshop(self.folder, self.manifest)
+
     def test_published_index(self):
         data = build()
         self.assertEqual(data, (ROOT/"data/workshop.json").read_text(encoding="utf8"))

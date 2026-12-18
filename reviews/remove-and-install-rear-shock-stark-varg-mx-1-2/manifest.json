@@ -1,190 +1,207 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-rear-shock-stark-varg-mx-1-2",
+  "title": "LIMITED DRAFT - Rear shock mounting sequence - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=xsRjWXCPaLc",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/remove-and-install-rear-shock-stark-varg-mx-1-2.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
     "MX 1.2"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
-  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
-  "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "blocked",
-  "title": "DRAFT - Rear shock - MX 1.2",
-  "source_sha256": "1fe1b9ebc7aeca06d49232a42a08650a98379e3d06e35272541ee2e396862f61",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rear-shock-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
-  ],
-  "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "Support the motorcycle securely with power off and the charger disconnected. The MX 1.2 manual p. 64 and this model's video agree on the rear center bolt. Older 01.007.01 p. 4 differs and does not identify MX 1.2. The shock document 08.058.01 has inconsistent interior headings and its model coverage is unclear.",
-    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
-  ],
-  "critical_checks": [
-    "Verify the shock is seated correctly at both mounts and check brake operation before use."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_remove-the-side-bolts",
-      "timestamp": 17.24,
-      "title": "Remove the side bolts",
-      "body": "Release both red side panels at their lower corners.",
+      "name": "step_01_expose-the-shock",
+      "timestamp": 77.64,
+      "title": "Expose the shock",
+      "body": "Remove the outer body unit with the linked guide. Support the subframe before disturbing the shock mounts.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
+          "title": "Remove and Install Spoiler",
+          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
         }
       ]
     },
     {
-      "name": "step_02_remove-the-center-bolt",
-      "timestamp": 31.52,
-      "title": "Remove the center bolt",
-      "body": "Undo the seat base fastener under the rear fender.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_remove-the-front-hardware",
-      "timestamp": 54.48,
-      "title": "Remove the front hardware",
-      "body": "Remove both front spoiler bolts on each side.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_lift-off-the-spoiler",
-      "timestamp": 77.64,
-      "title": "Lift off the spoiler",
-      "body": "Slide the assembly backward to release it from the frame.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_release-the-lower-nut",
+      "name": "step_02_check-fender-clearance",
       "timestamp": 88.2,
-      "title": "Release the lower nut",
-      "body": "Undo the lower shock shaft nut.",
-      "reviewed": true
+      "title": "Check fender clearance",
+      "body": "The sheet requires rear fender removal. This film omits that access step. Use the linked lower fender guide before releasing loaded parts.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Fender",
+          "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=tFFOnzXoS5U"
+        }
+      ]
     },
     {
-      "name": "step_06_remove-the-lower-shaft",
-      "timestamp": 106.6,
-      "title": "Remove the lower shaft",
-      "body": "Raise the rear wheel slightly to unload the shaft. Withdraw it and lower the wheel carefully.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_remove-the-upper-nut",
+      "name": "step_03_unload-both-mounts",
       "timestamp": 123.24,
-      "title": "Remove the upper nut",
-      "body": "Support the shock and undo the upper shaft nut.",
-      "reviewed": true
+      "title": "Unload both mounts",
+      "body": "Support the wheel to take the load off the shafts. Loosen the upper mount and remove the lower locknut. Keep both bolts in place for now.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "08.058.01 p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=3"
+        }
+      ]
     },
     {
-      "name": "step_08_withdraw-the-upper-shaft",
+      "name": "step_04_release-the-upper-mount",
       "timestamp": 128.32,
-      "title": "Withdraw the upper shaft",
-      "body": "Hold the shock securely as the upper mounting shaft comes out.",
-      "reviewed": true
+      "title": "Release the upper mount",
+      "body": "Hold the shock. Remove the upper nut and withdraw the top bolt without allowing the subframe to drop.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "name": "step_09_remove-the-shock",
+      "name": "step_05_withdraw-the-lower-bolt",
+      "timestamp": 106.6,
+      "title": "Withdraw the lower bolt",
+      "body": "Control wheel height while easing the unloaded bolt out of the linkage. Do not force a loaded bolt.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_06_lift-out-the-shock",
       "timestamp": 136.04,
-      "title": "Remove the shock",
-      "body": "Lift it out of the frame opening.",
-      "reviewed": true
+      "title": "Lift out the shock",
+      "body": "Remove the shock while supporting the subframe. Check the subframe sits in its slots.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "name": "step_10_position-the-shock",
+      "name": "step_07_position-the-shock",
       "timestamp": 151.52,
       "title": "Position the shock",
-      "body": "Guide the replacement into the frame.",
-      "reviewed": true
+      "body": "Clean and grease the bolts with lithium grease per the sheet. Hold the subframe clear and guide the shock into position.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "08.058.01 p. 4",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4"
+        }
+      ]
     },
     {
-      "name": "step_11_fit-the-upper-shaft",
+      "name": "step_08_start-the-upper-mount",
       "timestamp": 158.24,
-      "title": "Fit the upper shaft",
-      "body": "Make sure the shaft seats correctly in the subframe.",
+      "title": "Start the upper mount",
+      "body": "Insert the top bolt and fit its nut without final tightening. Leave the lower end free to align.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_12_secure-the-upper-nut",
-      "timestamp": 169.08,
-      "title": "Secure the upper nut",
-      "body": "Tighten the upper shock nut to **40 Nm**.",
-      "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 63",
-      "torque_nm": 40,
-      "component": "Upper shock nut"
-    },
-    {
-      "name": "step_13_fit-the-lower-shaft",
+      "name": "step_09_fit-the-lower-mount",
       "timestamp": 188.76,
-      "title": "Fit the lower shaft",
-      "body": "Lift the rear wheel slightly to align the rocker arm and shock. Insert the shaft through both.",
+      "title": "Fit the lower mount",
+      "body": "Adjust rear wheel height to align the lower eye with the rocker. Insert the lower bolt and nut. Both mounts must be retained before loading.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_14_secure-the-lower-nut",
-      "timestamp": 222.04,
-      "title": "Secure the lower nut",
-      "body": "Tighten the lower shock nut to **40 Nm**.",
+      "name": "step_10_load-before-final-tightening",
+      "timestamp": 169.08,
+      "title": "Load before final tightening",
+      "body": "With both mounts installed, the sheet calls for the bike to rest under its own weight on the ground. Only in that condition does it specify **40 Nm** for the upper nut. Do not copy the stand shot.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 63",
+      "reference_view": true,
+      "component": "Loaded upper shock nut",
       "torque_nm": 40,
-      "component": "Lower shock nut"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4",
+      "torque_reference": "08.058.01 p. 4"
     },
     {
-      "name": "step_15_seat-the-spoiler",
+      "name": "step_11_secure-the-lower-mount",
+      "timestamp": 222.04,
+      "title": "Secure the lower mount",
+      "body": "Under the same load, the lower shock nut follows at **40 Nm**. Then return the motorcycle to its stand. The image identifies the lower mount only.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Loaded lower shock nut",
+      "torque_nm": 40,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4",
+      "torque_reference": "08.058.01 p. 4",
+      "related": [
+        {
+          "title": "Stark part SMX1-SR-RA-10",
+          "url": "https://starkfuture.com/parts-and-accessories/product/bottom-shock-shaft"
+        }
+      ]
+    },
+    {
+      "name": "step_12_restore-the-lower-fender",
       "timestamp": 234.64,
-      "title": "Seat the spoiler",
-      "body": "Slide the assembly forward and downward onto its mounts.",
-      "reviewed": true
+      "title": "Restore the lower fender",
+      "body": "Follow the linked lower fender guide before closing the bodywork. This part of the refit is absent from the film.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Rear Fender",
+          "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=tFFOnzXoS5U"
+        }
+      ]
     },
     {
-      "name": "step_16_fasten-the-front-panels",
+      "name": "step_13_restore-the-outer-panels",
       "timestamp": 267.92,
-      "title": "Fasten the front panels",
-      "body": "Tighten all four front bolts to **5 Nm**.",
+      "title": "Restore the outer panels",
+      "body": "Refit the outer unit using the linked model-specific panel sequence. Verify the rear seat fixing separately.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 64",
-      "torque_nm": 5,
-      "component": "Front spoiler bolts"
-    },
-    {
-      "name": "step_17_fasten-the-seat-base",
-      "timestamp": 294.08,
-      "title": "Fasten the seat base",
-      "body": "The under-seat fixing has a disputed specification. No value is approved.",
-      "reviewed": true,
-      "torque_source": "unresolved",
-      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64",
-      "component": "Seat base center bolt"
-    },
-    {
-      "name": "step_18_fasten-the-side-panels",
-      "timestamp": 331.04,
-      "title": "Fasten the side panels",
-      "body": "Tighten the side bolts to **20 Nm**.",
-      "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "MX 1.2 manual p. 64",
-      "torque_nm": 20,
-      "component": "Spoiler side bolts"
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Spoiler",
+          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "08.058.01 p. 4 requires both shock bolts in place and suspension under the weight of the bike on the ground before tightening. At 02:46 the film specifies tightening the upper nut before the bottom shaft is inserted at 02:58. The bike is on a stand."
+  "status": "draft",
+  "source_sha256": "1fe1b9ebc7aeca06d49232a42a08650a98379e3d06e35272541ee2e396862f61",
+  "preparation": [
+    "Scope: Shock mounts per 08.058.01 pp. 3-4. Verify the support, access and loaded tightening sequence for this bike before disassembly. Neither film demonstrates the specified loaded finish.",
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Qualified suspension work. Support the chassis, rear wheel and subframe independently. Keep clear of the linkage. The linked PDF has an incorrect pump header. Its cover, illustrated shock steps and portal entry identify the shock.",
+    "The film tightens the upper nut too early. The written sequence below follows the shock sheet. Hardware images are location views and do not show the specified load."
+  ],
+  "critical_checks": [
+    "Check both mounting locations, subframe seating and hardware retention. Check clearance, hose routing and suspension movement before return to service."
+  ],
+  "scope_limit": "Shock mounts per 08.058.01 pp. 3-4.",
+  "remaining_hold": "Verify the support, access and loaded tightening sequence for this bike before disassembly. Neither film demonstrates the specified loaded finish."
 }

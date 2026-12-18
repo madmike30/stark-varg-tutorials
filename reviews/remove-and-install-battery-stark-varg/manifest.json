@@ -23,7 +23,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf#page=7"
   ],
   "frames": [
     {
@@ -474,5 +475,6 @@
     "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
   ],
   "publication_blocked": true,
-  "block_reason": "The battery film omits isolation verification, control disconnection and shaft preparation. The upper shaft is tightened before the front mount, contrary to 07.005.01 p. 7. Carbon mounting hardware also needs confirmation."
+  "block_reason": "Film tightens the upper battery shaft before the front mounting bolts. Sheet puts front bolts first. Equal torque does not validate the order. Isolation proof is also missing.",
+  "review_moment": "https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s"
 }

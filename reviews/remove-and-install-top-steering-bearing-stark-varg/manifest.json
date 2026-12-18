@@ -19,7 +19,9 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf#page=6",
+    "https://starkfuture.com/parts-and-accessories/product/top-steering-head-shaft-bolt"
   ],
   "preparation": [
     "Not for service."
@@ -438,5 +440,6 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "At 06:14 the wheel is already installed before the caliper at 06:38 and the bracket at 07:10. The fork procedure 08.022.01 p. 6 gives a different order. Confirm applicability to the bearing procedure. Engraved values cannot be inferred."
+  "block_reason": "Wheel precedes caliper and hose bracket. No matching bearing preload or adjustment check can be established from the tool views. A top bolt listing is not a preload procedure.",
+  "review_moment": "https://www.youtube.com/watch?v=uc9hPByhKIA&t=374s"
 }

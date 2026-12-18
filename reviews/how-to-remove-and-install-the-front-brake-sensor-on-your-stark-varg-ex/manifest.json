@@ -176,5 +176,6 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Sensor routing and retention specifications not established. The 0.5 Nm listing does not establish EX screw fit, cable retention or the lower guard hardware."
+  "block_reason": "The switch fastener is partly hidden. The 0.5 screw listing does not establish the exact EX mounting, lower guard retention or mask setting.",
+  "review_moment": "https://www.youtube.com/watch?v=9rKa7Zdby4A&t=108s"
 }

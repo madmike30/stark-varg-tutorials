@@ -17,7 +17,9 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4",
+    "https://starkfuture.com/parts-and-accessories/product/countershaft-safety-ring"
   ],
   "frames": [
     {
@@ -431,8 +433,9 @@
     "Check oil level, leakage, sprocket alignment, chain and rear brake function. Do not operate until reviewed by a qualified technician."
   ],
   "publication_blocked": true,
-  "block_reason": "Countershaft nut removal is captioned at 03:49 but the final retention method and torque are not documented in the reviewed public sources. No specific countershaft procedure in the 61-document index. Confirm bearing and heat limits, shaft retention and post-repair fill requirements with Stark.",
+  "block_reason": "A welded kit could explain the missing nut on refit. Verify actual shaft construction, bearing installation and heat limits. The main gear bolt at 11:50 is distinct. The linked service sheet covers only the oil refill.",
   "review_blockers": [
     "Countershaft nut removal is captioned at 03:49 but the final retention method and torque are not documented in the reviewed public sources. No specific countershaft procedure in the 61-document index. Confirm bearing and heat limits, shaft retention and post-repair fill requirements with Stark."
-  ]
+  ],
+  "review_moment": "https://www.youtube.com/watch?v=N5_INHPwDQ0&t=229s"
 }

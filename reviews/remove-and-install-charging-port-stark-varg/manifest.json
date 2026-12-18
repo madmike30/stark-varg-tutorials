@@ -19,7 +19,9 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.001.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.001.01_EN.pdf#page=5",
+    "https://starkfuture.com/parts-and-accessories/product/gen-1-to-gen-2-powertrain-unit-conversion-kit"
   ],
   "frames": [
     {
@@ -336,5 +338,6 @@
     "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
   ],
   "publication_blocked": true,
-  "block_reason": "The film reverses both battery connector sequences relative to 04.001.01 pp. 3-5. High voltage procedure requires specialist verification."
+  "block_reason": "Separate charge port only. Conversion kit integrates the port. The pictured battery connector order differs from the sheet on removal and installation.",
+  "review_moment": "https://www.youtube.com/watch?v=2auwe312ncs&t=118s"
 }

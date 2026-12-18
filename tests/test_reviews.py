@@ -58,5 +58,21 @@ class ReviewTests(unittest.TestCase):
                     self.assertIn("conflict", f["body"].lower())
                     self.assertTrue(any("#page=" in r["url"] or r["url"] in by_url for r in f["related"]))
 
+    def test_limited_review_boundaries(self):
+        index = json.loads((ROOT/"data/workshop.json").read_text(encoding="utf8"))
+        by_slug = {item["slug"]: item for item in index["tutorials"]}
+        report = (ROOT/"RECHECK_43.md").read_text(encoding="utf8")
+        for path in (ROOT/"reviews").glob("*/manifest.json"):
+            m = json.loads(path.read_text(encoding="utf8"))
+            if not m.get("scope_limit"):
+                continue
+            with self.subTest(slug=m["slug"]):
+                self.assertTrue(m["remaining_hold"])
+                self.assertEqual(m["status"], "draft")
+                self.assertIn(m["scope_limit"], m["preparation"][0])
+                self.assertIn(path.relative_to(ROOT).as_posix(), report)
+                self.assertTrue(by_slug[m["slug"]]["blocked"])
+                self.assertNotIn("guide", by_slug[m["slug"]])
+
     def test_review_report_is_current(self):
         self.assertEqual(report(), (ROOT/"WORKSHOP_REVIEW.md").read_text(encoding="utf8"))

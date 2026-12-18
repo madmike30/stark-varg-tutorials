@@ -21,7 +21,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf#page=3"
   ],
   "frames": [
     {
@@ -399,5 +400,6 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. 05.022.01 calls for draining coolant and disconnecting charging port power, CAN, pump and fan. The film releases radiator mounts instead. Electrical isolation, variant and installation sequence need confirmation."
+  "block_reason": "The subframe is moved after releasing radiator mounts in the film. The sheet requires coolant draining and electrical disconnections. Variant, isolation and load path are unsettled.",
+  "review_moment": "https://www.youtube.com/watch?v=BqxuHpaQHlE&t=280s"
 }

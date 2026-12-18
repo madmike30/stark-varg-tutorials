@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "how-to-update-the-stark-varg-software",
+  "title": "LIMITED DRAFT - Read the update indicator - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=LiSrJl6rhaI",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,72 +15,80 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/how-to-update-the-stark-varg-software.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Software update evidence - blocked - Original MX",
-  "source_sha256": "a8938fdcafba6e03bf6229852dae1992fc01ff8b8c51f4f78ddaaa256f13dc95",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=71",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
-    "Do not use this draft to perform an update. The historical clip and the MX manual on page 71 disagree. The correct firmware-specific sequence is unresolved."
-  ],
-  "critical_checks": [
-    "Do not infer a procedure from these images. Confirm the correct instructions for the exact motorcycle and firmware directly with Stark Future before proceeding."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Troubleshooting_FAQ_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_update-indication-differs",
+      "name": "step_01_check-for-an-update",
       "timestamp": 5.0,
-      "title": "Update indication differs",
-      "body": "The archival clip names magenta or yellow. The MX manual pages 29 and 71 identify magenta only.",
+      "title": "Check for an update",
+      "body": "A magenta or purple flashing indication can mean an update is ready. Yellow alone can also indicate a fault. Do not start an update based on yellow alone.",
+      "section": "Identify the signal",
       "reviewed": true,
+      "reference_view": true,
       "related": [
         {
-          "title": "MX owners manual",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29"
+          "title": "mx-manual p. 71",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=71"
+        },
+        {
+          "title": "troubleshooting-faq p. 10",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Troubleshooting_FAQ_EN.pdf#page=10"
         }
       ]
     },
     {
-      "name": "step_02_button-sequence-conflict",
-      "timestamp": 10.0,
-      "title": "Button sequence conflict",
-      "body": "The clip depicts a staggered hold for twelve seconds. The MX manual page 71 describes a simultaneous five-second hold. This discrepancy blocks publication.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_blue-light-in-the-recording",
+      "name": "step_02_recognize-the-blue-stage",
       "timestamp": 20.6,
-      "title": "Blue light in the recording",
-      "body": "The video depicts steady blue during its update sequence. This is not a verified instruction for other firmware.",
-      "reviewed": true
+      "title": "Recognize the blue stage",
+      "body": "The LED guide shows steady blue after the update request. This frame identifies the switch. It cannot establish a button hold interval.",
+      "section": "Identify the signal",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "control_switch_LED_statuses_guide p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=5"
+        }
+      ]
     },
     {
-      "name": "step_04_release-in-the-recording",
-      "timestamp": 24.0,
-      "title": "Release in the recording",
-      "body": "The operator withdraws their hand in the clip. Release timing remains unverified.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_color-changes-in-the-recording",
+      "name": "step_03_monitor-the-sequence",
       "timestamp": 30.0,
-      "title": "Color changes in the recording",
-      "body": "The video shows multiple colors flashing. The manual section cited above does not establish this as a universal success test.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_end-of-the-recording",
-      "timestamp": 33.0,
-      "title": "End of the recording",
-      "body": "The video says the bike turns off automatically after installation. This outcome has not been verified for the target firmware.",
+      "title": "Monitor the sequence",
+      "body": "Watch for several colors in succession. A still image cannot confirm the sequence or that installation succeeded.",
+      "section": "Identify the signal",
       "reviewed": true,
       "reference_view": true
+    },
+    {
+      "name": "step_04_confirm-the-end-state",
+      "timestamp": 33.0,
+      "title": "Confirm the end state",
+      "body": "The guide describes a return to standby. The closing shot alone does not establish firmware version or a successful update.",
+      "section": "Identify the signal",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "control_switch_LED_statuses_guide p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=5"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "The MX LED guide p. 5 and film use staggered input. The MX owner manual p. 71 gives simultaneous input for five seconds. Identify installed firmware before using either."
+  "status": "draft",
+  "source_sha256": "a8938fdcafba6e03bf6229852dae1992fc01ff8b8c51f4f78ddaaa256f13dc95",
+  "preparation": [
+    "Scope: Original MX indicator identification only. The film and owner manual differ on button timing. No initiation or recovery sequence is included.",
+    "Original MX only. Keep the motorcycle stationary and secured. Do not activate drive. Observe the LED with the controls already powered."
+  ],
+  "critical_checks": [
+    "Allow an ongoing update to finish. Check status again before riding. If the indication is ambiguous or persists, use the troubleshooting guide."
+  ],
+  "scope_limit": "Original MX indicator identification only.",
+  "remaining_hold": "The film and owner manual differ on button timing. No initiation or recovery sequence is included."
 }

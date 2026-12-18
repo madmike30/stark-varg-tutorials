@@ -18,7 +18,9 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
+    "https://starkfuture.com/parts-and-accessories/product/rocker-arm-swingarm-threaded-insert"
   ],
   "preparation": [
     "MX reference only. Video omits the support sequence and does not show restoration of the chain protector bolt."
@@ -471,5 +473,6 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "The video loosens the chain protector bolt at 01:07 without showing a matching final tightening instruction. No dedicated rocker arm service document in the indexed MX sources. Confirm the fastener specification and support sequence."
+  "block_reason": "The missing protector value appears at 03:54 in the MX swingarm film. A different issue remains. MX film and table give 5 for reverse lock nut versus 20 on the current insert page. Cannot assume the same revision.",
+  "review_moment": "https://www.youtube.com/watch?v=SCClqTIzyI0&t=136s"
 }

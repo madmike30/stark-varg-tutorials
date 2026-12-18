@@ -210,6 +210,8 @@ def flush_kept_block(story, kept_block):
 def parse_markdown(markdown_path: Path, manifest: dict):
     if manifest.get("publication_blocked") or manifest.get("status") == "blocked":
         raise ValueError("Review blocked by conflicting sources")
+    if manifest.get("scope_limit") and manifest.get("status") != "draft":
+        raise ValueError("Limited review cannot be published")
     text = markdown_path.read_text(encoding="utf-8-sig")
     frames = {}
     for frame in manifest.get("frames", []):

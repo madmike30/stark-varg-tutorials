@@ -1,252 +1,131 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-chain-stark-varg-mx-1-2",
+  "title": "LIMITED DRAFT - Set slack on an installed chain - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=tQw_BhAxjc4",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/remove-and-install-chain-stark-varg-mx-1-2.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
     "MX 1.2"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
-  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
-  "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "blocked",
-  "title": "DRAFT - Chain replacement evidence - blocked - MX 1.2",
-  "source_sha256": "02c01419cff521bd058bde8435e4239000932cb473146f0f4ae191724647cfd8",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-chain-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=92",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.02_EN.pdf"
-  ],
-  "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "The final axle torque cue starts at 918 seconds, outside this 339-second clip. The owner manual pp. 92-94 covers chain adjustment. The bike must be off and the wheel moved only by hand.",
-    "The technical manual 03.011.01 p. 6 and the MX 1.2 caption differ in rivet diameter limits. Confirm the link type before attempting installation."
-  ],
-  "critical_checks": [
-    "The final chain tension and rear brake checks are required. The clip does not establish a measured rivet diameter or the exact timing of the final axle tightening caption."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_chain-tool-placement",
-      "timestamp": 12.28,
-      "title": "Chain tool placement",
-      "body": "A chain breaker is fitted on the lower chain run.",
+      "name": "step_01_inspect-the-installed-link",
+      "timestamp": 264.68,
+      "title": "Inspect the installed link",
+      "body": "Check free articulation. Stop for binding or uncertain pin formation. This view cannot verify a rivet diameter.",
+      "section": "Adjustment",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_02_release-the-axle-lock",
+      "timestamp": 273.28,
+      "title": "Release the axle lock",
+      "body": "Loosen the rear wheel lock nut while the bike is secured.",
+      "section": "Adjustment",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63"
+          "title": "mx-1-2-manual p. 93",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93"
         }
       ]
     },
     {
-      "name": "step_02_tool-alignment",
-      "timestamp": 22.12,
-      "title": "Tool alignment",
-      "body": "The breaker is centered over the selected pin.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_pin-removal",
-      "timestamp": 36.4,
-      "title": "Pin removal",
-      "body": "The technician uses the ratchet to press the riveted pin out.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_master-link-release",
-      "timestamp": 50.88,
-      "title": "Master link release",
-      "body": "The side plate and link are separated from the chain.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_chain-removal",
-      "timestamp": 61.2,
-      "title": "Chain removal",
-      "body": "The technician draws the chain off the rear sprocket.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_old-chain-clear",
-      "timestamp": 69.24,
-      "title": "Old chain clear",
-      "body": "The sprocket is exposed.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_front-guide",
-      "timestamp": 83.0,
-      "title": "Front guide",
-      "body": "The replacement chain passes through the front guide.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_front-sprocket",
-      "timestamp": 90.0,
-      "title": "Front sprocket",
-      "body": "The chain is guided around the drive sprocket.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_rear-sprocket",
-      "timestamp": 99.92,
-      "title": "Rear sprocket",
-      "body": "The chain is brought around the wheel sprocket.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_master-link-preparation",
-      "timestamp": 124.64,
-      "title": "Master link preparation",
-      "body": "The caption specifies grease on the master link.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_link-seals",
-      "timestamp": 137.44,
-      "title": "Link seals",
-      "body": "The O-rings must sit between the side plates, according to the caption.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_pin-direction",
-      "timestamp": 145.08,
-      "title": "Pin direction",
-      "body": "The joining pins are inserted from inside the chain.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_side-plate-positioning",
-      "timestamp": 156.0,
-      "title": "Side plate positioning",
-      "body": "The operator aligns the side plate with the pins.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_press-tool-seating",
-      "timestamp": 169.44,
-      "title": "Press tool seating",
-      "body": "The tool is installed across the side plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_side-plate-pressing",
-      "timestamp": 188.4,
-      "title": "Side plate pressing",
-      "body": "The plate is pressed toward the same width as adjacent links.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_plate-comparison",
-      "timestamp": 195.4,
-      "title": "Plate comparison",
-      "body": "The tool is removed to expose the plate. No readable width measurement is shown.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_rivet-tool-setup",
-      "timestamp": 205.52,
-      "title": "Rivet tool setup",
-      "body": "The operator installs the riveting tip.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_first-pin",
-      "timestamp": 211.68,
-      "title": "First pin",
-      "body": "The ratchet advances the riveting tool on one pin.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_tool-repositioning",
-      "timestamp": 229.52,
-      "title": "Tool repositioning",
-      "body": "The operator changes the tool position for the other pin.",
-      "reviewed": true
-    },
-    {
-      "name": "step_20_second-pin",
-      "timestamp": 240.52,
-      "title": "Second pin",
-      "body": "The technician operates the press on the second pin.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_tool-removal",
-      "timestamp": 255.16,
-      "title": "Tool removal",
-      "body": "The caption describes a finished diameter range, but the camera does not verify the measurement.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_movement-check",
-      "timestamp": 264.68,
-      "title": "Movement check",
-      "body": "The operator moves the joined link to look for binding.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_rear-axle-access",
-      "timestamp": 273.28,
-      "title": "Rear axle access",
-      "body": "The rear axle lock is loosened before adjustment.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_chain-side-adjuster",
+      "name": "step_03_adjust-the-chain-side",
       "timestamp": 278.4,
-      "title": "Chain side adjuster",
-      "body": "The operator adjusts the chain side of the rear axle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_brake-side-adjuster",
-      "timestamp": 288.36,
-      "title": "Brake side adjuster",
-      "body": "The tool is applied on the brake side. Manual p. 93 specifies matching the clicks.",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_tension-inspection",
-      "timestamp": 302.4,
-      "title": "Tension inspection",
-      "body": "The technician checks the chain at the rear wheel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_27_rear-axle-wrench",
-      "timestamp": 317.84,
-      "title": "Rear axle wrench",
-      "body": "The video shows the wrench at the rear wheel. An out-of-range caption cannot be reliably attributed to this moment.",
+      "title": "Adjust the chain side",
+      "body": "Turn the chain-side adjuster clockwise to increase tension or counterclockwise to decrease it. Count the clicks.",
+      "section": "Adjustment",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "related": [
+        {
+          "title": "mx-1-2-manual p. 93",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93"
+        }
+      ]
     },
     {
-      "name": "step_28_chain-check",
-      "timestamp": 324.76,
-      "title": "Chain check",
-      "body": "The chain is checked after the adjustment.",
-      "reviewed": true
+      "name": "step_04_match-the-other-side",
+      "timestamp": 288.36,
+      "title": "Match the other side",
+      "body": "Make an equal adjustment on the opposite side. Check wheel alignment.",
+      "section": "Adjustment",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "mx-1-2-manual p. 94",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
+        }
+      ]
     },
     {
-      "name": "step_29_rear-brake-check",
+      "name": "step_05_measure-at-the-slider-end",
+      "timestamp": 302.4,
+      "title": "Measure at the slider end",
+      "body": "Use the owner diagram to check for 45-50 mm at the end of the chain slider. Recheck both sides after any change. This wide view does not show a measurement.",
+      "section": "Adjustment",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "mx-1-2-manual p. 94",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
+        }
+      ]
+    },
+    {
+      "name": "step_06_secure-the-rear-axle",
+      "timestamp": 317.84,
+      "title": "Secure the rear axle",
+      "body": "Seat the adjusters with a cloth at the rear sprocket and a slight backward wheel rotation as in the manual. Tighten the lock nut to **80 Nm**. Remove the cloth. Cloth placement is not clear in this shot.",
+      "section": "Adjustment",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Rear axle lock nut",
+      "torque_nm": 80,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 94",
+      "related": [
+        {
+          "title": "09.015.01 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "name": "step_07_verify-operation",
       "timestamp": 331.76,
-      "title": "Rear brake check",
-      "body": "The closing caption calls for a brake check. A result cannot be verified from this view.",
+      "title": "Verify operation",
+      "body": "With power off, confirm free wheel rotation and check that the rear brake applies and releases.",
+      "section": "Adjustment",
       "reviewed": true,
       "reference_view": true
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Rear axle torque caption t=918 exceeds the 339.2 s source. Check timing, cloth placement and chain-specific joining evidence before publication. The technical manual 03.011.01 p. 6 and the MX 1.2 caption differ in rivet diameter limits. Confirm the link type before attempting installation."
+  "status": "draft",
+  "source_sha256": "02c01419cff521bd058bde8435e4239000932cb473146f0f4ae191724647cfd8",
+  "preparation": [
+    "Scope: Only for an intact chain with a verified joining link. Rivet sizing is excluded. The axle value is from owner p. 94 because the caption is outside this recording.",
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Work upright with the rear wheel lifted and supported. Rotate the wheel by hand only. Keep hands clear of sprockets and chain."
+  ],
+  "critical_checks": [
+    "Remove the cloth, rotate the wheel by hand and recheck slack and alignment. Test the rear brake before use."
+  ],
+  "scope_limit": "Only for an intact chain with a verified joining link.",
+  "remaining_hold": "Rivet sizing is excluded. The axle value is from owner p. 94 because the caption is outside this recording."
 }

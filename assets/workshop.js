@@ -129,7 +129,7 @@ function library() {
           (mode.value === "Offline" && !saved)) continue;
       if (mode.value === "Torque Finder") {
         g?.steps.forEach((s, n) => {
-          if (s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
+          if (g.limited || s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
           const photo = el("img");
           photo.src = imagePath(i, n);
           photo.alt = s.component;

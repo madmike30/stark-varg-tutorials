@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-installing-chain",
+  "title": "LIMITED DRAFT - Replace a rivet-link chain - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=zD5KW3tjKPg",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,204 +15,119 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-installing-chain.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Chain replacement evidence - blocked - Original MX",
-  "source_sha256": "46f3532852660a7533477e1f614624ef057fa726d79057e1e51234ccd95484b6",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=94",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=96"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival evidence. Not approved for service.",
-    "The opening shot shows a supported motorcycle and a chain tool. The clip does not establish the exact link type, compatible tool setup or acceptance criteria for the joint. This is not a service procedure."
-  ],
-  "critical_checks": [
-    "The owner manual p. 94 calls for a chain tension check. A wide shot of an installed chain does not verify joint security or tension. Confirm the chain manufacturer's exact joining procedure and applicable Stark instructions."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.02_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_lower-chain-run",
-      "timestamp": 7.0,
-      "title": "Lower chain run",
-      "body": "The video shows the chain below the swingarm and the rear wheel above the floor.",
+      "name": "step_01_position-the-joining-link",
+      "timestamp": 12.0,
+      "title": "Position the joining link",
+      "body": "Move it to the middle of the lower run between sprockets. Match the breaker adapter to the chain and center it on the link.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=94"
+          "title": "03.011.01 p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf#page=3"
         }
       ]
     },
     {
-      "name": "step_02_tool-brought-to-the-chain",
-      "timestamp": 9.0,
-      "title": "Tool brought to the chain",
-      "body": "The operator positions a chain tool beside the lower run.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_tool-alignment",
-      "timestamp": 12.0,
-      "title": "Tool alignment",
-      "body": "The tool is placed around the selected link.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_link-tool-seating",
-      "timestamp": 16.0,
-      "title": "Link tool seating",
-      "body": "The operator steadies the tool handle below the swingarm.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_driver-attachment",
-      "timestamp": 17.0,
-      "title": "Driver attachment",
-      "body": "A ratchet engages the tool.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_link-separation-begins",
-      "timestamp": 19.0,
-      "title": "Link separation begins",
-      "body": "The ratchet turns the threaded tool while the other hand supports it.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_tool-adjustment",
-      "timestamp": 24.0,
-      "title": "Tool adjustment",
-      "body": "The technician repositions the tool at the link.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_link-release",
+      "name": "step_02_separate-the-link",
       "timestamp": 28.0,
-      "title": "Link release",
-      "body": "The operator reaches into the open side of the tool. The small parts are not individually visible.",
+      "title": "Separate the link",
+      "body": "Support the lower run. Use the breaker to remove the master link and separate the two ends.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_09_chain-ends-separated",
-      "timestamp": 31.0,
-      "title": "Chain ends separated",
-      "body": "The two chain ends separate below the swingarm.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_tool-removed",
-      "timestamp": 32.0,
-      "title": "Tool removed",
-      "body": "The loose ends hang clear after the tool is withdrawn.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_rear-sprocket-release",
-      "timestamp": 35.0,
-      "title": "Rear sprocket release",
-      "body": "Despite the front sprocket caption, the camera shows the rear wheel and sprocket.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_chain-lifted-away",
-      "timestamp": 37.0,
-      "title": "Chain lifted away",
-      "body": "The operator lifts the chain off the rear sprocket teeth.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_upper-run-withdrawal",
+      "name": "step_03_withdraw-the-old-chain",
       "timestamp": 39.0,
-      "title": "Upper run withdrawal",
-      "body": "The chain slides along the swingarm toward the front.",
+      "title": "Withdraw the old chain",
+      "body": "Draw the lower run out slowly below the front sprocket. Protect the swingarm as the chain clears the rear teeth.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_14_old-chain-clear",
-      "timestamp": 41.0,
-      "title": "Old chain clear",
-      "body": "The rear sprocket is bare and the chain hangs at the front.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_replacement-chain-positioning",
-      "timestamp": 45.0,
-      "title": "Replacement chain positioning",
-      "body": "The technician brings the chain toward the rear wheel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_rear-sprocket-engagement",
+      "name": "step_04_route-through-the-guide",
       "timestamp": 47.0,
-      "title": "Rear sprocket engagement",
-      "body": "The chain is laid over the upper rear sprocket teeth.",
+      "title": "Route through the guide",
+      "body": "Pass the replacement through the chain guide and seat it around the rear sprocket.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_17_upper-run-routing",
-      "timestamp": 49.0,
-      "title": "Upper run routing",
-      "body": "The operator feeds the chain forward along the swingarm.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_front-sprocket-engagement",
+      "name": "step_05_engage-the-front-sprocket",
       "timestamp": 51.0,
-      "title": "Front sprocket engagement",
-      "body": "The left side view now shows the smaller drive sprocket.",
+      "title": "Engage the front sprocket",
+      "body": "Pass the chain over the front sprocket. Bring the two ends together below the swingarm.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_19_chain-drawn-around-the-front",
-      "timestamp": 54.0,
-      "title": "Chain drawn around the front",
-      "body": "The operator feeds the chain beneath the front sprocket.",
-      "reviewed": true
-    },
-    {
-      "name": "step_20_joining-tool-placement",
+      "name": "step_06_insert-the-rivet-link",
       "timestamp": 56.0,
-      "title": "Joining tool placement",
-      "body": "The tool is positioned at the meeting point of the lower chain ends.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_driver-fitted",
-      "timestamp": 58.0,
-      "title": "Driver fitted",
-      "body": "The ratchet is attached to the joining tool.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_tool-operation",
-      "timestamp": 62.0,
-      "title": "Tool operation",
-      "body": "The operator turns the driver. Link-specific dimensions and joining method are not identified.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_tool-release",
-      "timestamp": 66.0,
-      "title": "Tool release",
-      "body": "The ratchet is withdrawn from the tool.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_tool-removal",
-      "timestamp": 68.0,
-      "title": "Tool removal",
-      "body": "The operator loosens the tool from the chain.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_joined-chain-view",
-      "timestamp": 70.0,
-      "title": "Joined chain view",
-      "body": "The chain is continuous. The shot does not show a close inspection of the joint or a tension measurement.",
+      "title": "Insert the rivet link",
+      "body": "Fit the matching link from the wheel side. Follow its seal and lubrication instructions. Use the flat press tip to seat the side plate.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "related": [
+        {
+          "title": "03.011.01 p. 5",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf#page=5"
+        }
+      ]
+    },
+    {
+      "name": "step_07_form-and-measure-both-pins",
+      "timestamp": 62.0,
+      "title": "Form and measure both pins",
+      "body": "Use the riveting tip on each pin. Check both with a measuring instrument against the sheet and exact link instructions. The sheet specifies 5.5 mm (+0.1 / 0). The film does not show measurement.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "03.011.01 p. 6",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "name": "step_08_check-chain-adjustment",
+      "timestamp": 70.0,
+      "title": "Check chain adjustment",
+      "body": "Manual-only check. Measure slack at the end of the chain guide, 45-50 mm. If adjustment is needed follow MX pp. 101-103 for equal adjuster movement, axle retention and recheck. The film ends before this check.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "mx-manual p. 101",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=101"
+        },
+        {
+          "title": "mx-manual p. 103",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=103"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Link type, joining criteria and final tension verification not established."
+  "status": "draft",
+  "source_sha256": "46f3532852660a7533477e1f614624ef057fa726d79057e1e51234ccd95484b6",
+  "preparation": [
+    "Scope: Original MX with a confirmed rivet link matching 03.011.01 only. The video does not identify the link or show pin measurements. Stop for a clip link, unknown link or any differing maker specification.",
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Raise the rear tire on a secure stand. Rotate only by hand. Keep fingers clear of both sprockets. Use a matched breaker, press and rivet tool and a measuring instrument."
+  ],
+  "critical_checks": [
+    "Verify both pins against the exact link specification, free articulation and slack. Remove any cloth and tools. Rotate the wheel by hand, check alignment and test the rear brake."
+  ],
+  "scope_limit": "Original MX with a confirmed rivet link matching 03.011.01 only.",
+  "remaining_hold": "The video does not identify the link or show pin measurements. Stop for a clip link, unknown link or any differing maker specification."
 }

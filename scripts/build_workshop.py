@@ -24,6 +24,8 @@ def category(title):
 def workshop(directory, manifest, draft=False):
     if manifest.get("publication_blocked") or manifest.get("status") == "blocked":
         raise ValueError("Guide blocked by conflicting sources")
+    if manifest.get("scope_limit") and (not draft or manifest.get("status") != "draft"):
+        raise ValueError("Limited review cannot be published")
     if not draft and manifest.get("status") != "approved":
         raise ValueError("Review approval required")
     steps = manifest["frames"]
@@ -53,18 +55,22 @@ def workshop(directory, manifest, draft=False):
                 raise ValueError(f"Missing Stark part link for {name}")
             if not frame.get("component") or not isinstance(frame.get("torque_nm"), (int,float)) or frame["torque_nm"] <= 0:
                 raise ValueError(f"Missing fastener or value for {name}")
-    return dict(steps=steps, images=images, references=manifest.get("references", []), preparation=manifest["preparation"], checks=manifest.get("critical_checks", []),
+    return dict(steps=steps, limited=bool(manifest.get("scope_limit")), images=images, references=manifest.get("references", []), preparation=manifest["preparation"], checks=manifest.get("critical_checks", []),
                 revision=digest.hexdigest()[:12], draft=draft)
 
 
 def build(preview=None):
     items = build_dataset()
+    add_unboxing_sources(items)
     for item in items:
         slug = item["slug"]
         folder = ROOT / "videos" / slug
         draft = preview is not None and (preview / slug / "manifest.json").is_file()
         if draft:
             folder = preview / slug
+        if item.get("video_only") and not draft:
+            item["blocked"] = True
+            continue
         m = json.loads((folder / "manifest.json").read_text(encoding="utf-8-sig"))
         text = (folder / "tutorial.md").read_text(encoding="utf-8-sig")
         review_path = ROOT / "reviews" / slug / "manifest.json"
@@ -79,12 +85,19 @@ def build(preview=None):
                 for key in ("applicability_label", "applicable_models", "video_url"):
                     item[key] = m[key]
                 item["full_title"] = m["title"]
+                if m.get("scope_limit"):
+                    item["title"] = m["title"].split(" - Stark VARG")[0]
+                item.pop("video_only", None)
         item["category"] = category(item["title"])
         item["keywords"] = " ".join(sorted(set(re.findall(r"[a-z]{3,}", re.sub(r"!\[.*?\]\(.*?\)", "", text).lower()))))
         if not item.get("blocked") and (draft or m.get("status") == "approved"):
             item["guide"] = workshop(folder, m, draft)
             if draft:
                 item["pdf_url"] = f"videos/{slug}/{m['pdf_output']}"
+    return json.dumps({"tutorials": items}, ensure_ascii=False, separators=(",", ":"))
+
+
+def add_unboxing_sources(items):
     sources = json.loads((ROOT / "data/stark_documents.json").read_text(encoding="utf8"))
     known = {video_id(i["video_url"]) for i in items}
     for code, doc in sources.items():
@@ -97,7 +110,6 @@ def build(preview=None):
                               applicable_models=doc["models"], applicability_label=label,
                               keywords="unboxing assembly setup", video_only=True,
                               video_url="https://www.youtube.com/watch?v=" + video))
-    return json.dumps({"tutorials": items}, ensure_ascii=False, separators=(",", ":"))
 
 
 if __name__ == "__main__":

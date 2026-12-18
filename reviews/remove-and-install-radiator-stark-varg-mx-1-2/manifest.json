@@ -22,7 +22,9 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf#page=3",
+    "https://starkfuture.com/parts-and-accessories/product/radiator-assembly"
   ],
   "frames": [
     {
@@ -440,5 +442,6 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Cooling assembly document 10.010.01 calls for subframe removal. Film shows in-place work. The portal limits 10.003.05 to MX. Verify radiator cap torque, purge sequence and pump operation."
+  "block_reason": "Return hose supports Gen 2. Film moves the radiator in place. Sheet removes the subframe. Confirm safe access, harness clearance and powered bleed.",
+  "review_moment": "https://www.youtube.com/watch?v=NoN5L__G2m8&t=454s"
 }

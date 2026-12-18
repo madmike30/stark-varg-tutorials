@@ -260,5 +260,98 @@
     "url": "https://starkfuture.com/parts-and-accessories/product/m5x6-v1-vcu-side-screw",
     "sku": "I14580-050006-08",
     "torque_nm": 2
+  },
+  "gen-1-to-gen-2-cooling-system-conversion-kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/gen-1-to-gen-2-cooling-system-conversion-kit",
+    "sku": "SMX1-CL-G2-KT"
+  },
+  "gen-2-water-pump": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/gen-2-water-pump",
+    "sku": "SMX1-CL-WP-02"
+  },
+  "radiator-assembly": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/radiator-assembly",
+    "sku": "SMX1-CL-RD"
+  },
+  "coolant-return-pipe": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/coolant-return-pipe",
+    "sku": "SMX1-CL-HS-05"
+  },
+  "gen-1-to-gen-2-powertrain-unit-conversion-kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/gen-1-to-gen-2-powertrain-unit-conversion-kit",
+    "sku": "SMX1-PT-14Z-G2-KT"
+  },
+  "countershaft-safety-ring": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/countershaft-safety-ring",
+    "sku": "SMX1-PT-GB-06"
+  },
+  "motor-core-gear-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/motor-core-gear-bolt",
+    "sku": "SMX1-PT-GB-08",
+    "torque_nm": 80
+  },
+  "front-indicator-set-us": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-indicator-set-us",
+    "sku": "SEX1-FR-L-88"
+  },
+  "chain-master-link": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/chain-master-link",
+    "sku": "SMX1-RW-T-02"
+  },
+  "integrated-front-indicator": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/integrated-front-indicator",
+    "sku": "SEX1-FR-L-81"
+  },
+  "top-chain-protector": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/top-chain-protector",
+    "sku": "SEX1-SR-S-10"
+  },
+  "swingarm-rear-brake-hose-guide": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/swingarm-rear-brake-hose-guide",
+    "sku": "SMX1-SR-S-07"
+  },
+  "rocker_arm_kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rocker_arm_kit",
+    "sku": "SMX1-SR-RA-KT"
+  },
+  "linkage-rocker-arm": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/linkage-rocker-arm",
+    "sku": "SMX1-SR-RA-01"
+  },
+  "pull-rod-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/pull-rod-shaft",
+    "sku": "SMX1-SR-PR-02"
+  },
+  "rocker-arm-swingarm-threaded-insert": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rocker-arm-swingarm-threaded-insert",
+    "sku": "SMX1-SR-S-02",
+    "torque_nm": 20
+  },
+  "rocker-arm-top-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rocker-arm-top-shaft",
+    "sku": "SMX1-SR-S-04",
+    "torque_nm": 60
+  },
+  "rocker-to-pull-rod-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rocker-to-pull-rod-shaft",
+    "sku": "SMX1-SR-RA-08",
+    "torque_nm": 60
+  },
+  "swingarm-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/swingarm-shaft",
+    "sku": "SMX1-SR-S-10",
+    "torque_nm": 45
+  },
+  "swingarm-front-chain-slider": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/swingarm-front-chain-slider",
+    "sku": "SMX1-SR-S-08"
+  },
+  "pull-rod-kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/pull-rod-kit",
+    "sku": "SMX1-SR-PR-KT"
+  },
+  "swingarm_bushing_cap": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/swingarm_bushing_cap",
+    "sku": "SMX1-SR-S-06"
   }
 }
