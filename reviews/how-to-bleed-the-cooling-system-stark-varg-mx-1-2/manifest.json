@@ -250,5 +250,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "The cap value at 05:20 differs from an MX-only sheet (10.003.05 p. 4). The 2023 manual also describes flange bleeding absent from the MX 1.2 video. Confirm hardware applicability. Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+  "block_reason": "10.003.05 is indexed only for MX. The shared 10.002.04 p. 6 refers to it. No matching MX 1.2 bleed procedure confirms the cap or pump sequence."
 }

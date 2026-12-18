@@ -18,7 +18,8 @@
   "source_sha256": "6ed8d38163c894b63369d05f899e05ba125868ca451294117fabca9d8f45b840",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
   ],
   "preparation": [
     "Original Stark VARG MX archival evidence. Not approved for service.",
@@ -371,5 +372,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Spoiler side bolt disagreement at 02:37 vs 01.007.01 p. 4 and owner manual p. 74."
+  "block_reason": "08.058.01 p. 4 requires both shock bolts in place and suspension under the weight of the bike on the ground before tightening. The upper nut is tightened at 01:43 before the lower bolt is fitted at 01:48. The page header names a different component."
 }

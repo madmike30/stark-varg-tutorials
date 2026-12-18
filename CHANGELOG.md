@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add five model-specific Workshop drafts, separate strap replacement from stand service and reassess linked suspension and bodywork holds.
 - Compare film captions with model-specific manual pages and separate confirmed differences from scope questions.
 - Correct MX control cues and MX 1.2 axle preparation, link manual torque pages and flag video-only settings.
 - Extract images and timestamped Markdown for blocked videos outside service guides.

@@ -22,7 +22,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
   ],
   "preparation": [
     "Original Stark VARG MX archival evidence. Not approved for service.",
@@ -256,5 +257,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Check scope of generic connector box versus front lid hardware before publication."
+  "block_reason": "The recording labels the cover bolts without a value. The lid procedure 06.030.07 p. 4 gives 5 Nm, while the generic box entry on MX p. 72 gives 10 Nm. Verify hardware identity."
 }

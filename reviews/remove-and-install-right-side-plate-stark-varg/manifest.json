@@ -19,7 +19,8 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
   ],
   "preparation": [
     "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
@@ -604,5 +605,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Spoiler side bolt conflict between historical film and both 01.007.01 p. 4 and MX owner manual p. 74."
+  "block_reason": "08.058.01 p. 4 requires both shock bolts in place and suspension under the weight of the bike on the ground before tightening. The upper nut is tightened before the lower bolt is fitted. Confirm support and structural plate fasteners."
 }

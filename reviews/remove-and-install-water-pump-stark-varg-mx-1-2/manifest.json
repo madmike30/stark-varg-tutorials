@@ -332,7 +332,7 @@
     "Inspect hose seating, clamp clearance and coolant level. Confirm smooth pump operation and no leaks."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. Stark 10.003.01 pp. 3-4 requires subframe removal and refit. Video aTduBP2kUcI at 03:16 removes only the rear fender. Confirm fender side hardware visible at 08:13. Stark 10.002.04 pp. 4-6 fits the skid plate before filling and links MX-only 10.003.05 for bleeding. Video fills and cycles power before fitting the plate. Confirm MX 1.2 sequence and bleed procedure.",
+  "block_reason": "Stark 10.003.01 pp. 3-4 requires subframe removal and refit. Video aTduBP2kUcI at 03:16 removes only the rear fender. Confirm fender side hardware visible at 08:13. Stark 10.002.04 pp. 4-6 fits the skid plate before filling and links MX-only 10.003.05 for bleeding. Video fills and cycles power before fitting the plate. Confirm MX 1.2 sequence and bleed procedure.",
   "review_blockers": [
     "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. Stark 10.003.01 pp. 3-4 requires subframe removal and refit. Video aTduBP2kUcI at 03:16 removes only the rear fender. Confirm fender side hardware visible at 08:13. Stark 10.002.04 pp. 4-6 fits the skid plate before filling and links MX-only 10.003.05 for bleeding. Video fills and cycles power before fitting the plate. Confirm MX 1.2 sequence and bleed procedure."
   ]

@@ -349,5 +349,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The film and technical instructions differ on spring order. Confirm spring retention, bushings and O-rings before using this sequence."
+  "block_reason": "05.038.01 pp. 3 and 6 separates spring release and refitting from pivot bolt removal and final tightening. Confirm which spring and retention kit the film shows."
 }

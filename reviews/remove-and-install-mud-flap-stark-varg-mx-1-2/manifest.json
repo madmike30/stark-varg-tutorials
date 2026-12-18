@@ -198,5 +198,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. Mud flap screws are listed at 3 Nm in the film and owner manual p. 63 versus 2 Nm in 01.012.01 p. 3. Only lower fender bolts are named on p. 63."
+  "block_reason": "Mud flap screws are listed at 3 Nm in the film and owner manual p. 63 versus 2 Nm in 01.012.01 p. 3. Only lower fender bolts are named on p. 63."
 }

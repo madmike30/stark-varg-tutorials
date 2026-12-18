@@ -1,5 +1,6 @@
 {
   "slug": "remove-and-install-side-stand-stark-varg",
+  "title": "DRAFT - Replace the side stand leg and bracket - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=Y32ZHBcOuaA",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,250 +14,165 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-side-stand-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Side stand evidence - blocked - Original MX",
-  "source_sha256": "c30ab5a72a6ac1e7a3a8c891fc5df533aa5357ca1c70abebaa2a415dde733ec3",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival evidence. Not approved for service.",
-    "The original clip conflicts with 05.038.01 and the owner manual. Page 2 of the technical manual lists TRX 45, a spring hook, lithium grease and medium strength thread locker. Power must be off and the charger disconnected."
-  ],
-  "critical_checks": [
-    "The recording does not clearly show the specified bushing and O-ring lubrication or the leg bolt preparation in 05.038.01 p. 5. Resolve all specification differences before use."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_stand-retention",
-      "timestamp": 8.0,
-      "title": "Stand retention",
-      "body": "The leg is supported in its strap before the technician accesses the springs.",
+      "name": "step_01_retain-the-leg",
+      "timestamp": 8,
+      "title": "Retain the leg",
+      "body": "Ensure the folded leg is held by the rubber strap. Keep the bike supported independently.",
+      "section": "Remove the stand",
       "reviewed": true,
-      "related": [
-        {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf"
-        }
-      ]
+      "reference_view": true
     },
     {
-      "name": "step_02_lower-spring-release",
-      "timestamp": 11.0,
-      "title": "Lower spring release",
-      "body": "The spring hook is used at the leg spring plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_spring-removal",
-      "timestamp": 14.0,
-      "title": "Spring removal",
-      "body": "The springs come clear of the bracket area. The upper and lower attachment points are identified on p. 3.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_leg-fastener-removal",
-      "timestamp": 17.0,
-      "title": "Leg fastener removal",
-      "body": "A driver releases the pivot bolt beside the footpeg.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_rubber-strap-release",
-      "timestamp": 20.0,
-      "title": "Rubber strap release",
-      "body": "The operator draws the stand out of the strap.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_stand-leg-removal",
-      "timestamp": 23.0,
-      "title": "Stand leg removal",
-      "body": "The leg separates from the motorcycle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_bracket-release",
-      "timestamp": 26.0,
-      "title": "Bracket release",
-      "body": "The operator reaches for the mounting screws near the left plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_lower-mounting-screw",
-      "timestamp": 29.0,
-      "title": "Lower mounting screw",
-      "body": "The tool engages the lower fixing.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_upper-mounting-screw",
-      "timestamp": 32.0,
-      "title": "Upper mounting screw",
-      "body": "The other mounting point is exposed above the lower hole.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_bracket-removal",
-      "timestamp": 35.0,
-      "title": "Bracket removal",
-      "body": "The bracket lifts away from the plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_upper-strap-access",
-      "timestamp": 38.0,
-      "title": "Upper strap access",
-      "body": "The technician accesses the bolt at the lower tip of the red panel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_panel-bolt-loosening",
-      "timestamp": 41.0,
-      "title": "Panel bolt loosening",
-      "body": "The panel bolt is released for access behind the rear bodywork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_panel-lifted",
-      "timestamp": 44.0,
-      "title": "Panel lifted",
-      "body": "The operator moves the plastic outward to expose the strap.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_strap-removal",
-      "timestamp": 47.0,
-      "title": "Strap removal",
-      "body": "The rubber restraint is drawn out from the bodywork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_replacement-strap",
-      "timestamp": 53.0,
-      "title": "Replacement strap",
-      "body": "The operator positions the restraint below the panel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_strap-routing",
-      "timestamp": 56.0,
-      "title": "Strap routing",
-      "body": "The technician feeds the strap into the opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_strap-seating",
-      "timestamp": 62.0,
-      "title": "Strap seating",
-      "body": "The strap is drawn through the bodywork.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_panel-alignment",
-      "timestamp": 65.0,
-      "title": "Panel alignment",
-      "body": "The panel returns to its original position.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_disputed-panel-bolt",
-      "timestamp": 68.0,
-      "title": "Disputed panel bolt",
-      "body": "The caption conflicts with the red spoiler side bolt specification. The precise panel application requires confirmation.",
+      "name": "step_02_release-the-springs",
+      "timestamp": 11,
+      "title": "Release the springs",
+      "body": "Use the hook to release the springs from the leg plate first, then from the upper spring bolt.",
+      "section": "Remove the stand",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "reference_view": true
     },
     {
-      "name": "step_20_bracket-placement",
-      "timestamp": 74.0,
-      "title": "Bracket placement",
-      "body": "The bracket is held against the left side plate.",
+      "name": "step_03_remove-the-pivot-bolt",
+      "timestamp": 17,
+      "title": "Remove the pivot bolt",
+      "body": "Support the leg and remove its pivot bolt.",
+      "section": "Remove the stand",
       "reviewed": true
     },
     {
-      "name": "step_21_bracket-screw-insertion",
-      "timestamp": 77.0,
-      "title": "Bracket screw insertion",
-      "body": "The operator starts mounting hardware by hand.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_bracket-alignment",
-      "timestamp": 80.0,
-      "title": "Bracket alignment",
-      "body": "The technician holds the bracket against the second mounting hole.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_disputed-lower-bracket-torque",
-      "timestamp": 83.0,
-      "title": "Disputed lower bracket torque",
-      "body": "The caption conflicts with 05.038.01 p. 5 and the owner manual p. 74.",
+      "name": "step_04_withdraw-the-leg",
+      "timestamp": 23,
+      "title": "Withdraw the leg",
+      "body": "Release the leg from the strap and lift it out. Keep track of the bushing and O-rings.",
+      "section": "Remove the stand",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "reference_view": true
     },
     {
-      "name": "step_24_disputed-upper-bracket-torque",
-      "timestamp": 86.0,
-      "title": "Disputed upper bracket torque",
-      "body": "The same disputed setting appears as the wrench moves to the other bracket screw.",
+      "name": "step_05_remove-both-bracket-bolts",
+      "timestamp": 32,
+      "title": "Remove both bracket bolts",
+      "body": "Support the bracket as the two bolts come out.",
+      "section": "Remove the stand",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "reference_view": true
     },
     {
-      "name": "step_25_leg-placement",
-      "timestamp": 89.0,
-      "title": "Leg placement",
-      "body": "The stand pivot is brought up to the bracket.",
+      "name": "step_06_lift-off-the-bracket",
+      "timestamp": 35,
+      "title": "Lift off the bracket",
+      "body": "Remove the bracket. Check the existing rubber strap and leave it fitted if intact.",
+      "section": "Remove the stand",
       "reviewed": true
     },
     {
-      "name": "step_26_pivot-bolt-installation",
-      "timestamp": 95.0,
-      "title": "Pivot bolt installation",
-      "body": "The leg bolt is started while the leg is supported.",
+      "name": "step_07_position-the-bracket",
+      "timestamp": 74,
+      "title": "Position the bracket",
+      "body": "Line up the mounting holes and start the fasteners.",
+      "section": "Install the stand",
       "reviewed": true
     },
     {
-      "name": "step_27_leg-retention",
-      "timestamp": 101.0,
-      "title": "Leg retention",
-      "body": "The raised leg is secured in its rubber strap.",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_disputed-leg-bolt-torque",
-      "timestamp": 107.0,
-      "title": "Disputed leg bolt torque",
-      "body": "The film disagrees with 05.038.01 p. 6 and MX owner manual p. 74 for this pivot.",
+      "name": "step_08_lubricate-the-pivot-parts",
+      "timestamp": 77,
+      "title": "Lubricate the pivot parts",
+      "body": "Grease the bushing and O-rings per 05.038.01 p. 5. This view shows the bracket, not the lubrication.",
+      "section": "Install the stand",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "reference_view": true
     },
     {
-      "name": "step_29_upper-spring-attachment",
-      "timestamp": 110.0,
-      "title": "Upper spring attachment",
-      "body": "The springs return to the upper anchor by the left plate.",
+      "name": "step_09_secure-the-bracket",
+      "timestamp": 80,
+      "title": "Secure the bracket",
+      "body": "Tighten both bracket bolts to **20 Nm** each. The separate spring hardware uses different fasteners.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Stand bracket bolts",
+      "torque_nm": 20,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf#page=5",
+      "torque_reference": "05.038.01 p. 5"
+    },
+    {
+      "name": "step_10_fit-the-leg",
+      "timestamp": 89,
+      "title": "Fit the leg",
+      "body": "Position the leg in the bracket and align the pivot.",
+      "section": "Install the stand",
       "reviewed": true
     },
     {
-      "name": "step_30_spring-hook-positioning",
-      "timestamp": 113.0,
-      "title": "Spring hook positioning",
-      "body": "The hook draws the lower spring ends toward the spring plate.",
+      "name": "step_11_start-the-pivot-bolt",
+      "timestamp": 95,
+      "title": "Start the pivot bolt",
+      "body": "Clean the bolt, apply medium-strength threadlocker and screw it in by hand until the leg is held.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_retain-the-folded-leg",
+      "timestamp": 102,
+      "title": "Retain the folded leg",
+      "body": "Pass the stand leg through the rubber strap.",
+      "section": "Install the stand",
       "reviewed": true
     },
     {
-      "name": "step_31_lower-spring-attachment",
-      "timestamp": 116.0,
-      "title": "Lower spring attachment",
-      "body": "The technician seats the springs on the leg spring plate.",
+      "name": "step_13_secure-the-pivot",
+      "timestamp": 99,
+      "title": "Secure the pivot",
+      "body": "Tighten the leg bolt to **35 Nm**. This location view precedes the strap shot. Use the order on p. 6.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true,
+      "annotation": {
+        "x": 0.46,
+        "y": 0.67,
+        "label": "Pivot bolt"
+      },
+      "component": "Stand leg pivot bolt",
+      "torque_nm": 35,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf#page=6",
+      "torque_reference": "05.038.01 p. 6"
+    },
+    {
+      "name": "step_14_hook-the-upper-spring-ends",
+      "timestamp": 110,
+      "title": "Hook the upper spring ends",
+      "body": "Attach the springs to the upper bolt by the left side plate.",
+      "section": "Install the stand",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_hook-the-lower-ends",
+      "timestamp": 116,
+      "title": "Hook the lower ends",
+      "body": "Use the spring hook to engage the springs on the leg plate.",
+      "section": "Install the stand",
       "reviewed": true
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Bracket and leg torque conflicts with 05.038.01 pp. 5-6 and owner manual p. 74. Red panel bolt applicability also disputed."
+  "status": "draft",
+  "source_sha256": "c30ab5a72a6ac1e7a3a8c891fc5df533aa5357ca1c70abebaa2a415dde733ec3",
+  "preparation": [
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Original MX with an intact rubber retention strap. This guide covers the leg and bracket only. Stop if the strap or its panel mounting needs replacement.",
+    "Support the bike independently. Use eye protection, a spring hook, TRX 45, lithium grease, medium-strength threadlocker and a torque wrench. Keep clear of the spring path.",
+    "The MX owner table and component sheet agree. Ignore the older bracket and pivot captions. The pictures show bolt locations."
+  ],
+  "critical_checks": [
+    "Verify the springs are seated at both attachment points, the stand pivots freely and the rubber strap retains the leg."
+  ],
+  "legacy_blocked": true
 }

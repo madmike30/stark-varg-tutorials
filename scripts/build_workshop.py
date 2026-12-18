@@ -67,6 +67,8 @@ def build(preview=None):
         if review_path.is_file():
             evidence = json.loads(review_path.read_text(encoding="utf8"))
             item["blocked"] = bool(evidence.get("publication_blocked") or evidence.get("status") == "blocked")
+            if not draft and m.get("status") != "approved" and evidence.get("legacy_blocked"):
+                item["blocked"] = True
             if draft:
                 if m != evidence:
                     raise ValueError(f"Rebuild outdated draft {slug}")

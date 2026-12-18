@@ -257,5 +257,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Carbon fiber bolt conflict at 02:10 with MX 1.2 owner manual p. 62. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+  "block_reason": "Film and 01.021.01 p. 4 specify 8 Nm on the carbon assembly and the sheet distinguishes a wiring screw. MX 1.2 p. 62 gives a generic 3 Nm. Verify the lower fittings and spacer layout."
 }

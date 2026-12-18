@@ -50,4 +50,8 @@ class WorkshopTests(unittest.TestCase):
         guides = json.loads(data)["tutorials"]
         self.assertTrue(any("drain" in g["keywords"] for g in guides))
         self.assertTrue(all(not g["guide"]["draft"] for g in guides if "guide" in g))
+        for guide in guides:
+            record = ROOT / "reviews" / guide["slug"] / "manifest.json"
+            if record.is_file() and json.loads(record.read_text(encoding="utf8")).get("legacy_blocked") and "guide" not in guide:
+                self.assertTrue(guide["blocked"])
         self.assertEqual(len(guides), len({g["slug"] for g in guides}))

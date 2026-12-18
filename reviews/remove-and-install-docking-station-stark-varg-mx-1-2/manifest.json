@@ -294,7 +294,7 @@
     "Verify cable slack through steering travel, check the brake hose, and confirm the controls and dock work before riding."
   ],
   "publication_blocked": true,
-  "block_reason": "Carbon spoiler: film and 01.021.01 p. 4 give 8 Nm, MX 1.2 Owners Manual Rev. 2 p. 62 gives 3 Nm. Rear center bolt: film and owner p. 64 give 10 Nm, MX 1.2 portal 01.007.02 p. 4 gives 8 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use.",
+  "block_reason": "Confirm the carbon assembly setting against 01.021.01 p. 4 and MX 1.2 p. 62. The plate fastener also conflicts between 01.006.01 p. 4 and owner p. 63.",
   "review_blockers": [
     "Carbon spoiler: film and 01.021.01 p. 4 give 8 Nm, MX 1.2 Owners Manual Rev. 2 p. 62 gives 3 Nm. Rear center bolt: film and owner p. 64 give 10 Nm, MX 1.2 portal 01.007.02 p. 4 gives 8 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use."
   ]

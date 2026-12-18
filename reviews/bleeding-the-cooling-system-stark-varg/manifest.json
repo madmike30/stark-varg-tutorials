@@ -1,181 +1,172 @@
 {
   "slug": "bleeding-the-cooling-system-stark-varg",
-  "status": "blocked",
-  "publication_blocked": true,
-  "title": "MX cooling bleed evidence",
-  "source_sha256": "5654c8c660a2e1415b7053fc06ba24c0390ec69bb1417dd185fc40428bd369ba",
+  "title": "DRAFT - Bleed the cooling system - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=dZMHxFu8dU4",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Bleeding the Cooling System",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/bleeding-the-cooling-system-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf#page=4",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
   ],
-  "block_reason": "At 02:07 the film shows 40 Nm for spoiler side fasteners. MX 01.007.01 (2024-08) p. 4 and MX owner manual Rev 9 p. 74 both specify 20 Nm. Block the contradictory overlay from publication. Cooling procedure points to the separate spoiler procedure. Do not infer 2023 video applicability across variants.",
   "frames": [
     {
-      "timestamp": 5,
-      "title": "Front fasteners in view"
-    },
-    {
-      "timestamp": 7,
-      "title": "Front bolt under the upper clamp"
-    },
-    {
-      "timestamp": 9,
-      "title": "Second view of the front hardware"
-    },
-    {
-      "timestamp": 12,
-      "title": "Rear center fastener"
-    },
-    {
-      "timestamp": 15,
-      "title": "Tool at the rear center fastener"
-    },
-    {
-      "timestamp": 17,
-      "title": "Side fasteners"
-    },
-    {
-      "timestamp": 22,
-      "title": "Side panel bolt close-up"
-    },
-    {
+      "name": "step_01_remove-the-seat-and-spoiler",
       "timestamp": 27,
-      "title": "Side panel released"
+      "title": "Remove the seat and spoiler",
+      "body": "Follow the linked MX spoiler guide for all seven fasteners. Release the side clips and lift the assembly backward and up.",
+      "section": "Access the pump",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Spoiler Assembly",
+          "slug": "remove-and-install-spoiler-assembly-stark-varg",
+          "url": "https://www.youtube.com/watch?v=VXPgR7LWs-s"
+        }
+      ]
     },
     {
-      "timestamp": 29,
-      "title": "Spoiler moving clear"
-    },
-    {
-      "timestamp": 33,
-      "title": "Coolant container"
-    },
-    {
+      "name": "step_02_collect-the-coolant",
       "timestamp": 37,
-      "title": "Absorbent towel"
+      "title": "Collect the coolant",
+      "body": "Put a pan directly under the pump and tuck an absorbent cloth around the pump area.",
+      "section": "Access the pump",
+      "reviewed": true,
+      "reference_view": true
     },
     {
+      "name": "step_03_open-the-cold-radiator",
       "timestamp": 40,
-      "title": "Radiator cap"
+      "title": "Open the cold radiator",
+      "body": "Remove the filler cap only when the system is cool and unpressurized.",
+      "section": "Access the pump",
+      "reviewed": true
     },
     {
-      "timestamp": 45,
-      "title": "Cap removal"
-    },
-    {
-      "timestamp": 47,
-      "title": "Water pump flange hardware"
-    },
-    {
+      "name": "step_04_loosen-the-four-flange-screws",
       "timestamp": 50,
-      "title": "Flange screw loosening"
+      "title": "Loosen the four flange screws",
+      "body": "Back each screw out 1.5 turns for the 2 mm gap shown in the service sheet. Keep all four screws engaged.",
+      "section": "Bleed the pump",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "timestamp": 55,
-      "title": "Warning against removing the screws"
-    },
-    {
+      "name": "step_05_start-the-pump",
       "timestamp": 57,
-      "title": "Power switch"
+      "title": "Start the pump",
+      "body": "Press the power button. Confirm the pump starts immediately. Stop if it does not.",
+      "section": "Bleed the pump",
+      "reviewed": true
     },
     {
-      "timestamp": 59,
-      "title": "Coolant at the pump"
-    },
-    {
+      "name": "step_06_check-the-flange-gap",
       "timestamp": 62,
-      "title": "Flow and pump sound note"
+      "title": "Check the flange gap",
+      "body": "If the flange stays seated, ease it outward by hand. Watch for escaping coolant and listen for the change in pump sound.",
+      "section": "Bleed the pump",
+      "reviewed": true,
+      "reference_view": true
     },
     {
+      "name": "step_07_reseat-the-flange",
       "timestamp": 64,
-      "title": "Flange held in place"
+      "title": "Reseat the flange",
+      "body": "Hold the flange against the pump housing by hand.",
+      "section": "Bleed the pump",
+      "reviewed": true
     },
     {
-      "timestamp": 67,
-      "title": "Lower flange fastener"
-    },
-    {
-      "timestamp": 68,
-      "title": "Lower flange fastener close-up"
-    },
-    {
+      "name": "step_08_secure-all-four-flange-screws",
       "timestamp": 70,
-      "title": "Upper flange fastener"
+      "title": "Secure all four flange screws",
+      "body": "With the flange held flush, tighten each of the four screws to **1.3 Nm**.",
+      "section": "Bleed the pump",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Pump flange screws",
+      "torque_nm": 1.3,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf#page=4",
+      "torque_reference": "10.003.05 p. 4"
     },
     {
-      "timestamp": 73,
-      "title": "Final flange fastener view"
-    },
-    {
+      "name": "step_09_confirm-circulation",
       "timestamp": 75,
-      "title": "Funnel at radiator"
+      "title": "Confirm circulation",
+      "body": "Look through the open radiator neck for flow before refilling. The photo shows the opening only.",
+      "section": "Bleed the pump",
+      "reviewed": true,
+      "reference_view": true
     },
     {
+      "name": "step_10_top-up-the-radiator",
       "timestamp": 82,
-      "title": "Filling"
+      "title": "Top up the radiator",
+      "body": "Bring the coolant up to the brim through the filler opening.",
+      "section": "Bleed the pump",
+      "reviewed": true
     },
     {
-      "timestamp": 84,
-      "title": "Filler neck visible"
-    },
-    {
+      "name": "step_11_seal-the-radiator",
       "timestamp": 87,
-      "title": "Cap installation"
+      "title": "Seal the radiator",
+      "body": "Fit the radiator cap and tighten it to **5 Nm**.",
+      "section": "Bleed the pump",
+      "reviewed": true,
+      "component": "Radiator cap",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf#page=4",
+      "torque_reference": "10.003.05 p. 4"
     },
     {
-      "timestamp": 92,
-      "title": "Cap tightening"
-    },
-    {
+      "name": "step_12_check-and-clean-the-pump-area",
       "timestamp": 97,
-      "title": "Cleaning pump area"
+      "title": "Check and clean the pump area",
+      "body": "Verify smooth pump operation and check for leaks. Switch off before refitting bodywork. Wipe off spilled coolant.",
+      "section": "Finish",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "timestamp": 99,
-      "title": "Cleaning around hoses"
-    },
-    {
-      "timestamp": 105,
-      "title": "Spoiler lifted into position"
-    },
-    {
+      "name": "step_13_refit-the-seat-and-spoiler",
       "timestamp": 107,
-      "title": "Seat pressed forward"
-    },
-    {
-      "timestamp": 110,
-      "title": "Panel alignment"
-    },
-    {
-      "timestamp": 112,
-      "title": "Rear center fastener started"
-    },
-    {
-      "timestamp": 114,
-      "title": "Side fastener started"
-    },
-    {
-      "timestamp": 119,
-      "title": "Front hardware"
-    },
-    {
-      "timestamp": 122,
-      "title": "Rear center torque caption"
-    },
-    {
-      "timestamp": 127,
-      "title": "Side fastener torque conflict",
-      "torque_source": "unresolved"
-    },
-    {
-      "timestamp": 132,
-      "title": "Front fastener torque caption"
-    },
-    {
-      "timestamp": 137,
-      "title": "Closing view"
+      "title": "Refit the seat and spoiler",
+      "body": "Follow the linked MX procedure for alignment and all three fastener groups. The historical side bolt caption conflicts with the service sheet.",
+      "section": "Finish",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Remove and Install Spoiler Assembly",
+          "slug": "remove-and-install-spoiler-assembly-stark-varg",
+          "url": "https://www.youtube.com/watch?v=VXPgR7LWs-s"
+        }
+      ]
     }
-  ]
+  ],
+  "status": "draft",
+  "source_sha256": "5654c8c660a2e1415b7053fc06ba24c0390ec69bb1417dd185fc40428bd369ba",
+  "preparation": [
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Start with a cold cooling system. Use eye and hand protection, a catch pan, absorbent cloths, compatible glycol-based coolant and a torque tool accurate at the flange setting.",
+    "Use only with the original MX pump and four-screw flange in 10.003.05. Power is required only for the pump check and bleed. Keep the throttle inactive."
+  ],
+  "critical_checks": [
+    "Confirm smooth pump operation and check for leaks. Stop if circulation is absent or any coolant escapes after sealing.",
+    "Confirm the seat and bodywork are secure."
+  ],
+  "legacy_blocked": true
 }

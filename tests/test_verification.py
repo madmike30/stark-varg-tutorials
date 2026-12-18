@@ -9,7 +9,6 @@ ROOT = Path(__file__).resolve().parents[1]
 class VerificationTests(unittest.TestCase):
     def test_draft_citations(self):
         catalog = json.loads((ROOT / "data/stark_documents.json").read_text(encoding="utf8"))
-        sources = {url: (key, entry["models"]) for key, entry in catalog.items() for url in entry["pdfs"]}
         report = (ROOT / "DRAFT_VERIFICATION.md").read_text(encoding="utf8")
         for path in (ROOT / "reviews").glob("*/manifest.json"):
             m = json.loads(path.read_text(encoding="utf8"))
@@ -22,14 +21,17 @@ class VerificationTests(unittest.TestCase):
                         self.assertNotIn("torque_url", step)
                         continue
                     url, page = step["torque_url"].split("#page=")
-                    code, models = sources[url]
-                    self.assertIn(m["source_family"], models)
-                    self.assertEqual(page, re.search(r"\bp\. (\d+)", step["torque_reference"])[1])
-                    if code.endswith("-manual"):
-                        expected = {"MX": "mx-manual", "MX 1.2": "mx-1-2-manual", "EX": "ex-manual"}
-                        self.assertEqual(code, expected[m["source_family"]])
+                    # Multiple portal entries can point to the same file. Check the
+                    # cited document and its model before resolving the download URL.
+                    reference = step["torque_reference"]
+                    if reference.startswith("MX"):
+                        code = "mx-1-2-manual" if reference.startswith("MX 1.2") else "mx-manual"
                     else:
-                        self.assertTrue(step["torque_reference"].startswith(code))
+                        code = reference.split()[0]
+                        self.assertEqual(url.rsplit("/", 1)[1], code + "_EN.pdf")
+                    self.assertIn(url, catalog[code]["pdfs"])
+                    self.assertIn(m["source_family"], catalog[code]["models"])
+                    self.assertEqual(page, re.search(r"\bp\. (\d+)", reference)[1])
                     self.assertIn(step["torque_url"], report)
 
     def test_comparison_links(self):

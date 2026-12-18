@@ -474,5 +474,5 @@
     "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
   ],
   "publication_blocked": true,
-  "block_reason": "The video omits verification of isolation, control disconnection, VCU removal and replacement, shaft preparation and skid plate reassembly. The shaft and front mount order differs from 07.005.01. The film shows 3 Nm for the carbon spoiler, while 01.021.01 p. 4 specifies 8 Nm for assembly bolts. A separate wiring screw is listed. Confirm fastener identity. Body side bolts in the footage show 40 Nm versus 01.007.01 p. 4 and MX owner manual p. 74 at 20 Nm. Resolve identity and applicability with Stark."
+  "block_reason": "The battery film omits isolation verification, control disconnection and shaft preparation. The upper shaft is tightened before the front mount, contrary to 07.005.01 p. 7. Carbon mounting hardware also needs confirmation."
 }

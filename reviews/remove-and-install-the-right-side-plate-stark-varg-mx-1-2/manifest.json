@@ -328,7 +328,7 @@
     "Verify structural mounting, shock fasteners, peg return and spoiler retention with Stark. Check brake operation before riding."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground.",
+  "block_reason": "The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground.",
   "review_blockers": [
     "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground."
   ]

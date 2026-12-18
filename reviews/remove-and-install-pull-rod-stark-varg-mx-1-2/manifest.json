@@ -313,5 +313,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. Confirm rocker spindle versus shaft fastener identity. Rear axle tooling is visible in the rocker tightening caption interval. The owner manual distinguishes pull rod nuts, rocker main shaft and reverse lock nut."
+  "block_reason": "The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. Confirm rocker spindle versus shaft fastener identity. Rear axle tooling is visible in the rocker tightening caption interval. The owner manual distinguishes pull rod nuts, rocker main shaft and reverse lock nut."
 }
