@@ -101,13 +101,76 @@ def add_page_number(canvas, doc):
     canvas.drawRightString(doc.pagesize[0] - 1.8 * cm, 1.2 * cm, f"Page {doc.page}")
 
 
-def build_image(markdown_path: Path, relative_path: str):
-    image_path = (markdown_path.parent / relative_path).resolve()
-    img = Image(str(image_path))
-    usable_width = A4[0] - 4 * cm
-    img.drawWidth = usable_width
-    img.drawHeight = usable_width * 9 / 16
-    return img
+class StepImage(Image):
+    """Keep the source photo intact. PDF coordinates start at the lower left."""
+
+    def __init__(self, path: Path, annotation: dict | None):
+        super().__init__(str(path))
+        self.annotation = annotation
+        self.drawWidth = A4[0] - 4 * cm - 12  # Frame includes 6 pt padding on each side.
+        self.drawHeight = self.drawWidth * self.imageHeight / self.imageWidth
+
+    def draw(self):
+        super().draw()
+        if self.annotation is None:
+            return
+        x, y = self.annotation["x"], self.annotation["y"]
+        label = self.annotation["label"].strip()
+        canvas = self.canv
+        width = canvas.stringWidth(label, "Helvetica-Bold", 11) + 18
+        if not (0 <= x <= 1 and 0 <= y <= 1 and label and width <= self.drawWidth / 2 - 60):
+            raise ValueError("Invalid annotation coordinates or oversized/empty label")
+        direction = 1 if x < 0.5 else -1
+        target = x * self.drawWidth
+        level = (1 - y) * self.drawHeight
+        baseline = min(self.drawHeight - 15, max(15, level))
+        tip = target + direction * 7
+        tail = tip + direction * 46
+        left = tail if direction == 1 else tail - width
+        canvas.saveState()
+        canvas.setLineCap(1)
+        for stroke, color in [(6, "#171512"), (3, "#ffde42")]:
+            canvas.setLineWidth(stroke)
+            canvas.setStrokeColor(colors.HexColor(color))
+            canvas.line(tail, baseline, tip, level)
+            for dy in (-6, 6):
+                canvas.line(tip, level, tip + direction * 9, level + dy)
+        canvas.setFillColor(colors.HexColor("#171512"))
+        canvas.roundRect(left, baseline - 11, width, 22, 5, fill=1, stroke=0)
+        canvas.setFillColor(colors.white)
+        canvas.setFont("Helvetica-Bold", 11)
+        canvas.drawString(left + 9, baseline - 4, label)
+        canvas.restoreState()
+
+
+def pdf_link(url: str, label: str) -> str:
+    if not url.startswith("https://"):
+        raise ValueError("Expected HTTPS link")
+    return f'<a href="{html.escape(url)}" color="#165787"><u>{html.escape(label)}</u></a>'
+
+
+def frame_notes(frame: dict, video_url: str) -> str:
+    notes = []
+    source = frame.get("torque_source")
+    if source:
+        reference = frame.get("torque_reference", "").strip()
+        if source == "manual" and not reference:
+            raise ValueError("Manual torque needs a specific reference")
+        description = {
+            "manual": "Manual-matched",
+            "video": "Video-sourced",
+        }[source]
+        notes.append(f"<b>Torque source</b> - {description}" + (" - " + html.escape(reference) if reference else ""))
+    if video_url:
+        seconds = int(frame["timestamp"])
+        if frame["timestamp"] < 0:
+            raise ValueError("Negative timestamp")
+        url = video_url.split("#")[0]
+        separator = "&" if "?" in url else "?"
+        notes.append(pdf_link(f"{url}{separator}t={seconds}s", f"Watch at {seconds // 60:02}:{seconds % 60:02}"))
+    for item in frame.get("related", []):
+        notes.append(pdf_link(item["url"], "Related guide - " + item["title"]))
+    return "  |  ".join(notes)
 
 
 def build_table(table_lines, styles):
@@ -142,7 +205,17 @@ def flush_kept_block(story, kept_block):
 
 
 def parse_markdown(markdown_path: Path, manifest: dict):
-    lines = markdown_path.read_text(encoding="utf-8").splitlines()
+    text = markdown_path.read_text(encoding="utf-8-sig")
+    frames = {}
+    for frame in manifest.get("frames", []):
+        if frame.get("torque_source") == "unresolved":
+            # Summary tables and original images can also expose disputed values.
+            raise ValueError("Unresolved torque - resolve conflicting evidence before PDF export")
+        if frame.get("reviewed") is True:
+            if frame["name"] in frames:
+                raise ValueError("Duplicate reviewed frame name")
+            frames[frame["name"]] = frame
+    lines = text.splitlines()
     story = []
     styles = build_styles()
     kept_block = []
@@ -191,7 +264,13 @@ def parse_markdown(markdown_path: Path, manifest: dict):
         if line.startswith("!["):
             match = re.search(r"\((.+?)\)", line)
             if match:
-                kept_block.append(build_image(markdown_path, match.group(1)))
+                path = markdown_path.parent / match.group(1)
+                frame = frames.get(path.stem, {})
+                if frame:
+                    notes = frame_notes(frame, manifest.get("video_url", ""))
+                    if notes:
+                        kept_block.append(Paragraph(notes, styles["SmallNote"]))
+                kept_block.append(StepImage(path, frame.get("annotation")))
                 kept_block.append(Spacer(1, 0.25 * cm))
                 if block_kind is None:
                     block_kind = "step"
