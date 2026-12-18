@@ -1,0 +1,765 @@
+{
+  "01.003.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install fork protector",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.003.01_EN.pdf": "9ca14612c0d2efe72b83c969940104f605a52d180bc1b8f7ad42c95c6dfda680"
+    },
+    "videos": []
+  },
+  "01.005.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install front fender",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf": "d8aa4e0d18e520923a830bf1ae01c10739249cb8c4318f446bfec48e9e0d866b"
+    },
+    "videos": [
+      "K6fHIdZxBX8"
+    ]
+  },
+  "01.006.01": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Remove and install front number plate",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf": "6f832ae22fa451858c35faff5d85894e4760d8b7158e9082c5bb44af0d828956"
+    },
+    "videos": [
+      "SFK_6b-PAXE"
+    ]
+  },
+  "01.007.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install spoiler assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf": "ea1d1f3b20a2fe25e605db807e1e8a8b9d902fcafee215d4602b1fb3d842d56f"
+    },
+    "videos": [
+      "VXPgR7LWs-s"
+    ]
+  },
+  "01.007.02": {
+    "models": [
+      "MX 1.2"
+    ],
+    "name": "Remove and install spoiler assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf": "ea1d1f3b20a2fe25e605db807e1e8a8b9d902fcafee215d4602b1fb3d842d56f"
+    },
+    "videos": [
+      "PepXYSDov4Y"
+    ]
+  },
+  "01.010.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install rear fender",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.010.01_EN.pdf": "a2b71ab626ab4e44829bb7864eb3dd2097642393c146d0a920c3901ec104ea50"
+    },
+    "videos": []
+  },
+  "01.011.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install rear spoiler",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.011.01_EN.pdf": "3422a0fce4cb924831c08dd91e734dac0461fa8e41c2212865f0136e6ad09af4"
+    },
+    "videos": []
+  },
+  "01.012.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install mud flap",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf": "dded3e1f6ac03189c8ed1fa7f4d8d949085fc7f3df702800e94ece793a6bb29a"
+    },
+    "videos": [
+      "9CoUnXaVy3Q"
+    ]
+  },
+  "01.021.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install carbon fiber spoiler assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf": "2d6301bbd91490ef6ee446b629dd9bc0825993a2fe66b77f7aefbddbaafedeb2"
+    },
+    "videos": []
+  },
+  "02.002.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install front brake disc",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.002.01_EN.pdf": "2e73e7453fc20c046fc8e19ef21147328593bb41b3c55af3c5e699b21efac02b"
+    },
+    "videos": []
+  },
+  "02.004.01": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Remove and install front brake assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.004.01_EN.pdf": "4c172b742374d70c28251da52533598f8beb5996678ff2a97eb0103f80c17fe8"
+    },
+    "videos": [
+      "HPDYJlpExLc"
+    ]
+  },
+  "02.005.01": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Remove and install front brake caliper",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf": "4f3498f005b744d47f39706c0fa42375bbd186c2aae18a1f5d27db7e7b8464a9"
+    },
+    "videos": [
+      "5zfVy-vV_9U"
+    ]
+  },
+  "02.009.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install handbrake master cylinder",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf": "0f5e277317b8720bb5ecc043020db7425fb8ed5be0bdb43c9dc245901e65b61b"
+    },
+    "videos": [
+      "RATa3ZFhgU8"
+    ]
+  },
+  "02.010.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install front brake pads",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.010.01_EN.pdf": "c6203b35377bb349a6d257a0ba44c003c7627281c491a085cb2589a94807163f"
+    },
+    "videos": []
+  },
+  "02.010.02": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Replace front brake pads",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.010.02_EN.pdf": "e22118edd41507187044c01e1da40b2adafd097b501d1920b508522a7b4ff462"
+    },
+    "videos": []
+  },
+  "02.011.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install front brake line bracket",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf": "b8e8877aa92a05a17e5246833c1c2bc642805efc78ea7cf947175d1321fcb15a"
+    },
+    "videos": [
+      "2pdAbQk4WKk"
+    ]
+  },
+  "02.012.01": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Remove and install foot brake assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.012.01_EN.pdf": "95967d350cf6a8bf2561500383677f8527291c46f699c5b2a9f8229fe9046eec"
+    },
+    "videos": [
+      "2k2su-4IE58"
+    ]
+  },
+  "02.018.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install brake pedal",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf": "186c07eadf21fb81677982a89320b3afaa4f6498ebbb2a6d47f930568f2c0ed0"
+    },
+    "videos": [
+      "w7YDBJMmlqo"
+    ]
+  },
+  "02.024.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install rear brake caliper",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.024.01_EN.pdf": "5d9801884eb1979e5132f5760836c325eac5dddf5c538697ab78977eae71a943"
+    },
+    "videos": []
+  },
+  "02.027.01": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Remove and install foot brake master cylinder",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf": "e99a554e9bf345b5302a9303679cd0ab2d906a8cbbe9ae168139a82b81a01969"
+    },
+    "videos": [
+      "hk1tPRRr2gI"
+    ]
+  },
+  "03.011.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install chain",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf": "e377bf72087a6105ea333966d93ceb0ae7d5549c7956a7c08b0a5ee2edb94e79"
+    },
+    "videos": [
+      "zD5KW3tjKPg"
+    ]
+  },
+  "03.011.02": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Replace chain",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.02_EN.pdf": "dcffe6c76895547e8dfccd15f2829975eeafc6de187b63034b37fb4ac9dfc075"
+    },
+    "videos": []
+  },
+  "04.001.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install charging port",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.001.01_EN.pdf": "3abeeaf22fbff9cfc65f7e84bd4fe5b55f570029b0c0912a915282322b2a9178"
+    },
+    "videos": [
+      "2auwe312ncs"
+    ]
+  },
+  "04.025.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install VCU",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf": "0cbcefb9e28939295fffe7e04103e2679950f79ba645c6367d741c75e060f3a9"
+    },
+    "videos": [
+      "gTeNcdEYqp4"
+    ]
+  },
+  "04.027.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install wiring harness",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.027.01_EN.pdf": "6c6644ff0d19ffe83be6593b49bffe91c8a41cfa0f71d29a88cfb08313bdf0ea"
+    },
+    "videos": []
+  },
+  "04.028.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install front connectors box",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.028.01_EN.pdf": "543c54fb145b7217063be9aa0282c7ccac7b063df4fda415d0f094400e5a3fa3"
+    },
+    "videos": []
+  },
+  "05.015.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install foot peg",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf": "6915b30cccd5389889b40b943bd0b0fd77a9e736d9602c7ae9e535d63ccc8ddc"
+    },
+    "videos": []
+  },
+  "05.022.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install subframe",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf": "90847d3335dbe53fc38e906890f121f7a0e47ca93fc461273fac9b3c939e4531"
+    },
+    "videos": []
+  },
+  "05.038.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install side stand",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf": "b0e0d009318893a051b4717dae3595cbc502948376aa9f18f5e674796964c150"
+    },
+    "videos": [
+      "Y32ZHBcOuaA"
+    ]
+  },
+  "05.038.03": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Assembly of side stand kit",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf": "846cf4c830dd9134cf27a56088227de37a1b759e252c545d1ab7d51a4200dd8c"
+    },
+    "videos": []
+  },
+  "05.041.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install skid plate",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf": "c0c1ef81a325262eae0da2c767e13b315f48e32f072719f356acbaa35715da4c"
+    },
+    "videos": [
+      "N0Fm4B5MsLw"
+    ]
+  },
+  "06.010.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install control switch",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf": "0e67d20b8071884f99919ca8d75f5674bf2e2b24fd0cf450eec0b1c48503ef49"
+    },
+    "videos": [
+      "2n49aoU9KEk"
+    ]
+  },
+  "06.014.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install docking station",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.014.01_EN.pdf": "d14900cc1b9fd306d44d771f80a20589edb62c0b3224d61ed6cc050d2e475a84"
+    },
+    "videos": [
+      "-VddwbLEZko"
+    ]
+  },
+  "06.024.01": {
+    "models": [
+      "MX"
+    ],
+    "name": "Remove and install throttle",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf": "f111b86e1ae0ae3cbf104ff9c8094f360f50691bcc5987a27a29c8b6e6732801"
+    },
+    "videos": [
+      "zP623x53H-I"
+    ]
+  },
+  "06.030.07": {
+    "models": [
+      "MX"
+    ],
+    "name": "Disconnect and reconnect handlebar controls",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf": "6f4ce36156112dd2227090e692d1412e7cd1535bd6ce101375ed0e5ae120e2df"
+    },
+    "videos": []
+  },
+  "07.001.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install powertrain unit",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.01_EN.pdf": "3df4257634d6adad7bafefd995bdf07024ebfd5f48af24cb3a89f671c54648c8"
+    },
+    "videos": [
+      "wKgq2c-WlFs"
+    ]
+  },
+  "07.001.08": {
+    "models": [
+      "MX"
+    ],
+    "name": "Powertrain Gen1 to Gen2 conversion",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.08_EN.pdf": "42bb79669e0d9bb3746aebc7a8306bdbfb26030623f4bddeb366858fb6fe2456"
+    },
+    "videos": []
+  },
+  "07.005.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install battery",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf": "9bca913a7a515d26747998a7bd4a09865e897930a99f7e787303780fcb54ec95"
+    },
+    "videos": [
+      "WtnSutMhIqE"
+    ]
+  },
+  "07.019.06": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Change gear oil",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf": "ae7d940956c6d2731b3ae009d099fa750143b3584df2acefbb06246bfa7e4e6c"
+    },
+    "videos": [
+      "24lAXWuuTGI"
+    ]
+  },
+  "08.022.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install fork",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf": "a7733be1921c6cfa706987385bc8b3fa6df00b96f5c5d441d32b2250356565e2"
+    },
+    "videos": [
+      "g8WfkgsCqBI"
+    ]
+  },
+  "08.058.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install shock",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf": "139470d6bb3fa2b8e5360c8ba4389ec6487c08c472a6fe45892d15840fa7e1d2"
+    },
+    "videos": [
+      "s-pQVWsXvz0"
+    ]
+  },
+  "09.001.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install front wheel",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf": "767e6a8371b19a7696fe0da0aa1e1e210c5523688ea2c1d4270b633fce201c2e"
+    },
+    "videos": [
+      "dymHVOlRNpg"
+    ]
+  },
+  "09.015.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install rear wheel",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf": "536ba45128cbaf109d0ae65e81104374c5fdad11c97dbfad9c8c45207c00dd47"
+    },
+    "videos": [
+      "A4FPF4G-vMA"
+    ]
+  },
+  "10.002.04": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Draining and filling cooling system",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf": "fec842e3b8c83dd20d934b08d1d7de3e15f3cadbfdd127b5e95a503ab84066e2"
+    },
+    "videos": []
+  },
+  "10.003.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install water pump",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.01_EN.pdf": "e428e39425c1c2d7a8019bba748a0949cee876ea9f9e3681c5724af11e431bef"
+    },
+    "videos": []
+  },
+  "10.003.05": {
+    "models": [
+      "MX"
+    ],
+    "name": "Bleeding cooling system",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf": "286d5d1518516dc7752444fbb3fc01fa96bff505efbb18f9e2ee44167f225d65"
+    },
+    "videos": [
+      "dZMHxFu8dU4"
+    ]
+  },
+  "10.010.01": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Remove and install cooling assembly",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf": "ab6967730fc506301f2e29c2741fa9662c07f71d6acc73c5c8575d868f631ccb"
+    },
+    "videos": []
+  },
+  "Bike Diagnostics": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Bike Diagnostics for Riders - VARG App Guide",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/VARG%20App%20Guide%20Bike%20Diagnostics%20Riders%20EN-US%20Edition%201%20202611-1.pdf": "7068710ae6689b718765c9a5f4f767fb5ce796644208e6497ad379095fa024c4"
+    },
+    "videos": []
+  },
+  "control_switch_LED_statuses_guide": {
+    "models": [
+      "MX"
+    ],
+    "name": "Control switch LED statuses guide",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf": "7e62fef2f880cc11376651a2c78aa95b90e1b8c0054c075e9f872634d90c91ba"
+    },
+    "videos": []
+  },
+  "ex-manual": {
+    "models": [
+      "EX"
+    ],
+    "name": "Owner's manual",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf": "746c8b90297d7a166b9ea0f2e1823ac41e18c196c804abec6ea310453da960ea"
+    },
+    "videos": []
+  },
+  "ex-unboxing": {
+    "models": [
+      "EX"
+    ],
+    "name": "Unboxing video",
+    "pdfs": {},
+    "videos": [
+      "nBx43Dxl2og"
+    ]
+  },
+  "fast-charger-manual": {
+    "models": [],
+    "name": "Fast charger manual",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Fast%20Charger%20Manual.pdf": "f61716ead77b75f0992179d28828d041e2ce908a81cb92a1ba94baabbf00c9fa"
+    },
+    "videos": []
+  },
+  "mx-1-2-manual": {
+    "models": [
+      "MX 1.2"
+    ],
+    "name": "Owner's manual",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf": "77a6cc01a8829111c8844176cb8b6916e9bc121fa2deded4f8b951ef1b8920a8"
+    },
+    "videos": []
+  },
+  "mx-1-2-unboxing": {
+    "models": [
+      "MX 1.2"
+    ],
+    "name": "Unboxing video",
+    "pdfs": {},
+    "videos": [
+      "0Ssr0jnhGEU"
+    ]
+  },
+  "mx-manual": {
+    "models": [
+      "MX"
+    ],
+    "name": "Owner's manual",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf": "5c38991cb2eb3e8231a902d8679969ce8fcfabdd746191d1f686a409aa061177"
+    },
+    "videos": []
+  },
+  "mx-unboxing": {
+    "models": [
+      "MX"
+    ],
+    "name": "Unboxing video",
+    "pdfs": {},
+    "videos": [
+      "NN7uaOUArxw"
+    ]
+  },
+  "sm-manual": {
+    "models": [
+      "SM"
+    ],
+    "name": "Owner's manual",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf": "ac4131866934f07fb8fbc1f36c6b26649ca9d73743f0c01eacc990e27df42c76"
+    },
+    "videos": []
+  },
+  "sm-unboxing": {
+    "models": [
+      "SM"
+    ],
+    "name": "Unboxing video",
+    "pdfs": {},
+    "videos": [
+      "wnhEzmKqg8I"
+    ]
+  },
+  "specification_sheet": {
+    "models": [
+      "MX"
+    ],
+    "name": "STARK VARG - Specification sheet",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%2BVARG%2B-%2BTechnical%2BSpecifications.pdf": "e0852da7cddc24a18bcc13d38f0d224572a0a0f2f4458c0ac1e80deca81d4ad4"
+    },
+    "videos": []
+  },
+  "suspension_identification": {
+    "models": [
+      "MX",
+      "MX 1.2"
+    ],
+    "name": "Suspension identification",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Suspension_Idenfitication_Stark_Future.pdf": "2ec5c740e818f2aaadde652e7d46f5b49a2b1520ae491d8099e1af12d2cb193a"
+    },
+    "videos": []
+  },
+  "troubleshooting-faq": {
+    "models": [
+      "EX",
+      "MX",
+      "MX 1.2",
+      "SM"
+    ],
+    "name": "Troubleshooting tips and FAQs",
+    "pdfs": {
+      "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Troubleshooting_FAQ_EN.pdf": "7b0a52eabe595e5df7a1587428e47ff98e3a4dee52c655aa0e57ef3e808126c4"
+    },
+    "videos": []
+  }
+}

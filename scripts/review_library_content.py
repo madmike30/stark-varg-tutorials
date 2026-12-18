@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import io
+from functools import lru_cache
 import json
 import re
 import urllib.request
@@ -7,11 +9,12 @@ from pathlib import Path
 
 from pypdf import PdfReader
 
+from scan_documents import catalog
+
 
 ROOT = Path(__file__).resolve().parent.parent
 VIDEOS_DIR = ROOT / "videos"
 REPORT_PATH = ROOT / "GUIDE_REVIEW_REPORT.md"
-DOC_CACHE = ROOT / "tmp" / "official_docs_review"
 
 GENERIC_PATTERNS = [
     "Remove or move aside the surrounding part, cover, or hardware needed to reach",
@@ -52,18 +55,17 @@ def significant_words(text: str) -> set[str]:
 
 
 def get_docs() -> list[dict]:
-    with urllib.request.urlopen("https://api.starkfuture.com/v2/technical-documents?limit=200&page=1", timeout=30) as response:
-        data = json.load(response)
-    return data["docs"]
+    return [
+        {"code": code, "name": item["name"], "file": {"url": item["pdfs"][0]}}
+        for code, item in catalog().items() if "MX" in item["models"] and item["pdfs"]
+    ]
 
 
-def read_doc_text(code: str, url: str) -> str:
-    DOC_CACHE.mkdir(parents=True, exist_ok=True)
-    path = DOC_CACHE / f"{code}.pdf"
-    if not path.exists():
-        with urllib.request.urlopen(url, timeout=60) as response:
-            path.write_bytes(response.read())
-    return "\n".join(page.extract_text() or "" for page in PdfReader(str(path)).pages)
+@lru_cache(maxsize=None)
+def read_doc_text(url: str) -> str:
+    with urllib.request.urlopen(url, timeout=60) as response:
+        reader = PdfReader(io.BytesIO(response.read()))
+    return "\n".join(page.extract_text() or "" for page in reader.pages)
 
 
 def extract_torques(text: str) -> list[str]:
@@ -158,7 +160,7 @@ def main() -> None:
             doc_item = doc_lookup.get(code)
             if not doc_item:
                 continue
-            doc_text.append(read_doc_text(code, doc_item["file"]["url"]))
+            doc_text.append(read_doc_text(doc_item["file"]["url"]))
         guide_nm = extract_torques(tutorial_text)
         doc_nm = extract_torques("\n".join(doc_text))
         guide_set = set(guide_nm)
