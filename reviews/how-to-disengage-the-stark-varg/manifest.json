@@ -1,0 +1,92 @@
+{
+  "slug": "how-to-disengage-the-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=5eBYcjnS6rc",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-disengage-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "title": "DRAFT - Disengage the VARG - Original MX",
+  "source_sha256": "305cfaba44fe0ab00393832fdc0bb2ff9a176e563556fa25c41da87c0a6fd0f3",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Start with the bike stationary. The engaged state has a live throttle. Confirm clear surroundings before working with the controls."
+  ],
+  "critical_checks": [
+    "Check the flashing green indicator. A steady green light still indicates drive is engaged."
+  ],
+  "frames": [
+    {
+      "name": "step_01_identify-the-engaged-state",
+      "timestamp": 4.0,
+      "title": "Identify the engaged state",
+      "body": "Check for steady green on the left control switch. The throttle is live in this state.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.446,
+        "y": 0.45,
+        "label": "LED"
+      },
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "name": "step_02_hold-the-power-button",
+      "timestamp": 6.0,
+      "title": "Hold the power button",
+      "body": "Press and hold the red power button on the switch as shown in the video.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_release-the-button",
+      "timestamp": 8.0,
+      "title": "Release the button",
+      "body": "The operator lifts their finger. The power button is visible again.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_check-the-dashboard-if-fitted",
+      "timestamp": 10.0,
+      "title": "Check the dashboard if fitted",
+      "body": "The video shows an N on the display as the bike enters neutral.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.45,
+        "y": 0.47,
+        "label": "Neutral"
+      }
+    },
+    {
+      "name": "step_05_check-for-flashing-green",
+      "timestamp": 11.8,
+      "title": "Check for flashing green",
+      "body": "Watch the LED over time. Blinking green means neutral and the throttle is inactive (MX manual p. 29).",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Turn off to standby",
+          "slug": "how-to-turn-off-the-stark-varg",
+          "url": "https://www.youtube.com/watch?v=PWP1QAd6Mcw"
+        }
+      ]
+    }
+  ]
+}

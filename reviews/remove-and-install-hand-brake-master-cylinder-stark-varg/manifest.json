@@ -1,0 +1,168 @@
+{
+  "slug": "remove-and-install-hand-brake-master-cylinder-stark-varg",
+  "title": "DRAFT - Remove and install the hand brake master cylinder - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=RATa3ZFhgU8",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-hand-brake-master-cylinder-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_support-the-lever-and-master-cylinder",
+      "title": "Support the lever and master cylinder",
+      "body": "Hold the assembly while working on its handlebar clamp.",
+      "timestamp": 7.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_undo-one-clamp-bolt",
+      "title": "Undo one clamp bolt",
+      "body": "Loosen the first clamp bolt with the HEX 8 tool.",
+      "timestamp": 9.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_undo-the-other-clamp-bolt",
+      "title": "Undo the other clamp bolt",
+      "body": "Loosen the remaining clamp bolt, still holding the assembly.",
+      "timestamp": 11.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.635,
+        "y": 0.54,
+        "label": "Clamp"
+      }
+    },
+    {
+      "name": "step_04_remove-the-clamp-hardware",
+      "title": "Remove the clamp hardware",
+      "body": "Withdraw each bolt without dropping the hardware. The hand partly obscures removal.",
+      "timestamp": 13.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_lift-off-the-clamp",
+      "title": "Lift off the clamp",
+      "body": "Keep the clamp and bolts together as you separate the clamp halves.",
+      "timestamp": 15.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_move-the-master-cylinder-clear",
+      "title": "Move the master cylinder clear",
+      "body": "Lift the supported assembly away from the handlebar. Leave the hose attached.",
+      "timestamp": 17.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_position-the-master-cylinder",
+      "title": "Position the master cylinder",
+      "body": "Bring the lever and master cylinder back against the handlebar.",
+      "timestamp": 21.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_hold-the-assembly-steady",
+      "title": "Hold the assembly steady",
+      "body": "Keep it in position while fitting the clamp.",
+      "timestamp": 23.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_fit-the-clamp",
+      "title": "Fit the clamp",
+      "body": "Align both clamp bolt holes with the master cylinder mount.",
+      "timestamp": 25.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_start-the-first-clamp-bolt",
+      "title": "Start the first clamp bolt",
+      "body": "Engage the bolt by hand without final tightening.",
+      "timestamp": 27.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.55,
+        "y": 0.552,
+        "label": "Clamp bolt"
+      }
+    },
+    {
+      "name": "step_11_start-the-second-clamp-bolt",
+      "title": "Start the second clamp bolt",
+      "body": "Fit the other bolt by hand. Leave enough movement to set the lever position.",
+      "timestamp": 29.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_set-the-lever-position",
+      "title": "Set the lever position",
+      "body": "Choose a lever position before final torque. Page 4 describes this adjustment. The frame shows the lever area only.",
+      "timestamp": 21.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_13_check-full-lever-travel",
+      "title": "Check full lever travel",
+      "body": "Confirm the lever can be fully pressed without touching the other controls. This is required by page 4 and not demonstrated.",
+      "timestamp": 25.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_torque-the-first-clamp-bolt",
+      "title": "Torque the first clamp bolt",
+      "body": "Tighten the first clamp bolt to **6 Nm**. The tool position is partly obscured.",
+      "timestamp": 31.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Hand brake master cylinder clamp bolt 1",
+      "torque_nm": 6,
+      "torque_reference": "02.009.01 (2024-10), p. 5"
+    },
+    {
+      "name": "step_15_torque-the-other-clamp-bolt",
+      "title": "Torque the other clamp bolt",
+      "body": "Tighten the remaining clamp bolt to **6 Nm**. The close-up does not clearly distinguish both bolt heads.",
+      "timestamp": 35.0,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Hand brake master cylinder clamp bolt 2",
+      "torque_nm": 6,
+      "torque_reference": "02.009.01 (2024-10), p. 5"
+    },
+    {
+      "name": "step_16_check-the-brake",
+      "title": "Check the brake",
+      "body": "Confirm correct brake operation before riding. The closing caption gives a reminder only.",
+      "timestamp": 37.0,
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "75b16ffd7694cd45e176fbe8dd69389e90e89596c670847925c59641c2ac3317",
+  "preparation": [
+    "Original MX. Use 02.009.01 (October 2024), pp. 2-5 and MX Owners Manual Rev. 9, p. 73. Switch the bike off, disconnect the charger, stabilize the bike and wear protective gear.",
+    "Prepare HEX 8 and a torque wrench suitable for 6 Nm. Support the assembly throughout. This procedure does not open the hydraulic system."
+  ],
+  "critical_checks": [
+    "Ensure the lever travels fully without touching other controls.",
+    "Confirm the brake operates correctly before riding."
+  ]
+}

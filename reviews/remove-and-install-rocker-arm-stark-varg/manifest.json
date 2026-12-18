@@ -1,0 +1,475 @@
+{
+  "slug": "remove-and-install-rocker-arm-stark-varg",
+  "title": "DRAFT - Rocker arm evidence - Original MX",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "video_url": "https://www.youtube.com/watch?v=SCClqTIzyI0",
+  "source_sha256": "4944d79717a59e83b47ca11b4ba4dd0974d54f7b48373ceadf39662232e93b31",
+  "status": "blocked",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rocker-arm-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
+  ],
+  "preparation": [
+    "MX reference only. Video omits the support sequence and does not show restoration of the chain protector bolt."
+  ],
+  "critical_checks": [
+    "Resolve the missing chain protector step and confirm correct suspension support before approving any procedure."
+  ],
+  "frames": [
+    {
+      "name": "step_01_chain-breaker",
+      "title": "Chain breaker",
+      "body": "The tool is applied to the master link.",
+      "timestamp": 10.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_02_first-pin",
+      "title": "First pin",
+      "body": "Close view of the breaker.",
+      "timestamp": 16.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_second-pin",
+      "title": "Second pin",
+      "body": "The operator changes tool position.",
+      "timestamp": 22.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_link-removal",
+      "title": "Link removal",
+      "body": "The ends of the chain separate.",
+      "timestamp": 28.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_chain-off-rear-sprocket",
+      "title": "Chain off rear sprocket",
+      "body": "The chain leaves the rear sprocket.",
+      "timestamp": 34.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_chain-drawn-clear",
+      "title": "Chain drawn clear",
+      "body": "The chain is clear of the sprocket.",
+      "timestamp": 40.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_rear-axle-lock-nut",
+      "title": "Rear axle lock nut",
+      "body": "The tool is placed on the axle nut.",
+      "timestamp": 46.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_push-axle",
+      "title": "Push axle",
+      "body": "The nut is pressed inwards.",
+      "timestamp": 50.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_nut-removal",
+      "title": "Nut removal",
+      "body": "The nut is turned by hand.",
+      "timestamp": 52.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_tension-adjuster",
+      "title": "Tension adjuster",
+      "body": "The adjuster is removed.",
+      "timestamp": 54.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_rear-axle",
+      "title": "Rear axle",
+      "body": "The operator starts withdrawing the axle.",
+      "timestamp": 60.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_support-wheel",
+      "title": "Support wheel",
+      "body": "The wheel is held while the axle comes out.",
+      "timestamp": 62.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_remove-wheel",
+      "title": "Remove wheel",
+      "body": "The wheel is moved clear.",
+      "timestamp": 64.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_chain-protector",
+      "title": "Chain protector",
+      "body": "Bolt loosened. No corresponding tightening caption found.",
+      "timestamp": 67.0,
+      "section": "Chain and wheel removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.55,
+        "label": "Protector"
+      }
+    },
+    {
+      "name": "step_15_pull-rod-lock-nut",
+      "title": "Pull rod lock nut",
+      "body": "Access from behind the swingarm.",
+      "timestamp": 70.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_pull-rod-bolt",
+      "title": "Pull rod bolt",
+      "body": "The tool is withdrawn.",
+      "timestamp": 76.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_lower-linkage",
+      "title": "Lower linkage",
+      "body": "One fastener is shown between the footrests.",
+      "timestamp": 82.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_lower-bolt",
+      "title": "Lower bolt",
+      "body": "The operator holds the pivot.",
+      "timestamp": 86.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_second-bolt",
+      "title": "Second bolt",
+      "body": "The view switches to the opposite side.",
+      "timestamp": 94.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_linkage-clear",
+      "title": "Linkage clear",
+      "body": "The rod hangs down.",
+      "timestamp": 96.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_shaft-lid",
+      "title": "Shaft lid",
+      "body": "Recess on the side of the swingarm.",
+      "timestamp": 100.0,
+      "section": "Linkage removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.48,
+        "y": 0.34,
+        "label": "Shaft lid"
+      }
+    },
+    {
+      "name": "step_22_first-lid-tool",
+      "title": "First lid tool",
+      "body": "Tool inserted into the recess.",
+      "timestamp": 104.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_shaft-lid-removed",
+      "title": "Shaft lid removed",
+      "body": "The outer recess is exposed.",
+      "timestamp": 109.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_main-shaft",
+      "title": "Main shaft",
+      "body": "A tool is fitted in the recess.",
+      "timestamp": 113.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_withdraw-shaft",
+      "title": "Withdraw shaft",
+      "body": "The pivot is released.",
+      "timestamp": 118.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_reverse-thread",
+      "title": "Reverse thread",
+      "body": "The video identifies a reverse-threaded lock nut.",
+      "timestamp": 121.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_hold-rocker",
+      "title": "Hold rocker",
+      "body": "The rocker is supported from below.",
+      "timestamp": 124.0,
+      "section": "Linkage removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_position-rocker",
+      "title": "Position rocker",
+      "body": "The rocker is raised into place.",
+      "timestamp": 129.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_shaft-inserted",
+      "title": "Shaft inserted",
+      "body": "Access through the swingarm.",
+      "timestamp": 133.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_reverse-lock-nut",
+      "title": "Reverse lock nut",
+      "body": "Manual table identifies the reverse lock nut separately.",
+      "timestamp": 136.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_main-shaft",
+      "title": "Main shaft",
+      "body": "Main shaft caption at this point.",
+      "timestamp": 142.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_line-up-linkage",
+      "title": "Line up linkage",
+      "body": "The linkage is lifted.",
+      "timestamp": 147.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_bolt-insertion",
+      "title": "Bolt insertion",
+      "body": "First mount view.",
+      "timestamp": 151.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_opposite-mount",
+      "title": "Opposite mount",
+      "body": "Second pivot aligned.",
+      "timestamp": 156.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_pivot-bolt",
+      "title": "Pivot bolt",
+      "body": "Hands obscure the fastener.",
+      "timestamp": 162.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_nut-fitted",
+      "title": "Nut fitted",
+      "body": "Lock nut fitted from below.",
+      "timestamp": 164.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_nut-tightened",
+      "title": "Nut tightened",
+      "body": "Tool on the right side of the picture.",
+      "timestamp": 168.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_other-nut",
+      "title": "Other nut",
+      "body": "Tool is repositioned.",
+      "timestamp": 171.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_first-shaft-lid",
+      "title": "First shaft lid",
+      "body": "Tool at swingarm opening.",
+      "timestamp": 175.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_other-shaft-lid",
+      "title": "Other shaft lid",
+      "body": "Opposite side view.",
+      "timestamp": 180.0,
+      "section": "Linkage installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_wheel-positioned",
+      "title": "Wheel positioned",
+      "body": "Wheel lifted into the swingarm.",
+      "timestamp": 182.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_disc-aligned",
+      "title": "Disc aligned",
+      "body": "The caption calls for alignment with brake pads.",
+      "timestamp": 186.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_axle-inserted",
+      "title": "Axle inserted",
+      "body": "The axle crosses the wheel hub.",
+      "timestamp": 189.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_adjuster-fitted",
+      "title": "Adjuster fitted",
+      "body": "The adjuster is positioned.",
+      "timestamp": 194.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_axle-nut-fitted",
+      "title": "Axle nut fitted",
+      "body": "The nut is started by hand.",
+      "timestamp": 196.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_axle-nut-seated",
+      "title": "Axle nut seated",
+      "body": "Final torque is shown later.",
+      "timestamp": 202.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_chain-routed",
+      "title": "Chain routed",
+      "body": "Chain on rear sprocket.",
+      "timestamp": 208.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_front-sprocket",
+      "title": "Front sprocket",
+      "body": "Chain returns to the lower run.",
+      "timestamp": 212.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_master-link",
+      "title": "Master link",
+      "body": "The ends are joined.",
+      "timestamp": 214.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_side-plate",
+      "title": "Side plate",
+      "body": "Tool fitted over the master link.",
+      "timestamp": 220.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_51_riveting",
+      "title": "Riveting",
+      "body": "Tool obscures the pins.",
+      "timestamp": 226.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_52_cloth",
+      "title": "Cloth",
+      "body": "Cloth is placed at the chain and sprocket.",
+      "timestamp": 230.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_53_axle-nut-tightening",
+      "title": "Axle nut tightening",
+      "body": "A torque wrench is shown on the nut.",
+      "timestamp": 235.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_54_cloth-removal",
+      "title": "Cloth removal",
+      "body": "Final overlay specifies removal of the cloth.",
+      "timestamp": 244.0,
+      "section": "Rear wheel installation",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "The video loosens the chain protector bolt at 01:07 without showing a matching final tightening instruction. No dedicated rocker arm service document in the indexed MX sources. Confirm the fastener specification and support sequence."
+}

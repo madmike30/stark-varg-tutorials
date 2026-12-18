@@ -1,0 +1,232 @@
+{
+  "slug": "remove-and-install-foot-brake-master-cylinder-stark-varg",
+  "title": "DRAFT - Remove and install the foot brake master cylinder - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=hk1tPRRr2gI",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-foot-brake-master-cylinder-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_retain-the-pedal-spring",
+      "title": "Retain the pedal spring",
+      "body": "Hold the spring below the cylinder. Page 3 calls for this before undoing the link. The film shows the grip later.",
+      "timestamp": 9.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.51,
+        "y": 0.335,
+        "label": "Spring"
+      }
+    },
+    {
+      "name": "step_02_loosen-the-pedal-link-bolt",
+      "title": "Loosen the pedal link bolt",
+      "body": "Undo the bolt at the lower end of the pedal link.",
+      "timestamp": 7.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_remove-the-link-bolt",
+      "title": "Remove the link bolt",
+      "body": "Retain the hardware as the link is released. The glove covers the bolt during removal.",
+      "timestamp": 11.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_secure-the-spring-and-link",
+      "title": "Secure the spring and link",
+      "body": "Keep the spring and link parts together for reassembly. The hand partially obscures them.",
+      "timestamp": 13.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_loosen-the-lower-mounting-bolt",
+      "title": "Loosen the lower mounting bolt",
+      "body": "Use the TRX 30 on the lower master cylinder mounting point.",
+      "timestamp": 15.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.505,
+        "y": 0.46,
+        "label": "Lower mount"
+      }
+    },
+    {
+      "name": "step_06_remove-the-upper-mounting-bolt",
+      "title": "Remove the upper mounting bolt",
+      "body": "Undo and withdraw the upper fastener while retaining the cylinder.",
+      "timestamp": 17.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.535,
+        "y": 0.284,
+        "label": "Upper mount"
+      }
+    },
+    {
+      "name": "step_07_withdraw-the-lower-bolt",
+      "title": "Withdraw the lower bolt",
+      "body": "Remove the remaining mounting bolt while supporting the master cylinder.",
+      "timestamp": 19.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_free-the-cylinder-from-the-mount",
+      "title": "Free the cylinder from the mount",
+      "body": "Separate the cylinder from the mounting face.",
+      "timestamp": 21.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_move-the-cylinder-clear",
+      "title": "Move the cylinder clear",
+      "body": "Keep it supported without pulling on the hydraulic line.",
+      "timestamp": 23.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_position-the-master-cylinder",
+      "title": "Position the master cylinder",
+      "body": "Bring the cylinder back against its mounting surface.",
+      "timestamp": 27.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_align-both-mounting-holes",
+      "title": "Align both mounting holes",
+      "body": "Keep the master cylinder in position as you fit the fasteners.",
+      "timestamp": 29.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_fit-the-upper-mounting-bolt",
+      "title": "Fit the upper mounting bolt",
+      "body": "Start the upper bolt through the mounting ear.",
+      "timestamp": 31.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.803,
+        "y": 0.348,
+        "label": "Upper bolt"
+      }
+    },
+    {
+      "name": "step_13_fit-the-lower-mounting-bolt",
+      "title": "Fit the lower mounting bolt",
+      "body": "Start the lower mounting bolt.",
+      "timestamp": 33.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.774,
+        "y": 0.59,
+        "label": "Lower bolt"
+      }
+    },
+    {
+      "name": "step_14_torque-the-upper-mounting-bolt",
+      "title": "Torque the upper mounting bolt",
+      "body": "Tighten the upper mounting bolt to **10 Nm** per page 4. This close-up shows the lower mounting area, not a separate upper tightening pass.",
+      "timestamp": 35.0,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Foot brake master cylinder upper bolt",
+      "torque_nm": 10,
+      "torque_reference": "02.027.01 (2023-07), p. 4"
+    },
+    {
+      "name": "step_15_torque-the-lower-mounting-bolt",
+      "title": "Torque the lower mounting bolt",
+      "body": "Tighten the lower master cylinder bolt to **10 Nm**.",
+      "timestamp": 37.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Foot brake master cylinder lower bolt",
+      "torque_nm": 10,
+      "torque_reference": "02.027.01 (2023-07), p. 4",
+      "annotation": {
+        "x": 0.676,
+        "y": 0.374,
+        "label": "Lower bolt"
+      }
+    },
+    {
+      "name": "step_16_assemble-the-pedal-link",
+      "title": "Assemble the pedal link",
+      "body": "Reassemble the link and spring in their original orientation.",
+      "timestamp": 39.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_fit-the-assembled-link",
+      "title": "Fit the assembled link",
+      "body": "Bring the link beneath the master cylinder.",
+      "timestamp": 41.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_hold-the-link-in-place",
+      "title": "Hold the link in place",
+      "body": "Keep the spring controlled and align the link with the pedal.",
+      "timestamp": 43.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_install-the-link-bolt",
+      "title": "Install the link bolt",
+      "body": "Start the bolt through the aligned link. The fingers cover initial engagement.",
+      "timestamp": 45.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_20_torque-the-link-bolt",
+      "title": "Torque the link bolt",
+      "body": "Tighten the brake pedal link bolt to **10 Nm**.",
+      "timestamp": 55.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Brake pedal link bolt",
+      "torque_nm": 10,
+      "torque_reference": "02.027.01 (2023-07), p. 4",
+      "annotation": {
+        "x": 0.687,
+        "y": 0.552,
+        "label": "Link bolt"
+      }
+    },
+    {
+      "name": "step_21_verify-brake-operation",
+      "title": "Verify brake operation",
+      "body": "Test the rear brake before riding. The film gives a closing reminder only.",
+      "timestamp": 57.0,
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "0c09f2d52ec7815b77d5d67f44fdc63ca208b764c7900103012c1fdb98d75a5f",
+  "preparation": [
+    "Original MX foot brake only. Refer to 02.027.01 (July 2023), pp. 2-4 and MX Owners Manual Rev. 9, pp. 72-73. Switch off the bike, disconnect the charger, support the motorcycle and wear protective equipment.",
+    "Prepare TRX 30 and a torque wrench suitable for 10 Nm. Keep control of the pedal spring before loosening the link. Do not open the hydraulic circuit for this operation.",
+    "The caption calls the mount fasteners link bolts during reassembly. Page 4 distinguishes both master cylinder bolts from the separate pedal link bolt."
+  ],
+  "critical_checks": [
+    "Check both master cylinder bolts and the link bolt are secured. Confirm the spring is seated and the brake operates normally before riding."
+  ]
+}

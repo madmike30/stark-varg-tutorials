@@ -1,0 +1,147 @@
+{
+  "slug": "remove-and-install-front-brake-line-bracket-stark-varg",
+  "title": "DRAFT - Remove and install the front brake line bracket - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=2pdAbQk4WKk",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-front-brake-line-bracket-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_find-the-front-brake-line-bracket",
+      "title": "Find the front brake line bracket",
+      "body": "Follow the line down to its clamp on the fork protector.",
+      "timestamp": 8.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_engage-the-bracket-screw",
+      "title": "Engage the bracket screw",
+      "body": "Seat the TRX 25 tool in the screw head while supporting the small parts.",
+      "timestamp": 9.4,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.518,
+        "y": 0.491,
+        "label": "Bracket"
+      }
+    },
+    {
+      "name": "step_03_loosen-the-bracket-fasteners",
+      "title": "Loosen the bracket fasteners",
+      "body": "Unscrew each bracket fastener. Take care to catch parts as they come free.",
+      "timestamp": 10.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-screws",
+      "title": "Remove the screws",
+      "body": "Withdraw the loosened hardware and keep it for reassembly. Only one tool position is visible.",
+      "timestamp": 11.6,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_remove-the-bracket",
+      "title": "Remove the bracket",
+      "body": "Lift the bracket clear of the line without pulling on the hose.",
+      "timestamp": 12.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_identify-the-line-path",
+      "title": "Identify the line path",
+      "body": "Check where the line passes across the mounting point on the fork guard.",
+      "timestamp": 16.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.465,
+        "y": 0.345,
+        "label": "Brake line"
+      }
+    },
+    {
+      "name": "step_07_position-the-brake-line",
+      "title": "Position the brake line",
+      "body": "Guide the line into the bracket opening.",
+      "timestamp": 17.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_fit-the-bracket",
+      "title": "Fit the bracket",
+      "body": "Hold the bracket against its mounting point with the line inside.",
+      "timestamp": 18.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_check-the-alignment",
+      "title": "Check the alignment",
+      "body": "Center the line in the channel so the bracket cannot crush it.",
+      "timestamp": 20.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_start-the-screws",
+      "title": "Start the screws",
+      "body": "Fit the screws while holding the bracket in position. The fingers cover initial thread engagement.",
+      "timestamp": 21.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_seat-the-tool-on-the-bracket",
+      "title": "Seat the tool on the bracket",
+      "body": "Keep the line aligned as the driver engages the screw head.",
+      "timestamp": 23.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.46,
+        "y": 0.329,
+        "label": "Screw"
+      }
+    },
+    {
+      "name": "step_12_torque-the-bracket-screws",
+      "title": "Torque the bracket screws",
+      "body": "Tighten each brake line bracket screw to **3 Nm**. The value is from the manual. The clip does not show the torque setting.",
+      "timestamp": 26.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front brake line bracket screws",
+      "torque_nm": 3,
+      "torque_reference": "02.011.01 (2023-06), p. 4"
+    },
+    {
+      "name": "step_13_check-the-brakes",
+      "title": "Check the brakes",
+      "body": "Verify brake operation before riding. The manual requires this check, which is not shown in the film.",
+      "timestamp": 30.0,
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "3c577a5b20612cfe04ca1651fb9ca5dd30d5d7a35b44595b6671f711af7d2007",
+  "preparation": [
+    "Original MX. Follow Stark 02.011.01 (June 2023), pp. 2-4 and MX Owners Manual Rev. 9, p. 72.",
+    "Switch off the bike, disconnect the charger and secure the motorcycle. Wear protective equipment. Prepare a TRX 25 driver and a low-range torque wrench suitable for 3 Nm.",
+    "The footage shows the screw area from one angle. Check each screw on the bracket fitted to the bike. The manual does not specify a screw count."
+  ],
+  "critical_checks": [
+    "Inspect the brake line for pinching at the bracket. Check all bracket screws are secure.",
+    "Confirm brake operation before riding."
+  ]
+}

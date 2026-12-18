@@ -1,0 +1,78 @@
+{
+  "slug": "how-to-engage-the-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=F7qdjtaOKJ8",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-engage-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "title": "DRAFT - Engage the VARG - Original MX",
+  "source_sha256": "db8e371b44fc631cb4cd738bf6c26fefe2aad94dc5be2b7fabdaa2fccece4b2b",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Use the MX manual riding precautions on pages 77-78. Be seated with the motorcycle stable, side stand folded up and the path clear. The film uses a workshop stand for demonstration."
+  ],
+  "critical_checks": [
+    "Steady green means the throttle is live. Do not treat a still image of the LED as confirmation that it has stopped flashing."
+  ],
+  "frames": [
+    {
+      "name": "step_01_confirm-neutral",
+      "timestamp": 4.6,
+      "title": "Confirm neutral",
+      "body": "Look for blinking green before engagement. This is the neutral indication in the MX manual on page 29.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
+        },
+        {
+          "title": "Turn on the VARG",
+          "slug": "how-to-turn-on-the-stark-varg",
+          "url": "https://www.youtube.com/watch?v=gs0BOhZ20Sw"
+        }
+      ]
+    },
+    {
+      "name": "step_02_press-the-minus-button",
+      "timestamp": 5.6,
+      "title": "Press the minus button",
+      "body": "The video shows the lower silver button on the left control switch. The throttle becomes live on engagement.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_check-for-steady-green",
+      "timestamp": 8.0,
+      "title": "Check for steady green",
+      "body": "After release, watch the indicator. It should stay green continuously when engaged.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.533,
+        "y": 0.38,
+        "label": "LED"
+      }
+    },
+    {
+      "name": "step_04_recognize-the-live-throttle",
+      "timestamp": 10.0,
+      "title": "Recognize the live throttle",
+      "body": "The right grip now controls drive. This is a status warning, not a request to twist it.",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "remove-and-install-front-brake-caliper-stark-varg",
+  "title": "DRAFT - Remove and install the front brake caliper - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=5zfVy-vV_9U",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-front-brake-caliper-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_loosen-the-lower-caliper-bolt",
+      "title": "Loosen the lower caliper bolt",
+      "body": "Use the TRX 45 to loosen the lower mount while supporting the assembly.",
+      "timestamp": 6.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_loosen-the-upper-caliper-bolt",
+      "title": "Loosen the upper caliper bolt",
+      "body": "Break the upper fastener free without removing the caliper yet.",
+      "timestamp": 8.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_unscrew-the-lower-bolt",
+      "title": "Unscrew the lower bolt",
+      "body": "Back the lower bolt out of the fork mount.",
+      "timestamp": 12.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.585,
+        "y": 0.65,
+        "label": "Lower bolt"
+      }
+    },
+    {
+      "name": "step_04_remove-the-lower-bolt",
+      "title": "Remove the lower bolt",
+      "body": "Retain the lower bolt. The hand obscures the final withdrawal.",
+      "timestamp": 13.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_unscrew-the-upper-bolt",
+      "title": "Unscrew the upper bolt",
+      "body": "Support the caliper as you undo the remaining mounting bolt.",
+      "timestamp": 16.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.656,
+        "y": 0.3,
+        "label": "Upper bolt"
+      }
+    },
+    {
+      "name": "step_06_remove-the-upper-bolt",
+      "title": "Remove the upper bolt",
+      "body": "Withdraw the upper bolt and retain it. The film cuts before the bolt clears the mount.",
+      "timestamp": 18.8,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_07_slide-the-caliper-off-the-disc",
+      "title": "Slide the caliper off the disc",
+      "body": "Guide the supported caliper away from the disc. Leave the hydraulic line attached.",
+      "timestamp": 20.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_move-the-caliper-clear",
+      "title": "Move the caliper clear",
+      "body": "Lift it clear of the wheel without straining its hose.",
+      "timestamp": 21.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_support-the-removed-caliper",
+      "title": "Support the removed caliper",
+      "body": "Keep the caliper supported while it is off the disc.",
+      "timestamp": 22.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_clean-the-mounting-bolts",
+      "title": "Clean the mounting bolts",
+      "body": "Clean both bolts before installation as required on page 4. The film shows the fasteners during removal only.",
+      "timestamp": 10.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_apply-medium-strength-threadlocker",
+      "title": "Apply medium-strength threadlocker",
+      "body": "Treat the threads of both clean bolts per page 4. This is an identification view. Application is omitted in the film.",
+      "timestamp": 18.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_bring-the-caliper-back-to-the-fork",
+      "title": "Bring the caliper back to the fork",
+      "body": "Lower the supported caliper toward the front wheel.",
+      "timestamp": 26.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_slide-the-caliper-onto-the-disc",
+      "title": "Slide the caliper onto the disc",
+      "body": "Guide the caliper over the front brake disc.",
+      "timestamp": 28.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_align-the-caliper",
+      "title": "Align the caliper",
+      "body": "Hold the caliper against the fork mounting points with the holes aligned.",
+      "timestamp": 30.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.53,
+        "y": 0.435,
+        "label": "Upper hole"
+      }
+    },
+    {
+      "name": "step_15_start-the-upper-caliper-bolt",
+      "title": "Start the upper caliper bolt",
+      "body": "Engage the upper bolt by hand while holding the caliper in position.",
+      "timestamp": 32.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_seat-the-upper-bolt-by-hand",
+      "title": "Seat the upper bolt by hand",
+      "body": "Turn it until the caliper is retained. Do not release the caliper until it holds in place.",
+      "timestamp": 36.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.68,
+        "y": 0.36,
+        "label": "Upper mount"
+      }
+    },
+    {
+      "name": "step_17_start-the-lower-caliper-bolt",
+      "title": "Start the lower caliper bolt",
+      "body": "Engage the lower mounting bolt by hand with the mounting holes aligned.",
+      "timestamp": 39.1,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.644,
+        "y": 0.624,
+        "label": "Lower mount"
+      }
+    },
+    {
+      "name": "step_18_seat-the-lower-bolt-by-hand",
+      "title": "Seat the lower bolt by hand",
+      "body": "Tighten the lower bolt by hand until the caliper is held securely.",
+      "timestamp": 41.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_torque-the-lower-bolt",
+      "title": "Torque the lower bolt",
+      "body": "Tighten the lower front brake caliper bolt to **25 Nm**.",
+      "timestamp": 43.4,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Lower front brake caliper bolt",
+      "torque_nm": 25,
+      "torque_reference": "02.005.01 (2023-06), p. 4",
+      "annotation": {
+        "x": 0.436,
+        "y": 0.636,
+        "label": "Lower bolt"
+      }
+    },
+    {
+      "name": "step_20_torque-the-upper-bolt",
+      "title": "Torque the upper bolt",
+      "body": "Tighten the upper front brake caliper bolt to **25 Nm**.",
+      "timestamp": 46.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Upper front brake caliper bolt",
+      "torque_nm": 25,
+      "torque_reference": "02.005.01 (2023-06), p. 4",
+      "annotation": {
+        "x": 0.485,
+        "y": 0.245,
+        "label": "Upper bolt"
+      }
+    },
+    {
+      "name": "step_21_check-the-front-brake",
+      "title": "Check the front brake",
+      "body": "Verify brake operation before riding. The film gives a reminder without demonstrating the brake check.",
+      "timestamp": 50.0,
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "fca6eb2b1c436e5952d04a98b250cca7697eb53549e428f52344c2e475c8a1de",
+  "preparation": [
+    "Original MX. Follow Stark 02.005.01 (June 2023), pp. 2-4 and MX Owners Manual Rev. 9, p. 73. Switch the bike off and disconnect the charger. Secure the motorcycle and wear protective equipment.",
+    "Prepare a TRX 45 tool, a suitable torque wrench, cleaning materials and medium-strength threadlocker. This guide covers mechanical removal with the hydraulic line still connected."
+  ],
+  "critical_checks": [
+    "Check both mounting bolts are tightened to specification and the brake line is free of strain.",
+    "Check brake operation before riding. Stop if the brake does not operate normally."
+  ]
+}

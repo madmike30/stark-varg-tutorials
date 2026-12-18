@@ -1,0 +1,150 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-rear-mud-flap-stark-varg",
+  "title": "DRAFT - Remove and Install Rear Mud Flap - Stark VARG MX",
+  "source_sha256": "0f901f09ff902c71aaa884b53b91c1b98f96cd6d3d6bb9cca93e19569b58bf4a",
+  "video_url": "https://www.youtube.com/watch?v=9CoUnXaVy3Q",
+  "pdf_output": "output/pdf/remove-and-install-rear-mud-flap-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 5,
+      "name": "step_01_switch-the-bike-off",
+      "title": "Switch the bike off",
+      "body": "Confirm the bike is off before starting. The film does not show the switch operation.",
+      "section": "Preparation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 5.5,
+      "name": "step_02_disconnect-the-charger",
+      "title": "Disconnect the charger",
+      "body": "Check the charger is unplugged. The connector is outside this view.",
+      "section": "Preparation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 8,
+      "name": "step_03_remove-the-first-mud-flap-bolt",
+      "title": "Remove the first mud flap bolt",
+      "body": "Remove one end bolt. The fender hides the fastener in this wide view.",
+      "section": "Mud flap removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 10,
+      "name": "step_04_remove-the-opposite-bolt",
+      "title": "Remove the opposite bolt",
+      "body": "Remove the bolt at the other end. The film does not isolate each bolt.",
+      "section": "Mud flap removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 12,
+      "name": "step_05_push-the-flap-forward",
+      "title": "Push the flap forward",
+      "body": "Move the flap toward the front of the bike to disengage the guides.",
+      "section": "Mud flap removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.42,
+        "y": 0.6,
+        "label": "Mud flap"
+      }
+    },
+    {
+      "timestamp": 16,
+      "name": "step_06_slide-the-flap-clear",
+      "title": "Slide the flap clear",
+      "body": "Withdraw the released flap from the fender.",
+      "section": "Mud flap removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.61,
+        "label": "Released flap"
+      }
+    },
+    {
+      "timestamp": 24,
+      "name": "step_07_align-the-flap-with-the-grooves",
+      "title": "Align the flap with the grooves",
+      "body": "Position the flap under the rear fender. The grooves are partly hidden.",
+      "section": "Mud flap installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 28,
+      "name": "step_08_slide-the-flap-rearward",
+      "title": "Slide the flap rearward",
+      "body": "Slide the flap toward the rear in the fender grooves.",
+      "section": "Mud flap installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.53,
+        "y": 0.51,
+        "label": "Mud flap"
+      }
+    },
+    {
+      "timestamp": 34,
+      "name": "step_09_start-the-first-bolt",
+      "title": "Start the first bolt",
+      "body": "Fit the first end bolt. The hand obscures the fastener.",
+      "section": "Mud flap installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 36,
+      "name": "step_10_start-the-opposite-bolt",
+      "title": "Start the opposite bolt",
+      "body": "Fit the bolt at the opposite end. This view illustrates the mounting area only.",
+      "section": "Mud flap installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 38,
+      "name": "step_11_stop-before-final-tightening",
+      "title": "Stop before final tightening",
+      "body": "The video and technical manual disagree. Confirm the specification for both mud flap bolts with Stark before tightening.",
+      "section": "Mud flap installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.51,
+        "y": 0.31,
+        "label": "Mounting bolt"
+      },
+      "torque_source": "unresolved"
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "Stark 01.012.01 specifies TRX 30. The rear wheel is already absent in the footage. Resolve the torque discrepancy before work."
+  ],
+  "critical_checks": [
+    "Stop until the fastener specification is confirmed by Stark."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear mud flap fasteners. 01.012.01 (2023-08), p. 3 gives 2 Nm. MX owner manual p. 73 and the video at 00:38 give 3 Nm. Confirm applicability with Stark before publication."
+}

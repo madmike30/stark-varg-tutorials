@@ -1,0 +1,76 @@
+{
+  "slug": "how-to-shutdown-the-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=3iA8mMst4mw",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-shutdown-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "title": "DRAFT - Hard shutdown - Original MX",
+  "source_sha256": "7d78d3296890c6c03aff4392cb987ee225d63286d02d2baa80fbd740e6cced82",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "This historical clip starts in Standby. It shows a separate procedure from normal power-off. The MX manual page 28 identifies the controls. This exact sequence comes from the clip."
+  ],
+  "critical_checks": [
+    "Check for a completely dark LED over time. A slow red flash indicates standby in the separate power-off tutorial."
+  ],
+  "frames": [
+    {
+      "name": "step_01_confirm-the-starting-state",
+      "timestamp": 6.0,
+      "title": "Confirm the starting state",
+      "body": "The video specifies Standby. A single dark frame cannot establish the starting state.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "name": "step_02_hold-both-silver-buttons",
+      "timestamp": 8.0,
+      "title": "Hold both silver buttons",
+      "body": "Press and hold the upper plus and lower minus buttons together, as shown in the shutdown video.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_watch-for-white",
+      "timestamp": 9.2,
+      "title": "Watch for white",
+      "body": "The video identifies a white light during the simultaneous hold.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_release-both-buttons",
+      "timestamp": 11.0,
+      "title": "Release both buttons",
+      "body": "The operator withdraws their hand from both controls.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_check-that-the-led-stays-off",
+      "timestamp": 14.0,
+      "title": "Check that the LED stays off",
+      "body": "The final caption identifies a completely unlit indicator as the shutdown confirmation.",
+      "reviewed": true
+    }
+  ]
+}

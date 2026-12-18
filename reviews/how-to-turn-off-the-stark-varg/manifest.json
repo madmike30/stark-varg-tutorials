@@ -1,0 +1,80 @@
+{
+  "slug": "how-to-turn-off-the-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=PWP1QAd6Mcw",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-turn-off-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "title": "DRAFT - Turn off to standby - Original MX",
+  "source_sha256": "93ba46b15891471a3399bf73288622437e19a3379a32bb9d2cb4087615bf19ad",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "The clip demonstrates standby rather than hard shutdown. The red power button is on the left control switch (MX manual p. 28)."
+  ],
+  "critical_checks": [
+    "The original video specifies one red flash every three seconds. Check over time rather than inferring shutdown from a single dark frame."
+  ],
+  "frames": [
+    {
+      "name": "step_01_locate-the-power-button",
+      "timestamp": 4.0,
+      "title": "Locate the power button",
+      "body": "Identify the red power button beside the two silver controls.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.668,
+        "y": 0.45,
+        "label": "Power"
+      },
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "name": "step_02_hold-the-power-button",
+      "timestamp": 6.0,
+      "title": "Hold the power button",
+      "body": "Press and hold the red button while watching the small LED above it.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_wait-for-red",
+      "timestamp": 8.0,
+      "title": "Wait for red",
+      "body": "Keep the button pressed until the indicator turns red.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_release-the-power-button",
+      "timestamp": 9.0,
+      "title": "Release the power button",
+      "body": "Lift your finger once the indicator is red.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_check-for-a-slow-red-flash",
+      "timestamp": 11.4,
+      "title": "Check for a slow red flash",
+      "body": "The video specifies a red flash every three seconds. The MX manual page 29 identifies red before stopping.",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-battery-stark-varg",
+  "title": "DRAFT - Remove and Install Battery - Stark VARG MX",
+  "source_sha256": "5aef10eb153fa3af9c67b5cff7ef56c0c6275722e7087989af235aab202578bb",
+  "video_url": "https://www.youtube.com/watch?v=WtnSutMhIqE",
+  "pdf_output": "output/pdf/remove-and-install-battery-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 6,
+      "name": "step_01_power-off-not-verified",
+      "title": "Power off not verified",
+      "body": "The source does not show the switch operation.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 6.4,
+      "name": "step_02_charger-disconnection-not-verified",
+      "title": "Charger disconnection not verified",
+      "body": "No clear view of charger disconnection.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 10,
+      "name": "step_03_front-bolt-removal",
+      "title": "Front bolt removal",
+      "body": "The driver is shown between the forks.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 14,
+      "name": "step_04_rear-center-bolt-removal",
+      "title": "Rear center bolt removal",
+      "body": "The fastener is beneath the tail.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 22,
+      "name": "step_05_side-bolt-loosening",
+      "title": "Side bolt loosening",
+      "body": "The lower panel bolt is loosened.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 26,
+      "name": "step_06_side-bolt-withdrawal",
+      "title": "Side bolt withdrawal",
+      "body": "The bolt is drawn away from its mount.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 30,
+      "name": "step_07_body-panel-release",
+      "title": "Body panel release",
+      "body": "The seat and side unit lifts away.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 34,
+      "name": "step_08_can-disconnection",
+      "title": "CAN disconnection",
+      "body": "The film depicts CAN plug separation. Qualified personnel only. Isolation is unverified.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 38,
+      "name": "step_09_can-socket-cap-placement",
+      "title": "CAN socket cap placement",
+      "body": "The cap is partly hidden.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 46,
+      "name": "step_10_power-connection-release",
+      "title": "Power connection release",
+      "body": "The orange connection is obscured by the hand.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 50,
+      "name": "step_11_power-cover-fitting",
+      "title": "Power cover fitting",
+      "body": "Cover engagement is not verifiable.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 58,
+      "name": "step_12_carbon-spoiler-bolt-release",
+      "title": "Carbon spoiler bolt release",
+      "body": "The upper mounting point is shown.",
+      "section": "Electrical safety review",
+      "reviewed": true
+    },
+    {
+      "timestamp": 66,
+      "name": "step_13_lower-fastener-access",
+      "title": "Lower fastener access",
+      "body": "The operator works behind the fork. The fastener is partly hidden.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 70,
+      "name": "step_14_carbon-spoiler-removal",
+      "title": "Carbon spoiler removal",
+      "body": "The operator carries the assembly away. The VCU removal required by 07.005.01 is not demonstrated.",
+      "section": "Electrical safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 74,
+      "name": "step_15_lower-shaft-nut-loosening",
+      "title": "Lower shaft nut loosening",
+      "body": "A driver is shown beside the lower battery mount.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 86,
+      "name": "step_16_lower-shaft-nut-removal",
+      "title": "Lower shaft nut removal",
+      "body": "The tool contacts the lower mount.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 98,
+      "name": "step_17_upper-shaft-nut-removal",
+      "title": "Upper shaft nut removal",
+      "body": "The operator handles the upper mounting point.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 106,
+      "name": "step_18_front-mounting-bolt-removal",
+      "title": "Front mounting bolt removal",
+      "body": "The tool engages the forward frame mount.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 114,
+      "name": "step_19_rear-skid-plate-bolt-release",
+      "title": "Rear skid plate bolt release",
+      "body": "The film shows access from beneath the frame.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 118,
+      "name": "step_20_opposite-skid-plate-bolt-release",
+      "title": "Opposite skid plate bolt release",
+      "body": "The fastener is partially hidden.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 122,
+      "name": "step_21_shaft-handling",
+      "title": "Shaft handling",
+      "body": "Required second-person support is not confirmed at shaft release.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 126,
+      "name": "step_22_lower-shaft-withdrawal",
+      "title": "Lower shaft withdrawal",
+      "body": "The lower mounting opening is visible after withdrawal.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 128,
+      "name": "step_23_upper-shaft-withdrawal",
+      "title": "Upper shaft withdrawal",
+      "body": "The film identifies upper shaft removal. The technical removal list does not explicitly address this shaft.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 132,
+      "name": "step_24_front-fender-bolt-removal",
+      "title": "Front fender bolt removal",
+      "body": "Fasteners are reached beneath the fender.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 134,
+      "name": "step_25_fender-removal",
+      "title": "Fender removal",
+      "body": "The fender is drawn forward.",
+      "section": "Battery mounts and support",
+      "reviewed": true
+    },
+    {
+      "timestamp": 138,
+      "name": "step_26_lifting-team-arrives",
+      "title": "Lifting team arrives",
+      "body": "The technical manual requires multiple people. Do not infer lifting safety from the image.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 142,
+      "name": "step_27_frame-lift",
+      "title": "Frame lift",
+      "body": "The film shows the frame lifting over the battery. Support cannot be verified.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 150,
+      "name": "step_28_battery-on-stand",
+      "title": "Battery on stand",
+      "body": "The battery remains on the stand. Skid plate separation and refitting are omitted.",
+      "section": "Battery mounts and support",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 154,
+      "name": "step_29_chassis-positioning",
+      "title": "Chassis positioning",
+      "body": "The frame is brought over the supported battery.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 162,
+      "name": "step_30_frame-lowering",
+      "title": "Frame lowering",
+      "body": "The frame descends around the battery.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 166,
+      "name": "step_31_mounting-hole-alignment",
+      "title": "Mounting hole alignment",
+      "body": "The operator checks alignment. Shaft cleaning and grease are not shown.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 174,
+      "name": "step_32_shaft-placement",
+      "title": "Shaft placement",
+      "body": "The lower shaft area appears first. The manual calls for upper shaft first.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 178,
+      "name": "step_33_upper-mount-engagement",
+      "title": "Upper mount engagement",
+      "body": "The upper attachment is handled. Exact shaft insertion is obscured.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 190,
+      "name": "step_34_upper-shaft-tightening",
+      "title": "Upper shaft tightening",
+      "body": "The film and 07.005.01 agree on **40 Nm**. The sequence differs.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Upper battery shaft nut",
+      "torque_nm": 40,
+      "torque_reference": "07.005.01 (2023-08), p. 7"
+    },
+    {
+      "timestamp": 194,
+      "name": "step_35_front-mount-tightening",
+      "title": "Front mount tightening",
+      "body": "The manual specifies **40 Nm** for the front bolts before the shaft nuts.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front battery mounting bolts",
+      "torque_nm": 40,
+      "torque_reference": "07.005.01 (2023-08), p. 7"
+    },
+    {
+      "timestamp": 198,
+      "name": "step_36_lower-shaft-tightening",
+      "title": "Lower shaft tightening",
+      "body": "The film and manual both indicate **40 Nm**. Rear skid plate bolt tightening is not confirmed.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Lower battery shaft nut",
+      "torque_nm": 40,
+      "torque_reference": "07.005.01 (2023-08), p. 7"
+    },
+    {
+      "timestamp": 202,
+      "name": "step_37_fender-placement",
+      "title": "Fender placement",
+      "body": "The fender is returned between the fork legs.",
+      "section": "Installation observations",
+      "reviewed": true
+    },
+    {
+      "timestamp": 206,
+      "name": "step_38_fender-bolt-tightening",
+      "title": "Fender bolt tightening",
+      "body": "The film matches the front fender specification of **8 Nm**.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front fender bolts",
+      "torque_nm": 8,
+      "torque_reference": "01.005.01, p. 4"
+    },
+    {
+      "timestamp": 210,
+      "name": "step_39_carbon-spoiler-placement",
+      "title": "Carbon spoiler placement",
+      "body": "The carbon assembly is seated near the headstock.",
+      "section": "Installation observations",
+      "reviewed": true
+    },
+    {
+      "timestamp": 214,
+      "name": "step_40_carbon-spoiler-bolt-discrepancy",
+      "title": "Carbon spoiler bolt discrepancy",
+      "body": "The film shows 3 Nm for the carbon spoiler, while 01.021.01 p. 4 specifies 8 Nm for assembly bolts. A separate wiring screw is listed. Confirm fastener identity.",
+      "section": "Installation observations",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 216,
+      "name": "step_41_power-cover-removal",
+      "title": "Power cover removal",
+      "body": "The film shows cover removal without establishing all electrical safeguards.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 220,
+      "name": "step_42_power-plug-reconnection",
+      "title": "Power plug reconnection",
+      "body": "The orange connector is handled.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 222,
+      "name": "step_43_can-cover-removal",
+      "title": "CAN cover removal",
+      "body": "The protective cap is handled.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 226,
+      "name": "step_44_bodywork-placement",
+      "title": "Bodywork placement",
+      "body": "The assembly is lowered onto the bike. CAN retention is not established.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 230,
+      "name": "step_45_rear-panel-alignment",
+      "title": "Rear panel alignment",
+      "body": "The rear panel settles onto its mount.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true
+    },
+    {
+      "timestamp": 234,
+      "name": "step_46_rear-bolt-placement",
+      "title": "Rear bolt placement",
+      "body": "The tool engages the rear fixing point.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true
+    },
+    {
+      "timestamp": 238,
+      "name": "step_47_side-bolt-torque-conflict",
+      "title": "Side bolt torque conflict",
+      "body": "The video value conflicts with the technical document.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 242,
+      "name": "step_48_front-fixing-tightening",
+      "title": "Front fixing tightening",
+      "body": "The caption calls this a side plate bolt. Confirm fastener identity.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 244,
+      "name": "step_49_functional-checks-omitted",
+      "title": "Functional checks omitted",
+      "body": "The wide shot does not establish normal operation after reassembly.",
+      "section": "Reconnection and bodywork",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "BLOCKED. Film observations only. High-voltage work is restricted to qualified personnel. Do not use this sequence as service instructions.",
+    "Stark requires power off and charger disconnected. The film does not establish a verified electrically safe state. Obtain the current procedure from Stark.",
+    "07.005.01 lists TRX 45, TRX 30, HEX 13 and copper grease. Shaft and chassis operations require multiple people and secure battery support."
+  ],
+  "critical_checks": [
+    "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
+  ],
+  "publication_blocked": true,
+  "block_reason": "The video omits verification of isolation, control disconnection, VCU removal and replacement, shaft preparation and skid plate reassembly. The shaft and front mount order differs from 07.005.01. The film shows 3 Nm for the carbon spoiler, while 01.021.01 p. 4 specifies 8 Nm for assembly bolts. A separate wiring screw is listed. Confirm fastener identity. Body side bolts in the footage show 40 Nm versus 01.007.01 p. 4 and MX owner manual p. 73 at 20 Nm. Resolve identity and applicability with Stark."
+}

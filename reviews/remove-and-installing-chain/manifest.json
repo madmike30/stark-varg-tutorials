@@ -1,0 +1,216 @@
+{
+  "slug": "remove-and-installing-chain",
+  "video_url": "https://www.youtube.com/watch?v=zD5KW3tjKPg",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-installing-chain.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Chain replacement evidence - blocked - Original MX",
+  "source_sha256": "46f3532852660a7533477e1f614624ef057fa726d79057e1e51234ccd95484b6",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=94",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=96"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival evidence. Not approved for service.",
+    "The opening shot shows a supported motorcycle and a chain tool. The clip does not establish the exact link type, compatible tool setup or acceptance criteria for the joint. This is not a service procedure."
+  ],
+  "critical_checks": [
+    "The owner manual p. 94 calls for a chain tension check. A wide shot of an installed chain does not verify joint security or tension. Confirm the chain manufacturer's exact joining procedure and applicable Stark instructions."
+  ],
+  "frames": [
+    {
+      "name": "step_01_lower-chain-run",
+      "timestamp": 7.0,
+      "title": "Lower chain run",
+      "body": "The video shows the chain below the swingarm and the rear wheel above the floor.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=94"
+        }
+      ]
+    },
+    {
+      "name": "step_02_tool-brought-to-the-chain",
+      "timestamp": 9.0,
+      "title": "Tool brought to the chain",
+      "body": "The operator positions a chain tool beside the lower run.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_tool-alignment",
+      "timestamp": 12.0,
+      "title": "Tool alignment",
+      "body": "The tool is placed around the selected link.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_link-tool-seating",
+      "timestamp": 16.0,
+      "title": "Link tool seating",
+      "body": "The operator steadies the tool handle below the swingarm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_driver-attachment",
+      "timestamp": 17.0,
+      "title": "Driver attachment",
+      "body": "A ratchet engages the tool.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_link-separation-begins",
+      "timestamp": 19.0,
+      "title": "Link separation begins",
+      "body": "The ratchet turns the threaded tool while the other hand supports it.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_tool-adjustment",
+      "timestamp": 24.0,
+      "title": "Tool adjustment",
+      "body": "The technician repositions the tool at the link.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_link-release",
+      "timestamp": 28.0,
+      "title": "Link release",
+      "body": "The operator reaches into the open side of the tool. The small parts are not individually visible.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_chain-ends-separated",
+      "timestamp": 31.0,
+      "title": "Chain ends separated",
+      "body": "The two chain ends separate below the swingarm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_tool-removed",
+      "timestamp": 32.0,
+      "title": "Tool removed",
+      "body": "The loose ends hang clear after the tool is withdrawn.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_rear-sprocket-release",
+      "timestamp": 35.0,
+      "title": "Rear sprocket release",
+      "body": "Despite the front sprocket caption, the camera shows the rear wheel and sprocket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_chain-lifted-away",
+      "timestamp": 37.0,
+      "title": "Chain lifted away",
+      "body": "The operator lifts the chain off the rear sprocket teeth.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_upper-run-withdrawal",
+      "timestamp": 39.0,
+      "title": "Upper run withdrawal",
+      "body": "The chain slides along the swingarm toward the front.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_old-chain-clear",
+      "timestamp": 41.0,
+      "title": "Old chain clear",
+      "body": "The rear sprocket is bare and the chain hangs at the front.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_replacement-chain-positioning",
+      "timestamp": 45.0,
+      "title": "Replacement chain positioning",
+      "body": "The technician brings the chain toward the rear wheel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_rear-sprocket-engagement",
+      "timestamp": 47.0,
+      "title": "Rear sprocket engagement",
+      "body": "The chain is laid over the upper rear sprocket teeth.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_upper-run-routing",
+      "timestamp": 49.0,
+      "title": "Upper run routing",
+      "body": "The operator feeds the chain forward along the swingarm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_front-sprocket-engagement",
+      "timestamp": 51.0,
+      "title": "Front sprocket engagement",
+      "body": "The left side view now shows the smaller drive sprocket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_chain-drawn-around-the-front",
+      "timestamp": 54.0,
+      "title": "Chain drawn around the front",
+      "body": "The operator feeds the chain beneath the front sprocket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_joining-tool-placement",
+      "timestamp": 56.0,
+      "title": "Joining tool placement",
+      "body": "The tool is positioned at the meeting point of the lower chain ends.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_driver-fitted",
+      "timestamp": 58.0,
+      "title": "Driver fitted",
+      "body": "The ratchet is attached to the joining tool.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_tool-operation",
+      "timestamp": 62.0,
+      "title": "Tool operation",
+      "body": "The operator turns the driver. Link-specific dimensions and joining method are not identified.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_tool-release",
+      "timestamp": 66.0,
+      "title": "Tool release",
+      "body": "The ratchet is withdrawn from the tool.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_tool-removal",
+      "timestamp": 68.0,
+      "title": "Tool removal",
+      "body": "The operator loosens the tool from the chain.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_joined-chain-view",
+      "timestamp": 70.0,
+      "title": "Joined chain view",
+      "body": "The chain is continuous. The shot does not show a close inspection of the joint or a tension measurement.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Link type, joining criteria and final tension verification not established."
+}

@@ -1,0 +1,434 @@
+{
+  "slug": "remove-and-install-the-power-train-unit-stark-varg",
+  "title": "DRAFT - Evidence only - Original MX",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "video_url": "https://www.youtube.com/watch?v=wKgq2c-WlFs",
+  "source_sha256": "79ba9adc74504a205b69c52e22c55c9c03cf3e3156c722a23dba4f7c7a8bc3c5",
+  "status": "blocked",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-the-power-train-unit-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.08_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "preparation": [
+    "Not for service."
+  ],
+  "critical_checks": [
+    "Resolve conflicting evidence."
+  ],
+  "frames": [
+    {
+      "name": "step_01_high-voltage-warning",
+      "title": "High voltage warning",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 6.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_02_can-connector",
+      "title": "CAN connector",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 36.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_exposed-chassis",
+      "title": "Exposed chassis",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 66.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_pump-wiring",
+      "title": "Pump wiring",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 96.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_cable-brackets",
+      "title": "Cable brackets",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 111.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_front-bracket",
+      "title": "Front bracket",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 126.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_connector-box",
+      "title": "Connector box",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 141.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_control-connectors",
+      "title": "Control connectors",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 156.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_vcu",
+      "title": "VCU",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 171.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_harness",
+      "title": "Harness",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 201.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_battery-shafts",
+      "title": "Battery shafts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 216.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_front-battery-hardware",
+      "title": "Front battery hardware",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 246.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_fender",
+      "title": "Fender",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 276.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_bike-support",
+      "title": "Bike support",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 291.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_rear-fender",
+      "title": "Rear fender",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 336.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_shock-lower",
+      "title": "Shock lower",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 351.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_shock-upper",
+      "title": "Shock upper",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 366.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_subframe",
+      "title": "Subframe",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 396.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_side-stand",
+      "title": "Side stand",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 411.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_sprocket",
+      "title": "Sprocket",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 426.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_rear-wheel",
+      "title": "Rear wheel",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 441.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_linkage",
+      "title": "Linkage",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 471.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_swingarm-pivot",
+      "title": "Swingarm pivot",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 501.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_side-plate-bottom",
+      "title": "Side plate bottom",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 516.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_upper-hardware",
+      "title": "Upper hardware",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 531.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_frame",
+      "title": "Frame",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 576.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_side-plate",
+      "title": "Side plate",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 591.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_swingarm",
+      "title": "Swingarm",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 606.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_pivot-shaft",
+      "title": "Pivot shaft",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 621.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_pull-rod",
+      "title": "Pull rod",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 636.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_line-guide",
+      "title": "Line guide",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 651.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_coolant-hoses",
+      "title": "Coolant hoses",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 711.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_shock",
+      "title": "Shock",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 726.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_rear-fender",
+      "title": "Rear fender",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 741.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_cable-bracket",
+      "title": "Cable bracket",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 756.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_battery-shaft",
+      "title": "Battery shaft",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 786.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_harness",
+      "title": "Harness",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 816.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_cable-holder",
+      "title": "Cable holder",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 876.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_front-holder",
+      "title": "Front holder",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 891.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_subframe-cable-hardware",
+      "title": "Subframe cable hardware",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 906.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_lid",
+      "title": "Lid",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 921.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_power-unit-connection",
+      "title": "Power unit connection",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 936.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_pump-housing",
+      "title": "Pump housing",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 966.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_pump-flange",
+      "title": "Pump flange",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 981.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_coolant",
+      "title": "Coolant",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 996.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_radiator-cap",
+      "title": "Radiator cap",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 1011.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_carbon-spoiler",
+      "title": "Carbon spoiler",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 1026.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_can",
+      "title": "CAN",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 1041.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_disputed-body-panel-torque",
+      "title": "Disputed body panel torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 1056.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_front-panel-hardware",
+      "title": "Front panel hardware",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 1060.0,
+      "section": "Preparation",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Qualified high voltage personnel only. The 17:36 body kit side bolt overlay conflicts with 01.007.01 p. 4 and MX owner manual p. 74. Confirm powertrain generation and isolation requirements. This is a partial evidence index only."
+}

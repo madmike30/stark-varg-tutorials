@@ -1,0 +1,497 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-docking-station-stark-varg",
+  "title": "DRAFT - Remove and Install Docking Station - Stark VARG MX",
+  "source_sha256": "c0d634e5cd169f0853d90a6f3c7fbfd2c9f98be5f5ec07b49adea9bf7230d05e",
+  "video_url": "https://www.youtube.com/watch?v=-VddwbLEZko",
+  "pdf_output": "output/pdf/remove-and-install-docking-station-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.014.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 5,
+      "name": "step_01_switch-the-bike-off",
+      "title": "Switch the bike off",
+      "body": "Confirm the bike is off before starting. The film does not show the switch operation.",
+      "section": "Preparation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 5.5,
+      "name": "step_02_disconnect-the-charger",
+      "title": "Disconnect the charger",
+      "body": "Check the charger is unplugged. The connector is outside this view.",
+      "section": "Preparation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 8,
+      "name": "step_03_press-the-release-lever",
+      "title": "Press the release lever",
+      "body": "Press down the docking station release.",
+      "section": "Phone and number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.57,
+        "y": 0.45,
+        "label": "Release lever"
+      }
+    },
+    {
+      "timestamp": 8.6,
+      "name": "step_04_remove-the-phone",
+      "title": "Remove the phone",
+      "body": "Lift the phone out of the dock.",
+      "section": "Phone and number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.4,
+        "y": 0.44,
+        "label": "Phone"
+      }
+    },
+    {
+      "timestamp": 15,
+      "name": "step_05_remove-the-number-plate-bolt",
+      "title": "Remove the number plate bolt",
+      "body": "Unscrew the upper plate bolt.",
+      "section": "Phone and number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.51,
+        "label": "Plate bolt"
+      }
+    },
+    {
+      "timestamp": 16.5,
+      "name": "step_06_lift-the-plate",
+      "title": "Lift the plate",
+      "body": "Raise the plate out of the fender slots.",
+      "section": "Phone and number plate removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 17.2,
+      "name": "step_07_move-the-plate-outward",
+      "title": "Move the plate outward",
+      "body": "Keep the brake line free of tension as the plate comes away.",
+      "section": "Phone and number plate removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 19,
+      "name": "step_08_free-the-brake-line",
+      "title": "Free the brake line",
+      "body": "Work the brake line out of the plate brackets.",
+      "section": "Phone and number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.36,
+        "y": 0.36,
+        "label": "Brake line"
+      }
+    },
+    {
+      "timestamp": 22,
+      "name": "step_09_undo-the-lid-fasteners",
+      "title": "Undo the lid fasteners",
+      "body": "Unscrew the connector box lid bolts.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.41,
+        "label": "Lid fastener"
+      }
+    },
+    {
+      "timestamp": 23.5,
+      "name": "step_10_remove-the-lid",
+      "title": "Remove the lid",
+      "body": "Lift the cover clear of the connectors.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 25,
+      "name": "step_11_release-the-plugs-from-the-box",
+      "title": "Release the plugs from the box",
+      "body": "Free the plugs from their retaining slots.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.6,
+        "y": 0.59,
+        "label": "Plugs"
+      }
+    },
+    {
+      "timestamp": 26,
+      "name": "step_12_disconnect-the-throttle-plug",
+      "title": "Disconnect the throttle plug",
+      "body": "Identify the throttle connection per 06.030.07 before disconnecting. The film does not label individual plugs.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 27,
+      "name": "step_13_disconnect-the-wireless-charger-plug",
+      "title": "Disconnect the wireless charger plug",
+      "body": "Separate the identified charger connection. The image shows the group only.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 28,
+      "name": "step_14_disconnect-the-control-switch-plug",
+      "title": "Disconnect the control switch plug",
+      "body": "Separate the identified control switch connection. The film does not isolate the plug identity.",
+      "section": "Disconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 29.8,
+      "name": "step_15_record-the-handlebar-angle",
+      "title": "Record the handlebar angle",
+      "body": "Note the existing angle before loosening any of the four bolts.",
+      "section": "Dock removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 30.5,
+      "name": "step_16_support-the-handlebar",
+      "title": "Support the handlebar",
+      "body": "Prevent the bar moving or coming out of the clamps as the dock is removed.",
+      "section": "Dock removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 31,
+      "name": "step_17_loosen-the-docking-station-bolts",
+      "title": "Loosen the docking station bolts",
+      "body": "Loosen the four clamp bolts while keeping the handlebar supported.",
+      "section": "Dock removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.54,
+        "y": 0.76,
+        "label": "Clamp bolt"
+      }
+    },
+    {
+      "timestamp": 35,
+      "name": "step_18_remove-the-four-bolts",
+      "title": "Remove the four bolts",
+      "body": "Withdraw the docking station bolts. Keep the bar supported.",
+      "section": "Dock removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 36.4,
+      "name": "step_19_lift-the-docking-station-away",
+      "title": "Lift the docking station away",
+      "body": "Guide the cable clear as the dock comes off the clamps.",
+      "section": "Dock removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 40,
+      "name": "step_20_clear-the-wiring",
+      "title": "Clear the wiring",
+      "body": "Keep the wiring outside the clamp faces.",
+      "section": "Dock installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.51,
+        "label": "Dock lead"
+      }
+    },
+    {
+      "timestamp": 41.5,
+      "name": "step_21_position-the-dock",
+      "title": "Position the dock",
+      "body": "Place the station on the handlebar clamps without trapping cables.",
+      "section": "Dock installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 43,
+      "name": "step_22_insert-the-four-docking-bolts",
+      "title": "Insert the four docking bolts",
+      "body": "The video shows the bolts being inserted with the dock in position. Stark 06.014.01 p. 5 shows insertion before placement.",
+      "section": "Dock installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 45,
+      "name": "step_23_start-the-bolts",
+      "title": "Start the bolts",
+      "body": "Engage each of the four bolts without applying final torque.",
+      "section": "Dock installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.33,
+        "y": 0.61,
+        "label": "Bolt"
+      }
+    },
+    {
+      "timestamp": 52,
+      "name": "step_24_restore-the-handlebar-angle",
+      "title": "Restore the handlebar angle",
+      "body": "Align the bar to the angle recorded before removal.",
+      "section": "Dock installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.47,
+        "y": 0.54,
+        "label": "Angle marks"
+      }
+    },
+    {
+      "timestamp": 59,
+      "name": "step_25_torque-the-four-docking-bolts",
+      "title": "Torque the four docking bolts",
+      "body": "Follow the engraved order from 1 through 4. Tighten each to **30 Nm**.",
+      "section": "Dock installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Docking station bolts",
+      "torque_nm": 30,
+      "torque_reference": "06.014.01 (2023-08), p. 5"
+    },
+    {
+      "timestamp": 67,
+      "name": "step_26_route-the-docking-cable",
+      "title": "Route the docking cable",
+      "body": "Guide the lead through the triple clamp routing channel.",
+      "section": "Dock installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.49,
+        "label": "Cable channel"
+      }
+    },
+    {
+      "timestamp": 70,
+      "name": "step_27_reconnect-the-throttle",
+      "title": "Reconnect the throttle",
+      "body": "Mate the throttle plug to its matching socket. The film shows the connector group without individual labels.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 71,
+      "name": "step_28_reconnect-the-wireless-charger",
+      "title": "Reconnect the wireless charger",
+      "body": "Mate the wireless charger plug to its matching socket. The film shows the connector group without individual labels.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 71.6,
+      "name": "step_29_reconnect-the-control-switch",
+      "title": "Reconnect the control switch",
+      "body": "Mate the control switch plug to its matching socket. The film shows the connector group without individual labels.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 73,
+      "name": "step_30_seat-the-plugs",
+      "title": "Seat the plugs",
+      "body": "Press each connector into its matching box slot.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.59,
+        "y": 0.6,
+        "label": "Connector group"
+      }
+    },
+    {
+      "timestamp": 74,
+      "name": "step_31_clip-the-cover-in-place",
+      "title": "Clip the cover in place",
+      "body": "Fit the connector box lid without trapping the wires.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 75.5,
+      "name": "step_32_fit-the-cover-bolts",
+      "title": "Fit the cover bolts",
+      "body": "Engage the lid fasteners.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.52,
+        "label": "Lid bolt"
+      }
+    },
+    {
+      "timestamp": 79,
+      "name": "step_33_stop-before-tightening-the-lid-bolts",
+      "title": "Stop before tightening the lid bolts",
+      "body": "Verify the connector box lid specification with Stark. Do not continue with an unresolved torque.",
+      "section": "Reconnect the handlebar controls",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 82,
+      "name": "step_34_refit-the-brake-line",
+      "title": "Refit the brake line",
+      "body": "Seat the brake line in the brackets behind the number plate.",
+      "section": "Number plate installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 86,
+      "name": "step_35_engage-the-fender-slots",
+      "title": "Engage the fender slots",
+      "body": "Slide the plate into the front fender slots.",
+      "section": "Number plate installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 88,
+      "name": "step_36_align-the-plate-holes",
+      "title": "Align the plate holes",
+      "body": "Hold the plate with its mounting holes aligned.",
+      "section": "Number plate installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 89.5,
+      "name": "step_37_fit-the-plate-bolt",
+      "title": "Fit the plate bolt",
+      "body": "Start the front number plate bolt.",
+      "section": "Number plate installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 91,
+      "name": "step_38_tighten-the-plate-bolt",
+      "title": "Tighten the plate bolt",
+      "body": "Tighten the front number plate bolt to **8 Nm**.",
+      "section": "Number plate installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "label": "Plate bolt"
+      },
+      "torque_source": "manual",
+      "component": "Front number plate bolt",
+      "torque_nm": 8,
+      "torque_reference": "01.006.01 (2023-06), p. 4"
+    },
+    {
+      "timestamp": 98.5,
+      "name": "step_39_insert-the-phone",
+      "title": "Insert the phone",
+      "body": "Engage the left end of the Stark phone first.",
+      "section": "Phone and final checks",
+      "reviewed": true
+    },
+    {
+      "timestamp": 99.4,
+      "name": "step_40_lock-the-phone",
+      "title": "Lock the phone",
+      "body": "Gently press the phone down into the dock.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.55,
+        "y": 0.47,
+        "label": "Locking end"
+      }
+    },
+    {
+      "timestamp": 101,
+      "name": "step_41_check-phone-retention",
+      "title": "Check phone retention",
+      "body": "Confirm the phone is securely held.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 102,
+      "name": "step_42_switch-the-bike-on",
+      "title": "Switch the bike on",
+      "body": "Only after verified assembly, turn on the bike per 06.014.01 p. 6. This check is not filmed.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 103,
+      "name": "step_43_connect-the-stark-phone",
+      "title": "Connect the Stark phone",
+      "body": "Connect the bike to the Stark phone. This check is not filmed.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 104,
+      "name": "step_44_check-battery-status",
+      "title": "Check battery status",
+      "body": "Confirm the battery status on the phone. The film does not show the display.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 105,
+      "name": "step_45_check-normal-operation",
+      "title": "Check normal operation",
+      "body": "Confirm normal operation before use. The film shows only the assembled bike.",
+      "section": "Phone and final checks",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "TRX 45 and TRX 30 per Stark 06.014.01. Have a suitable torque wrench. Resolve the connector box specification before work."
+  ],
+  "critical_checks": [
+    "Keep the handlebar supported when the dock is removed. Check routing and retention before restoring power.",
+    "After verified reassembly, check battery status and normal operation with the Stark phone."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Connector box lid. 06.030.07 (2023-08) p. 4 specifies 5 Nm. MX owner manual p. 72 lists connectors box bolts at 10 Nm. Verify fastener identity with Stark before publication."
+}

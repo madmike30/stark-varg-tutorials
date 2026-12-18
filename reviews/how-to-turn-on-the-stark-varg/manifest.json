@@ -1,0 +1,75 @@
+{
+  "slug": "how-to-turn-on-the-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=gs0BOhZ20Sw",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-turn-on-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "title": "DRAFT - Turn on the VARG - Original MX",
+  "source_sha256": "4b16e951686f9cf785391c4fdc61d1a47c8a5d5de284f6fc0533eccd23f68076",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Review riding precautions in the MX manual on pages 77-78. When preparing to ride, remain seated with the bike stable, stand folded up and path clear."
+  ],
+  "critical_checks": [
+    "Blinking green indicates neutral with no throttle response. Steady green means drive is live (MX manual p. 29)."
+  ],
+  "frames": [
+    {
+      "name": "step_01_locate-the-power-button",
+      "timestamp": 3.0,
+      "title": "Locate the power button",
+      "body": "Find the red button on the left handlebar control switch.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "name": "step_02_press-and-hold-power",
+      "timestamp": 4.0,
+      "title": "Press and hold power",
+      "body": "Hold the red button until the indicator lights. The MX manual page 77 specifies two seconds for power-on.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_watch-for-illumination",
+      "timestamp": 5.0,
+      "title": "Watch for illumination",
+      "body": "Check that the small indicator above the red button lights up.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_release-the-power-button",
+      "timestamp": 6.0,
+      "title": "Release the power button",
+      "body": "The operator removes their finger after the light appears.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_verify-neutral",
+      "timestamp": 8.4,
+      "title": "Verify neutral",
+      "body": "Watch for repeated green flashes. A single photo cannot show the blinking pattern.",
+      "reviewed": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "how-to-update-the-stark-varg-software",
+  "video_url": "https://www.youtube.com/watch?v=LiSrJl6rhaI",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-update-the-stark-varg-software.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Software update evidence - blocked - Original MX",
+  "source_sha256": "a8938fdcafba6e03bf6229852dae1992fc01ff8b8c51f4f78ddaaa256f13dc95",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=71"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Do not use this draft to perform an update. The historical clip and the MX manual on page 71 disagree. The correct firmware-specific sequence is unresolved."
+  ],
+  "critical_checks": [
+    "Do not infer a procedure from these images. Confirm the correct instructions for the exact motorcycle and firmware directly with Stark Future before proceeding."
+  ],
+  "frames": [
+    {
+      "name": "step_01_update-indication-differs",
+      "timestamp": 5.0,
+      "title": "Update indication differs",
+      "body": "The archival clip names magenta or yellow. The MX manual pages 29 and 71 identify magenta only.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29"
+        }
+      ]
+    },
+    {
+      "name": "step_02_button-sequence-conflict",
+      "timestamp": 10.0,
+      "title": "Button sequence conflict",
+      "body": "The clip depicts a staggered hold for twelve seconds. The MX manual page 71 describes a simultaneous five-second hold. This discrepancy blocks publication.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_blue-light-in-the-recording",
+      "timestamp": 20.6,
+      "title": "Blue light in the recording",
+      "body": "The video depicts steady blue during its update sequence. This is not a verified instruction for other firmware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_release-in-the-recording",
+      "timestamp": 24.0,
+      "title": "Release in the recording",
+      "body": "The operator withdraws their hand in the clip. Release timing remains unverified.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_color-changes-in-the-recording",
+      "timestamp": 30.0,
+      "title": "Color changes in the recording",
+      "body": "The video shows multiple colors flashing. The manual section cited above does not establish this as a universal success test.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_end-of-the-recording",
+      "timestamp": 33.0,
+      "title": "End of the recording",
+      "body": "The video says the bike turns off automatically after installation. This outcome has not been verified for the target firmware.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "MX owners manual p. 71 and source video disagree about update controls and timing."
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "remove-and-install-control-switch-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=2n49aoU9KEk",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-control-switch-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Control switch evidence - blocked - Original MX",
+  "source_sha256": "32f271d969d8e4eb2d9596e69b3fe93676279579cbed2cfde04bfe63c565a95f",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Do not service the bike from this recording. Manual 06.010.01 pp. 2-3 lists TRX 30 and TRX 20, protective gear, power off and charger disconnected. Resolve the disputed clamp specification with Stark first."
+  ],
+  "critical_checks": [
+    "Manual 06.010.01 p. 6 requires cable strap retention, a battery status check and an operational check with the Stark phone after reconnecting electronics. The film ends without documenting those checks."
+  ],
+  "frames": [
+    {
+      "name": "step_01_starting-condition",
+      "timestamp": 6.0,
+      "title": "Starting condition",
+      "body": "The motorcycle is supported. Power and charger status are not visible.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+        }
+      ]
+    },
+    {
+      "name": "step_02_plate-fastener",
+      "timestamp": 9.0,
+      "title": "Plate fastener",
+      "body": "The technician loosens the front number plate fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_number-plate-release",
+      "timestamp": 12.0,
+      "title": "Number plate release",
+      "body": "The upper fastener is visible as the plate is freed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_plate-lifted-away",
+      "timestamp": 15.0,
+      "title": "Plate lifted away",
+      "body": "The technician moves the plate up and out.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_connector-box-access",
+      "timestamp": 18.0,
+      "title": "Connector box access",
+      "body": "The upper triple clamp area is exposed for access to the cover.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_lid-fastener",
+      "timestamp": 21.0,
+      "title": "Lid fastener",
+      "body": "The tool is on a connectors box lid screw. The next shot omits the lid removal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_plug-release",
+      "timestamp": 24.0,
+      "title": "Plug release",
+      "body": "The technician unclips the harness connector from its holder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_electrical-disconnection",
+      "timestamp": 27.0,
+      "title": "Electrical disconnection",
+      "body": "The disconnected plug is visible in the operator's hand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_harness-restraint",
+      "timestamp": 30.0,
+      "title": "Harness restraint",
+      "body": "The caption calls for rubber strap removal. The strap is out of clear view. The cable must also clear the routing channel according to 06.010.01 p. 3.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_10_switch-clamp-removal",
+      "timestamp": 33.0,
+      "title": "Switch clamp removal",
+      "body": "The operator supports the switch while releasing the clamp fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_switch-removed",
+      "timestamp": 36.0,
+      "title": "Switch removed",
+      "body": "The harness end is loose and the switch has come away.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_switch-positioning",
+      "timestamp": 42.0,
+      "title": "Switch positioning",
+      "body": "The assembly is held against the left handlebar. Manual 06.010.01 p. 5 specifies rear-facing buttons and the power button inboard.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_clamp-alignment",
+      "timestamp": 45.0,
+      "title": "Clamp alignment",
+      "body": "The switch and clamp are held in position before tightening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_disputed-clamp-specification",
+      "timestamp": 48.0,
+      "title": "Disputed clamp specification",
+      "body": "The video and MX owner table p. 72 disagree with the clamp specification on p. 5 of technical manual 06.010.01. No value is approved here.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_15_harness-routing",
+      "timestamp": 51.0,
+      "title": "Harness routing",
+      "body": "The cable passes through the triple clamp area.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_connector-alignment",
+      "timestamp": 54.0,
+      "title": "Connector alignment",
+      "body": "The plug halves are aligned at the front box.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_connector-retention",
+      "timestamp": 57.0,
+      "title": "Connector retention",
+      "body": "The technician seats the connectors in the box slots.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_cover-reassembly",
+      "timestamp": 60.0,
+      "title": "Cover reassembly",
+      "body": "The lid returns to the front box.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_lid-fastening",
+      "timestamp": 63.0,
+      "title": "Lid fastening",
+      "body": "The video shows fastening the cover. The front lid is addressed separately in 06.030.07 p. 4.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_20_brake-line-position",
+      "timestamp": 66.0,
+      "title": "Brake line position",
+      "body": "The hose is brought toward the back of the number plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_brake-line-retainers",
+      "timestamp": 69.0,
+      "title": "Brake line retainers",
+      "body": "The hose is fed into the plate retainers.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_plate-positioning",
+      "timestamp": 72.0,
+      "title": "Plate positioning",
+      "body": "The operator aligns the plate above the front fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_plate-seating",
+      "timestamp": 75.0,
+      "title": "Plate seating",
+      "body": "The plate slides into the fender slots.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_plate-fastener-installation",
+      "timestamp": 78.0,
+      "title": "Plate fastener installation",
+      "body": "The top bolt is positioned with the driver.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_plate-fastening",
+      "timestamp": 81.0,
+      "title": "Plate fastening",
+      "body": "The number plate bolt is distinct from the switch clamp bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_end-of-recording",
+      "timestamp": 84.0,
+      "title": "End of recording",
+      "body": "There is no clear shot of the harness strap being refitted or the Stark phone check.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Control switch clamp torque conflict at 00:48 and MX manual p. 72 vs technical manual 06.010.01 p. 5. Front connector box scope also requires confirmation."
+}

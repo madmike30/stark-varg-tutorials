@@ -1,0 +1,498 @@
+{
+  "slug": "remove-and-install-swingarm-stark-future",
+  "title": "DRAFT - Evidence only - Original MX",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "video_url": "https://www.youtube.com/watch?v=CerLvHreJ-Q",
+  "source_sha256": "3d752121b66557aa7210f354bed8cfbb8e33e8378fc8a20d7843bdc043fe3fd6",
+  "status": "blocked",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-swingarm-stark-future.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf"
+  ],
+  "preparation": [
+    "Not for service."
+  ],
+  "critical_checks": [
+    "Resolve conflicting evidence."
+  ],
+  "frames": [
+    {
+      "name": "step_01_chain-tool",
+      "title": "Chain tool",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 12.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_02_link-pin",
+      "title": "Link pin",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 18.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_second-pin",
+      "title": "Second pin",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 24.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_master-link",
+      "title": "Master link",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 30.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_rear-sprocket",
+      "title": "Rear sprocket",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 36.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_lower-chain",
+      "title": "Lower chain",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 42.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_axle-nut",
+      "title": "Axle nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 48.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_axle-inward",
+      "title": "Axle inward",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 54.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_axle-withdrawal",
+      "title": "Axle withdrawal",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 60.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_wheel-removal",
+      "title": "Wheel removal",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 66.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_pedal-spring",
+      "title": "Pedal spring",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 72.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_brake-pump-bolts",
+      "title": "Brake pump bolts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 78.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_brake-assembly",
+      "title": "Brake assembly",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 84.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_brake-hose",
+      "title": "Brake hose",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 90.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_mud-flap-screws",
+      "title": "Mud flap screws",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 96.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_flap-slides-forward",
+      "title": "Flap slides forward",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 102.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_protector",
+      "title": "Protector",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 108.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_protector-tool",
+      "title": "Protector tool",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 114.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_pull-rod-nuts",
+      "title": "Pull rod nuts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 120.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_opposite-side",
+      "title": "Opposite side",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 126.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_link-pivot",
+      "title": "Link pivot",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 132.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_second-pivot",
+      "title": "Second pivot",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 138.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_swingarm-lowered",
+      "title": "Swingarm lowered",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 144.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_clamp-bolt",
+      "title": "Clamp bolt",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 150.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_swingarm-axle",
+      "title": "Swingarm axle",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 156.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_swingarm-removal",
+      "title": "Swingarm removal",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 162.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_swingarm-alignment",
+      "title": "Swingarm alignment",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 174.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_axle-insertion",
+      "title": "Axle insertion",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 180.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_axle-torque",
+      "title": "Axle torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 186.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_clamp-torque",
+      "title": "Clamp torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 192.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_link-alignment",
+      "title": "Link alignment",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 198.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_pivot-bolt",
+      "title": "Pivot bolt",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 204.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_nut-fitting",
+      "title": "Nut fitting",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 210.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_lower-pivot",
+      "title": "Lower pivot",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 216.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_nut-torque",
+      "title": "Nut torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 222.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_second-nut",
+      "title": "Second nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 228.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_chain-protector",
+      "title": "Chain protector",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 234.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_mud-flap-return",
+      "title": "Mud flap return",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 240.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_screw-positioning",
+      "title": "Screw positioning",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 246.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_disputed-mud-flap-caption",
+      "title": "Disputed mud flap caption",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 252.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_brake-line-bracket",
+      "title": "Brake line bracket",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 258.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_hose-routing",
+      "title": "Hose routing",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 264.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_master-cylinder",
+      "title": "Master cylinder",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 270.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_cylinder-bolts",
+      "title": "Cylinder bolts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 276.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_second-fastener",
+      "title": "Second fastener",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 282.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_pedal-link",
+      "title": "Pedal link",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 288.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_link-bolt",
+      "title": "Link bolt",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 294.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_wheel",
+      "title": "Wheel",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 300.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_axle",
+      "title": "Axle",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 306.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_adjuster",
+      "title": "Adjuster",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 312.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_51_nut-seating",
+      "title": "Nut seating",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 318.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_52_chain-routing",
+      "title": "Chain routing",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 324.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_53_master-link",
+      "title": "Master link",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 330.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_54_tool-press",
+      "title": "Tool press",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 336.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_55_cloth",
+      "title": "Cloth",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 342.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_56_axle-torque",
+      "title": "Axle torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 348.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_57_cloth-removal",
+      "title": "Cloth removal",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 354.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_58_brake-check-reminder",
+      "title": "Brake check reminder",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 360.0,
+      "section": "Preparation",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear mud flap torque caption at 04:12 differs from 01.012.01 p. 3. The MX owner table p. 73 agrees with the film. Resolve the specific hardware before service."
+}

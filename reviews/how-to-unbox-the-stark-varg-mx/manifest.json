@@ -1,0 +1,937 @@
+{
+  "slug": "how-to-unbox-the-stark-varg-mx",
+  "video_url": "https://www.youtube.com/watch?v=NN7uaOUArxw",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-unbox-the-stark-varg-mx.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Unboxing evidence - blocked - Original MX",
+  "source_sha256": "06966e3d19f632716893d289c91d755705adc955b09d4ad40bc30314201cd644",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=45",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=51",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Historical assembly comparison only. Do not assemble or ride from this draft. Brake clamp specifications differ between the recording and the MX owner manual. Some shown hardware may be variant-specific. Manual pp. 45-46 and 55 discuss supplied tools, inventory and two-person handling."
+  ],
+  "critical_checks": [
+    "Resolve the exact fasteners with Stark before using any values. MX manual pp. 51 and 58 require unrestricted brake lever travel and brake operation checks. The footage does not document every individual fastener or both footpegs."
+  ],
+  "frames": [
+    {
+      "name": "step_01_delivery",
+      "timestamp": 4.0,
+      "title": "Delivery",
+      "body": "The motorcycle is still boxed on its pallet.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX owners manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=45"
+        }
+      ]
+    },
+    {
+      "name": "step_02_outer-restraints",
+      "timestamp": 8.0,
+      "title": "Outer restraints",
+      "body": "The carton has two vertical shipping bands.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_first-band-release",
+      "timestamp": 13.0,
+      "title": "First band release",
+      "body": "The operator cuts the first shipping restraint.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_second-band-release",
+      "timestamp": 16.0,
+      "title": "Second band release",
+      "body": "The remaining band is cut.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_lower-restraint",
+      "timestamp": 20.0,
+      "title": "Lower restraint",
+      "body": "The operator frees the wrapping at the pallet.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_carton-lift",
+      "timestamp": 24.0,
+      "title": "Carton lift",
+      "body": "Two people support opposite ends of the box.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_carton-removal",
+      "timestamp": 28.0,
+      "title": "Carton removal",
+      "body": "Both lift the outer carton clear together.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_contents-check",
+      "timestamp": 32.0,
+      "title": "Contents check",
+      "body": "The front packaging and stand are exposed. The full inventory appears in the owner manual on p. 46.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_tool-package",
+      "timestamp": 36.0,
+      "title": "Tool package",
+      "body": "The toolbox is secured along the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_upper-strap",
+      "timestamp": 39.0,
+      "title": "Upper strap",
+      "body": "The operator releases the upper restraint.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_lower-strap",
+      "timestamp": 40.0,
+      "title": "Lower strap",
+      "body": "The second restraint comes away from the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_toolbox-removal",
+      "timestamp": 44.0,
+      "title": "Toolbox removal",
+      "body": "The packaged tool set is carried to the bench.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_toolbox-opening",
+      "timestamp": 48.0,
+      "title": "Toolbox opening",
+      "body": "The lid is opened and loose documents become visible.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_tool-check",
+      "timestamp": 52.0,
+      "title": "Tool check",
+      "body": "The tool set is shown after the paperwork is moved.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_assembly-reference",
+      "timestamp": 56.0,
+      "title": "Assembly reference",
+      "body": "The camera shows the QR code used to open the assembly information.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_packed-fender",
+      "timestamp": 60.0,
+      "title": "Packed fender",
+      "body": "The front fender rests on the rear wheel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_fender-release",
+      "timestamp": 65.0,
+      "title": "Fender release",
+      "body": "The operator takes the wrapped fender off the rear tire.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_fender-moved-clear",
+      "timestamp": 67.0,
+      "title": "Fender moved clear",
+      "body": "The wrapped part is carried away.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_handlebar-carton",
+      "timestamp": 72.0,
+      "title": "Handlebar carton",
+      "body": "The long box is strapped across the motorcycle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_seat-restraint",
+      "timestamp": 75.0,
+      "title": "Seat restraint",
+      "body": "The strap around the box and seat is pulled free.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_packaged-controls",
+      "timestamp": 79.0,
+      "title": "Packaged controls",
+      "body": "The operator supports the brake assembly as the carton is lifted.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_freeing-the-carton",
+      "timestamp": 80.0,
+      "title": "Freeing the carton",
+      "body": "The connected control is moved clear without detaching the hose.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_carton-opening",
+      "timestamp": 84.0,
+      "title": "Carton opening",
+      "body": "The operator removes the tape on the bench.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_small-box",
+      "timestamp": 89.0,
+      "title": "Small box",
+      "body": "A separate small box is moved out of the handlebar packaging.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_handlebar-wrapping",
+      "timestamp": 92.0,
+      "title": "Handlebar wrapping",
+      "body": "The paper is peeled off the bar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_number-plate-fastener",
+      "timestamp": 100.0,
+      "title": "Number plate fastener",
+      "body": "The technician unscrews the upper fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_number-plate-removal",
+      "timestamp": 105.0,
+      "title": "Number plate removal",
+      "body": "The plate comes off. The manual p. 48 also calls out releasing the brake line.",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_plate-set-aside",
+      "timestamp": 108.0,
+      "title": "Plate set aside",
+      "body": "The front clamp area is now accessible.",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_connector-lid-screw",
+      "timestamp": 112.0,
+      "title": "Connector lid screw",
+      "body": "The driver engages a small screw at the upper triple clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_cover-hardware",
+      "timestamp": 116.0,
+      "title": "Cover hardware",
+      "body": "The operator continues loosening the connector lid hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_cover-release",
+      "timestamp": 120.0,
+      "title": "Cover release",
+      "body": "The connector box lid is unclipped by hand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_exposed-plugs",
+      "timestamp": 124.0,
+      "title": "Exposed plugs",
+      "body": "The uncovered sockets are visible between the fork tubes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_docking-station-bolts",
+      "timestamp": 128.0,
+      "title": "Docking station bolts",
+      "body": "The tool engages a bolt inside the dock. Manual p. 49 specifies four bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_dock-fastener-detail",
+      "timestamp": 129.0,
+      "title": "Dock fastener detail",
+      "body": "This view shows another position in the same mounting pattern.",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_upper-mounting-pair",
+      "timestamp": 132.0,
+      "title": "Upper mounting pair",
+      "body": "The driver is at the far end of the dock. The footage does not establish all four removals independently.",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_transport-bar-removal",
+      "timestamp": 136.0,
+      "title": "Transport bar removal",
+      "body": "The dock and shipping tube are lifted off the clamps.",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_handlebar-placement",
+      "timestamp": 138.0,
+      "title": "Handlebar placement",
+      "body": "The handlebar is placed on the clamps. The throttle orientation is specified on p. 50.",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_dock-placement",
+      "timestamp": 141.0,
+      "title": "Dock placement",
+      "body": "The dock is positioned on top of the bar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_mounting-bolt-installation",
+      "timestamp": 144.0,
+      "title": "Mounting bolt installation",
+      "body": "The operator starts fastening the dock at the near end.",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_dock-hardware",
+      "timestamp": 148.0,
+      "title": "Dock hardware",
+      "body": "The driver is repositioned inside the dock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_handlebar-positioning",
+      "timestamp": 152.0,
+      "title": "Handlebar positioning",
+      "body": "The assembly is held steady before final tightening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_engraved-sequence",
+      "timestamp": 156.0,
+      "title": "Engraved sequence",
+      "body": "The video refers to the four numbered mounting positions. The complete order is not legible in this frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_dock-fastening-complete",
+      "timestamp": 160.0,
+      "title": "Dock fastening complete",
+      "body": "The operator puts the driver aside.",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_lead-routing",
+      "timestamp": 164.0,
+      "title": "Lead routing",
+      "body": "The first plug is presented below the triple clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_plug-alignment",
+      "timestamp": 168.0,
+      "title": "Plug alignment",
+      "body": "A second connector is aligned with its socket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_harness-connection",
+      "timestamp": 172.0,
+      "title": "Harness connection",
+      "body": "The technician continues connecting leads. Page 52 identifies the dock, throttle and switch circuits.",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_final-plug",
+      "timestamp": 176.0,
+      "title": "Final plug",
+      "body": "The remaining connector is pressed into place.",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_plug-retention",
+      "timestamp": 180.0,
+      "title": "Plug retention",
+      "body": "The plugs are seated in the connectors box.",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_box-lid",
+      "timestamp": 184.0,
+      "title": "Box lid",
+      "body": "The cover returns over the connectors.",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_lid-screw-installation",
+      "timestamp": 188.0,
+      "title": "Lid screw installation",
+      "body": "The tool engages a cover screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_51_connector-fastener-scope",
+      "timestamp": 196.0,
+      "title": "Connector fastener scope",
+      "body": "The front lid operation corresponds to 06.030.07 p. 4. The owner table p. 72 has a differently described connectors box entry. Applicability needs confirmation.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_52_brake-clamp-loosening",
+      "timestamp": 203.0,
+      "title": "Brake clamp loosening",
+      "body": "The operator opens the first lever clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_53_clamp-half-removal",
+      "timestamp": 208.0,
+      "title": "Clamp half removal",
+      "body": "The cap is lifted away from the lever assembly.",
+      "reviewed": true
+    },
+    {
+      "name": "step_54_front-lever-placement",
+      "timestamp": 211.0,
+      "title": "Front lever placement",
+      "body": "The first lever is positioned beside the throttle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_55_clamp-hardware-installation",
+      "timestamp": 212.0,
+      "title": "Clamp hardware installation",
+      "body": "The technician starts the clamp hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_56_disputed-brake-clamp-value",
+      "timestamp": 216.0,
+      "title": "Disputed brake clamp value",
+      "body": "The video caption conflicts with the MX owner manual pp. 51 and 73. Do not use this recording as a torque reference.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_57_lever-travel",
+      "timestamp": 221.0,
+      "title": "Lever travel",
+      "body": "The technician checks lever movement by hand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_58_other-brake-assembly",
+      "timestamp": 224.0,
+      "title": "Other brake assembly",
+      "body": "The recording shows a second hand brake. Manual p. 51 limits this to hand-operated rear brake versions.",
+      "reviewed": true
+    },
+    {
+      "name": "step_59_second-lever-placement",
+      "timestamp": 228.0,
+      "title": "Second lever placement",
+      "body": "The clamp is positioned on the opposite side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_60_second-clamp-fastening",
+      "timestamp": 230.0,
+      "title": "Second clamp fastening",
+      "body": "The technician fastens the second lever. The same unresolved applicability issue remains.",
+      "reviewed": true
+    },
+    {
+      "name": "step_61_pallet-restraints",
+      "timestamp": 236.0,
+      "title": "Pallet restraints",
+      "body": "A lower strap is released.",
+      "reviewed": true
+    },
+    {
+      "name": "step_62_opposite-strap",
+      "timestamp": 240.0,
+      "title": "Opposite strap",
+      "body": "The operator releases the restraint on the opposite side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_63_strap-removal",
+      "timestamp": 242.0,
+      "title": "Strap removal",
+      "body": "The loose webbing is pulled out from under the bike.",
+      "reviewed": true
+    },
+    {
+      "name": "step_64_rear-wheel-repositioning",
+      "timestamp": 248.0,
+      "title": "Rear wheel repositioning",
+      "body": "The rear tire is moved toward the edge of the pallet.",
+      "reviewed": true
+    },
+    {
+      "name": "step_65_charger-box-extraction",
+      "timestamp": 252.0,
+      "title": "Charger box extraction",
+      "body": "The operator slides the box out from under the motorcycle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_66_charger-box-latch",
+      "timestamp": 258.0,
+      "title": "Charger box latch",
+      "body": "The operator opens the latch.",
+      "reviewed": true
+    },
+    {
+      "name": "step_67_charger-lid",
+      "timestamp": 260.0,
+      "title": "Charger lid",
+      "body": "The open lid reveals a cardboard hardware box.",
+      "reviewed": true
+    },
+    {
+      "name": "step_68_hardware-removal",
+      "timestamp": 262.0,
+      "title": "Hardware removal",
+      "body": "The small package is pulled out of the charger.",
+      "reviewed": true
+    },
+    {
+      "name": "step_69_hardware-sorting",
+      "timestamp": 268.0,
+      "title": "Hardware sorting",
+      "body": "The fasteners are removed from their packaging.",
+      "reviewed": true
+    },
+    {
+      "name": "step_70_spacers-and-hardware",
+      "timestamp": 272.0,
+      "title": "Spacers and hardware",
+      "body": "Two wheel spacers sit beside the small fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_71_remaining-wrapped-parts",
+      "timestamp": 274.0,
+      "title": "Remaining wrapped parts",
+      "body": "The cardboard box is now empty.",
+      "reviewed": true
+    },
+    {
+      "name": "step_72_charger-closure",
+      "timestamp": 276.0,
+      "title": "Charger closure",
+      "body": "The lid is secured.",
+      "reviewed": true
+    },
+    {
+      "name": "step_73_front-packaging-restraint",
+      "timestamp": 280.0,
+      "title": "Front packaging restraint",
+      "body": "The strap around the front assembly is released.",
+      "reviewed": true
+    },
+    {
+      "name": "step_74_webbing-removal",
+      "timestamp": 282.0,
+      "title": "Webbing removal",
+      "body": "The loose restraint is drawn through the stand opening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_75_stand-frame-removal",
+      "timestamp": 288.0,
+      "title": "Stand frame removal",
+      "body": "The stand shell is moved clear of the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_76_stand-orientation",
+      "timestamp": 296.0,
+      "title": "Stand orientation",
+      "body": "The operator uses a soft work surface for the stand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_77_charger-installation",
+      "timestamp": 300.0,
+      "title": "Charger installation",
+      "body": "The charger slides into the metal stand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_78_door-orientation",
+      "timestamp": 304.0,
+      "title": "Door orientation",
+      "body": "The lid faces the left of the stand as described on p. 54.",
+      "reviewed": true
+    },
+    {
+      "name": "step_79_stand-holes",
+      "timestamp": 310.0,
+      "title": "Stand holes",
+      "body": "The four mounting positions are shown.",
+      "reviewed": true
+    },
+    {
+      "name": "step_80_stand-fastening",
+      "timestamp": 312.0,
+      "title": "Stand fastening",
+      "body": "A driver engages the charger mounting hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_81_mounting-pattern",
+      "timestamp": 314.0,
+      "title": "Mounting pattern",
+      "body": "The video shows the underside. Page 54 identifies four fasteners but individual final settings are not shown.",
+      "reviewed": true
+    },
+    {
+      "name": "step_82_upright-stand",
+      "timestamp": 320.0,
+      "title": "Upright stand",
+      "body": "The assembled stand is turned upright.",
+      "reviewed": true
+    },
+    {
+      "name": "step_83_stand-transfer",
+      "timestamp": 324.0,
+      "title": "Stand transfer",
+      "body": "The stand is brought alongside the pallet.",
+      "reviewed": true
+    },
+    {
+      "name": "step_84_stand-alignment",
+      "timestamp": 328.0,
+      "title": "Stand alignment",
+      "body": "The top of the stand is aligned with the skid plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_85_transport-fixture",
+      "timestamp": 330.0,
+      "title": "Transport fixture",
+      "body": "The operator reaches down to the wooden front axle support.",
+      "reviewed": true
+    },
+    {
+      "name": "step_86_assistance",
+      "timestamp": 332.0,
+      "title": "Assistance",
+      "body": "A second person steadies the bike during the move.",
+      "reviewed": true
+    },
+    {
+      "name": "step_87_front-lift",
+      "timestamp": 336.0,
+      "title": "Front lift",
+      "body": "The front of the bike is shifted onto the stand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_88_rear-lift",
+      "timestamp": 338.0,
+      "title": "Rear lift",
+      "body": "The other operator repositions the rear wheel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_89_balance-check",
+      "timestamp": 340.0,
+      "title": "Balance check",
+      "body": "Both operators steady the bike on its skid plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_90_pallet-removal",
+      "timestamp": 344.0,
+      "title": "Pallet removal",
+      "body": "The wooden delivery base is lifted clear.",
+      "reviewed": true
+    },
+    {
+      "name": "step_91_axle-clamp-release",
+      "timestamp": 352.0,
+      "title": "Axle clamp release",
+      "body": "The socket engages the clamp at the fork bottom.",
+      "reviewed": true
+    },
+    {
+      "name": "step_92_axle-withdrawal",
+      "timestamp": 356.0,
+      "title": "Axle withdrawal",
+      "body": "The operator draws the axle out of the transport block.",
+      "reviewed": true
+    },
+    {
+      "name": "step_93_wooden-holder-removal",
+      "timestamp": 361.0,
+      "title": "Wooden holder removal",
+      "body": "The support is held as it comes away from the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_94_fork-wrapping-release",
+      "timestamp": 364.0,
+      "title": "Fork wrapping release",
+      "body": "Protective wrapping is loosened.",
+      "reviewed": true
+    },
+    {
+      "name": "step_95_fork-packaging-removal",
+      "timestamp": 370.0,
+      "title": "Fork packaging removal",
+      "body": "The wrapping is pulled away from the tubes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_96_caliper-view",
+      "timestamp": 378.0,
+      "title": "Caliper view",
+      "body": "The shot shows the brake pad gap before the disc is fitted.",
+      "reviewed": true
+    },
+    {
+      "name": "step_97_spacer-pair",
+      "timestamp": 380.0,
+      "title": "Spacer pair",
+      "body": "The two wheel spacers are laid out together.",
+      "reviewed": true
+    },
+    {
+      "name": "step_98_disc-side-spacer",
+      "timestamp": 384.0,
+      "title": "Disc side spacer",
+      "body": "The operator fits a spacer into the hub on the disc side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_99_other-spacer",
+      "timestamp": 388.0,
+      "title": "Other spacer",
+      "body": "The second spacer goes into the other side of the hub.",
+      "reviewed": true
+    },
+    {
+      "name": "step_100_wheel-positioning",
+      "timestamp": 392.0,
+      "title": "Wheel positioning",
+      "body": "The front wheel rolls between the fork protectors.",
+      "reviewed": true
+    },
+    {
+      "name": "step_101_disc-alignment",
+      "timestamp": 394.0,
+      "title": "Disc alignment",
+      "body": "The operator aligns the wheel. Page 57 requires the disc between the front brake pads. The close clearance is not visible.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_102_axle-alignment",
+      "timestamp": 398.0,
+      "title": "Axle alignment",
+      "body": "The operator aligns the hub and fork with the axle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_103_axle-insertion",
+      "timestamp": 400.0,
+      "title": "Axle insertion",
+      "body": "The axle passes through the fork and hub.",
+      "reviewed": true
+    },
+    {
+      "name": "step_104_axle-lock-fitting",
+      "timestamp": 408.0,
+      "title": "Axle lock fitting",
+      "body": "The operator starts the lock fastener by hand.",
+      "reviewed": true
+    },
+    {
+      "name": "step_105_temporary-right-clamp-setting",
+      "timestamp": 412.0,
+      "title": "Temporary right clamp setting",
+      "body": "The video shows temporary retention on the right fork before the axle lock. This stage differs from final clamp tightening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_106_axle-lock-tightening",
+      "timestamp": 420.0,
+      "title": "Axle lock tightening",
+      "body": "The socket is on the wheel axle lock fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_107_right-clamp-release",
+      "timestamp": 426.0,
+      "title": "Right clamp release",
+      "body": "The operator loosens the temporarily secured right fork clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_108_wheel-spin-and-braking",
+      "timestamp": 432.0,
+      "title": "Wheel spin and braking",
+      "body": "The wheel is spun by hand. Page 58 calls for repeated brake lever applications. Individual squeezes are not clear here.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_109_final-clamp-operation",
+      "timestamp": 436.0,
+      "title": "Final clamp operation",
+      "body": "The caption identifies two fasteners on each fork. This angle shows one side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_110_opposite-clamp",
+      "timestamp": 440.0,
+      "title": "Opposite clamp",
+      "body": "A frontal view shows work on the opposite fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_111_fender-mounting-area",
+      "timestamp": 446.0,
+      "title": "Fender mounting area",
+      "body": "The technician prepares the underside of the lower clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_112_mounting-hardware",
+      "timestamp": 450.0,
+      "title": "Mounting hardware",
+      "body": "The underside view shows the mounting area. The manual p. 58 also specifies the washers inside the fender.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_113_fender-placement",
+      "timestamp": 454.0,
+      "title": "Fender placement",
+      "body": "The fender is positioned between the fork tubes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_114_fender-fasteners",
+      "timestamp": 458.0,
+      "title": "Fender fasteners",
+      "body": "The driver engages the underside hardware. Page 59 specifies four bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_115_fender-fastening",
+      "timestamp": 464.0,
+      "title": "Fender fastening",
+      "body": "The operator continues securing the fender from below.",
+      "reviewed": true
+    },
+    {
+      "name": "step_116_brake-hose-placement",
+      "timestamp": 470.0,
+      "title": "Brake hose placement",
+      "body": "The hose is positioned at the back of the number plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_117_plate-retainers",
+      "timestamp": 474.0,
+      "title": "Plate retainers",
+      "body": "The operator guides the brake hose into the retainers.",
+      "reviewed": true
+    },
+    {
+      "name": "step_118_plate-positioning",
+      "timestamp": 476.0,
+      "title": "Plate positioning",
+      "body": "The plate seats above the fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_119_upper-plate-bolt",
+      "timestamp": 480.0,
+      "title": "Upper plate bolt",
+      "body": "The upper bolt is secured to the triple clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_120_footpeg-spindle",
+      "timestamp": 490.0,
+      "title": "Footpeg spindle",
+      "body": "The operator loosens the spindle on the chain side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_121_footpeg-alignment",
+      "timestamp": 494.0,
+      "title": "Footpeg alignment",
+      "body": "The peg is held in the frame recess with the teeth upward.",
+      "reviewed": true
+    },
+    {
+      "name": "step_122_spindle-installation",
+      "timestamp": 496.0,
+      "title": "Spindle installation",
+      "body": "The operator aligns the spindle with the footpeg.",
+      "reviewed": true
+    },
+    {
+      "name": "step_123_spindle-fastening",
+      "timestamp": 500.0,
+      "title": "Spindle fastening",
+      "body": "The tool engages the spindle from below. Page 61 specifies repeating this operation on the opposite side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_124_phone-packaging",
+      "timestamp": 504.0,
+      "title": "Phone packaging",
+      "body": "The operator takes the phone from its packaging.",
+      "reviewed": true
+    },
+    {
+      "name": "step_125_phone-placement",
+      "timestamp": 510.0,
+      "title": "Phone placement",
+      "body": "The phone is aligned with the handlebar dock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_126_dock-seating",
+      "timestamp": 512.0,
+      "title": "Dock seating",
+      "body": "The phone is pressed into the docking station.",
+      "reviewed": true
+    },
+    {
+      "name": "step_127_final-view",
+      "timestamp": 514.0,
+      "title": "Final view",
+      "body": "This is a finished-bike view. It does not demonstrate the second footpeg installation or a pre-ride check.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Brake clamp torque conflict at 03:36 vs MX manual pp. 51 and 73. Front connector box scope also requires confirmation."
+}

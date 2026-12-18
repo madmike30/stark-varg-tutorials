@@ -1,0 +1,608 @@
+{
+  "slug": "remove-and-install-right-side-plate-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=30UH5FZOhwA",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-right-side-plate-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Right side plate evidence - blocked - Original MX",
+  "source_sha256": "24f108f8d137e845f4f5d7fbfc6dfc38b4e4e57fda42af55e6f100fce295eb20",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Historical evidence only. The spoiler side bolt overlay conflicts with both manufacturer manuals. Do not use these images as tightening instructions. Technical manual 01.007.01 lists TRX 30 and TRX 45 for the spoiler, protective gear, power off and charger disconnected."
+  ],
+  "critical_checks": [
+    "Resolve the side bolt conflict for this exact motorcycle. The metal frame plate and the red spoiler use different fasteners. The final caption requires checking brake operation before riding."
+  ],
+  "frames": [
+    {
+      "name": "step_01_front-mounting-points",
+      "timestamp": 6.0,
+      "title": "Front mounting points",
+      "body": "The technician accesses the front of the spoiler from beside the fork.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Spoiler assembly manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_02_front-bolt-removal",
+      "timestamp": 8.0,
+      "title": "Front bolt removal",
+      "body": "The socket engages a front fastener. Section 01.007.01 p. 3 identifies two per side. The recording does not isolate all four.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_rear-center-bolt",
+      "timestamp": 13.0,
+      "title": "Rear center bolt",
+      "body": "The driver is placed under the rear of the seat.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_center-bolt-removal",
+      "timestamp": 15.0,
+      "title": "Center bolt removal",
+      "body": "The central fastener is released from below. The two adjacent holes are separate.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.52,
+        "y": 0.38,
+        "label": "Rear center"
+      }
+    },
+    {
+      "name": "step_05_side-mounting-point",
+      "timestamp": 18.0,
+      "title": "Side mounting point",
+      "body": "The wrench engages the lower tip of the red panel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_side-bolt-removal",
+      "timestamp": 23.0,
+      "title": "Side bolt removal",
+      "body": "The side fastener is withdrawn. Manual 01.007.01 identifies one on each side. Only the near side is clear.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "label": "Panel bolt"
+      }
+    },
+    {
+      "name": "step_07_panel-release",
+      "timestamp": 27.0,
+      "title": "Panel release",
+      "body": "The operator pulls the side panel outward to disengage the clip.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_assembly-lift",
+      "timestamp": 29.0,
+      "title": "Assembly lift",
+      "body": "The seat and spoiler move backward and upward together.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_assembly-removal",
+      "timestamp": 30.0,
+      "title": "Assembly removal",
+      "body": "The unit clears the exposed subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_lower-rear-fender-access",
+      "timestamp": 33.0,
+      "title": "Lower rear fender access",
+      "body": "The operator reaches under the exposed rear bodywork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_lower-fender-side-fasteners",
+      "timestamp": 35.0,
+      "title": "Lower fender side fasteners",
+      "body": "The driver is applied to a mounting point at the side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_lower-fender-underside",
+      "timestamp": 43.0,
+      "title": "Lower fender underside",
+      "body": "A fastener is removed from beneath the fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_lower-fender-removal",
+      "timestamp": 48.0,
+      "title": "Lower fender removal",
+      "body": "The lower fender separates from the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_upper-shock-mount",
+      "timestamp": 53.0,
+      "title": "Upper shock mount",
+      "body": "The wrench loosens the upper lock nut below the routed lines.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_lower-shock-mount",
+      "timestamp": 60.0,
+      "title": "Lower shock mount",
+      "body": "The tool is repositioned at the lower linkage fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_upper-lock-nut-removal",
+      "timestamp": 63.0,
+      "title": "Upper lock nut removal",
+      "body": "The operator removes hardware from the upper mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_upper-bolt-release",
+      "timestamp": 65.0,
+      "title": "Upper bolt release",
+      "body": "The shock eye becomes free of its upper mounting bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_lower-lock-nut-removal",
+      "timestamp": 68.0,
+      "title": "Lower lock nut removal",
+      "body": "The technician reaches behind the linkage for the lower hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_lower-bolt-removal",
+      "timestamp": 73.0,
+      "title": "Lower bolt removal",
+      "body": "The camera shows the exposed bore at the lower mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_subframe-clearance",
+      "timestamp": 75.0,
+      "title": "Subframe clearance",
+      "body": "The technician moves the subframe aside and supports it.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_shock-removal",
+      "timestamp": 77.0,
+      "title": "Shock removal",
+      "body": "The shock is withdrawn through the cleared opening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_subframe-position",
+      "timestamp": 80.0,
+      "title": "Subframe position",
+      "body": "The caption calls for the subframe to rest in its slots. The contact points are not visible.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_23_brake-pedal-tip",
+      "timestamp": 81.0,
+      "title": "Brake pedal tip",
+      "body": "The operator supports the serrated tip while releasing its mounting screws.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_pedal-tip-removal",
+      "timestamp": 83.0,
+      "title": "Pedal tip removal",
+      "body": "The tip separates from the pedal arm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_lower-pump-mounting-bolt",
+      "timestamp": 85.0,
+      "title": "Lower pump mounting bolt",
+      "body": "A driver loosens the lower fastener on the foot brake master cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_upper-pump-mounting-bolt",
+      "timestamp": 88.0,
+      "title": "Upper pump mounting bolt",
+      "body": "The driver is repositioned at the other mounting point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_brake-linkage",
+      "timestamp": 90.0,
+      "title": "Brake linkage",
+      "body": "The lower connection is visible. Its exact release is obscured.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_28_cylinder-release",
+      "timestamp": 93.0,
+      "title": "Cylinder release",
+      "body": "The cylinder lifts free of the plate with the hydraulic line still connected.",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_cylinder-support",
+      "timestamp": 95.0,
+      "title": "Cylinder support",
+      "body": "The cylinder is moved aside and supported.",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_lower-side-plate-bolt",
+      "timestamp": 98.0,
+      "title": "Lower side plate bolt",
+      "body": "The wrench is positioned beneath the footpeg.",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_lower-bolt-release",
+      "timestamp": 103.0,
+      "title": "Lower bolt release",
+      "body": "The operator loosens the bottom plate hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_middle-bolt-release",
+      "timestamp": 108.0,
+      "title": "Middle bolt release",
+      "body": "The tool engages the recessed side mounting point behind the plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_upper-bolt-release",
+      "timestamp": 113.0,
+      "title": "Upper bolt release",
+      "body": "A socket reaches the top plate mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_upper-mount-separation",
+      "timestamp": 118.0,
+      "title": "Upper mount separation",
+      "body": "The top mounting tube and plate separate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_plate-withdrawal",
+      "timestamp": 123.0,
+      "title": "Plate withdrawal",
+      "body": "The operator attempts hand removal of the metal plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_stuck-plate-detail",
+      "timestamp": 128.0,
+      "title": "Stuck plate detail",
+      "body": "The clip shows use of a rubber mallet when hand removal is insufficient.",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_plate-removed",
+      "timestamp": 130.0,
+      "title": "Plate removed",
+      "body": "The mounting area is exposed with the cylinder supported beside it.",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_plate-placement",
+      "timestamp": 136.0,
+      "title": "Plate placement",
+      "body": "The replacement plate is positioned beside the motor cover.",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_upper-alignment",
+      "timestamp": 141.0,
+      "title": "Upper alignment",
+      "body": "The upper tube is brought into line with the plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_plate-seating",
+      "timestamp": 148.0,
+      "title": "Plate seating",
+      "body": "The operator supports the plate as it is seated.",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_top-bolt-fastening",
+      "timestamp": 153.0,
+      "title": "Top bolt fastening",
+      "body": "The socket engages the upper metal plate mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_middle-bolt-fastening",
+      "timestamp": 158.0,
+      "title": "Middle bolt fastening",
+      "body": "The wrench is on the middle fastener. The owner table lists the top and middle bolts together.",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_bottom-bolt-fastening",
+      "timestamp": 163.0,
+      "title": "Bottom bolt fastening",
+      "body": "The wrench is below the footpeg. This is the bottom metal plate bolt, distinct from the red bodywork bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_brake-cylinder-placement",
+      "timestamp": 166.0,
+      "title": "Brake cylinder placement",
+      "body": "The cylinder is returned to its mounting face.",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_brake-cylinder-alignment",
+      "timestamp": 171.0,
+      "title": "Brake cylinder alignment",
+      "body": "The operator holds the cylinder against the plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_upper-cylinder-bolt",
+      "timestamp": 173.0,
+      "title": "Upper cylinder bolt",
+      "body": "The driver starts the upper mounting fastener.",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_lower-cylinder-bolt",
+      "timestamp": 176.0,
+      "title": "Lower cylinder bolt",
+      "body": "The second fastener is engaged at the lower mounting hole.",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_cylinder-bolt-tightening",
+      "timestamp": 181.0,
+      "title": "Cylinder bolt tightening",
+      "body": "The tool tightens a mounting bolt. The master cylinder has separate specifications from the brake pedal tip.",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_brake-pedal-linkage",
+      "timestamp": 186.0,
+      "title": "Brake pedal linkage",
+      "body": "The operator aligns the link under the cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_link-installation",
+      "timestamp": 193.0,
+      "title": "Link installation",
+      "body": "The link hardware is positioned at the brake pedal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_51_link-fastener",
+      "timestamp": 198.0,
+      "title": "Link fastener",
+      "body": "The driver engages the linkage.",
+      "reviewed": true
+    },
+    {
+      "name": "step_52_link-tightening",
+      "timestamp": 203.0,
+      "title": "Link tightening",
+      "body": "The linkage bolt is tightened while the operator supports the pedal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_53_pedal-tip-placement",
+      "timestamp": 206.0,
+      "title": "Pedal tip placement",
+      "body": "The serrated brake pedal tip returns to the end of the pedal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_54_pedal-tip-bolts",
+      "timestamp": 208.0,
+      "title": "Pedal tip bolts",
+      "body": "The driver engages a tip screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_55_tip-fastening",
+      "timestamp": 211.0,
+      "title": "Tip fastening",
+      "body": "The tool is moved to the remaining screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_56_subframe-clearance",
+      "timestamp": 215.0,
+      "title": "Subframe clearance",
+      "body": "The technician supports the subframe away from the shock opening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_57_shock-positioning",
+      "timestamp": 221.0,
+      "title": "Shock positioning",
+      "body": "The upper shock eye is brought into line with the frame mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_58_upper-shock-bolt",
+      "timestamp": 223.0,
+      "title": "Upper shock bolt",
+      "body": "The bolt is inserted at the top of the shock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_59_upper-shock-lock-nut",
+      "timestamp": 230.0,
+      "title": "Upper shock lock nut",
+      "body": "The tool engages the upper fastener with the cables above it.",
+      "reviewed": true
+    },
+    {
+      "name": "step_60_upper-shock-tightening",
+      "timestamp": 233.0,
+      "title": "Upper shock tightening",
+      "body": "The wrench tightens the upper lock nut.",
+      "reviewed": true
+    },
+    {
+      "name": "step_61_lower-shock-bolt",
+      "timestamp": 238.0,
+      "title": "Lower shock bolt",
+      "body": "The operator reaches under the motorcycle to install the bottom bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_62_lower-shock-lock-nut",
+      "timestamp": 243.0,
+      "title": "Lower shock lock nut",
+      "body": "The lock nut is positioned at the linkage.",
+      "reviewed": true
+    },
+    {
+      "name": "step_63_lower-shock-tightening",
+      "timestamp": 245.0,
+      "title": "Lower shock tightening",
+      "body": "The wrench tightens the bottom lock nut.",
+      "reviewed": true
+    },
+    {
+      "name": "step_64_lower-fender-placement",
+      "timestamp": 248.0,
+      "title": "Lower fender placement",
+      "body": "The technician brings the lower rear fender to the seat frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_65_lower-fender-alignment",
+      "timestamp": 251.0,
+      "title": "Lower fender alignment",
+      "body": "The red fender is aligned with its mounts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_66_side-attachment",
+      "timestamp": 253.0,
+      "title": "Side attachment",
+      "body": "The driver engages the side fixing point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_67_underside-fastening",
+      "timestamp": 258.0,
+      "title": "Underside fastening",
+      "body": "The tool reaches the fasteners beneath the rear fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_68_lower-fender-seated",
+      "timestamp": 263.0,
+      "title": "Lower fender seated",
+      "body": "The operator finishes the lower fender work before the seat returns.",
+      "reviewed": true
+    },
+    {
+      "name": "step_69_assembly-placement",
+      "timestamp": 266.0,
+      "title": "Assembly placement",
+      "body": "The seat and panels are moved over the frame. Manual 01.007.01 p. 4 specifies checking for trapped wiring and debris first.",
+      "reviewed": true
+    },
+    {
+      "name": "step_70_seat-alignment",
+      "timestamp": 267.0,
+      "title": "Seat alignment",
+      "body": "The unit slides forward and down toward its mounting points.",
+      "reviewed": true
+    },
+    {
+      "name": "step_71_rear-hole-alignment",
+      "timestamp": 269.0,
+      "title": "Rear hole alignment",
+      "body": "The technician presses on the seat to align the holes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_72_rear-center-bolt-installation",
+      "timestamp": 272.0,
+      "title": "Rear center bolt installation",
+      "body": "The fastener is started from below at the central rear hole.",
+      "reviewed": true
+    },
+    {
+      "name": "step_73_side-bolt-installation",
+      "timestamp": 275.0,
+      "title": "Side bolt installation",
+      "body": "The driver engages the tip of the red side panel. The opposite side is outside the shot.",
+      "reviewed": true
+    },
+    {
+      "name": "step_74_front-bolt-installation",
+      "timestamp": 278.0,
+      "title": "Front bolt installation",
+      "body": "The operator positions the front hardware beside the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_75_front-hardware-seating",
+      "timestamp": 281.0,
+      "title": "Front hardware seating",
+      "body": "The camera shows one fastener behind the fork tube. The four front bolts are not individually documented.",
+      "reviewed": true
+    },
+    {
+      "name": "step_76_rear-center-tightening",
+      "timestamp": 284.0,
+      "title": "Rear center tightening",
+      "body": "The wrench is on the center fastener beneath the seat. This is separate from the side bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_77_disputed-side-bolt-tightening",
+      "timestamp": 288.0,
+      "title": "Disputed side bolt tightening",
+      "body": "The video overlay conflicts with the MX owner table on p. 74 and 01.007.01 p. 4. The tool contacts the red spoiler panel bolt, not the lower metal side plate fastener.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_78_front-bolt-tightening",
+      "timestamp": 293.0,
+      "title": "Front bolt tightening",
+      "body": "The socket engages one of the front mounts. The camera does not show each individual bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_79_assembled-view",
+      "timestamp": 299.0,
+      "title": "Assembled view",
+      "body": "The completed bodywork is shown, without independent evidence for every fastener.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Spoiler side bolt conflict between historical film and both 01.007.01 p. 4 and MX owner manual p. 74."
+}

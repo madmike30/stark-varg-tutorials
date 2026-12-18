@@ -1,0 +1,181 @@
+{
+  "slug": "bleeding-the-cooling-system-stark-varg",
+  "status": "blocked",
+  "publication_blocked": true,
+  "title": "MX cooling bleed evidence",
+  "source_sha256": "5654c8c660a2e1415b7053fc06ba24c0390ec69bb1417dd185fc40428bd369ba",
+  "video_url": "https://www.youtube.com/watch?v=dZMHxFu8dU4",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf#page=4",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74"
+  ],
+  "block_reason": "At 02:07 the film shows 40 Nm for spoiler side fasteners. MX 01.007.01 (2024-08) p. 4 and MX owner manual Rev 9 p. 74 both specify 20 Nm. Block the contradictory overlay from publication. Cooling procedure points to the separate spoiler procedure. Do not infer 2023 video applicability across variants.",
+  "frames": [
+    {
+      "timestamp": 5,
+      "title": "Front fasteners in view"
+    },
+    {
+      "timestamp": 7,
+      "title": "Front bolt under the upper clamp"
+    },
+    {
+      "timestamp": 9,
+      "title": "Second view of the front hardware"
+    },
+    {
+      "timestamp": 12,
+      "title": "Rear center fastener"
+    },
+    {
+      "timestamp": 15,
+      "title": "Tool at the rear center fastener"
+    },
+    {
+      "timestamp": 17,
+      "title": "Side fasteners"
+    },
+    {
+      "timestamp": 22,
+      "title": "Side panel bolt close-up"
+    },
+    {
+      "timestamp": 27,
+      "title": "Side panel released"
+    },
+    {
+      "timestamp": 29,
+      "title": "Spoiler moving clear"
+    },
+    {
+      "timestamp": 33,
+      "title": "Coolant container"
+    },
+    {
+      "timestamp": 37,
+      "title": "Absorbent towel"
+    },
+    {
+      "timestamp": 40,
+      "title": "Radiator cap"
+    },
+    {
+      "timestamp": 45,
+      "title": "Cap removal"
+    },
+    {
+      "timestamp": 47,
+      "title": "Water pump flange hardware"
+    },
+    {
+      "timestamp": 50,
+      "title": "Flange screw loosening"
+    },
+    {
+      "timestamp": 55,
+      "title": "Warning against removing the screws"
+    },
+    {
+      "timestamp": 57,
+      "title": "Power switch"
+    },
+    {
+      "timestamp": 59,
+      "title": "Coolant at the pump"
+    },
+    {
+      "timestamp": 62,
+      "title": "Flow and pump sound note"
+    },
+    {
+      "timestamp": 64,
+      "title": "Flange held in place"
+    },
+    {
+      "timestamp": 67,
+      "title": "Lower flange fastener"
+    },
+    {
+      "timestamp": 68,
+      "title": "Lower flange fastener close-up"
+    },
+    {
+      "timestamp": 70,
+      "title": "Upper flange fastener"
+    },
+    {
+      "timestamp": 73,
+      "title": "Final flange fastener view"
+    },
+    {
+      "timestamp": 75,
+      "title": "Funnel at radiator"
+    },
+    {
+      "timestamp": 82,
+      "title": "Filling"
+    },
+    {
+      "timestamp": 84,
+      "title": "Filler neck visible"
+    },
+    {
+      "timestamp": 87,
+      "title": "Cap installation"
+    },
+    {
+      "timestamp": 92,
+      "title": "Cap tightening"
+    },
+    {
+      "timestamp": 97,
+      "title": "Cleaning pump area"
+    },
+    {
+      "timestamp": 99,
+      "title": "Cleaning around hoses"
+    },
+    {
+      "timestamp": 105,
+      "title": "Spoiler lifted into position"
+    },
+    {
+      "timestamp": 107,
+      "title": "Seat pressed forward"
+    },
+    {
+      "timestamp": 110,
+      "title": "Panel alignment"
+    },
+    {
+      "timestamp": 112,
+      "title": "Rear center fastener started"
+    },
+    {
+      "timestamp": 114,
+      "title": "Side fastener started"
+    },
+    {
+      "timestamp": 119,
+      "title": "Front hardware"
+    },
+    {
+      "timestamp": 122,
+      "title": "Rear center torque caption"
+    },
+    {
+      "timestamp": 127,
+      "title": "Side fastener torque conflict",
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 132,
+      "title": "Front fastener torque caption"
+    },
+    {
+      "timestamp": 137,
+      "title": "Closing view"
+    }
+  ]
+}

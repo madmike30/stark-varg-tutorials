@@ -1,0 +1,199 @@
+{
+  "slug": "how-to-charge-the-stark-varg",
+  "title": "DRAFT - Charging the bike - Stark VARG MX",
+  "video_url": "https://www.youtube.com/watch?v=o2_6Vm1RVm4",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-charge-the-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_check-the-bike-is-stable",
+      "title": "Check the bike is stable",
+      "body": "Balance the bike on the skid plate on the charger stand. This is a view of the setup from the side.",
+      "timestamp": 5.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_02_lift-the-cap-lever",
+      "title": "Lift the cap lever",
+      "body": "Lift the small lever on the charging port cap under the seat panel.",
+      "timestamp": 13.5,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.513,
+        "y": 0.494,
+        "label": "Cap lever"
+      }
+    },
+    {
+      "name": "step_03_unlock-the-cap",
+      "title": "Unlock the cap",
+      "body": "Turn the cap one quarter turn counterclockwise as directed on page 65. The hand obscures the rotation.",
+      "timestamp": 15.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_remove-the-cap",
+      "title": "Remove the cap",
+      "body": "Pull the unlocked cap clear of the port.",
+      "timestamp": 16.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_05_open-the-charger-box",
+      "title": "Open the charger box",
+      "body": "Lower the front cover to reach the cables.",
+      "timestamp": 5.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_free-the-power-cable",
+      "title": "Free the power cable",
+      "body": "Take the mains lead out of the box. Leave it unplugged for now.",
+      "timestamp": 8.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_uncoil-the-bike-lead",
+      "title": "Uncoil the bike lead",
+      "body": "Draw the remaining charging lead out of the box.",
+      "timestamp": 11.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_insert-the-charger-plug",
+      "title": "Insert the charger plug",
+      "body": "Fit the charging connector into the bike port.",
+      "timestamp": 18.7,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.56,
+        "y": 0.598,
+        "label": "Plug"
+      }
+    },
+    {
+      "name": "step_09_check-the-connector",
+      "title": "Check the connector",
+      "body": "Check that the connector is seated in the port.",
+      "timestamp": 21.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.58,
+        "y": 0.59,
+        "label": "Connector"
+      }
+    },
+    {
+      "name": "step_10_connect-the-ac-supply",
+      "title": "Connect the AC supply",
+      "body": "Connect the supply cable to a suitable grounded outlet with earth leakage protection. The outlet is not shown. See page 65.",
+      "timestamp": 12.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_start-charging-from-off",
+      "title": "Start charging from off",
+      "body": "Hold the red On/Off button until the control switch light turns blue.",
+      "timestamp": 32.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.272,
+        "y": 0.5,
+        "label": "On/Off"
+      }
+    },
+    {
+      "name": "step_12_check-the-switch-light",
+      "title": "Check the switch light",
+      "body": "Look for steady dark blue to confirm charging without active cooling. Use the actual light as the color reference.",
+      "timestamp": 35.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_confirm-charging-on-the-display",
+      "title": "Confirm charging on the display",
+      "body": "Check for the charging indicator. The example percentage in the film is not a target.",
+      "timestamp": 26.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.45,
+        "label": "Charging"
+      }
+    },
+    {
+      "name": "step_14_optional-enable-cooling",
+      "title": "Optional - enable cooling",
+      "body": "While charging, press the upper plus button until the light becomes steady light blue. This action comes from the video.",
+      "timestamp": 44.8,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.249,
+        "y": 0.47,
+        "label": "Plus"
+      }
+    },
+    {
+      "name": "step_15_check-the-cooling-indicator",
+      "title": "Check the cooling indicator",
+      "body": "Light blue indicates charging with cooling active. The two blue shades can look similar in this frame.",
+      "timestamp": 47.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_optional-turn-cooling-off",
+      "title": "Optional - turn cooling off",
+      "body": "To disengage cooling, briefly press the plus button as shown in the video.",
+      "timestamp": 51.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.25,
+        "y": 0.47,
+        "label": "Plus"
+      }
+    },
+    {
+      "name": "step_17_disconnect-the-bike-at-completion",
+      "title": "Disconnect the bike at completion",
+      "body": "Disconnect the charger from the bike immediately after charging. Page 63 requires this. The film shows the connector being fitted, not removed.",
+      "timestamp": 29.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_disconnect-the-ac-supply",
+      "title": "Disconnect the AC supply",
+      "body": "Immediately disconnect the charger from the AC socket as well. The film shows the lead only. See page 63.",
+      "timestamp": 9.0,
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "5c41cf761e5f6208666d928f0c5dca88dc782e28bd197147f652103a84276045",
+  "preparation": [
+    "Original MX charger stand. Follow the MX Owners Manual, May 2025 Rev. 9, pp. 29 and 63-66. The film opens the box earlier and shows more than one starting state. This guide follows the manual and uses the bike-off branch.",
+    "Never charge a damaged or seawater-exposed battery or use damaged cables. Keep the battery and charger dry. Do not charge below 4 degrees Celsius.",
+    "Stay with the bike in a dry, ventilated area away from flammable materials. Do not cover it. Use only a suitable grounded outlet with earth leakage protection."
+  ],
+  "critical_checks": [
+    "Stop using the equipment if it swells or makes unusual noises. If too hot to touch, switch off and unplug immediately.",
+    "Verify that both ends are disconnected after charging. The video omits AC connection and disconnection."
+  ]
+}

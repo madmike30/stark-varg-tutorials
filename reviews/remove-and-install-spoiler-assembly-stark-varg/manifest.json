@@ -1,0 +1,193 @@
+{
+  "slug": "remove-and-install-spoiler-assembly-stark-varg",
+  "video_url": "https://www.youtube.com/watch?v=VXPgR7LWs-s",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-spoiler-assembly-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "title": "DRAFT - Spoiler assembly evidence - blocked - Original MX",
+  "source_sha256": "0f4aa2a8f2a49c1715d6e2166b6554af0be1d63e37c13155e5c6c5d9bca1ef53",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+  ],
+  "preparation": [
+    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Historical evidence only. The spoiler side bolt overlay conflicts with both manufacturer manuals. Do not use these images as tightening instructions. Technical manual 01.007.01 lists TRX 30 and TRX 45 for the spoiler, protective gear, power off and charger disconnected."
+  ],
+  "critical_checks": [
+    "Resolve the side bolt conflict for this exact motorcycle. The metal frame plate and the red spoiler use different fasteners."
+  ],
+  "frames": [
+    {
+      "name": "step_01_front-mounting-points",
+      "timestamp": 6.0,
+      "title": "Front mounting points",
+      "body": "The technician accesses the front of the spoiler from beside the fork.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Spoiler assembly manual",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_02_front-bolt-removal",
+      "timestamp": 8.0,
+      "title": "Front bolt removal",
+      "body": "The socket engages a front fastener. Section 01.007.01 p. 3 identifies two per side. The recording does not isolate all four.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_rear-center-bolt",
+      "timestamp": 13.0,
+      "title": "Rear center bolt",
+      "body": "The driver is placed under the rear of the seat.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_center-bolt-removal",
+      "timestamp": 15.0,
+      "title": "Center bolt removal",
+      "body": "The central fastener is released from below. The two adjacent holes are separate.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.52,
+        "y": 0.38,
+        "label": "Rear center"
+      }
+    },
+    {
+      "name": "step_05_side-mounting-point",
+      "timestamp": 18.0,
+      "title": "Side mounting point",
+      "body": "The wrench engages the lower tip of the red panel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_side-bolt-removal",
+      "timestamp": 23.0,
+      "title": "Side bolt removal",
+      "body": "The side fastener is withdrawn. Manual 01.007.01 identifies one on each side. Only the near side is clear.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "label": "Panel bolt"
+      }
+    },
+    {
+      "name": "step_07_panel-release",
+      "timestamp": 27.0,
+      "title": "Panel release",
+      "body": "The operator pulls the side panel outward to disengage the clip.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_assembly-lift",
+      "timestamp": 29.0,
+      "title": "Assembly lift",
+      "body": "The seat and spoiler move backward and upward together.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_assembly-removal",
+      "timestamp": 30.0,
+      "title": "Assembly removal",
+      "body": "The unit clears the exposed subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_assembly-placement",
+      "timestamp": 36.0,
+      "title": "Assembly placement",
+      "body": "The seat and panels are moved over the frame. Manual 01.007.01 p. 4 specifies checking for trapped wiring and debris first.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_seat-alignment",
+      "timestamp": 37.0,
+      "title": "Seat alignment",
+      "body": "The unit slides forward and down toward its mounting points.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_rear-hole-alignment",
+      "timestamp": 39.0,
+      "title": "Rear hole alignment",
+      "body": "The technician presses on the seat to align the holes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_rear-center-bolt-installation",
+      "timestamp": 42.0,
+      "title": "Rear center bolt installation",
+      "body": "The fastener is started from below at the central rear hole.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_side-bolt-installation",
+      "timestamp": 45.0,
+      "title": "Side bolt installation",
+      "body": "The driver engages the tip of the red side panel. The opposite side is outside the shot.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_front-bolt-installation",
+      "timestamp": 48.0,
+      "title": "Front bolt installation",
+      "body": "The operator positions the front hardware beside the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_front-hardware-seating",
+      "timestamp": 51.0,
+      "title": "Front hardware seating",
+      "body": "The camera shows one fastener behind the fork tube. The four front bolts are not individually documented.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_rear-center-tightening",
+      "timestamp": 54.0,
+      "title": "Rear center tightening",
+      "body": "The wrench is on the center fastener beneath the seat. This is separate from the side bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_disputed-side-bolt-tightening",
+      "timestamp": 58.0,
+      "title": "Disputed side bolt tightening",
+      "body": "The video overlay conflicts with the MX owner table on p. 74 and 01.007.01 p. 4. The tool contacts the red spoiler panel bolt, not the lower metal side plate fastener.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_19_front-bolt-tightening",
+      "timestamp": 63.0,
+      "title": "Front bolt tightening",
+      "body": "The socket engages one of the front mounts. The camera does not show each individual bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_assembled-view",
+      "timestamp": 69.0,
+      "title": "Assembled view",
+      "body": "The completed bodywork is shown, without independent evidence for every fastener.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Spoiler side bolt conflict between historical film and both 01.007.01 p. 4 and MX owner manual p. 74."
+}

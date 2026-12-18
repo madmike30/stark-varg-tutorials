@@ -1,0 +1,481 @@
+{
+  "slug": "remove-and-install-pull-rod-stark-varg",
+  "title": "DRAFT - Remove and install the pull rod - Original MX",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "video_url": "https://www.youtube.com/watch?v=yNa4CXP0EMk",
+  "source_sha256": "5dd73a6a37232679c9befa20c6eb4a83ffdf2f7b5731f1af7cbfe5686f44298a",
+  "status": "draft",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-pull-rod-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf"
+  ],
+  "preparation": [
+    "Original MX only. Turn the bike off and disconnect the charger. Secure it on a suitable stand. Do not release loaded suspension hardware. The film omits the support setup. Verify it with Stark before proceeding.",
+    "Prepare TRX 30 and HEX 13 for the brake pedal, a new master link, chain breaker, correct adapters, and calibrated torque tools. Confirm socket sizes and chain specifications for the bike.",
+    "The MX owner manual p. 73 specifies the pull rod nuts. See 03.011.01 pp. 3-6 for master link tooling and rivet limits and 02.018.01 pp. 3-4 for the brake pedal."
+  ],
+  "critical_checks": [
+    "Verify master link installation against 03.011.01 p. 6. Verify both pull rod fasteners, chain routing and brake operation before use."
+  ],
+  "frames": [
+    {
+      "name": "step_01_retain-the-pedal-spring",
+      "title": "Retain the pedal spring",
+      "body": "Support the spring before releasing the link. The camera shows this after the tool is introduced.",
+      "timestamp": 9.0,
+      "section": "Brake pedal",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark 02.018.01",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf"
+        }
+      ],
+      "annotation": {
+        "x": 0.39,
+        "y": 0.36,
+        "label": "Spring"
+      }
+    },
+    {
+      "name": "step_02_loosen-the-pedal-link-bolt",
+      "title": "Loosen the pedal link bolt",
+      "body": "Keep the spring under control as the bolt is loosened.",
+      "timestamp": 6.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_withdraw-the-link-fastener",
+      "title": "Withdraw the link fastener",
+      "body": "Retain the spring and loose hardware.",
+      "timestamp": 11.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_loosen-the-sway-bolt",
+      "title": "Loosen the sway bolt",
+      "body": "Reach the pedal pivot from below.",
+      "timestamp": 16.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_remove-the-sway-bolt",
+      "title": "Remove the sway bolt",
+      "body": "Hold the pedal while withdrawing the pivot bolt.",
+      "timestamp": 20.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_slide-the-pedal-forward",
+      "title": "Slide the pedal forward",
+      "body": "Guide it through the gap between the battery and the side plate.",
+      "timestamp": 26.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_lift-the-pedal-clear",
+      "title": "Lift the pedal clear",
+      "body": "Keep its hardware together.",
+      "timestamp": 29.0,
+      "section": "Brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_position-the-master-link",
+      "title": "Position the master link",
+      "body": "Place the link below the swingarm midway between sprockets. Keep hands clear of pinch points.",
+      "timestamp": 32.0,
+      "section": "Chain",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark 03.011.01",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_09_fit-the-chain-breaker",
+      "title": "Fit the chain breaker",
+      "body": "Choose the correct adapter for the chain and center the breaker on the link.",
+      "timestamp": 36.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_press-the-first-pin",
+      "title": "Press the first pin",
+      "body": "Follow the tool instructions. Keep the breaker aligned.",
+      "timestamp": 40.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_release-the-second-pin",
+      "title": "Release the second pin",
+      "body": "The film cuts between tool views. Confirm both pins are free.",
+      "timestamp": 44.0,
+      "section": "Chain",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_remove-the-master-link",
+      "title": "Remove the master link",
+      "body": "Collect the separated hardware and control both chain ends.",
+      "timestamp": 49.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_separate-the-chain-ends",
+      "title": "Separate the chain ends",
+      "body": "Keep the chain from striking the swingarm.",
+      "timestamp": 54.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_free-the-chain-from-the-rear-sprocket",
+      "title": "Free the chain from the rear sprocket",
+      "body": "Guide the chain off carefully.",
+      "timestamp": 59.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_draw-the-chain-clear",
+      "title": "Draw the chain clear",
+      "body": "Pull slowly below the front sprocket. Protect the swingarm.",
+      "timestamp": 64.0,
+      "section": "Chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_loosen-the-chain-protector-bolt",
+      "title": "Loosen the chain protector bolt",
+      "body": "Release the fastener shown below the swingarm.",
+      "timestamp": 69.0,
+      "section": "Chain",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.54,
+        "label": "Protector bolt"
+      }
+    },
+    {
+      "name": "step_17_support-the-linkage",
+      "title": "Support the linkage",
+      "body": "The rear wheel is suspended in the film. Confirm the linkage is unloaded before removing the nuts.",
+      "timestamp": 74.0,
+      "section": "Pull rod removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_remove-one-pull-rod-lock-nut",
+      "title": "Remove one pull rod lock nut",
+      "body": "Support the rod and retain the lock nut.",
+      "timestamp": 76.0,
+      "section": "Pull rod removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_remove-the-other-lock-nut",
+      "title": "Remove the other lock nut",
+      "body": "The second fastener is partly obscured in this shot.",
+      "timestamp": 78.0,
+      "section": "Pull rod removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_20_withdraw-the-first-bolt",
+      "title": "Withdraw the first bolt",
+      "body": "Keep the linkage supported.",
+      "timestamp": 81.0,
+      "section": "Pull rod removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_withdraw-the-second-bolt",
+      "title": "Withdraw the second bolt",
+      "body": "Verify the rod is free before lowering it.",
+      "timestamp": 84.0,
+      "section": "Pull rod removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_22_lower-the-pull-rod",
+      "title": "Lower the pull rod",
+      "body": "Guide the rod clear of the linkage.",
+      "timestamp": 89.0,
+      "section": "Pull rod removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_take-the-rod-out",
+      "title": "Take the rod out",
+      "body": "Move the freed rod away from the frame.",
+      "timestamp": 94.0,
+      "section": "Pull rod removal",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_position-the-pull-rod",
+      "title": "Position the pull rod",
+      "body": "Match the orientation shown in the video.",
+      "timestamp": 99.0,
+      "section": "Pull rod installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_align-both-pivots",
+      "title": "Align both pivots",
+      "body": "Hold the rod in position while lining up the mounting holes.",
+      "timestamp": 104.0,
+      "section": "Pull rod installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_insert-the-first-bolt",
+      "title": "Insert the first bolt",
+      "body": "Slide it through the aligned mounting point.",
+      "timestamp": 109.0,
+      "section": "Pull rod installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_insert-the-second-bolt",
+      "title": "Insert the second bolt",
+      "body": "Keep the rod supported while fitting the remaining bolt.",
+      "timestamp": 113.0,
+      "section": "Pull rod installation",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_start-one-lock-nut",
+      "title": "Start one lock nut",
+      "body": "The video cuts directly to tightening.",
+      "timestamp": 115.0,
+      "section": "Pull rod installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_29_start-the-other-lock-nut",
+      "title": "Start the other lock nut",
+      "body": "Confirm correct engagement on both bolts.",
+      "timestamp": 116.0,
+      "section": "Pull rod installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_30_tighten-one-pull-rod-nut",
+      "title": "Tighten one pull rod nut",
+      "body": "Tighten the first nut to **60 Nm**.",
+      "timestamp": 119.0,
+      "section": "Pull rod installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Pull rod nut 1",
+      "torque_nm": 60,
+      "torque_reference": "MX owner manual Rev 9 p. 73"
+    },
+    {
+      "name": "step_31_tighten-the-other-pull-rod-nut",
+      "title": "Tighten the other pull rod nut",
+      "body": "Tighten the remaining nut to **60 Nm**.",
+      "timestamp": 124.0,
+      "section": "Pull rod installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Pull rod nut 2",
+      "torque_nm": 60,
+      "torque_reference": "MX owner manual Rev 9 p. 73"
+    },
+    {
+      "name": "step_32_tighten-the-chain-protector-bolt",
+      "title": "Tighten the chain protector bolt",
+      "body": "The film specifies **5 Nm**. Confirm the fitted protector variant.",
+      "timestamp": 129.0,
+      "section": "Pull rod installation",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Chain protector bolt",
+      "torque_nm": 5,
+      "torque_reference": "Video overlay 02:09"
+    },
+    {
+      "name": "step_33_route-through-the-chain-guide",
+      "title": "Route through the chain guide",
+      "body": "Follow the chain path in 03.011.01 p. 5. Keep fingers clear.",
+      "timestamp": 132.0,
+      "section": "Refit the chain",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark 03.011.01",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_34_wrap-the-chain-around-the-rear-sprocket",
+      "title": "Wrap the chain around the rear sprocket",
+      "body": "Seat the chain on the teeth.",
+      "timestamp": 134.0,
+      "section": "Refit the chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_route-over-the-front-sprocket",
+      "title": "Route over the front sprocket",
+      "body": "Bring the ends together below the swingarm.",
+      "timestamp": 139.0,
+      "section": "Refit the chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_fit-a-new-master-link",
+      "title": "Fit a new master link",
+      "body": "Insert it from the wheel side through both ends.",
+      "timestamp": 142.0,
+      "section": "Refit the chain",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_37_press-the-link-plate",
+      "title": "Press the link plate",
+      "body": "Use the flat tip on the chain tool.",
+      "timestamp": 145.0,
+      "section": "Refit the chain",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_rivet-the-first-pin",
+      "title": "Rivet the first pin",
+      "body": "Use the riveting tip. The tool hides the end of the pin.",
+      "timestamp": 148.0,
+      "section": "Refit the chain",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_39_rivet-the-second-pin",
+      "title": "Rivet the second pin",
+      "body": "Check the finished rivets against the dimensional limit in 03.011.01 p. 6.",
+      "timestamp": 150.0,
+      "section": "Refit the chain",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark 03.011.01",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_40_slide-the-pedal-into-place",
+      "title": "Slide the pedal into place",
+      "body": "Guide it through the side plate gap.",
+      "timestamp": 155.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark 02.018.01",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf"
+        }
+      ]
+    },
+    {
+      "name": "step_41_align-the-pivot",
+      "title": "Align the pivot",
+      "body": "Hold the pedal at the mounting point.",
+      "timestamp": 160.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_install-the-sway-bolt",
+      "title": "Install the sway bolt",
+      "body": "Start the fastener before applying torque.",
+      "timestamp": 164.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_tighten-the-sway-bolt",
+      "title": "Tighten the sway bolt",
+      "body": "Tighten to **20 Nm**.",
+      "timestamp": 170.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Pedal sway bolt",
+      "torque_nm": 20,
+      "torque_reference": "02.018.01 p. 4"
+    },
+    {
+      "name": "step_44_assemble-the-pedal-link",
+      "title": "Assemble the pedal link",
+      "body": "Refit the spring and link components.",
+      "timestamp": 177.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_insert-the-link-bolt",
+      "title": "Insert the link bolt",
+      "body": "Hold the link assembly in place.",
+      "timestamp": 181.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_tighten-the-pedal-link-bolt",
+      "title": "Tighten the pedal link bolt",
+      "body": "Tighten to **10 Nm**.",
+      "timestamp": 186.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Pedal link bolt",
+      "torque_nm": 10,
+      "torque_reference": "02.018.01 p. 4"
+    },
+    {
+      "name": "step_47_check-brake-operation",
+      "title": "Check brake operation",
+      "body": "The final caption requires a functional check. The check is not shown.",
+      "timestamp": 195.0,
+      "section": "Refit the brake pedal",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ]
+}

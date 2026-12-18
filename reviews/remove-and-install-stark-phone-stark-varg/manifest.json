@@ -1,0 +1,92 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "slug": "remove-and-install-stark-phone-stark-varg",
+  "title": "DRAFT - Remove and Install Stark Phone - Stark VARG MX",
+  "source_sha256": "fcf42384c3a54fb7560a159f9b953a16bfcbc37cf340e7ae887fba6791e56c86",
+  "video_url": "https://www.youtube.com/watch?v=k9ScGrnVjWM",
+  "pdf_output": "output/pdf/remove-and-install-stark-phone-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 7.6,
+      "name": "step_01_press-the-release-lever",
+      "title": "Press the release lever",
+      "body": "Press the lever down at the right end of the docking station.",
+      "section": "Phone removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.57,
+        "y": 0.47,
+        "label": "Release lever"
+      }
+    },
+    {
+      "timestamp": 8,
+      "name": "step_02_lift-the-phone-out",
+      "title": "Lift the phone out",
+      "body": "Lift the released end and take the phone clear of the cradle.",
+      "section": "Phone removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.39,
+        "y": 0.45,
+        "label": "Phone"
+      }
+    },
+    {
+      "timestamp": 18.7,
+      "name": "step_03_insert-the-left-edge-first",
+      "title": "Insert the left edge first",
+      "body": "Engage the left side of the phone in the docking station first.",
+      "section": "Phone installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.39,
+        "y": 0.34,
+        "label": "Left edge"
+      }
+    },
+    {
+      "timestamp": 19.5,
+      "name": "step_04_press-the-phone-into-place",
+      "title": "Press the phone into place",
+      "body": "Gently press down on the free side to engage the lock.",
+      "section": "Phone installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.55,
+        "y": 0.47,
+        "label": "Locking end"
+      }
+    },
+    {
+      "timestamp": 21.5,
+      "name": "step_05_check-that-the-phone-is-secure",
+      "title": "Check that the phone is secure",
+      "body": "Confirm the phone is retained before operating the bike. The view shows the seated phone only.",
+      "section": "Phone installation",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "Use only the original supplied Stark phone. See MX owner manual pp. 66-67. The insertion sequence comes from the film."
+  ],
+  "critical_checks": [
+    "Confirm the phone is securely retained before operating the bike."
+  ]
+}

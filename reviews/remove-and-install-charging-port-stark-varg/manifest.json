@@ -1,0 +1,340 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-charging-port-stark-varg",
+  "title": "DRAFT - Remove and Install Charging Port - Stark VARG MX",
+  "source_sha256": "dee3272a007a80de46c66b56df4167791c8814ef1dc0580caa7bd6652f807451",
+  "video_url": "https://www.youtube.com/watch?v=2auwe312ncs",
+  "pdf_output": "output/pdf/remove-and-install-charging-port-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.001.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 4,
+      "name": "step_01_power-off-not-verified",
+      "title": "Power off not verified",
+      "body": "The source does not show the switch operation.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 4.4,
+      "name": "step_02_charger-disconnection-not-verified",
+      "title": "Charger disconnection not verified",
+      "body": "No clear view of charger disconnection.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 10,
+      "name": "step_03_front-fastener-removal",
+      "title": "Front fastener removal",
+      "body": "Driver at the front of the body assembly.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 13,
+      "name": "step_04_rear-center-bolt-removal",
+      "title": "Rear center bolt removal",
+      "body": "The fastener is accessed from below the rear fender.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 22,
+      "name": "step_05_side-bolt-release",
+      "title": "Side bolt release",
+      "body": "The tool engages the lower side mounting point.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.47,
+        "y": 0.51,
+        "label": "Side bolt"
+      }
+    },
+    {
+      "timestamp": 25,
+      "name": "step_06_side-bolt-withdrawal",
+      "title": "Side bolt withdrawal",
+      "body": "The film shows the bolt coming free.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 28,
+      "name": "step_07_body-panel-release",
+      "title": "Body panel release",
+      "body": "The panel separates from the side mount.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 31,
+      "name": "step_08_body-assembly-removal",
+      "title": "Body assembly removal",
+      "body": "The seat and panels lift away together.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 34,
+      "name": "step_09_high-voltage-warning",
+      "title": "High voltage warning",
+      "body": "Only qualified personnel may handle high voltage components. Isolation is not verified.",
+      "section": "Electrical discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 37,
+      "name": "step_10_conflicting-power-plug-disconnection",
+      "title": "Conflicting power plug disconnection",
+      "body": "Power is disconnected first in the film. This conflicts with 04.001.01 pp. 3-4.",
+      "section": "Electrical discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 40,
+      "name": "step_11_power-socket-cover-placement",
+      "title": "Power socket cover placement",
+      "body": "The hand obscures final cover engagement.",
+      "section": "Electrical discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 46,
+      "name": "step_12_can-bus-disconnection",
+      "title": "CAN bus disconnection",
+      "body": "The film shows CAN disconnection after power, contrary to the technical manual.",
+      "section": "Electrical discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 49,
+      "name": "step_13_can-socket-cover-placement",
+      "title": "CAN socket cover placement",
+      "body": "The film shows a protective cover being fitted.",
+      "section": "Electrical discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 58,
+      "name": "step_14_upper-port-connection-release",
+      "title": "Upper port connection release",
+      "body": "The operator handles the upper connector.",
+      "section": "Charging port removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 61,
+      "name": "step_15_lower-port-connection-release",
+      "title": "Lower port connection release",
+      "body": "The lower connector is partly hidden.",
+      "section": "Charging port removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 70,
+      "name": "step_16_port-bolt-loosening",
+      "title": "Port bolt loosening",
+      "body": "The driver engages a port mounting bolt.",
+      "section": "Charging port removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.41,
+        "y": 0.51,
+        "label": "Port bolt"
+      }
+    },
+    {
+      "timestamp": 76,
+      "name": "step_17_mounting-bolt-withdrawal",
+      "title": "Mounting bolt withdrawal",
+      "body": "The hands partly obscure the mounting rail.",
+      "section": "Charging port removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 79,
+      "name": "step_18_port-removal",
+      "title": "Port removal",
+      "body": "The operator draws the port away from its mount.",
+      "section": "Charging port removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 88,
+      "name": "step_19_port-positioning",
+      "title": "Port positioning",
+      "body": "The charging port returns beneath the rail.",
+      "section": "Charging port installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 94,
+      "name": "step_20_port-bolt-insertion",
+      "title": "Port bolt insertion",
+      "body": "A mounting bolt is started in the rail.",
+      "section": "Charging port installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 100,
+      "name": "step_21_second-bolt-placement",
+      "title": "Second bolt placement",
+      "body": "A second mounting position is shown.",
+      "section": "Charging port installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 103,
+      "name": "step_22_port-bolt-tightening",
+      "title": "Port bolt tightening",
+      "body": "The overlay and 04.001.01 both specify **5 Nm**.",
+      "section": "Charging port installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Charging port bolts",
+      "torque_nm": 5,
+      "torque_reference": "04.001.01 (2023-08), p. 5"
+    },
+    {
+      "timestamp": 109,
+      "name": "step_23_port-plug-reconnection",
+      "title": "Port plug reconnection",
+      "body": "The operator reconnects the charging port wiring. Connector retention is obscured.",
+      "section": "Charging port installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 115,
+      "name": "step_24_can-cover-removal",
+      "title": "CAN cover removal",
+      "body": "The film starts with the CAN cover. The manual shows a different order.",
+      "section": "Reconnection discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 118,
+      "name": "step_25_can-plug-reconnection",
+      "title": "CAN plug reconnection",
+      "body": "The filmed sequence conflicts with 04.001.01 p. 5.",
+      "section": "Reconnection discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 121,
+      "name": "step_26_power-cover-removal",
+      "title": "Power cover removal",
+      "body": "The exposed socket is visible. Cover removal is not clearly shown.",
+      "section": "Reconnection discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 123,
+      "name": "step_27_power-plug-reconnection",
+      "title": "Power plug reconnection",
+      "body": "Power follows CAN in the film. This contradicts the referenced manual.",
+      "section": "Reconnection discrepancy",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 127,
+      "name": "step_28_body-assembly-seating",
+      "title": "Body assembly seating",
+      "body": "The panels are shown settling into place.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 130,
+      "name": "step_29_side-bolt-insertion",
+      "title": "Side bolt insertion",
+      "body": "The lower side fastener is started.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 133,
+      "name": "step_30_rear-bolt-installation",
+      "title": "Rear bolt installation",
+      "body": "The tool is positioned below the tail.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 136,
+      "name": "step_31_side-bolt-torque-conflict",
+      "title": "Side bolt torque conflict",
+      "body": "Do not apply the displayed torque. Verify the specification with Stark.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.66,
+        "y": 0.56,
+        "label": "Side bolt"
+      },
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 139,
+      "name": "step_32_rear-center-bolt-tightening",
+      "title": "Rear center bolt tightening",
+      "body": "The displayed rear center value matches **8 Nm**.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Rear center bolt",
+      "torque_nm": 8,
+      "torque_reference": "01.007.01, p. 4"
+    },
+    {
+      "timestamp": 143,
+      "name": "step_33_electrical-check-warning",
+      "title": "Electrical check warning",
+      "body": "The final warning refers to battery and function checks. Their completion is not shown.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "BLOCKED. Film observations only. High-voltage work is restricted to qualified personnel. Do not use this sequence as service instructions.",
+    "Stark requires power off and charger disconnected. The film does not establish a verified electrically safe state. Obtain the current procedure from Stark.",
+    "04.001.01 p. 2 lists TRX 30 and TRX 45. Protective socket covers are required."
+  ],
+  "critical_checks": [
+    "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
+  ],
+  "publication_blocked": true,
+  "block_reason": "The film reverses both battery connection sequences relative to 04.001.01 pp. 3-5. Do not use the filmed order. Body side bolts in the footage show 40 Nm versus 01.007.01 p. 4 and MX owner manual p. 73 at 20 Nm. Resolve identity and applicability with Stark."
+}

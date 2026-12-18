@@ -1,0 +1,419 @@
+{
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "playlist_title": "Stark VARG MX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-vcu-stark-varg",
+  "title": "DRAFT - Remove and Install VCU - Stark VARG MX",
+  "source_sha256": "a20f04f412e018694ea934f86458e13e900be8a1ee914a817d846ec6474d62b6",
+  "video_url": "https://www.youtube.com/watch?v=gTeNcdEYqp4",
+  "pdf_output": "output/pdf/remove-and-install-vcu-stark-varg.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 5,
+      "name": "step_01_power-off-not-verified",
+      "title": "Power off not verified",
+      "body": "The source does not show the switch operation.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 5.4,
+      "name": "step_02_charger-disconnection-not-verified",
+      "title": "Charger disconnection not verified",
+      "body": "No clear view of charger disconnection.",
+      "section": "Safety review",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 8,
+      "name": "step_03_front-fastener-removal",
+      "title": "Front fastener removal",
+      "body": "A driver is visible between the forks.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 16,
+      "name": "step_04_rear-center-bolt-removal",
+      "title": "Rear center bolt removal",
+      "body": "The bolt is accessed beneath the tail.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.51,
+        "y": 0.38,
+        "label": "Rear bolt"
+      }
+    },
+    {
+      "timestamp": 24,
+      "name": "step_05_side-bolt-removal",
+      "title": "Side bolt removal",
+      "body": "A driver engages the lower panel mount.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.49,
+        "label": "Side mount"
+      }
+    },
+    {
+      "timestamp": 28,
+      "name": "step_06_spoiler-assembly-release",
+      "title": "Spoiler assembly release",
+      "body": "The side panel lifts away.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 32,
+      "name": "step_07_spoiler-assembly-removed",
+      "title": "Spoiler assembly removed",
+      "body": "The frame is exposed. This view shows the result.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 40,
+      "name": "step_08_carbon-spoiler-fastener-removal",
+      "title": "Carbon spoiler fastener removal",
+      "body": "The driver contacts the upper side fastener.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 44,
+      "name": "step_09_lower-spoiler-fastener-access",
+      "title": "Lower spoiler fastener access",
+      "body": "Exact access is obscured by the fork.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 52,
+      "name": "step_10_carbon-spoiler-release",
+      "title": "Carbon spoiler release",
+      "body": "The film identifies a forward and upward motion. The hands are obscured.",
+      "section": "Bodywork removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 56,
+      "name": "step_11_carbon-spoiler-removal",
+      "title": "Carbon spoiler removal",
+      "body": "The operator carries the removed part clear.",
+      "section": "Bodywork removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 60,
+      "name": "step_12_fender-bolt-removal",
+      "title": "Fender bolt removal",
+      "body": "The driver is beneath the fender.",
+      "section": "Front fender removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 64,
+      "name": "step_13_fender-support",
+      "title": "Fender support",
+      "body": "The operator supports the fender at the final fastener.",
+      "section": "Front fender removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 68,
+      "name": "step_14_fender-withdrawal",
+      "title": "Fender withdrawal",
+      "body": "The fender is moved clear of the fork legs.",
+      "section": "Front fender removal",
+      "reviewed": true
+    },
+    {
+      "timestamp": 72,
+      "name": "step_15_electrical-isolation-missing",
+      "title": "Electrical isolation missing",
+      "body": "The film cuts to the VCU without demonstrating the battery safety steps in 04.025.01.",
+      "section": "Front fender removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 76,
+      "name": "step_16_vcu-connector-release",
+      "title": "VCU connector release",
+      "body": "The harness plug is handled above the VCU. Isolation is unverified.",
+      "section": "VCU removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 84,
+      "name": "step_17_side-bolt-removal",
+      "title": "Side bolt removal",
+      "body": "The tool is at the side of the module.",
+      "section": "VCU removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.75,
+        "y": 0.41,
+        "label": "Side bolt"
+      }
+    },
+    {
+      "timestamp": 88,
+      "name": "step_18_upper-fastener-removal",
+      "title": "Upper fastener removal",
+      "body": "The operator supports the module. The upper bolt is hidden.",
+      "section": "VCU removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 92,
+      "name": "step_19_vcu-withdrawal",
+      "title": "VCU withdrawal",
+      "body": "The module is obscured by the front wheel.",
+      "section": "VCU removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 100,
+      "name": "step_20_vcu-positioning",
+      "title": "VCU positioning",
+      "body": "The film shows the operator positioning the module behind the wheel.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 104,
+      "name": "step_21_upper-bolt-engagement",
+      "title": "Upper bolt engagement",
+      "body": "The technical manual specifies initial hand engagement. The fastener cannot be seen.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 112,
+      "name": "step_22_side-bolt-tightening",
+      "title": "Side bolt tightening",
+      "body": "The displayed **5 Nm** matches the side bolt entry.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.75,
+        "y": 0.5,
+        "label": "Side bolt"
+      },
+      "torque_source": "manual",
+      "component": "VCU side bolts",
+      "torque_nm": 5,
+      "torque_reference": "04.025.01 (2023-08), p. 6"
+    },
+    {
+      "timestamp": 132,
+      "name": "step_23_upper-bolt-tightening",
+      "title": "Upper bolt tightening",
+      "body": "The manual gives **5 Nm**. The exact upper fastener is hidden in the film.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "VCU upper bolt",
+      "torque_nm": 5,
+      "torque_reference": "04.025.01 (2023-08), p. 6"
+    },
+    {
+      "timestamp": 136,
+      "name": "step_24_vcu-plug-reconnection",
+      "title": "VCU plug reconnection",
+      "body": "The connector is partially hidden by the hand.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 140,
+      "name": "step_25_battery-reconnection-omitted",
+      "title": "Battery reconnection omitted",
+      "body": "No battery cover handling or reconnection sequence is demonstrated.",
+      "section": "VCU installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 144,
+      "name": "step_26_fender-positioning",
+      "title": "Fender positioning",
+      "body": "The red fender returns between the fork legs.",
+      "section": "Front fender installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 148,
+      "name": "step_27_initial-bolt-engagement",
+      "title": "Initial bolt engagement",
+      "body": "The first attachment supports the fender.",
+      "section": "Front fender installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 152,
+      "name": "step_28_remaining-bolt-installation",
+      "title": "Remaining bolt installation",
+      "body": "Four mounting positions are visible underneath.",
+      "section": "Front fender installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 156,
+      "name": "step_29_fender-bolt-tightening",
+      "title": "Fender bolt tightening",
+      "body": "The video and manual specify **8 Nm**.",
+      "section": "Front fender installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front fender bolts",
+      "torque_nm": 8,
+      "torque_reference": "01.005.01, p. 4"
+    },
+    {
+      "timestamp": 164,
+      "name": "step_30_carbon-spoiler-positioning",
+      "title": "Carbon spoiler positioning",
+      "body": "The carbon assembly is placed around the steering head.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 168,
+      "name": "step_31_carbon-spoiler-seating",
+      "title": "Carbon spoiler seating",
+      "body": "The operator seats the assembly at the frame.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 180,
+      "name": "step_32_carbon-fastener-fitting",
+      "title": "Carbon fastener fitting",
+      "body": "The fastener is partly hidden. Black spacer installation is unverified.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 196,
+      "name": "step_33_carbon-fastener-torque-conflict",
+      "title": "Carbon fastener torque conflict",
+      "body": "The film shows 3 Nm for the carbon spoiler, while 01.021.01 p. 4 specifies 8 Nm for assembly bolts. A separate wiring screw is listed. Confirm fastener identity.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 208,
+      "name": "step_34_body-assembly-placement",
+      "title": "Body assembly placement",
+      "body": "The seat and panels are returned to the frame.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 212,
+      "name": "step_35_side-panel-alignment",
+      "title": "Side panel alignment",
+      "body": "The panel settles against the frame.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 216,
+      "name": "step_36_side-bolt-fitting",
+      "title": "Side bolt fitting",
+      "body": "The lower panel mount is engaged.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 220,
+      "name": "step_37_front-bolt-fitting",
+      "title": "Front bolt fitting",
+      "body": "The driver is positioned beside the headstock.",
+      "section": "Bodywork installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 224,
+      "name": "step_38_rear-center-bolt-tightening",
+      "title": "Rear center bolt tightening",
+      "body": "The rear center specification matches **8 Nm**.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Rear center bolt",
+      "torque_nm": 8,
+      "torque_reference": "01.007.01, p. 4"
+    },
+    {
+      "timestamp": 232,
+      "name": "step_39_side-bolt-torque-conflict",
+      "title": "Side bolt torque conflict",
+      "body": "Do not rely on the side bolt value shown.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.41,
+        "y": 0.65,
+        "label": "Side bolt"
+      },
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 240,
+      "name": "step_40_final-verification-missing",
+      "title": "Final verification missing",
+      "body": "The assembled bike does not demonstrate verified electrical function.",
+      "section": "Bodywork installation",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "preparation": [
+    "Original MX only. Work on a stable bike in a safe area with protective gear.",
+    "BLOCKED. Film observations only. High-voltage work is restricted to qualified personnel. Do not use this sequence as service instructions.",
+    "Stark requires power off and charger disconnected. The film does not establish a verified electrically safe state. Obtain the current procedure from Stark.",
+    "04.025.01 lists TRX 45, TRX 30 and TRX 25. The VCU is VIN-specific. Never transfer between VINs."
+  ],
+  "critical_checks": [
+    "Stark requires a battery status and normal operation check via the connected Stark phone after reassembly. The film does not demonstrate these checks."
+  ],
+  "publication_blocked": true,
+  "block_reason": "The film omits the controls and battery isolation procedure in 04.025.01 pp. 3-4. Its p. 7 says disconnect during installation. Clarify with Stark. The film shows 3 Nm for the carbon spoiler, while 01.021.01 p. 4 specifies 8 Nm for assembly bolts. A separate wiring screw is listed. Confirm fastener identity. Body side bolts in the footage show 40 Nm versus 01.007.01 p. 4 and MX owner manual p. 73 at 20 Nm. Resolve identity and applicability with Stark."
+}

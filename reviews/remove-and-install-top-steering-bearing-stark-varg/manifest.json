@@ -1,0 +1,442 @@
+{
+  "slug": "remove-and-install-top-steering-bearing-stark-varg",
+  "title": "DRAFT - Evidence only - Original MX",
+  "source_family": "MX",
+  "applicability_label": "MX",
+  "applicable_models": [
+    "MX"
+  ],
+  "video_url": "https://www.youtube.com/watch?v=uc9hPByhKIA",
+  "source_sha256": "402323d8caf7894a5d49c2033bf287a5d7567ce97616d090d29ff1c1bc647c22",
+  "status": "blocked",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-top-steering-bearing-stark-varg.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf"
+  ],
+  "preparation": [
+    "Not for service."
+  ],
+  "critical_checks": [
+    "Resolve conflicting evidence."
+  ],
+  "frames": [
+    {
+      "name": "step_01_number-plate",
+      "title": "Number plate",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 14.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_02_bracket-screws",
+      "title": "Bracket screws",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 22.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_caliper-bolts",
+      "title": "Caliper bolts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 30.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_junction-box",
+      "title": "Junction box",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 46.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_dock-fasteners",
+      "title": "Dock fasteners",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 54.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_dock-lifted",
+      "title": "Dock lifted",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 70.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_handlebar",
+      "title": "Handlebar",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 78.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_fender",
+      "title": "Fender",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 86.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_left-axle-clamps",
+      "title": "Left axle clamps",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 94.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_axle-nut",
+      "title": "Axle nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 102.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_right-axle-clamps",
+      "title": "Right axle clamps",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 110.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_axle-nut-removed",
+      "title": "Axle nut removed",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 118.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_wheel-removed",
+      "title": "Wheel removed",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 126.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_clamp-release",
+      "title": "Clamp release",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 134.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_fork-lowered",
+      "title": "Fork lowered",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 142.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_upper-lock-nut",
+      "title": "Upper lock nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 150.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_lower-clamp",
+      "title": "Lower clamp",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 158.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_top-cap",
+      "title": "Top cap",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 166.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_bearing",
+      "title": "Bearing",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 182.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_seal",
+      "title": "Seal",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 190.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_lower-bearing-seat",
+      "title": "Lower bearing seat",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 198.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_lower-clamp",
+      "title": "Lower clamp",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 206.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_upper-clamp",
+      "title": "Upper clamp",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 214.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_lock-nut",
+      "title": "Lock nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 222.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_fork-leg",
+      "title": "Fork leg",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 230.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_lower-clamp-bolts",
+      "title": "Lower clamp bolts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 238.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_marking-on-part",
+      "title": "Marking on part",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 246.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_clamp-marking",
+      "title": "Clamp marking",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 262.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_steering-head-marking",
+      "title": "Steering head marking",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 270.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_dock-fasteners",
+      "title": "Dock fasteners",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 278.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_dock-mounting",
+      "title": "Dock mounting",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 294.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_handlebar-position",
+      "title": "Handlebar position",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 310.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_dock-torque",
+      "title": "Dock torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 318.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_connections",
+      "title": "Connections",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 334.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_junction-box",
+      "title": "Junction box",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 342.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_fender",
+      "title": "Fender",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 350.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_fender-torque",
+      "title": "Fender torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 366.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_wheel-installed-first",
+      "title": "Wheel installed first",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 374.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_axle-lock-nut",
+      "title": "Axle lock nut",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 382.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_clamp",
+      "title": "Clamp",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 390.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_caliper-installed-later",
+      "title": "Caliper installed later",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 398.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_caliper-bolts",
+      "title": "Caliper bolts",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 406.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_43_retention-check",
+      "title": "Retention check",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 422.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_bracket-fitted-last",
+      "title": "Bracket fitted last",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 430.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_hose-clearance",
+      "title": "Hose clearance",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 438.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_right-clamp",
+      "title": "Right clamp",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 446.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_47_lever-test",
+      "title": "Lever test",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 454.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_clamp-torque",
+      "title": "Clamp torque",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 462.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_hose-routing",
+      "title": "Hose routing",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 478.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_plate",
+      "title": "Plate",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 486.0,
+      "section": "Preparation",
+      "reviewed": true
+    },
+    {
+      "name": "step_51_brake-check",
+      "title": "Brake check",
+      "body": "Video evidence only. See review hold.",
+      "timestamp": 494.0,
+      "section": "Preparation",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "At 06:14 the wheel is already installed before the caliper at 06:38 and the bracket at 07:10. The fork procedure 08.022.01 p. 6 gives a different order. Confirm applicability to the bearing procedure. Engraved values cannot be inferred."
+}
