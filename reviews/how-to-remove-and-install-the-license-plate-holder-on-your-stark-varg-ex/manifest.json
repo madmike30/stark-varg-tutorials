@@ -109,7 +109,7 @@
       "torque_nm": 5,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
-      "torque_reference": "ex-manual p. 69"
+      "torque_reference": "EX owner manual p. 69"
     },
     {
       "name": "step_11_seat-the-outer-unit",
@@ -131,7 +131,7 @@
       "torque_nm": 5,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
-      "torque_reference": "ex-manual p. 70"
+      "torque_reference": "EX owner manual p. 70"
     },
     {
       "name": "step_13_secure-the-side-fixings",
@@ -145,7 +145,7 @@
       "torque_nm": 20,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
-      "torque_reference": "ex-manual p. 70"
+      "torque_reference": "EX owner manual p. 70"
     },
     {
       "name": "step_14_secure-the-rear-center-fixing",
@@ -159,7 +159,7 @@
       "torque_nm": 10,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
-      "torque_reference": "ex-manual p. 70"
+      "torque_reference": "EX owner manual p. 70"
     }
   ],
   "status": "draft",

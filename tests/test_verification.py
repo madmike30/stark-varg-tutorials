@@ -24,7 +24,9 @@ class VerificationTests(unittest.TestCase):
                     # Multiple portal entries can point to the same file. Check the
                     # cited document and its model before resolving the download URL.
                     reference = step["torque_reference"]
-                    if reference.startswith("MX"):
+                    if reference.startswith("EX owner manual"):
+                        code = "ex-manual"
+                    elif reference.startswith("MX"):
                         code = "mx-1-2-manual" if reference.startswith("MX 1.2") else "mx-manual"
                     else:
                         code = reference.split()[0]
