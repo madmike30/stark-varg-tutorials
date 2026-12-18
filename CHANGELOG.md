@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+- Protect existing guides during intake and compare the three official playlists by video ID.
+- Audit image mappings, duplicate screenshots, model metadata and PDF headings.
+- Add reviewed frame annotations, video links and source labels to PDF export.
+- Introduce the light Workshop reader and keep legacy procedures separate from reviewed data.
+
 ## 2026-10-21
 - Renamed branch codex/stark-varg-library to main; default branch and GitHub Pages source now main.
 - CHANGELOG.md: drop UTF-8 BOM and trailing blank line (git diff --check clean). Repo git identity set to madmike30.

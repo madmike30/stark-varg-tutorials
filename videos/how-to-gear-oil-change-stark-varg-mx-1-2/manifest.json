@@ -2,6 +2,13 @@
   "slug": "how-to-gear-oil-change-stark-varg-mx-1-2",
   "title": "How To Gear Oil Change - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=MzsXAV4Ee1E",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
+  "applicable_models": [
+    "MX 1.2",
+    "EX"
+  ],
+  "model_basis": "Legacy catalog. Reconfirm applicability before approval.",
   "tutorial_markdown": "tutorial.md",
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",

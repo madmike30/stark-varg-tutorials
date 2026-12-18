@@ -2,6 +2,13 @@
   "slug": "remove-and-install-chain-stark-varg-mx-1-2",
   "title": "Remove and Install Chain - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=tQw_BhAxjc4",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
+  "applicable_models": [
+    "MX 1.2",
+    "EX"
+  ],
+  "model_basis": "Legacy catalog. Reconfirm applicability before approval.",
   "tutorial_markdown": "tutorial.md",
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",

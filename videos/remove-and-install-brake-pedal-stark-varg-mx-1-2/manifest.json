@@ -2,6 +2,13 @@
   "slug": "remove-and-install-brake-pedal-stark-varg-mx-1-2",
   "title": "Remove and Install Brake Pedal - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=k-nXZX6ZC_s&list=PLkap5aPwLLRBqClumfq428p7DvfueeWdW&index=",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
+  "applicable_models": [
+    "MX 1.2",
+    "EX"
+  ],
+  "model_basis": "Legacy catalog. Reconfirm applicability before approval.",
   "tutorial_markdown": "tutorial.md",
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",

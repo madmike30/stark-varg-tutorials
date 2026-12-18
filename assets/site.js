@@ -26,13 +26,14 @@ function updateCounts(tutorials) {
 }
 
 function getVisibleTutorials() {
-  const query = state.query.trim().toLowerCase();
+  const normalize = text => text.toLowerCase().replaceAll("calliper", "caliper").replaceAll("tyre", "tire");
+  const query = normalize(state.query.trim());
 
   return state.tutorials.filter((item) => {
     const matchesFilter = state.filter === "all" || item.applicable_models.includes(state.filter);
     const matchesQuery =
       !query ||
-      item.title.toLowerCase().includes(query) ||
+      query.split(/\s+/).every(word => normalize(item.title + " " + item.keywords + " " + item.category).includes(word)) ||
       item.full_title.toLowerCase().includes(query) ||
       item.applicability_label.toLowerCase().includes(query);
 
@@ -61,7 +62,12 @@ function renderTutorials() {
     row.querySelector("h3").textContent = item.title;
 
     const [pdfLink, videoLink] = row.querySelectorAll(".row-link");
-    pdfLink.href = item.pdf_url;
+    if (item.slug === "remove-and-install-control-switch-stark-varg") {
+      pdfLink.remove();
+      row.querySelector("h3").append(" — torque conflict under review");
+    } else {
+      pdfLink.href = item.pdf_url;
+    }
     videoLink.href = item.video_url;
 
     fragment.appendChild(row);
@@ -82,7 +88,7 @@ function setActiveFilter(nextFilter) {
 }
 
 async function loadTutorials() {
-  const response = await fetch("data/tutorials.json");
+  const response = await fetch("data/workshop.json");
   const payload = await response.json();
   state.tutorials = payload.tutorials;
   updateCounts(state.tutorials);
