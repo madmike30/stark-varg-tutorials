@@ -62,9 +62,10 @@ function renderTutorials() {
     row.querySelector("h3").textContent = item.title;
 
     const [pdfLink, videoLink] = row.querySelectorAll(".row-link");
-    if (item.slug === "remove-and-install-control-switch-stark-varg") {
+    if (item.blocked || item.slug === "remove-and-install-control-switch-stark-varg") {
       pdfLink.remove();
-      row.querySelector("h3").append(" — torque conflict under review");
+      videoLink.remove();
+      row.querySelector("h3").append(" — conflicting guidance under review");
     } else {
       pdfLink.href = item.pdf_url;
     }
@@ -90,7 +91,7 @@ function setActiveFilter(nextFilter) {
 async function loadTutorials() {
   const response = await fetch("data/workshop.json");
   const payload = await response.json();
-  state.tutorials = payload.tutorials;
+  state.tutorials = payload.tutorials.filter(item => item.pdf_url);
   updateCounts(state.tutorials);
   renderTutorials();
 }

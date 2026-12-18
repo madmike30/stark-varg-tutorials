@@ -205,6 +205,8 @@ def flush_kept_block(story, kept_block):
 
 
 def parse_markdown(markdown_path: Path, manifest: dict):
+    if manifest.get("publication_blocked") or manifest.get("status") == "blocked":
+        raise ValueError("Review blocked by conflicting sources")
     text = markdown_path.read_text(encoding="utf-8-sig")
     frames = {}
     for frame in manifest.get("frames", []):
@@ -245,7 +247,8 @@ def parse_markdown(markdown_path: Path, manifest: dict):
             continue
 
         if line.startswith("## "):
-            flush_kept_block(story, kept_block)
+            if not (manifest.get("status") == "draft" and line == "## Critical checks" and block_kind == "step"):
+                flush_kept_block(story, kept_block)
             block_kind = "section"
             if story:
                 story.append(Spacer(1, 0.15 * cm))
@@ -339,7 +342,13 @@ def main():
         author="OpenAI Codex",
     )
     story = parse_markdown(markdown_path, manifest)
-    doc.build(story, onFirstPage=add_page_number, onLaterPages=add_page_number)
+    def footer(canvas, document):
+        add_page_number(canvas, document)
+        if manifest.get("status") == "draft":
+            canvas.setFont("Helvetica-Bold", 9)
+            canvas.drawString(2 * cm, 1.2 * cm, "DRAFT  /  REVIEW REQUIRED BEFORE SERVICE")
+
+    doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ Watching a video while working on the bike is awkward when your hands are dirty,
 
 Each tutorial is built to be practical in the garage:
 
-- One discrete service action per numbered step.
+- Group identical fasteners while preserving changes in torque, order, alignment and safety.
 - A clear screenshot for every step so the visual reference stays close to the instruction.
 - Removal and installation broken apart so reassembly is easier to follow.
 - Torque values called out in the relevant steps when they are available.
@@ -37,6 +37,26 @@ Each tutorial is built to be practical in the garage:
 This repository is an unofficial convenience conversion of Stark Future's original video content into written guides and PDFs. It is provided for general guidance only.
 
 By using this repository, you accept full responsibility for any maintenance, inspection, assembly, torque verification, riding, damage, injury, or loss connected to its use. Always refer to official Stark documentation and use your own judgment before working on the bike. No warranty or liability is assumed for accuracy, completeness, interpretation, or results.
+
+## Workshop review
+
+[Editorial status and evidence](WORKSHOP_REVIEW.md) covers the public library and additional manufacturer videos. The earlier readiness reports describe the legacy exports. Structural validation cannot establish the correct torque or model.
+
+### Recommended languages
+
+Use Python for footage review, source comparison, extraction and PDF export. Use static HTML, JavaScript and CSS for the phone reader. Keep action metadata in JSON and generate Markdown and PDF from the same reviewed sequence. The static reader works with GitHub Pages.
+
+### Review and export
+
+1. Run `python scripts/scan_playlists.py` and `python scripts/scan_documents.py`. The latter compares English document hashes and embedded video IDs against `data/stark_documents.json`. The scheduled source comparison saves reports. It never publishes content.
+2. Keep the original video outside Git. Run `python scripts/review_video.py SOURCE.mp4 EVIDENCE_DIR` for a timestamped contact sheet and caption candidates. This is visual evidence, never an automatic procedure. Check timed subtitles separately where available. Confirm the exact action and compare adjacent frames.
+3. Record the source hash, model, preparation, distinct workshop steps and checks in `reviews/SLUG/manifest.json`. Use `draft` for an editorial export. A blocked record is an evidence index and may cover only a sample. Resolve conflicting instructions before changing its status. Add arrow coordinates only after verifying the target on the uncropped frame.
+4. Run `python scripts/build_draft.py reviews/SLUG/manifest.json SOURCE.mp4 tmp/review-run`. Choose a fresh directory per revision. Source mismatches stop the export. Run `python scripts/render_pdf_pages.py tmp/review-run/SLUG` and inspect every page, screenshot and label. Do not replace a published guide with a candidate.
+5. Use `python scripts/build_workshop.py` and `python scripts/workshop_review.py` for the public catalog and audit. Preview a separate export with `python scripts/build_workshop.py --preview tmp/review-run --output tmp/preview/data/workshop.json` in a local copy of the site with draft assets under `videos/SLUG/`. Only approved guides belong in the public reader. Drafts must never enter the published data.
+6. Run `python scripts/remote_check.py` from the checkout for the committed revision on the isolated SSH runner. It runs `python -B -m unittest discover -s tests` and `python -B scripts/check_integrity.py`. Use `--strict` on the integrity check to include legacy review warnings in the exit status.
+
+The review tools use Python 3.12+, OpenCV, pypdf, pypdfium2, imageio, Pillow, pytesseract, ReportLab, yt-dlp and Tesseract. Preview the reader over localhost or HTTPS. Screen wake lock is opt-in and released when leaving a guide. Local favorites and progress remain on the device. Re-download a guide after its revision changes.
+
 
 ## Library
 
@@ -148,3 +168,5 @@ MX 1.2-derived procedures are marked `MX 1.2 / EX` where the same service steps 
 - [How to remove and install the Steering Locker Barrel (EX)](videos/how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex/output/pdf/how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex.pdf)
 - [How to remove and install the Tail Light (EX)](videos/how-to-remove-and-install-the-tail-light-on-your-stark-varg-ex/output/pdf/how-to-remove-and-install-the-tail-light-on-your-stark-varg-ex.pdf)
 - [How to unbox (EX)](videos/how-to-unbox-the-stark-varg-ex/output/pdf/how-to-unbox-the-stark-varg-ex.pdf)
+
+For a standalone offline review copy run `python scripts/bundle_workshop.py tmp/compact tmp/Workshop.html`. Only rebuilt drafts matching the review records are embedded. Keep the file private. Manufacturer links still need a connection.

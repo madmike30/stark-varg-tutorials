@@ -1,0 +1,328 @@
+"use strict";
+const app = document.querySelector("#app");
+const panel = document.querySelector("#panel");
+const message = document.querySelector("#message");
+let catalog, active, step, lock, keepAwake = false, noticeTimer;
+const portable = Boolean(window.preview);
+const prefix = portable ? "#" : "?";
+const params = () => new URLSearchParams(portable ? location.hash.slice(1) : location.search);
+const storage = {
+  get(key) {
+    try { return JSON.parse(localStorage.getItem("workshop:" + key)); }
+    catch { return null; }
+  },
+  set(key, value) {
+    try { localStorage.setItem("workshop:" + key, JSON.stringify(value)); }
+    catch { notify("Storage unavailable. Progress will not be saved."); }
+  }
+};
+function notify(text) {
+  clearTimeout(noticeTimer);
+  message.textContent = text;
+  noticeTimer = setTimeout(() => message.textContent = "", 5000);
+}
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+function box(cls, ...children) {
+  const div = el("div", "", cls);
+  div.append(...children);
+  return div;
+}
+function button(text, action, cls, label) {
+  const b = el("button", text, cls);
+  b.onclick = action;
+  if (label) b.setAttribute("aria-label", label);
+  return b;
+}
+function link(text, url, cls) {
+  const a = el("a", text, cls);
+  a.href = url;
+  return a;
+}
+function show(title, ...children) {
+  panel.className = "";
+  panel.replaceChildren(box("flex", el("h2", title), button("Close", () => panel.close(), "plain")), ...children);
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
+}
+function go(query, replace = false) {
+  history[replace ? "replaceState" : "pushState"](null, "", prefix + query);
+  route();
+}
+function select(label, values, current) {
+  const s = el("select");
+  s.setAttribute("aria-label", label);
+  for (const v of values) s.add(new Option(v, v));
+  if (values.includes(current)) s.value = current;
+  return s;
+}
+function normalize(text) {
+  return text.toLowerCase().replaceAll("calliper", "caliper").replaceAll("tyre", "tire")
+    .replaceAll("skidplate", "skid plate").replaceAll("footpeg", "foot peg")
+    .replaceAll("sump plug", "drain plug").replace(/[^a-z0-9.]+/g, " ").trim();
+}
+function openGuide(item, index) {
+  const q = params();
+  q.set("guide", item.slug);
+  q.set("step", index);
+  go(q);
+}
+const progressKey = item => item.slug + ":" + item.guide.revision;
+function versionedPath(item, path) {
+  if (portable) {
+    const files = window.preview.files;
+    if (!files[path].startsWith("blob:")) {
+      const bytes = Uint8Array.from(atob(files[path]), c => c.charCodeAt(0));
+      const type = path.endsWith(".pdf") ? "application/pdf" : "image/jpeg";
+      files[path] = URL.createObjectURL(new Blob([bytes], {type}));
+    }
+    return files[path];
+  }
+  return path + "?revision=" + item.guide.revision;
+}
+function library() {
+  const q = params();
+  const model = select("Bike model", ["All models", ...new Set(catalog.flatMap(i=>i.applicable_models))], q.get("model") || storage.get("model"));
+  const category = select("System", ["All systems", ...new Set(catalog.map(i => i.category))], q.get("system"));
+  const mode = select("View", ["All guides", "Workshop", "Torque Finder", "Favorites", "Offline"], q.get("view"));
+  const search = el("input");
+  search.type = "search";
+  search.placeholder = "Search parts, actions or tools";
+  search.setAttribute("aria-label", search.placeholder);
+  search.value = q.get("q") || "";
+  const results = el("div");
+  const count = el("p");
+  count.setAttribute("aria-live","polite");
+  const save = button("Save model offline", async () => {
+    const items = catalog.filter(i => i.guide && i.applicable_models.includes(model.value));
+    if (!items.length) return notify("Choose a model with Workshop guides first.");
+    save.disabled = true;
+    try {
+      for (const item of items) await download(item);
+      notify("Saved " + items.length + " Workshop guides.");
+    } catch (e) { notify(e.message); }
+    finally { save.disabled = false; render(); }
+  });
+  const page = box("library",box("flex",el("h1","Workshop"),portable ? el("small","Review copy") : link("Library","index.html#library","plain")),
+    search, box("flex wrap", model, category, mode, save),
+    el("p",portable ? "Drafts for review only. Do not use for service." : "Legacy guides await a new video review. Torque Finder shows manual-matched steps only.","notice"), count, results);
+  app.replaceChildren(page);
+  function render() {
+    storage.set("model", model.value);
+    const state = new URLSearchParams({model:model.value, system:category.value, view:mode.value, q:search.value});
+    history.replaceState(null, "", prefix + state);
+    results.replaceChildren();
+    const words = normalize(search.value).split(" ");
+    const match = text => words.every(w => normalize(text).includes(w));
+    const filtered = catalog.filter(i => (!model.selectedIndex || i.applicable_models.includes(model.value)) &&
+      (!category.selectedIndex || category.value === i.category));
+    save.hidden = portable || !model.selectedIndex || !filtered.some(i => i.guide);
+    for (const i of filtered) {
+      const g = i.guide;
+      const favorite = storage.get("fav:" + i.slug);
+      const saved = portable || g && storage.get("offline:" + progressKey(i));
+      if ((mode.value === "Workshop" && !g) || (mode.value === "Favorites" && !favorite) ||
+          (mode.value === "Offline" && !saved)) continue;
+      if (mode.value === "Torque Finder") {
+        g?.steps.forEach((s, n) => {
+          if (s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
+          const photo = el("img");
+          photo.src = imagePath(i, n);
+          photo.alt = s.component;
+          photo.width = 140;
+          results.append(box("card",el("small",i.applicability_label+" · "+i.title+(g.draft?" · Draft":"")),
+            photo,el("h2",s.component+" · "+s.torque_nm+" Nm"),el("p",sourceText(s)),
+            button("View step "+(n+1),()=>openGuide(i,n+1))));
+        });
+        continue;
+      }
+      if (!match([i.full_title,i.category,i.keywords,g?.preparation.join(" ")].join(" "))) continue;
+      const star = button(favorite ? "★" : "☆", () => {storage.set("fav:"+i.slug,!favorite);render();},"plain","Favorite "+i.title);
+      star.setAttribute("aria-pressed", Boolean(favorite));
+      const actions = box("flex wrap");
+      const card = box("card",box("flex",el("small",i.applicability_label+" · "+i.category),star),el("h2",i.title));
+      if (g) {
+        const index = storage.get(progressKey(i)) || 0;
+        if (index) actions.append(button("Prepare",()=>openGuide(i,0)));
+        card.append(el("p",(g.draft?"Draft · ":"")+g.steps.length+" steps · "+g.revision.slice(0,6)+(saved?" · Saved offline":""),"source"));
+        actions.append(button(index ? "Resume " + index : "Prepare",()=>openGuide(i,index),"primary"),
+          portable ? "" : button(saved?"Refresh offline":"Save offline",async e=>{
+            e.currentTarget.disabled = true;
+            try {await download(i);notify("Saved on this device.");}
+            catch (err) {notify(err.message);}
+            render();
+          }),link("PDF",versionedPath(i,i.pdf_url)));
+      } else card.append(el("small",i.blocked?"Conflicting instructions · blocked":i.video_only?"New · video only":"Legacy · review pending"));
+      if (!i.blocked) actions.append(link("Stark video",i.video_url));
+      card.append(actions);
+      results.append(card);
+    }
+    count.textContent = results.childElementCount + (mode.value==="Torque Finder"?" torque entries":" guides");
+    if (!results.childElementCount) results.append(el("p","No matches. Try another model, system or search term."));
+  }
+  search.oninput = model.onchange = category.onchange = mode.onchange = render;
+  render();
+}
+function imagePath(item, n) {
+  return versionedPath(item, "videos/"+item.slug+"/assets/screenshots/"+item.guide.images[n]);
+}
+function sourceText(s) {
+  return (s.torque_source==="manual"?"Manual-matched · ":"Video-sourced · ")+s.torque_reference;
+}
+function photoFor(item, n, large=false) {
+  const s = item.guide.steps[n];
+  const img = el("img");
+  img.src = imagePath(item,n);
+  img.alt = s.title;
+  img.onerror = () => notify("Image unavailable. Check your connection before continuing.");
+  const frame = button("", () => {
+    if (large) frame.classList.toggle("magnify");
+    else {show(s.title,box("zoom-wrap",photoFor(item,n,true)));panel.className="large";}
+  }, "photo", "Zoom image");
+  frame.append(img);
+  const a = s.annotation;
+  if (a) {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg","svg");
+    svg.setAttribute("viewBox","0 0 640 360");
+    const x = a.x*640, y = a.y*360, dx = x>320?-1:1, dy = y>180?-1:1;
+    const path = document.createElementNS(svg.namespaceURI,"path");
+    path.setAttribute("d","M"+(x+dx*78)+" "+(y+dy*78)+" L"+(x+dx*12)+" "+(y+dy*12)+" m0 "+dy*25+" v"+(-dy*25)+" h"+dx*25);
+    path.setAttribute("fill","none");
+    path.setAttribute("stroke","#ffde53");
+    path.setAttribute("stroke-width","7");
+    svg.append(path);
+    const text = document.createElementNS(svg.namespaceURI,"text");
+    text.setAttribute("x",Math.max(115,Math.min(525,x+dx*85)));
+    text.setAttribute("y",y+dy*93+6);
+    text.setAttribute("text-anchor","middle");
+    text.setAttribute("style","font:bold 21px sans-serif;stroke:#141414;stroke-width:6;paint-order:stroke;fill:white");
+    text.textContent = a.label;
+    svg.append(text);
+    frame.append(svg);
+  }
+  if (!large) frame.append(el("span","⤢","expand"));
+  return frame;
+}
+async function wake() {
+  if (!keepAwake || document.hidden || lock) return;
+  try {
+    const acquired = await navigator.wakeLock.request("screen");
+    if (!keepAwake) return acquired.release();
+    lock = acquired;
+    lock.onrelease = () => {if (lock === acquired) lock = null;};
+  } catch {
+    keepAwake = false;
+    if (panel.open) panel.prepend(el("p","Screen lock unavailable or denied.","notice"));
+    else notify("Could not keep the screen on.");
+  }
+}
+function release() {
+  keepAwake = false;
+  lock?.release();
+  lock = null;
+}
+document.addEventListener("visibilitychange",wake);
+window.addEventListener("pagehide",release);
+function menu() {
+  const toggle = button(keepAwake?"Allow screen sleep":"Keep screen on",async()=>{
+    if (keepAwake) release();
+    else {keepAwake=true;await wake();}
+    toggle.textContent=keepAwake?"Allow screen sleep":"Keep screen on";
+  });
+  show("Guide contents",toggle,button("Preparation",()=>jump(0)),
+    ...active.guide.steps.map((s,i)=>button((storage.get(progressKey(active)+":"+i)?"✓ ":"")+(i+1)+". "+s.title,()=>jump(i+1))));
+}
+function jump(n) {
+  const q = params();
+  q.set("step",n);
+  go(q,true);
+}
+function closeGuide() {
+  const q = params();
+  q.delete("guide");q.delete("step");
+  go(q,true);
+}
+function reader() {
+  const g = active.guide;
+  const n = g.steps.length;
+  const header = el("header");
+  const name = el("strong");
+  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":"")),active.title);
+  header.append(button("×",closeGuide,"plain","Close guide"), name, button("☰",menu,"plain","Guide contents"));
+  const view=box("reader",header);
+  app.replaceChildren(view);
+  if (g.draft) {
+    header.title = "Draft for visual review only";
+  }
+  if (!step) {
+    app.className="prep";
+    view.className="";
+    view.append(box("detail",el("h1","Before you start"),...(g.draft?[el("p","Draft for review. Confirm the model and official procedure before service.","notice")]:[]),...g.preparation.map(t=>el("p",t)),
+      button("Start · "+n+" steps",()=>jump(1),"primary")));
+    return;
+  }
+  storage.set(progressKey(active),step);
+  const s=g.steps[step-1];
+  const progress=el("div");
+  progress.style.width=(100*step/n)+"%";
+  const doneKey=progressKey(active)+":"+(step-1);
+  const tick=button(storage.get(doneKey)?"✓ Done":"Mark done",()=>{
+    storage.set(doneKey,!storage.get(doneKey));tick.textContent=storage.get(doneKey)?"✓ Done":"Mark done";
+  },"plain");
+  const detail=box("detail",box("",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress)),el("h1",s.title));
+  if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
+  if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
+  if (s.torque_nm) detail.append(box("spec",el("span",s.component),el("strong",s.torque_nm+" Nm")),el("p",sourceText(s),"source"));
+  const time=Math.floor(s.timestamp);
+  const url=new URL(active.video_url);
+  url.searchParams.set("t",time+"s");
+  const video=link("▶  Stark video  "+Math.floor(time/60)+":"+String(time%60).padStart(2,"0"),url,"plain");
+  video.target="_blank";video.rel="noopener";
+  const references=box("flex wrap source",video);
+  if (s.torque_source==="manual") {
+    const doc = g.references?.find(url=>url.includes(s.torque_reference.split(" ")[0]+"_EN.pdf"));
+    if (doc) references.append(link("Manual",doc));
+  }
+  for (const r of s.related || []) {
+    if (r.slug && catalog.some(i=>i.slug===r.slug && i.guide)) {
+      references.append(button(r.title,()=>openGuide(catalog.find(i=>i.slug===r.slug),0)));
+    } else if (r.url?.startsWith("https://")) references.append(link(r.title,r.url));
+  }
+  references.classList.add("under-photo");
+  if (step === n && g.checks.length) detail.append(el("h2","Final checks"),...g.checks.map(t=>el("p",t)));
+  const foot=el("footer");
+  foot.append(button("‹",()=>jump(step-1),"","Previous step"),button(step<n?"Next step   →":"Return to guides",()=>step<n?jump(step+1):closeGuide(),"primary"));
+  view.append(photoFor(active,step-1),detail,references,foot);
+}
+function route() {
+  panel.close();
+  const q=params();
+  active=catalog.find(i=>i.slug===q.get("guide") && i.guide);
+  step=Number(q.get("step"));
+  app.className="";
+  if (!active) {release();library();}
+  else {
+    if (!Number.isInteger(step)||step<0||step>active.guide.steps.length) step=0;
+    reader();
+  }
+  window.scrollTo(0,0);
+}
+async function download(item) {
+  if (!registration || !navigator.serviceWorker || !window.caches || !navigator.onLine) throw Error("Offline storage needs a secure online connection.");
+  if (!await registration) throw Error("Offline storage unavailable.");
+  await navigator.serviceWorker.ready;
+  const cache=await caches.open("guide-"+progressKey(item));
+  await cache.addAll([versionedPath(item,item.pdf_url),...item.guide.steps.map((_,i)=>imagePath(item,i))]);
+  storage.set("offline:"+progressKey(item),true);
+}
+const registration = !portable && "serviceWorker" in navigator && location.protocol !== "file:" && navigator.serviceWorker.register("workshop-sw.js").catch(()=>{notify("Offline support unavailable.");return null;});
+const dataset = portable ? Promise.resolve(window.preview) : fetch("data/workshop.json").then(r=>r.json());
+dataset.then(data=>{
+  catalog=data.tutorials;
+  window.addEventListener("popstate",route);
+  route();
+}).catch(()=>app.textContent="Workshop data unavailable. Reconnect to load the library.");

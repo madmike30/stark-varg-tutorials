@@ -5,6 +5,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -1346,10 +1347,10 @@ def download_video(video_url: str, output_path: Path) -> None:
             "20",
             "--fragment-retries",
             "20",
-            "--force-overwrites",
-            "--no-part",
+            "--no-overwrites",
+            "--ignore-config",
             "-f",
-            "22/18/136",
+            "137/136/18/bv[ext=mp4][height<=1080]",
             "-o",
             str(output_path),
             video_url,
@@ -1387,34 +1388,15 @@ def process_video(entry: dict, playlist: dict) -> dict:
     if existing or not slug:
         return {"slug": existing or slug, "status": "skipped"}
 
-    video_dir = VIDEOS_DIR / slug
-    video_dir.mkdir(parents=True, exist_ok=False)
-    (video_dir / "assets" / "screenshots").mkdir(parents=True, exist_ok=True)
-    (video_dir / "output" / "pdf").mkdir(parents=True, exist_ok=True)
-    (video_dir / "tmp" / "pdfs").mkdir(parents=True, exist_ok=True)
-
+    # New footage belongs in staging. Transcript or OCR output alone cannot
+    # establish an action, a timestamp or a torque for a service guide.
+    video_dir = ROOT / "tmp" / "intake" / slug
     source_video = video_dir / "source" / "video.mp4"
     download_video(video_url, source_video)
-
-    try:
-        transcript = fetch_transcript(video_id)
-        steps = build_steps(transcript)
-    except YouTubeTranscriptApiException:
-        steps = build_visual_fallback_steps(title, int(entry.get("duration") or 120))
-    tutorial_title = tutorial_title_from_video_title(title)
-    write_manifest(video_dir, tutorial_title, video_url, playlist, steps)
-    write_tutorial(video_dir, tutorial_title, title, steps, split_sections(title, steps))
-
-    run_script("extract_frames.py", video_dir)
-    run_script("build_tutorial_pdf.py", video_dir)
-    run_script("render_pdf_pages.py", video_dir)
-
-    if source_video.exists():
-        source_video.unlink()
-    if source_video.parent.exists() and not any(source_video.parent.iterdir()):
-        source_video.parent.rmdir()
-
-    return {"slug": slug, "status": "generated", "steps": len(steps)}
+    run = [sys.executable, str(ROOT / "scripts/review_video.py"), str(source_video),
+           str(video_dir / "evidence")]
+    subprocess.run(run, check=True)
+    return {"slug": slug, "status": "awaiting visual review", "url": video_url}
 
 
 def write_library_index(results: list[dict]) -> None:

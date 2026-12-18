@@ -21,8 +21,8 @@ def main() -> None:
     pdf_path = video_dir / manifest["pdf_output"]
     render_dir = video_dir / manifest["pdf_render_dir"]
     render_dir.mkdir(parents=True, exist_ok=True)
-    for existing in render_dir.glob("page-*.png"):
-        existing.unlink()
+    if any(render_dir.glob("page-*.png")):
+        raise FileExistsError("Use a fresh review directory to preserve earlier renders")
 
     pdf = pdfium.PdfDocument(str(pdf_path))
     for index in range(len(pdf)):

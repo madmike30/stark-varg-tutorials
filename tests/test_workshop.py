@@ -1,0 +1,53 @@
+import json
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from build_workshop import build, workshop
+
+
+class WorkshopTests(unittest.TestCase):
+    def setUp(self):
+        target = TemporaryDirectory()
+        self.addCleanup(target.cleanup)
+        self.folder = Path(target.name)
+        images = self.folder / "assets/screenshots"
+        images.mkdir(parents=True)
+        self.image = images / "step_01_bolt.jpg"
+        self.image.write_bytes(b"example")
+        self.frame = dict(name=self.image.stem, title="Check bolt", timestamp=1, reviewed=True)
+        self.manifest = dict(status="approved", preparation=["Prepare"], frames=[self.frame])
+
+    def test_source_required(self):
+        self.frame.update(body="Tighten to 15 Nm.")
+        with self.assertRaises(ValueError):
+            workshop(self.folder, self.manifest)
+        self.frame.update(torque_source="manual", torque_reference="Section 1, page 2", component="Bolt", torque_nm=15)
+        self.assertTrue(workshop(self.folder, self.manifest, True)["draft"])
+        self.frame["torque_source"] = "unresolved"
+        with self.assertRaises(ValueError):
+            workshop(self.folder, self.manifest)
+
+    def test_image_change_invalidates_resume(self):
+        initial = workshop(self.folder, self.manifest)["revision"]
+        self.image.write_bytes(b"new example")
+        self.assertNotEqual(initial, workshop(self.folder, self.manifest)["revision"])
+
+    def test_review_and_geometry(self):
+        self.frame["reviewed"] = False
+        with self.assertRaises(ValueError):
+            workshop(self.folder, self.manifest)
+        self.frame.update(reviewed=True, annotation=dict(x=1.1, y=0.1, label="Bolt"))
+        with self.assertRaises(ValueError):
+            workshop(self.folder, self.manifest)
+
+    def test_published_index(self):
+        data = build()
+        self.assertEqual(data, (ROOT/"data/workshop.json").read_text(encoding="utf8"))
+        guides = json.loads(data)["tutorials"]
+        self.assertTrue(any("drain" in g["keywords"] for g in guides))
+        self.assertTrue(all(not g["guide"]["draft"] for g in guides if "guide" in g))
+        self.assertEqual(len(guides), len({g["slug"] for g in guides}))

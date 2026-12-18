@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Review footage independently and consolidate repeated fasteners into practical workshop steps.
+- Track official service and owner manual revisions, review holds and fastener evidence in WORKSHOP_REVIEW.md.
+- Add offline guide packs, model and full-text filtering, saved progress and a manual-only torque lookup.
+- Add a source-only listing for MX 1.2 and SM unboxing videos outside the original playlists.
 - Protect existing guides during intake and compare the three official playlists by video ID.
 - Audit image mappings, duplicate screenshots, model metadata and PDF headings.
 - Add reviewed frame annotations, video links and source labels to PDF export.
