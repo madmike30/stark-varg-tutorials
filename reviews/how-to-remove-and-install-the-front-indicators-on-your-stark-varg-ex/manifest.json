@@ -65,9 +65,9 @@
       "section": "Install",
       "reviewed": true,
       "annotation": {
-        "x": 0.16,
-        "y": 0.44,
-        "label": "Insert"
+        "x": 0.222,
+        "y": 0.504,
+        "label": "Insert edge"
       }
     },
     {
@@ -86,8 +86,8 @@
       "section": "Install",
       "reviewed": true,
       "annotation": {
-        "x": 0.42,
-        "y": 0.36,
+        "x": 0.316,
+        "y": 0.37,
         "label": "Connector"
       }
     }

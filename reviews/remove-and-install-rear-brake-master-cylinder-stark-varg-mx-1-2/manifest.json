@@ -138,9 +138,9 @@
       "section": "Rear circuit checks",
       "reviewed": true,
       "annotation": {
-        "x": 0.53,
-        "y": 0.5,
-        "label": "Rear caliper"
+        "x": 0.502,
+        "y": 0.49,
+        "label": "Bleed hose"
       },
       "related": [
         {

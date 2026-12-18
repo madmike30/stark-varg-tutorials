@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Align four review arrows with the visible hose, pivot recess and indicator parts after checking the phone viewport.
 - Recheck 43 recordings against Stark documents and parts. Add 21 limited private reviews with 212 new images and record the 22 remaining holds with direct sources.
 - Keep limited procedures out of publication and torque search. Allow private previews for assembly videos that have no legacy guide.
 - Expand the private Workshop review to 55 drafts. Rebuild 20 additional procedures and revise six earlier drafts from footage and Stark parts evidence.
