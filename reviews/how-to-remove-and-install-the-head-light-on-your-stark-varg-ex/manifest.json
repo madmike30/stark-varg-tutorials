@@ -1,0 +1,193 @@
+{
+  "source_family": "EX",
+  "applicability_label": "EX",
+  "applicable_models": [
+    "EX"
+  ],
+  "playlist_title": "Stark VARG EX Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "how-to-remove-and-install-the-head-light-on-your-stark-varg-ex",
+  "title": "DRAFT - Remove and Install Headlight - Stark VARG EX",
+  "source_sha256": "69cacfd87e8ef297b1e1f9bd5524f6b86b7162d201e4412144738b68f7a090b3",
+  "video_url": "https://www.youtube.com/watch?v=gmOusU7eCRQ",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-head-light-on-your-stark-varg-ex.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 9,
+      "name": "step_01_lift-off-the-dock-surround",
+      "title": "Lift off the dock surround",
+      "body": "The black rim lifts above the handlebar mount.",
+      "section": "Headlight access",
+      "reviewed": true
+    },
+    {
+      "timestamp": 27,
+      "name": "step_02_undo-the-upper-mask-fastener",
+      "title": "Undo the upper mask fastener",
+      "body": "The driver reaches behind the front hose.",
+      "section": "Headlight access",
+      "reviewed": true
+    },
+    {
+      "timestamp": 31,
+      "name": "step_03_tilt-the-mask-forward",
+      "title": "Tilt the mask forward",
+      "body": "Support the light without pulling on the harness.",
+      "section": "Headlight access",
+      "reviewed": true
+    },
+    {
+      "timestamp": 35,
+      "name": "step_04_free-the-front-hose",
+      "title": "Free the front hose",
+      "body": "Release the hose from the rear of the mask.",
+      "section": "Headlight access",
+      "reviewed": true
+    },
+    {
+      "timestamp": 37,
+      "name": "step_05_separate-the-light-assembly",
+      "title": "Separate the light assembly",
+      "body": "The connection is hidden. Confirm the correct plug and release method.",
+      "section": "Headlight access",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 42,
+      "name": "step_06_move-the-mask-to-a-padded-bench",
+      "title": "Move the mask to a padded bench",
+      "body": "Protect the lens and painted surfaces.",
+      "section": "Headlight access",
+      "reviewed": true
+    },
+    {
+      "timestamp": 50,
+      "name": "step_07_remove-the-module-fasteners",
+      "title": "Remove the module fasteners",
+      "body": "Retain the four fixings beside the mask.",
+      "section": "Lamp replacement",
+      "reviewed": true
+    },
+    {
+      "timestamp": 58,
+      "name": "step_08_release-the-leads",
+      "title": "Release the leads",
+      "body": "The short leads run to both sides of the lamp housing.",
+      "section": "Lamp replacement",
+      "reviewed": true
+    },
+    {
+      "timestamp": 65,
+      "name": "step_09_lift-out-the-light-module",
+      "title": "Lift out the light module",
+      "body": "The empty aperture and side wiring remain visible.",
+      "section": "Lamp replacement",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 73,
+      "name": "step_10_align-the-replacement-unit",
+      "title": "Align the replacement unit",
+      "body": "Locate the housing within the mask opening.",
+      "section": "Lamp replacement",
+      "reviewed": true
+    },
+    {
+      "timestamp": 81,
+      "name": "step_11_start-all-four-fasteners",
+      "title": "Start all four fasteners",
+      "body": "Keep the side leads outside the mounting faces.",
+      "section": "Lamp replacement",
+      "reviewed": true
+    },
+    {
+      "timestamp": 119,
+      "name": "step_12_check-the-module-fixing-specification",
+      "title": "Check the module fixing specification",
+      "body": "The tool setting is not readable. Obtain the correct lamp torque from Stark.",
+      "section": "Lamp replacement",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 134,
+      "name": "step_13_reconnect-the-side-leads",
+      "title": "Reconnect the side leads",
+      "body": "Check both connector seats before moving the mask.",
+      "section": "Lamp replacement",
+      "reviewed": true
+    },
+    {
+      "timestamp": 157,
+      "name": "step_14_offer-up-the-mask",
+      "title": "Offer up the mask",
+      "body": "Support the light at the front of the bike.",
+      "section": "Front mask installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 165,
+      "name": "step_15_reconnect-the-lamp-harness",
+      "title": "Reconnect the lamp harness",
+      "body": "The exact socket is partly hidden. Confirm the correct connector.",
+      "section": "Front mask installation",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 169,
+      "name": "step_16_align-the-front-hose-and-mask",
+      "title": "Align the front hose and mask",
+      "body": "Check routing and lower tab engagement.",
+      "section": "Front mask installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 196,
+      "name": "step_17_verify-the-upper-fixing",
+      "title": "Verify the upper fixing",
+      "body": "The upper mount lacks a confirmed lamp-specific torque.",
+      "section": "Front mask installation",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 203,
+      "name": "step_18_seat-the-cradle-insert",
+      "title": "Seat the cradle insert",
+      "body": "Match the pad to the dock recess.",
+      "section": "Front mask installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 219,
+      "name": "step_19_refit-the-dock-rim",
+      "title": "Refit the dock rim",
+      "body": "Check that the rim is seated all around.",
+      "section": "Front mask installation",
+      "reviewed": true
+    }
+  ],
+  "preparation": [
+    "EX only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "Blocked visual review only. Confirm exact tools, isolation and component specifications with Stark. Do not use these observations as service instructions."
+  ],
+  "critical_checks": [
+    "Verify low beam, high beam, position light and both front indicators. Confirm market-correct signals using EX owner manual pp. 32-33. Stark identifies integrated front indicators as not DOT compliant.",
+    "Check beam aim and light retention before riding.",
+    "Confirm all disturbed wiring is fully retained and free from pinch points throughout steering and suspension travel."
+  ],
+  "publication_blocked": true,
+  "block_reason": "The EX manual separates different market lighting packages. It gives no lamp housing or mask torque. Do not substitute the number plate bolt value. Caption access disabled. No model-specific procedure for the target component in the document index. Verify the exact variant, fasteners and electrical checks before release."
+}

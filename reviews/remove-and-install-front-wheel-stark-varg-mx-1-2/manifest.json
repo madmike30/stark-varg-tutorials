@@ -1,0 +1,235 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-front-wheel-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Front Wheel - Stark VARG MX 1.2",
+  "source_sha256": "205b194057ac5932c39c865fb5850ca0fc17dabc0a4884dd5c17c1820e819d03",
+  "video_url": "https://www.youtube.com/watch?v=GLvPtIIWlus",
+  "pdf_output": "output/pdf/remove-and-install-front-wheel-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 10,
+      "name": "step_01_loosen-the-left-clamp-bolts",
+      "title": "Loosen the left clamp bolts",
+      "body": "The operator loosens the pair on the brake side.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "caption_start": 5.0
+    },
+    {
+      "timestamp": 25,
+      "name": "step_02_loosen-the-axle-lock-fastener",
+      "title": "Loosen the axle lock fastener",
+      "body": "The wrench engages the front axle lock.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "caption_start": 20.0
+    },
+    {
+      "timestamp": 35,
+      "name": "step_03_loosen-the-right-clamp-bolts",
+      "title": "Loosen the right clamp bolts",
+      "body": "The opposite side fasteners are partly hidden by the wheel.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 30.0
+    },
+    {
+      "timestamp": 50,
+      "name": "step_04_back-out-the-lock-fastener",
+      "title": "Back out the lock fastener",
+      "body": "The operator works at the right fork. The opposite end is hidden.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 55,
+      "name": "step_05_support-the-wheel",
+      "title": "Support the wheel",
+      "body": "The wheel must remain supported. The full support arrangement is not visible.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 58,
+      "name": "step_06_withdraw-the-axle",
+      "title": "Withdraw the axle",
+      "body": "The axle comes out at the right fork.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 65,
+      "name": "step_07_roll-the-wheel-clear",
+      "title": "Roll the wheel clear",
+      "body": "The front wheel leaves the fork legs.",
+      "section": "Front wheel removal",
+      "reviewed": true,
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 68,
+      "name": "step_08_review-axle-preparation",
+      "title": "Review axle preparation",
+      "body": "09.001.01 p. 4 specifies cleaning the axle and lithium grease. Neither operation is visible.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 75,
+      "name": "step_09_position-the-front-wheel",
+      "title": "Position the front wheel",
+      "body": "The wheel returns between the fork legs.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 80,
+      "name": "step_10_align-the-disc-with-the-pads",
+      "title": "Align the disc with the pads",
+      "body": "The disc enters the caliper side. The pads are obscured.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 80.0
+    },
+    {
+      "timestamp": 83,
+      "name": "step_11_insert-the-axle",
+      "title": "Insert the axle",
+      "body": "The axle enters from the right fork.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "caption_start": 80.0
+    },
+    {
+      "timestamp": 90,
+      "name": "step_12_start-the-axle-lock-bolt",
+      "title": "Start the axle lock bolt",
+      "body": "The operator seats the fastener by hand.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.62,
+        "y": 0.65,
+        "label": "Axle lock"
+      },
+      "caption_start": 80.0
+    },
+    {
+      "timestamp": 105,
+      "name": "step_13_stop-at-preliminary-clamping",
+      "title": "Stop at preliminary clamping",
+      "body": "The film and technical procedure disagree on the temporary clamp specification.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved",
+      "caption_start": 100.0
+    },
+    {
+      "timestamp": 110,
+      "name": "step_14_review-the-axle-lock-torque",
+      "title": "Review the axle lock torque",
+      "body": "Both sources specify **35 Nm**.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front wheel axle lock bolt",
+      "torque_nm": 35,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 109.0
+    },
+    {
+      "timestamp": 120,
+      "name": "step_15_release-temporary-clamping",
+      "title": "Release temporary clamping",
+      "body": "The film shows the outer clamp bolt being released.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 120.0
+    },
+    {
+      "timestamp": 130,
+      "name": "step_16_review-axle-alignment",
+      "title": "Review axle alignment",
+      "body": "The video uses suspension compression. The manual describes a different alignment procedure.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "caption_start": 125.0
+    },
+    {
+      "timestamp": 145,
+      "name": "step_17_review-right-clamp-tightening",
+      "title": "Review right clamp tightening",
+      "body": "The film alternates between right bolts at **15 Nm**.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Right axle clamp bolts",
+      "torque_nm": 15,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 134.0
+    },
+    {
+      "timestamp": 160,
+      "name": "step_18_review-left-clamp-tightening",
+      "title": "Review left clamp tightening",
+      "body": "The film alternates between left bolts at **15 Nm**.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Left axle clamp bolts",
+      "torque_nm": 15,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 155.0
+    },
+    {
+      "timestamp": 175,
+      "name": "step_19_check-front-brake-operation",
+      "title": "Check front brake operation",
+      "body": "Verify normal front brake operation before riding.",
+      "section": "Front wheel installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.58,
+        "y": 0.42,
+        "label": "Front brake"
+      }
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "TRX 45, HEX 10 and lithium grease per 09.001.01. Secure the bike against tipping."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Stark 09.001.01 p. 5 gives 5 Nm for preliminary right clamp tightening and calls for wheel rotation and brake application. The film specifies 10 Nm on the outer bolt and shows suspension compression. Confirm version and sequence."
+}

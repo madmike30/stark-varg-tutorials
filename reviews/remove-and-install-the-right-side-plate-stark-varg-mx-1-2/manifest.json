@@ -1,0 +1,335 @@
+{
+  "slug": "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+  "title": "DRAFT - Replace the right side plate - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=YB6k0gPqjXY",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-the-right-side-plate-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-side-plate-fasteners",
+      "title": "Remove the side plate fasteners",
+      "body": "Remove the upper fasteners on both sides of the spoiler assembly.",
+      "timestamp": 13.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "timestamp": 33.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.804,
+        "y": 0.368,
+        "label": "Rear bolt"
+      }
+    },
+    {
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Undo both front spoiler bolts on each side.",
+      "timestamp": 45.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-spoiler-assembly",
+      "title": "Remove the spoiler assembly",
+      "body": "Slide the assembly backward and lift it clear.",
+      "timestamp": 76.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_05_remove-the-fender-fasteners",
+      "title": "Remove the fender fasteners",
+      "body": "Undo all four rear fender bolts.",
+      "timestamp": 105.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_withdraw-the-rear-fender",
+      "title": "Withdraw the rear fender",
+      "body": "Clear the fender from between the subframe and rear wheel.",
+      "timestamp": 119.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_release-the-upper-shock-mount",
+      "title": "Release the upper shock mount",
+      "body": "Support the shock and loosen the upper nut.",
+      "timestamp": 136.1,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.562,
+        "y": 0.368,
+        "label": "Upper mount"
+      }
+    },
+    {
+      "name": "step_08_remove-the-lower-shock-nut",
+      "title": "Remove the lower shock nut",
+      "body": "Support the rear wheel while releasing the nut.",
+      "timestamp": 144.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_withdraw-the-lower-shaft",
+      "title": "Withdraw the lower shaft",
+      "body": "Lift the rear wheel slightly to unload the shaft, then lower it under control.",
+      "timestamp": 157.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_remove-the-shock",
+      "title": "Remove the shock",
+      "body": "Keep the shock supported and free it from the upper mount. Check subframe support per 08.058.01 p. 3.",
+      "timestamp": 169.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_release-the-right-peg-pin",
+      "title": "Release the right peg pin",
+      "body": "Hold the peg clear of its sharp teeth while undoing the pin.",
+      "timestamp": 186.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_remove-the-foot-peg",
+      "title": "Remove the foot peg",
+      "body": "Withdraw the pin and retain the peg and spring.",
+      "timestamp": 193.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_confirm-which-beam-bolt-to-remove",
+      "title": "Confirm which beam bolt to remove",
+      "body": "The subtitle specifies the left plate during a right-side procedure. Confirm the exact location before loosening anything.",
+      "timestamp": 208.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_remove-the-outer-case-fastener",
+      "title": "Remove the outer case fastener",
+      "body": "Release the right side plate bolt at the motor case.",
+      "timestamp": 232.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_remove-the-inner-case-fastener",
+      "title": "Remove the inner case fastener",
+      "body": "Support the side plate while freeing the inner bolt.",
+      "timestamp": 242.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_withdraw-the-right-side-plate",
+      "title": "Withdraw the right side plate",
+      "body": "Keep the frame supported as the plate comes free.",
+      "timestamp": 290.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_grease-the-insert",
+      "title": "Grease the insert",
+      "body": "Apply grease to the plate-to-frame insert.",
+      "timestamp": 299.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_align-the-right-side-plate",
+      "title": "Align the right side plate",
+      "body": "Seat the insert and line up the frame and motor case holes.",
+      "timestamp": 308.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_fit-the-inner-case-bolt",
+      "title": "Fit the inner case bolt",
+      "body": "The video specifies grease and threadlocker with **45 Nm**. Confirm the separate treatment surfaces with Stark before applying either.",
+      "timestamp": 331.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Inner side plate to motor case",
+      "torque_nm": 45,
+      "torque_reference": "Video YB6k0gPqjXY at 05:18"
+    },
+    {
+      "name": "step_20_fit-the-lower-beam-bolt",
+      "title": "Fit the lower beam bolt",
+      "body": "Use threadlocker. The side plate bottom bolt setting is **30 Nm**. Resolve the side identification first.",
+      "timestamp": 345.4,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Side plate bottom bolt",
+      "torque_nm": 30,
+      "torque_reference": "MX 1.2 Owners Manual Rev. 2 p. 64"
+    },
+    {
+      "name": "step_21_tighten-the-outer-motor-case-bolt",
+      "title": "Tighten the outer motor case bolt",
+      "body": "The film specifies threadlocker and **45 Nm** for the motor case fastener.",
+      "timestamp": 424.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Outer side plate to motor case",
+      "torque_nm": 45,
+      "torque_reference": "Video YB6k0gPqjXY at 05:49"
+    },
+    {
+      "name": "step_22_fit-the-right-foot-peg",
+      "title": "Fit the right foot peg",
+      "body": "Seat its spring. Lubricate the smooth pin surface and use medium-strength threadlocker on its threads per 05.015.01 p. 4.",
+      "timestamp": 473.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_23_torque-the-foot-peg-pin",
+      "title": "Torque the foot peg pin",
+      "body": "Tighten the pin to **20 Nm**.",
+      "timestamp": 486.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Right foot peg pin",
+      "torque_nm": 20,
+      "torque_reference": "05.015.01 p. 5 and MX 1.2 Rev. 2 p. 62"
+    },
+    {
+      "name": "step_24_return-the-rear-shock",
+      "title": "Return the rear shock",
+      "body": "Support the shock and confirm the subframe rests correctly.",
+      "timestamp": 502.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_25_insert-the-upper-shaft",
+      "title": "Insert the upper shaft",
+      "body": "Clean and grease the shock bolts per 08.058.01 p. 4. Seat the upper shaft and nut in the subframe.",
+      "timestamp": 512.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_26_insert-the-lower-shaft",
+      "title": "Insert the lower shaft",
+      "body": "Use controlled rear wheel movement to align the shock and rocker arm. Fit the bolt and nut.",
+      "timestamp": 536.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_confirm-loading-before-final-torque",
+      "title": "Confirm loading before final torque",
+      "body": "Manual 08.058.01 p. 4 requires the bike on its wheels under its own weight before torquing. The film shows it on the stand.",
+      "timestamp": 551.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_28_verify-the-upper-shock-nut",
+      "title": "Verify the upper shock nut",
+      "body": "Both sources give **40 Nm**. Resolve the loading and sequence first.",
+      "timestamp": 522.0,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Upper shock shaft nut",
+      "torque_nm": 40,
+      "torque_reference": "08.058.01 p. 4 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_29_verify-the-lower-shock-nut",
+      "title": "Verify the lower shock nut",
+      "body": "Both sources give **40 Nm**. Resolve the loading and sequence first.",
+      "timestamp": 568.4,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Lower shock shaft nut",
+      "torque_nm": 40,
+      "torque_reference": "08.058.01 p. 4 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_30_return-the-rear-fender",
+      "title": "Return the rear fender",
+      "body": "Support the bike securely and slide the fender under the subframe.",
+      "timestamp": 579.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_31_tighten-the-rear-fender-fasteners",
+      "title": "Tighten the rear fender fasteners",
+      "body": "The film specifies **5 Nm** for all four. The owner table names the lower bolts only.",
+      "timestamp": 600.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Rear fender fasteners",
+      "torque_nm": 5,
+      "torque_reference": "Video YB6k0gPqjXY at 09:46. Lower bolts confirmed on MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_32_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide the assembly forward and down until engaged.",
+      "timestamp": 665.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_33_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Torque the four fasteners to **5 Nm**.",
+      "timestamp": 687.1,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler front bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    },
+    {
+      "name": "step_34_hold-rear-seat-base-torque",
+      "title": "Hold rear seat base torque",
+      "body": "Resolve the rear center bolt setting with Stark before tightening.",
+      "timestamp": 725.1,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_35_torque-the-upper-side-fasteners",
+      "title": "Torque the upper side fasteners",
+      "body": "After resolving the conflict, tighten the upper side bolts to **20 Nm**.",
+      "timestamp": 754.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler upper side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "011c9c1f728db878dd7b8570cc0641bd4ceed2b89eb2d812acb46d68bc9ecab7",
+  "preparation": [
+    "BLOCKED. Do not release structural fasteners before confirming the correct side and support procedure. MX 1.2 only. Switch off, disconnect the charger, secure the motorcycle and use protective equipment.",
+    "Prepare suitable support for the frame and rear wheel, torque wrenches, TRX 45, HEX 13, lithium grease and appropriate threadlocker. Keep the suspension and subframe supported."
+  ],
+  "critical_checks": [
+    "Verify structural mounting, shock fasteners, peg return and spoiler retention with Stark. Check brake operation before riding."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground.",
+  "review_blockers": [
+    "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground."
+  ]
+}

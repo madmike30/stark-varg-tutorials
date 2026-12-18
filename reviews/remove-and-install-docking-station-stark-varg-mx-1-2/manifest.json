@@ -1,0 +1,301 @@
+{
+  "slug": "remove-and-install-docking-station-stark-varg-mx-1-2",
+  "title": "DRAFT - Replace the wireless charging module - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=p3jrXkU519k",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-docking-station-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-side-plate-fasteners",
+      "title": "Remove the side plate fasteners",
+      "body": "Remove the upper fasteners on both sides of the spoiler assembly.",
+      "timestamp": 13.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "timestamp": 33.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.804,
+        "y": 0.368,
+        "label": "Rear bolt"
+      }
+    },
+    {
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Undo both front spoiler bolts on each side.",
+      "timestamp": 45.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-spoiler-assembly",
+      "title": "Remove the spoiler assembly",
+      "body": "Slide the assembly backward and lift it clear.",
+      "timestamp": 76.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_05_release-the-carbon-spoiler",
+      "title": "Release the carbon spoiler",
+      "body": "Undo the frame fasteners and retain the shorter upper pair separately.",
+      "timestamp": 105.6,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.421,
+        "y": 0.509,
+        "label": "Frame bolt"
+      }
+    },
+    {
+      "name": "step_06_lift-off-the-carbon-spoiler",
+      "title": "Lift off the carbon spoiler",
+      "body": "Clear the wiring without pulling on it.",
+      "timestamp": 118.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_remove-the-phone-and-foam",
+      "title": "Remove the phone and foam",
+      "body": "Undock the Arkenstone and lift out the insert.",
+      "timestamp": 127.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_undo-the-number-plate-bolt",
+      "title": "Undo the number plate bolt",
+      "body": "Release the top mounting point and lift the plate clear of the fender.",
+      "timestamp": 135.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_free-the-brake-hose",
+      "title": "Free the brake hose",
+      "body": "Guide the hose out of the plate retainers.",
+      "timestamp": 143.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_lift-off-the-connector-cover",
+      "title": "Lift off the connector cover",
+      "body": "Note the control connector positions before removal.",
+      "timestamp": 154.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_disconnect-the-controls",
+      "title": "Disconnect the controls",
+      "body": "Release the plugs under the wireless module.",
+      "timestamp": 161.7,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_remove-the-bracket-bolt",
+      "title": "Remove the bracket bolt",
+      "body": "Free the connector bracket at the side of the frame.",
+      "timestamp": 170.1,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.489,
+        "y": 0.51,
+        "label": "Bracket bolt"
+      }
+    },
+    {
+      "name": "step_13_release-the-harness-plug",
+      "title": "Release the harness plug",
+      "body": "Free it from the bracket and separate the connector.",
+      "timestamp": 180.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_slide-the-charging-module-down",
+      "title": "Slide the charging module down",
+      "body": "Guide its cable clear as the module comes out.",
+      "timestamp": 198.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_route-the-replacement-lead",
+      "title": "Route the replacement lead",
+      "body": "Pass it through the dock mechanism and top triple clamp.",
+      "timestamp": 213.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_slide-the-module-upward",
+      "title": "Slide the module upward",
+      "body": "Secure the wireless module in the docking mechanism.",
+      "timestamp": 224.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_connect-the-harness",
+      "title": "Connect the harness",
+      "body": "Join the module lead to the matching harness connector.",
+      "timestamp": 237.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_secure-the-connector",
+      "title": "Secure the connector",
+      "body": "Seat the connected plug in the frame bracket.",
+      "timestamp": 240.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_tighten-the-connector-bracket-bolt",
+      "title": "Tighten the connector bracket bolt",
+      "body": "Torque the small bracket bolt to **3 Nm**. The film identifies this bolt separately from the dock mount.",
+      "timestamp": 253.8,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Connector bracket to frame",
+      "torque_nm": 3,
+      "torque_reference": "Video p3jrXkU519k at 04:03"
+    },
+    {
+      "name": "step_20_secure-the-module-lead",
+      "title": "Secure the module lead",
+      "body": "Route it through the upper triple clamp guide.",
+      "timestamp": 260.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_21_reconnect-the-controls",
+      "title": "Reconnect the controls",
+      "body": "Return each plug to its original socket.",
+      "timestamp": 266.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_22_replace-the-connector-cover",
+      "title": "Replace the connector cover",
+      "body": "Fit the plastic cover over the connections.",
+      "timestamp": 279.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_23_refit-the-brake-hose",
+      "title": "Refit the brake hose",
+      "body": "Seat the hose in the guides on the back of the plate.",
+      "timestamp": 285.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_24_engage-the-number-plate",
+      "title": "Engage the number plate",
+      "body": "Align the lower tabs and upper mounting hole.",
+      "timestamp": 292.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_25_hold-final-number-plate-torque",
+      "title": "Hold final number plate torque",
+      "body": "Resolve the discrepancy with Stark before tightening.",
+      "timestamp": 316.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_26_seat-the-foam",
+      "title": "Seat the foam",
+      "body": "Fit the insert flat inside the dock.",
+      "timestamp": 324.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_dock-the-arkenstone",
+      "title": "Dock the Arkenstone",
+      "body": "Secure the phone in its holder.",
+      "timestamp": 331.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_28_position-the-carbon-spoiler",
+      "title": "Position the carbon spoiler",
+      "body": "Fit the cover over the frame without pinching wiring.",
+      "timestamp": 341.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_29_locate-the-shorter-bolts",
+      "title": "Locate the shorter bolts",
+      "body": "Use the two shorter fasteners in the upper positions, one per side. Hold final torque pending clarification.",
+      "timestamp": 376.1,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_30_fit-the-outer-spoiler-assembly",
+      "title": "Fit the outer spoiler assembly",
+      "body": "Slide it forward and down until seated.",
+      "timestamp": 398.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_31_torque-the-front-bolts",
+      "title": "Torque the front bolts",
+      "body": "Tighten the four front bolts to **5 Nm**.",
+      "timestamp": 416.4,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler front bolts",
+      "torque_nm": 5,
+      "torque_reference": "01.007.02 p. 4 and MX 1.2 Rev. 2 p. 64"
+    },
+    {
+      "name": "step_32_hold-the-rear-center-bolt-setting",
+      "title": "Hold the rear center bolt setting",
+      "body": "Confirm the rear seat base fastener setting before tightening.",
+      "timestamp": 455.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_33_torque-only-the-upper-side-bolts",
+      "title": "Torque only the upper side bolts",
+      "body": "Tighten the upper side fasteners to **20 Nm** once conflicts are resolved. The wide shot does not distinguish the lower mount.",
+      "timestamp": 468.7,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Spoiler upper side bolts",
+      "torque_nm": 20,
+      "torque_reference": "01.007.02 p. 4 and MX 1.2 Rev. 2 p. 64"
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "f9a2a6dda7afe29eb05b9f1143422fd58f736d3064ad44c3113113c3cbd8aa21",
+  "preparation": [
+    "BLOCKED. Resolve three conflicting fastener settings before use. MX 1.2 only. Switch off, disconnect the charger and support the motorcycle. Wear protective equipment.",
+    "Keep different fastener lengths separate. Record cable routing and connector positions. The film covers the charging module, not replacement of the handlebar mounts."
+  ],
+  "critical_checks": [
+    "Verify cable slack through steering travel, check the brake hose, and confirm the controls and dock work before riding."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Carbon spoiler: film and 01.021.01 p. 4 give 8 Nm, MX 1.2 Owners Manual Rev. 2 p. 62 gives 3 Nm. Rear center bolt: film and owner p. 64 give 10 Nm, MX 1.2 portal 01.007.02 p. 4 gives 8 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use.",
+  "review_blockers": [
+    "Carbon spoiler: film and 01.021.01 p. 4 give 8 Nm, MX 1.2 Owners Manual Rev. 2 p. 62 gives 3 Nm. Rear center bolt: film and owner p. 64 give 10 Nm, MX 1.2 portal 01.007.02 p. 4 gives 8 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use."
+  ]
+}

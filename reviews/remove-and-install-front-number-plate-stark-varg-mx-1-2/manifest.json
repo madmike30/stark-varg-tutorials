@@ -1,0 +1,130 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Front Number Plate - Stark VARG MX 1.2",
+  "source_sha256": "11ed27cd7b05cd4be2677daf1aa07d456467812347b5573626a1fab661872748",
+  "video_url": "https://www.youtube.com/watch?v=5MwxP4-j-fg",
+  "pdf_output": "output/pdf/remove-and-install-front-number-plate-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 9,
+      "name": "step_01_undo-the-plate-bolt",
+      "title": "Undo the plate bolt",
+      "body": "The driver engages the bolt at the upper triple clamp.",
+      "section": "Number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.51,
+        "label": "Plate bolt"
+      },
+      "caption_start": 5.0
+    },
+    {
+      "timestamp": 18,
+      "name": "step_02_lift-the-number-plate",
+      "title": "Lift the number plate",
+      "body": "The plate lifts clear of the front fender inserts. The wide view conceals the slots.",
+      "section": "Number plate removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 5.0
+    },
+    {
+      "timestamp": 21,
+      "name": "step_03_release-the-brake-hose",
+      "title": "Release the brake hose",
+      "body": "The hose comes out of the retaining guides behind the plate.",
+      "section": "Number plate removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.46,
+        "label": "Brake hose"
+      },
+      "caption_start": 20.0
+    },
+    {
+      "timestamp": 24,
+      "name": "step_04_move-the-plate-clear",
+      "title": "Move the plate clear",
+      "body": "The plate separates from the hose.",
+      "section": "Number plate removal",
+      "reviewed": true,
+      "caption_start": 20.0
+    },
+    {
+      "timestamp": 30,
+      "name": "step_05_seat-the-hose-in-the-guides",
+      "title": "Seat the hose in the guides",
+      "body": "The hose sits in the guide behind the plate.",
+      "section": "Number plate installation",
+      "reviewed": true,
+      "caption_start": 29.0
+    },
+    {
+      "timestamp": 33,
+      "name": "step_06_align-the-plate-with-the-fender",
+      "title": "Align the plate with the fender",
+      "body": "The lower edge goes over the front fender inserts.",
+      "section": "Number plate installation",
+      "reviewed": true,
+      "caption_start": 33.0
+    },
+    {
+      "timestamp": 36,
+      "name": "step_07_hold-the-upper-hole-aligned",
+      "title": "Hold the upper hole aligned",
+      "body": "Hold the plate at the upper triple clamp.",
+      "section": "Number plate installation",
+      "reviewed": true,
+      "caption_start": 33.0
+    },
+    {
+      "timestamp": 42,
+      "name": "step_08_start-the-number-plate-bolt",
+      "title": "Start the number plate bolt",
+      "body": "The upper fixing is installed at the clamp.",
+      "section": "Number plate installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 54,
+      "name": "step_09_stop-before-tightening-the-plate-bolt",
+      "title": "Stop before tightening the plate bolt",
+      "body": "MX 1.2 owner manual p. 63 lists the front number plate bolt at 5 Nm. The caption and 01.006.01 p. 4 say 8 Nm.",
+      "section": "Number plate installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.49,
+        "y": 0.51,
+        "label": "Plate bolt"
+      },
+      "torque_source": "unresolved"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "TRX 30 per 01.006.01. Confirm torque before using the guide."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "MX 1.2 owner manual p. 63 lists the front number plate bolt at 5 Nm. The caption and 01.006.01 p. 4 say 8 Nm."
+}

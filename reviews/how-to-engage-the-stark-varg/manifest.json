@@ -46,33 +46,29 @@
           "slug": "how-to-turn-on-the-stark-varg",
           "url": "https://www.youtube.com/watch?v=gs0BOhZ20Sw"
         }
-      ]
+      ],
+      "section": "Engage"
     },
     {
       "name": "step_02_press-the-minus-button",
       "timestamp": 5.6,
       "title": "Press the minus button",
       "body": "The video shows the lower silver button on the left control switch. The throttle becomes live on engagement.",
-      "reviewed": true
+      "reviewed": true,
+      "section": "Engage"
     },
     {
-      "name": "step_03_check-for-steady-green",
+      "name": "step_03_confirm-steady-green",
       "timestamp": 8.0,
-      "title": "Check for steady green",
-      "body": "After release, watch the indicator. It should stay green continuously when engaged.",
+      "title": "Confirm steady green",
+      "body": "The throttle is now live. Check for a steady light rather than a green flash.",
       "reviewed": true,
       "annotation": {
         "x": 0.533,
         "y": 0.38,
         "label": "LED"
-      }
-    },
-    {
-      "name": "step_04_recognize-the-live-throttle",
-      "timestamp": 10.0,
-      "title": "Recognize the live throttle",
-      "body": "The right grip now controls drive. This is a status warning, not a request to twist it.",
-      "reviewed": true
+      },
+      "section": "Engage"
     }
   ]
 }

@@ -1,0 +1,236 @@
+{
+  "slug": "sm-unboxing",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/sm-unboxing.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "SM",
+  "applicability_label": "SM",
+  "applicable_models": [
+    "SM"
+  ],
+  "playlist_title": "Stark VARG SM Tutorials",
+  "video_url": "https://www.youtube.com/watch?v=wnhEzmKqg8I",
+  "source_scope": "Sampled visual chapter references only. No audio or timed text track in this copy. No assembly or roadworthiness approval.",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "The VARG SM manual refers to the assembly video. The sampled frames do not establish each fastener and sequence against the torque tables on pp. 66-68.",
+  "title": "DRAFT - Unboxing chapter references - SM",
+  "source_sha256": "c781507f352ce4112720e99c9393fc68b3d54636567f3ed2a5c6317732db4b59",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=54",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=66",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=67",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
+    "https://starkfuture.com/manuals/assembly-instructions"
+  ],
+  "preparation": [
+    "Visual chapter index only. Not approved for assembly.",
+    "VARG SM owner manual p. 54 directs the owner to the carton QR code for assembly. Tools are included."
+  ],
+  "critical_checks": [
+    "Confirm model-specific fasteners, torques, brake setup and pre-ride checks before issuing instructions."
+  ],
+  "frames": [
+    {
+      "name": "step_01_outer-carton",
+      "timestamp": 4.4,
+      "title": "Outer carton",
+      "body": "The presenter opens the strapped shipping carton.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "name": "step_02_box-contents",
+      "timestamp": 134.24,
+      "title": "Box contents",
+      "body": "Separate accessories are packed inside the carton.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_03_seat-package",
+      "timestamp": 182.32,
+      "title": "Seat package",
+      "body": "The long box is secured across the seat.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_handlebar-assembly",
+      "timestamp": 224.68,
+      "title": "Handlebar assembly",
+      "body": "The loose handlebar is shown with grip and wiring attached.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_shipping-tube",
+      "timestamp": 272.68,
+      "title": "Shipping tube",
+      "body": "The central holder covers the clamped transport tube.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_06_bar-mounting-hardware",
+      "timestamp": 312.28,
+      "title": "Bar mounting hardware",
+      "body": "A socket is shown over a fastener beside the central holder.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_07_cable-routing",
+      "timestamp": 359.2,
+      "title": "Cable routing",
+      "body": "A cable passes across the upper fork bridge.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_08_bar-controls",
+      "timestamp": 404.84,
+      "title": "Bar controls",
+      "body": "The switch and lever are shown beside the grip.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_09_pallet-restraints",
+      "timestamp": 491.08,
+      "title": "Pallet restraints",
+      "body": "The transport strap is attached near the footrest.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_10_stand-transfer",
+      "timestamp": 531.4,
+      "title": "Stand transfer",
+      "body": "Two people support the bike over the metal stand.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_axle-hardware",
+      "timestamp": 584.72,
+      "title": "Axle hardware",
+      "body": "A socket engages the end of the front axle.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_front-brake",
+      "timestamp": 624.84,
+      "title": "Front brake",
+      "body": "The front caliper is shown beside the disc on the SM road wheel.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_13_front-fender",
+      "timestamp": 706.16,
+      "title": "Front fender",
+      "body": "The red fender sits above the road tyre.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_mirrors",
+      "timestamp": 795.4,
+      "title": "Mirrors",
+      "body": "Both mirrors are visible at the handlebar.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_15_side-panel",
+      "timestamp": 885.84,
+      "title": "Side panel",
+      "body": "The camera shows the panel fastener beside the silver cover.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_16_rear-bodywork",
+      "timestamp": 974.32,
+      "title": "Rear bodywork",
+      "body": "The black rear assembly is separate from the exposed subframe.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_17_rear-connectors",
+      "timestamp": 1066.56,
+      "title": "Rear connectors",
+      "body": "The colour-coded connectors are visible under the rear panel.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_tail-fitting",
+      "timestamp": 1148.92,
+      "title": "Tail fitting",
+      "body": "The curved rear carrier extends behind the exposed subframe.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_19_plate-bracket",
+      "timestamp": 1194.64,
+      "title": "Plate bracket",
+      "body": "A slotted support is held against the carrier.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_20_bodywork-overview",
+      "timestamp": 1278.96,
+      "title": "Bodywork overview",
+      "body": "The red side panels and seat are back on the bike.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_21_front-panel-hardware",
+      "timestamp": 1325.32,
+      "title": "Front panel hardware",
+      "body": "A socket reaches the recessed fastener alongside the fork.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_22_front-fork-area",
+      "timestamp": 1455.04,
+      "title": "Front fork area",
+      "body": "The presenter works near the front wheel and fork protector.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_23_headlight-surround",
+      "timestamp": 1504.48,
+      "title": "Headlight surround",
+      "body": "The white front panel is held between the fork legs.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_24_assembled-sm",
+      "timestamp": 1548.28,
+      "title": "Assembled SM",
+      "body": "The front view shows the headlight, mirrors and road tyre.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ]
+}

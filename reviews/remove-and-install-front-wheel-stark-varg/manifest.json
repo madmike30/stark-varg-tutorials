@@ -20,235 +20,107 @@
   ],
   "frames": [
     {
-      "name": "step_01_loosen-one-left-axle-clamp-bolt",
-      "title": "Loosen one left axle clamp bolt",
-      "body": "Start on the brake disc side. Loosen one of the two clamp bolts. The glove partly hides the tool.",
+      "name": "step_01_loosen-both-left-axle-clamps",
+      "title": "Loosen both left axle clamps",
+      "body": "Start on the brake disc side. Leave both bolts in the fork.",
       "timestamp": 6.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_loosen-the-other-left-clamp-bolt",
-      "title": "Loosen the other left clamp bolt",
-      "body": "Release the remaining left fork axle clamp bolt.",
-      "timestamp": 9.8,
       "reviewed": true,
-      "annotation": {
-        "x": 0.53,
-        "y": 0.475,
-        "label": "Clamp"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_03_engage-the-axle-bolt",
-      "title": "Engage the axle bolt",
-      "body": "Seat the tool in the center of the front wheel axle lock bolt.",
-      "timestamp": 14.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.49,
-        "y": 0.56,
-        "label": "Lock bolt"
-      }
-    },
-    {
-      "name": "step_04_loosen-the-axle-lock-bolt",
+      "name": "step_02_loosen-the-axle-lock-bolt",
       "title": "Loosen the axle lock bolt",
-      "body": "Break the bolt free. Leave it engaged for the push that follows.",
+      "body": "Keep the threads engaged so you can push the axle through.",
       "timestamp": 17.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_loosen-one-right-axle-clamp-bolt",
-      "title": "Loosen one right axle clamp bolt",
-      "body": "Loosen one of the two bolts on the opposite fork. The camera looks through the spokes.",
-      "timestamp": 21.1,
       "reviewed": true,
-      "annotation": {
-        "x": 0.51,
-        "y": 0.55,
-        "label": "Right clamp"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_06_loosen-the-other-right-clamp-bolt",
-      "title": "Loosen the other right clamp bolt",
-      "body": "Loosen the remaining right fork axle clamp bolt.",
+      "name": "step_03_loosen-both-right-axle-clamps",
+      "title": "Loosen both right axle clamps",
+      "body": "Release both clamp bolts on the opposite fork.",
       "timestamp": 22.4,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_07_back-out-the-axle-lock-bolt",
-      "title": "Back out the axle lock bolt",
-      "body": "Unscrew the loosened bolt partway. Keep some thread engaged.",
-      "timestamp": 25.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_08_push-the-lock-bolt-inward",
-      "title": "Push the lock bolt inward",
-      "body": "Push the bolt toward the hub so the axle protrudes on the other side.",
+      "name": "step_04_push-the-axle-through",
+      "title": "Push the axle through",
+      "body": "Back the lock bolt out partway. Push it inward until the axle protrudes on the other side, then remove the bolt.",
       "timestamp": 26.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_09_remove-the-lock-bolt",
-      "title": "Remove the lock bolt",
-      "body": "Unscrew the bolt completely and put it aside.",
-      "timestamp": 28.3,
       "reviewed": true,
-      "annotation": {
-        "x": 0.535,
-        "y": 0.49,
-        "label": "Bolt opening"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_10_raise-the-front-of-the-bike",
-      "title": "Raise the front of the bike",
-      "body": "Lift the front until the rear tire is supported on the floor. This close view does not show the rear tire.",
-      "timestamp": 30.6,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_11_support-the-front-wheel",
-      "title": "Support the front wheel",
-      "body": "Hold the tire steady so the wheel cannot drop as the axle comes out.",
-      "timestamp": 31.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_12_withdraw-the-axle",
-      "title": "Withdraw the axle",
-      "body": "Pull the axle out while supporting the wheel. The hub partly hides the extraction on the far side.",
+      "name": "step_05_support-the-wheel-and-withdraw-the-axle",
+      "title": "Support the wheel and withdraw the axle",
+      "body": "Lift the front until the rear tire rests on the floor. Hold the wheel steady as you pull out the axle.",
       "timestamp": 32.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Removal"
     },
     {
-      "name": "step_13_slide-the-wheel-out",
+      "name": "step_06_slide-the-wheel-out",
       "title": "Slide the wheel out",
-      "body": "Guide the wheel out from between the forks.",
+      "body": "Guide the wheel clear of the fork legs.",
       "timestamp": 35.0,
       "reviewed": true,
       "annotation": {
         "x": 0.53,
         "y": 0.57,
         "label": "Front wheel"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_14_clean-the-axle",
-      "title": "Clean the axle",
-      "body": "Remove debris from the axle before refitting. This is required by 09.001.01 p. 4. The video skips cleaning.",
-      "timestamp": 45.6,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_15_apply-lithium-grease",
-      "title": "Apply lithium grease",
-      "body": "Grease the clean axle as specified on page 4. The insertion view is for orientation only.",
-      "timestamp": 46.5,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_16_slide-the-wheel-between-the-forks",
-      "title": "Slide the wheel between the forks",
-      "body": "Keep the brake disc on the same side as the caliper.",
+      "name": "step_07_refit-the-wheel",
+      "title": "Refit the wheel",
+      "body": "Clean the axle and apply lithium grease first (manual p. 4). Guide the disc between the brake pads on the caliper side.",
       "timestamp": 41.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_17_guide-the-disc-between-the-pads",
-      "title": "Guide the disc between the pads",
-      "body": "Check that the disc goes between the brake pads. The gap is hidden by the caliper in this view.",
-      "timestamp": 44.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Installation"
     },
     {
-      "name": "step_18_align-the-hub-with-both-forks",
-      "title": "Align the hub with both forks",
-      "body": "Line up the axle bore through the hub with the holes at the bottoms of the forks.",
-      "timestamp": 43.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_19_insert-the-axle-from-the-right",
+      "name": "step_08_insert-the-axle-from-the-right",
       "title": "Insert the axle from the right",
-      "body": "Start the axle through the right fork and wheel hub. Move the wheel gently if needed for alignment.",
+      "body": "Align the hub and fork holes. Wiggle the wheel gently as you push the axle fully home.",
       "timestamp": 47.0,
       "reviewed": true,
       "annotation": {
         "x": 0.416,
         "y": 0.47,
         "label": "Axle entry"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_20_seat-the-axle",
-      "title": "Seat the axle",
-      "body": "Push the axle into place while keeping the wheel aligned.",
-      "timestamp": 48.9,
-      "reviewed": true
-    },
-    {
-      "name": "step_21_lower-the-front-gently",
-      "title": "Lower the front gently",
-      "body": "Control the weight as the front comes down. The bike can tip forward with the wheel fitted.",
-      "timestamp": 51.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_22_fit-the-axle-lock-bolt",
+      "name": "step_09_fit-the-axle-lock-bolt",
       "title": "Fit the axle lock bolt",
-      "body": "Start the bolt in the exposed axle end on the left fork.",
-      "timestamp": 53.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.525,
-        "y": 0.51,
-        "label": "Axle end"
-      }
-    },
-    {
-      "name": "step_23_take-up-the-play-by-hand",
-      "title": "Take up the play by hand",
-      "body": "Turn the axle lock bolt by hand until no play remains.",
+      "body": "Guard against forward tipping. Turn the bolt by hand until there is no play.",
       "timestamp": 56.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Installation"
     },
     {
-      "name": "step_24_temporarily-tighten-one-right-clamp-bolt",
-      "title": "Temporarily tighten one right clamp bolt",
-      "body": "Set one right fork axle clamp bolt to **5 Nm** for the axle tightening stage. The manual gives this temporary value.",
+      "name": "step_10_temporarily-clamp-the-right-fork",
+      "title": "Temporarily clamp the right fork",
+      "body": "Tighten both right clamp bolts to **5 Nm**. This holds the axle for the next step.",
       "timestamp": 60.2,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Right axle clamp bolt 1 (temporary)",
+      "component": "Right clamps \u00b7 temporary",
       "torque_nm": 5,
       "torque_reference": "09.001.01 (2023-06), p. 5",
       "annotation": {
         "x": 0.46,
         "y": 0.5,
         "label": "Clamp bolt"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_25_temporarily-tighten-the-other-right-bolt",
-      "title": "Temporarily tighten the other right bolt",
-      "body": "Bring the other right fork axle clamp bolt to **5 Nm**. Both will be loosened again.",
-      "timestamp": 65.5,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 2 (temporary)",
-      "torque_nm": 5,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_26_torque-the-axle-lock-bolt",
+      "name": "step_11_torque-the-axle-lock-bolt",
       "title": "Torque the axle lock bolt",
       "body": "Use a torque wrench to tighten the front axle lock bolt to **35 Nm**.",
       "timestamp": 68.0,
@@ -261,97 +133,50 @@
         "x": 0.697,
         "y": 0.51,
         "label": "Lock bolt"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_27_release-one-right-clamp-bolt",
-      "title": "Release one right clamp bolt",
-      "body": "Loosen one of the temporarily tightened right fork bolts to allow alignment.",
-      "timestamp": 73.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_28_release-the-other-right-clamp-bolt",
-      "title": "Release the other right clamp bolt",
-      "body": "Loosen the second right fork axle clamp bolt.",
+      "name": "step_12_release-both-right-clamp-bolts",
+      "title": "Release both right clamp bolts",
+      "body": "Loosen both temporary clamps so the fork can align.",
       "timestamp": 77.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Installation"
     },
     {
-      "name": "step_29_spin-the-wheel-by-hand",
-      "title": "Spin the wheel by hand",
-      "body": "Turn the front wheel several times by hand before applying the brake.",
-      "timestamp": 79.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_30_squeeze-the-front-brake-lever",
-      "title": "Squeeze the front brake lever",
-      "body": "Apply the front brake to settle the assembly before final tightening.",
+      "name": "step_13_settle-the-wheel",
+      "title": "Settle the wheel",
+      "body": "Spin the wheel by hand a few times, then squeeze the front brake.",
       "timestamp": 81.9,
       "reviewed": true,
       "annotation": {
         "x": 0.435,
         "y": 0.54,
         "label": "Lever"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_31_finish-the-first-left-clamp-bolt",
-      "title": "Finish the first left clamp bolt",
-      "body": "Tighten one left fork axle clamp bolt to **15 Nm**.",
-      "timestamp": 85.4,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Left axle clamp bolt 1",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5",
-      "annotation": {
-        "x": 0.516,
-        "y": 0.493,
-        "label": "Clamp bolt"
-      }
-    },
-    {
-      "name": "step_32_finish-the-second-left-clamp-bolt",
-      "title": "Finish the second left clamp bolt",
-      "body": "Tighten the remaining left fork axle clamp bolt to **15 Nm**.",
-      "timestamp": 91.6,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Left axle clamp bolt 2",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_33_finish-the-first-right-clamp-bolt",
-      "title": "Finish the first right clamp bolt",
-      "body": "Tighten one right fork axle clamp bolt to **15 Nm**.",
+      "name": "step_14_tighten-all-four-clamp-bolts",
+      "title": "Tighten all four clamp bolts",
+      "body": "Tighten both left and both right axle clamp bolts to **15 Nm** each.",
       "timestamp": 94.0,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Right axle clamp bolt 1 (final)",
+      "component": "All four clamps \u00b7 final",
       "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
+      "torque_reference": "09.001.01 (2023-06), p. 5",
+      "section": "Installation"
     },
     {
-      "name": "step_34_finish-the-second-right-clamp-bolt",
-      "title": "Finish the second right clamp bolt",
-      "body": "Tighten the other right fork axle clamp bolt to **15 Nm**.",
-      "timestamp": 97.5,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Right axle clamp bolt 2 (final)",
-      "torque_nm": 15,
-      "torque_reference": "09.001.01 (2023-06), p. 5"
-    },
-    {
-      "name": "step_35_check-brake-operation",
+      "name": "step_15_check-brake-operation",
       "title": "Check brake operation",
       "body": "Verify the front brake works before riding. The closing caption gives this warning without showing the test.",
       "timestamp": 101.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     }
   ],
   "status": "draft",

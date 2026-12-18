@@ -1,0 +1,261 @@
+{
+  "slug": "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=BPgD2QsgliA",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Carbon fiber spoiler evidence - blocked - MX 1.2",
+  "source_sha256": "653f4031aba23edbf10bc9788572a492ee22f433c0af7371d52da34168d8d353",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "The carbon spoiler mounting specification in the 02:10 caption disagrees with the MX 1.2 owner table p. 62. EX p. 68 has the same table entry. Confirm the specific fastener and hardware revision with Stark.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version.",
+    "Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+  ],
+  "critical_checks": [
+    "The carbon-to-frame screws are separate from the outer plastic assembly and seat fasteners. Do not use the disputed specification."
+  ],
+  "frames": [
+    {
+      "name": "step_01_side-panel-mounting-point",
+      "timestamp": 11.0,
+      "title": "Side panel mounting point",
+      "body": "The driver releases the side panel bolt on the left.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+        }
+      ]
+    },
+    {
+      "name": "step_02_other-side-panel",
+      "timestamp": 17.24,
+      "title": "Other side panel",
+      "body": "The camera shows the opposite panel with the bolt removed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_seat-base-fixing",
+      "timestamp": 28.8,
+      "title": "Seat base fixing",
+      "body": "The caption specifies a bolt under the rear fender. The operator obscures the fixing in this view.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_front-spoiler-hardware",
+      "timestamp": 36.12,
+      "title": "Front spoiler hardware",
+      "body": "The technician starts removing the four front fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_near-side-pair",
+      "timestamp": 42.6,
+      "title": "Near side pair",
+      "body": "The operator works on the hardware behind the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_opposite-side-access",
+      "timestamp": 54.48,
+      "title": "Opposite side access",
+      "body": "The socket is placed on a mounting point behind the fork tube.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_front-fastener-removal",
+      "timestamp": 63.52,
+      "title": "Front fastener removal",
+      "body": "The technician removes the remaining front hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_spoiler-release",
+      "timestamp": 71.2,
+      "title": "Spoiler release",
+      "body": "The assembly slides backward to release it from the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_outer-assembly-removed",
+      "timestamp": 77.0,
+      "title": "Outer assembly removed",
+      "body": "The upper frame and carbon parts are exposed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_carbon-mounting-hardware",
+      "timestamp": 85.32,
+      "title": "Carbon mounting hardware",
+      "body": "The tool engages a carbon spoiler mounting screw beside the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_upper-mounting-point",
+      "timestamp": 91.72,
+      "title": "Upper mounting point",
+      "body": "The operator releases hardware near the steering head.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_lower-mounting-point",
+      "timestamp": 100.2,
+      "title": "Lower mounting point",
+      "body": "The driver engages the bracket beside the radiator.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_other-side-access",
+      "timestamp": 106.52,
+      "title": "Other side access",
+      "body": "The technician checks the opposite side before lifting the part.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_carbon-spoiler-removed",
+      "timestamp": 119.48,
+      "title": "Carbon spoiler removed",
+      "body": "The operator carries the detached carbon piece away.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_bare-frame",
+      "timestamp": 124.76,
+      "title": "Bare frame",
+      "body": "The camera shows the open upper frame before the carbon part returns.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_carbon-placement",
+      "timestamp": 131.32,
+      "title": "Carbon placement",
+      "body": "The carbon assembly seats on top of the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_upper-hardware",
+      "timestamp": 136.6,
+      "title": "Upper hardware",
+      "body": "The caption distinguishes the two shorter upper bolts, one on each side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_carbon-alignment",
+      "timestamp": 143.16,
+      "title": "Carbon alignment",
+      "body": "The operator supports the carbon part near the steering head.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_disputed-carbon-fastener",
+      "timestamp": 157.76,
+      "title": "Disputed carbon fastener",
+      "body": "The video and owner manual do not agree on the carbon mounting torque. No setting is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_20_other-upper-mount",
+      "timestamp": 164.52,
+      "title": "Other upper mount",
+      "body": "The technician works at the opposite upper mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_lower-bracket-attachment",
+      "timestamp": 171.52,
+      "title": "Lower bracket attachment",
+      "body": "The tool engages the lower mount beside the radiator.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_outer-assembly-return",
+      "timestamp": 182.88,
+      "title": "Outer assembly return",
+      "body": "The red bodywork slides forward and down over the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_front-bolt-installation",
+      "timestamp": 190.32,
+      "title": "Front bolt installation",
+      "body": "The operator starts the front outer assembly fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_near-side-tightening",
+      "timestamp": 206.04,
+      "title": "Near side tightening",
+      "body": "The wrench engages the near pair of outer spoiler fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_opposite-side-tightening",
+      "timestamp": 220.2,
+      "title": "Opposite side tightening",
+      "body": "The operator works behind the front wheel on the far side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_rear-center-access",
+      "timestamp": 238.6,
+      "title": "Rear center access",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64"
+    },
+    {
+      "name": "step_27_seat-base-fastener",
+      "timestamp": 244.96,
+      "title": "Seat base fastener",
+      "body": "The caption identifies the rear center fixing. The camera does not show the tool contact clearly.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_28_side-fastener-seating",
+      "timestamp": 260.48,
+      "title": "Side fastener seating",
+      "body": "The operator works at the lower corner of the plastic panel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_29_other-side-fastening",
+      "timestamp": 275.6,
+      "title": "Other side fastening",
+      "body": "The wrench engages the red side panel bolt beside the shock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_complete-assembly",
+      "timestamp": 288.76,
+      "title": "Complete assembly",
+      "body": "The final frame shows the fitted panels.",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Carbon fiber bolt conflict at 02:10 with MX 1.2 owner manual p. 62. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+}

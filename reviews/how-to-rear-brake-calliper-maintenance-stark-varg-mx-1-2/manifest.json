@@ -1,0 +1,176 @@
+{
+  "slug": "how-to-rear-brake-calliper-maintenance-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=WPdC1iC7LbQ",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-rear-brake-calliper-maintenance-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "draft",
+  "title": "DRAFT - Rear brake caliper maintenance - MX 1.2",
+  "source_sha256": "28eb5356452d24371b1b420075e77bc94fe9f4005152fa8b9b0dfbcb99b40044",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=92",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=93",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=94",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "Keep the bike stable with the rear wheel clear of the ground. Prepare brake cleaner, clean cloths, suitable guide grease and a torque wrench. Keep grease off braking surfaces."
+  ],
+  "critical_checks": [
+    "Confirm the rear wheel turns correctly and check chain tension and brake operation before riding. The closing image is not a functional test."
+  ],
+  "frames": [
+    {
+      "name": "step_01_release-the-rear-axle-lock-nut",
+      "timestamp": 14.0,
+      "title": "Release the rear axle lock nut",
+      "body": "Loosen the lock nut and press the shaft outward.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+        }
+      ],
+      "section": "Removal"
+    },
+    {
+      "name": "step_02_withdraw-the-axle",
+      "timestamp": 34.0,
+      "title": "Withdraw the axle",
+      "body": "Support the wheel while removing its shaft.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_03_remove-the-rear-wheel",
+      "timestamp": 40.52,
+      "title": "Remove the rear wheel",
+      "body": "Carefully guide it out of the swingarm.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_04_remove-the-brake-pads",
+      "timestamp": 60.2,
+      "title": "Remove the brake pads",
+      "body": "Release the locking clips and retaining hardware. Lift both pads out.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_05_remove-the-caliper",
+      "timestamp": 84.08,
+      "title": "Remove the caliper",
+      "body": "Free the caliper from the swingarm, then slide the mounting bracket out of the guides.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_06_clean-the-sliding-surfaces",
+      "timestamp": 103.6,
+      "title": "Clean the sliding surfaces",
+      "body": "Clean the bracket and pins with brake cleaner. Wipe the guide bores and seals carefully.",
+      "reviewed": true,
+      "section": "Clean and lubricate"
+    },
+    {
+      "name": "step_07_lubricate-the-guides",
+      "timestamp": 174.2,
+      "title": "Lubricate the guides",
+      "body": "Apply compatible grease to the sliding pins, guides and rubber seals. Keep lubricant off pads and disc.",
+      "reviewed": true,
+      "section": "Clean and lubricate"
+    },
+    {
+      "name": "step_08_check-the-bracket-travel",
+      "timestamp": 232.0,
+      "title": "Check the bracket travel",
+      "body": "Slide the pins back into the guides. The bracket should move smoothly without binding.",
+      "reviewed": true,
+      "section": "Clean and lubricate"
+    },
+    {
+      "name": "step_09_refit-the-caliper",
+      "timestamp": 243.68,
+      "title": "Refit the caliper",
+      "body": "Seat the caliper on the swingarm and secure the hose in its holder.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_10_install-and-secure-the-pads",
+      "timestamp": 275.28,
+      "title": "Install and secure the pads",
+      "body": "Insert both pads and fit the retaining hardware. Check both safety clips.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_11_align-the-rear-wheel",
+      "timestamp": 312.04,
+      "title": "Align the rear wheel",
+      "body": "Align the wheel with the swingarm and guide the disc into the caliper.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_12_seat-the-chain",
+      "timestamp": 318.16,
+      "title": "Seat the chain",
+      "body": "Fit the chain over the rear sprocket.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_13_refit-the-axle",
+      "timestamp": 323.96,
+      "title": "Refit the axle",
+      "body": "Align the wheel and swingarm. Insert the shaft, fit the chain tensioner and start the nut.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_14_tension-the-chain",
+      "timestamp": 342.96,
+      "title": "Tension the chain",
+      "body": "With power off, use a cloth at the sprocket. Turn the wheel backward by hand, keeping fingers clear.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_15_tighten-the-lock-nut",
+      "timestamp": 351.0,
+      "title": "Tighten the lock nut",
+      "body": "Tighten the rear wheel axle lock nut to **80 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 63",
+      "torque_nm": 80,
+      "component": "Rear wheel axle lock nut",
+      "section": "Installation"
+    },
+    {
+      "name": "step_16_remove-the-cloth-and-check-operation",
+      "timestamp": 363.0,
+      "title": "Remove the cloth and check operation",
+      "body": "Remove the cloth before turning the wheel. Verify chain tracking and rear brake operation before use.",
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Installation"
+    }
+  ]
+}

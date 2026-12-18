@@ -1,0 +1,286 @@
+{
+  "slug": "remove-and-install-footbrake-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and install the foot brake - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=JBqwHpLQ798",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-footbrake-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.012.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_release-the-rear-axle",
+      "title": "Release the rear axle",
+      "body": "Loosen the lock bolt and press inward so the opposite axle end protrudes. Remove the lock bolt and adjuster.",
+      "timestamp": 27.0,
+      "reviewed": true,
+      "section": "Remove the wheel"
+    },
+    {
+      "name": "step_02_withdraw-the-axle",
+      "title": "Withdraw the axle",
+      "body": "Support the wheel while pulling the shaft out.",
+      "timestamp": 34.9,
+      "reviewed": true,
+      "section": "Remove the wheel"
+    },
+    {
+      "name": "step_03_free-the-chain-and-remove-the-wheel",
+      "title": "Free the chain and remove the wheel",
+      "body": "Lift the chain clear of the sprocket, keeping fingers clear. Guide the wheel rearward out of the swingarm.",
+      "timestamp": 39.2,
+      "reviewed": true,
+      "section": "Remove the wheel"
+    },
+    {
+      "name": "step_04_disconnect-the-pedal-link",
+      "title": "Disconnect the pedal link",
+      "body": "Retain the spring and spring housing while undoing the link bolt.",
+      "timestamp": 60.7,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.539,
+        "y": 0.65,
+        "label": "Link bolt"
+      },
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_05_detach-the-master-cylinder",
+      "title": "Detach the master cylinder",
+      "body": "Remove both cylinder mounting bolts with the component supported.",
+      "timestamp": 89.1,
+      "reviewed": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_06_free-the-hose",
+      "title": "Free the hose",
+      "body": "Release the hose from the swingarm guide without pulling on the fittings.",
+      "timestamp": 99.0,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_07_remove-the-foot-brake-assembly",
+      "title": "Remove the foot brake assembly",
+      "body": "Support the rear caliper and master cylinder together. Leave the hose connected.",
+      "timestamp": 101.6,
+      "reviewed": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_08_remove-the-brake-pedal",
+      "title": "Remove the brake pedal",
+      "body": "Support the pedal, remove the sway bolt and guide the pedal out through the gap.",
+      "timestamp": 134.3,
+      "reviewed": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_09_remove-the-pedal-stop",
+      "title": "Remove the pedal stop",
+      "body": "Preserve the original adjustment for reference before removing the stopper bolt.",
+      "timestamp": 163.1,
+      "reviewed": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_10_remove-the-frame-bracket",
+      "title": "Remove the frame bracket",
+      "body": "Remove both bracket fasteners. Confirm the part against the bike because the caption is ambiguous.",
+      "timestamp": 191.0,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Remove the brake"
+    },
+    {
+      "name": "step_11_secure-the-frame-bracket",
+      "title": "Secure the frame bracket",
+      "body": "Apply threadlocker to both bracket fasteners. Start both bolts and tighten them to **10 Nm** each.",
+      "timestamp": 286.0,
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "video",
+      "component": "Master cylinder bracket to frame",
+      "torque_nm": 10,
+      "torque_reference": "Video JBqwHpLQ798 at 03:39",
+      "section": "Refit the bracket and pedal"
+    },
+    {
+      "name": "step_12_adjust-the-pedal-stop",
+      "title": "Adjust the pedal stop",
+      "body": "Set the stopper to the verified position and secure the locknut. The film gives no dimensional setting.",
+      "timestamp": 308.4,
+      "reviewed": true,
+      "section": "Refit the bracket and pedal"
+    },
+    {
+      "name": "step_13_torque-the-stopper-bolt",
+      "title": "Torque the stopper bolt",
+      "body": "Tighten the stopper bolt to **10 Nm**.",
+      "timestamp": 319.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Pedal stopper bolt",
+      "torque_nm": 10,
+      "torque_reference": "Video JBqwHpLQ798 at 05:03",
+      "section": "Refit the bracket and pedal"
+    },
+    {
+      "name": "step_14_install-the-brake-pedal",
+      "title": "Install the brake pedal",
+      "body": "Slide the pedal into place and start the pivot bolt. Tighten it to **20 Nm**.",
+      "timestamp": 356.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Brake pedal sway bolt",
+      "torque_nm": 20,
+      "torque_reference": "02.018.01 p. 4 and MX 1.2 Rev. 2 p. 62",
+      "section": "Refit the bracket and pedal"
+    },
+    {
+      "name": "step_15_return-the-caliper-and-hose",
+      "title": "Return the caliper and hose",
+      "body": "Seat the caliper and route the hose in the swingarm bracket.",
+      "timestamp": 400.0,
+      "reviewed": true,
+      "section": "Refit the brake"
+    },
+    {
+      "name": "step_16_fit-the-cylinder",
+      "title": "Fit the cylinder",
+      "body": "Apply threadlocker to both mounting bolts. Start both by hand and check hose clearance at the right side plate.",
+      "timestamp": 430.0,
+      "reviewed": true,
+      "section": "Refit the brake"
+    },
+    {
+      "name": "step_17_torque-the-master-cylinder-bolts",
+      "title": "Torque the master cylinder bolts",
+      "body": "Tighten both cylinder-to-bracket bolts to **10 Nm**.",
+      "timestamp": 447.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Foot brake master cylinder bolts",
+      "torque_nm": 10,
+      "torque_reference": "02.027.01 p. 4 and MX 1.2 Rev. 2 p. 63",
+      "section": "Refit the brake"
+    },
+    {
+      "name": "step_18_assemble-the-pedal-link",
+      "title": "Assemble the pedal link",
+      "body": "Seat the spring and housing. Insert the push rod into the master cylinder.",
+      "timestamp": 476.6,
+      "reviewed": true,
+      "section": "Refit the brake"
+    },
+    {
+      "name": "step_19_torque-the-pedal-link-bolt",
+      "title": "Torque the pedal link bolt",
+      "body": "Hold the link aligned and tighten its bolt to **10 Nm**.",
+      "timestamp": 508.1,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Pedal link bolt",
+      "torque_nm": 10,
+      "torque_reference": "02.027.01 p. 4 and MX 1.2 Rev. 2 p. 62",
+      "section": "Refit the brake"
+    },
+    {
+      "name": "step_20_prepare-the-rear-axle",
+      "title": "Prepare the rear axle",
+      "body": "Clean and lubricate the axle with lithium grease per 09.015.01 p. 4. This preparation is off camera.",
+      "timestamp": 543.0,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_21_guide-the-wheel-into-place",
+      "title": "Guide the wheel into place",
+      "body": "Align the hub with the swingarm and guide the disc between the brake pads.",
+      "timestamp": 526.8,
+      "reviewed": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_22_fit-the-chain",
+      "title": "Fit the chain",
+      "body": "Seat the chain over the sprocket teeth. Keep fingers clear.",
+      "timestamp": 531.0,
+      "reviewed": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_23_insert-the-axle",
+      "title": "Insert the axle",
+      "body": "Seat the axle, install the adjuster and start the lock bolt.",
+      "timestamp": 546.0,
+      "reviewed": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_24_tension-the-chain",
+      "title": "Tension the chain",
+      "body": "Keep hands clear. Use the cloth between the chain and sprocket and turn the wheel backward as in 09.015.01 p. 5.",
+      "timestamp": 567.8,
+      "reviewed": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_25_torque-the-rear-axle-lock-bolt",
+      "title": "Torque the rear axle lock bolt",
+      "body": "Tighten the lock bolt to **80 Nm**.",
+      "timestamp": 572.7,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Rear wheel axle lock bolt",
+      "torque_nm": 80,
+      "torque_reference": "09.015.01 p. 5 and MX 1.2 Rev. 2 p. 63",
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_26_remove-the-cloth",
+      "title": "Remove the cloth",
+      "body": "Confirm no cloth remains caught in the chain. The view shows the wheel after removal.",
+      "timestamp": 580.0,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Refit the wheel"
+    },
+    {
+      "name": "step_27_verify-chain-and-brake-function",
+      "title": "Verify chain and brake function",
+      "body": "Check chain tension, spin the wheel by hand and confirm proper braking before riding.",
+      "timestamp": 585.0,
+      "reviewed": true,
+      "section": "Refit the wheel"
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "f02b0a48e71875ec99dd0a0b4a989d7b69f406901d0f0b28282bda1475cfac67",
+  "preparation": [
+    "MX 1.2 foot brake only. Switch off and disconnect the charger. Secure the motorcycle on a stand with the rear tire clear. Wear protective gear. Keep hands clear of the chain and sprocket.",
+    "Prepare TRX 30, HEX 8, ALN 10, HEX 13, suitable torque wrenches, clean cloths, lithium grease and threadlocker. Record the pedal stop position. Confirm the specified adjustment before service.",
+    "Identify the master cylinder mount and separate frame bracket before starting. The caption at 02:47 names the cylinder although the footage shows it already off the bike."
+  ],
+  "critical_checks": [
+    "Check hose clearance, pedal travel and brake function. Verify axle torque, chain tension and alignment. Remove all cloths before use."
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-swingarm-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Swingarm - Stark VARG MX 1.2",
+  "source_sha256": "72667c8c02557fcf7baafd9b708081fc234b3deac967f1176b9d136c46027289",
+  "video_url": "https://www.youtube.com/watch?v=Cf8d7EqnRig",
+  "pdf_output": "output/pdf/remove-and-install-swingarm-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.02_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 11,
+      "name": "step_01_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Support the panel while freeing the side mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 7.0
+    },
+    {
+      "timestamp": 33,
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 28.0
+    },
+    {
+      "timestamp": 55,
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both front spoiler mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 35.0
+    },
+    {
+      "timestamp": 74,
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide the complete unit backward to free it.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 110,
+      "name": "step_05_press-out-the-chain-pin",
+      "title": "Press out the chain pin",
+      "body": "Use a matching chain breaker adapter on the riveted link.",
+      "section": "Chain removal",
+      "reviewed": true,
+      "caption_start": 80.0
+    },
+    {
+      "timestamp": 139,
+      "name": "step_06_remove-the-chain",
+      "title": "Remove the chain",
+      "body": "Clear both sprockets without damaging the swingarm.",
+      "section": "Chain removal",
+      "reviewed": true,
+      "caption_start": 135.0
+    },
+    {
+      "timestamp": 164,
+      "name": "step_07_remove-the-four-fender-bolts",
+      "title": "Remove the four fender bolts",
+      "body": "Support the fender as the last bolt comes out.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 145.0
+    },
+    {
+      "timestamp": 178,
+      "name": "step_08_withdraw-the-rear-fender",
+      "title": "Withdraw the rear fender",
+      "body": "Guide it clear of the subframe and wheel.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 175.0
+    },
+    {
+      "timestamp": 191,
+      "name": "step_09_release-the-rear-axle-nut",
+      "title": "Release the rear axle nut",
+      "body": "Support the wheel and move the shaft outward.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 182.0
+    },
+    {
+      "timestamp": 199,
+      "name": "step_10_withdraw-the-axle",
+      "title": "Withdraw the axle",
+      "body": "Keep the wheel supported.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 197.0
+    },
+    {
+      "timestamp": 206,
+      "name": "step_11_remove-the-rear-wheel",
+      "title": "Remove the rear wheel",
+      "body": "Guide the disc clear of the caliper.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 202.0
+    },
+    {
+      "timestamp": 221,
+      "name": "step_12_release-the-top-shock-nut",
+      "title": "Release the top shock nut",
+      "body": "Hold the shock securely.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 215.0
+    },
+    {
+      "timestamp": 239,
+      "name": "step_13_release-the-lower-shock-nut",
+      "title": "Release the lower shock nut",
+      "body": "The linkage must be supported.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 230.0
+    },
+    {
+      "timestamp": 245,
+      "name": "step_14_stop-at-the-lower-shaft",
+      "title": "Stop at the lower shaft",
+      "body": "The caption calls for raising a wheel already removed. Confirm the correct supporting method.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 240.0
+    },
+    {
+      "timestamp": 249,
+      "name": "step_15_upper-shaft-removal",
+      "title": "Upper shaft removal",
+      "body": "The upper shaft passes through the subframe.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 248.0
+    },
+    {
+      "timestamp": 257,
+      "name": "step_16_shock-removal",
+      "title": "Shock removal",
+      "body": "The shock lifts out of the frame.",
+      "section": "Wheel and shock removal",
+      "reviewed": true,
+      "caption_start": 250.0
+    },
+    {
+      "timestamp": 272,
+      "name": "step_17_left-and-right-cap-removal",
+      "title": "Left and right cap removal",
+      "body": "The caps come out from both sides.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "caption_start": 266.0
+    },
+    {
+      "timestamp": 293,
+      "name": "step_18_rear-caliper-removal",
+      "title": "Rear caliper removal",
+      "body": "Support the caliper without loading its hose.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "caption_start": 287.0
+    },
+    {
+      "timestamp": 311,
+      "name": "step_19_rocker-spindle-release",
+      "title": "Rocker spindle release",
+      "body": "The wider view does not isolate the spindle.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 300.0
+    },
+    {
+      "timestamp": 329,
+      "name": "step_20_right-insert-removal",
+      "title": "Right insert removal",
+      "body": "The film identifies a reverse thread.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.48,
+        "y": 0.38,
+        "label": "Threaded insert"
+      },
+      "caption_start": 320.0
+    },
+    {
+      "timestamp": 342,
+      "name": "step_21_rocker-spindle-removal",
+      "title": "Rocker spindle removal",
+      "body": "A pin punch is used to displace the spindle.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "caption_start": 335.0
+    },
+    {
+      "timestamp": 357,
+      "name": "step_22_shaft-clamp-release",
+      "title": "Shaft clamp release",
+      "body": "The clamp is partly hidden.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 350.0
+    },
+    {
+      "timestamp": 370,
+      "name": "step_23_swingarm-shaft-cap-removal",
+      "title": "Swingarm shaft cap removal",
+      "body": "The pivot cap comes off.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "caption_start": 365.0
+    },
+    {
+      "timestamp": 382,
+      "name": "step_24_shaft-withdrawal",
+      "title": "Shaft withdrawal",
+      "body": "The operator supports the swingarm.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "caption_start": 375.0
+    },
+    {
+      "timestamp": 398,
+      "name": "step_25_swingarm-removed",
+      "title": "Swingarm removed",
+      "body": "The empty mounting points are visible.",
+      "section": "Swingarm removal observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 390.0
+    },
+    {
+      "timestamp": 431,
+      "name": "step_26_prepare-the-shaft",
+      "title": "Prepare the shaft",
+      "body": "Confirm exact grease and thread locker locations before treatment.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 410.0
+    },
+    {
+      "timestamp": 441,
+      "name": "step_27_align-the-swingarm",
+      "title": "Align the swingarm",
+      "body": "Support the assembly while aligning its pivot.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 437.0
+    },
+    {
+      "timestamp": 457,
+      "name": "step_28_insert-the-shaft",
+      "title": "Insert the shaft",
+      "body": "The shaft enters the frame pivot.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 445.0
+    },
+    {
+      "timestamp": 459,
+      "name": "step_29_stop-at-swingarm-torque",
+      "title": "Stop at swingarm torque",
+      "body": "The video disagrees with the MX 1.2 manual. Verify the correct axle setting.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 445.0
+    },
+    {
+      "timestamp": 481,
+      "name": "step_30_review-clamp-torque",
+      "title": "Review clamp torque",
+      "body": "The shaft clamp is listed at **25 Nm**.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Swingarm axle clamp",
+      "torque_nm": 25,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 475.0
+    },
+    {
+      "timestamp": 490,
+      "name": "step_31_verify-the-pivot-cap",
+      "title": "Verify the pivot cap",
+      "body": "The caption repeats shaft placement. Confirm the part before proceeding.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 485.0
+    },
+    {
+      "timestamp": 518,
+      "name": "step_32_prepare-the-rocker-spindle",
+      "title": "Prepare the rocker spindle",
+      "body": "Confirm lubricant and locking compound locations.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 505.0
+    },
+    {
+      "timestamp": 531,
+      "name": "step_33_seat-the-spindle",
+      "title": "Seat the spindle",
+      "body": "The spindle passes through the linkage.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 505.0
+    },
+    {
+      "timestamp": 552,
+      "name": "step_34_prepare-the-reverse-thread-insert",
+      "title": "Prepare the reverse-thread insert",
+      "body": "Confirm locking compound and thread direction.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 545.0
+    },
+    {
+      "timestamp": 571,
+      "name": "step_35_verify-the-reverse-thread-fixing",
+      "title": "Verify the reverse-thread fixing",
+      "body": "The caption gives **20 Nm**. Confirm whether this is the reverse lock nut listed on p. 63.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Right threaded insert",
+      "torque_nm": 20,
+      "torque_reference": "Stark video caption 545 s",
+      "caption_start": 545.0
+    },
+    {
+      "timestamp": 593,
+      "name": "step_36_review-rocker-spindle-torque",
+      "title": "Review rocker spindle torque",
+      "body": "The film specifies **60 Nm**. Verify the exact rocker fastener.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Rocker spindle",
+      "torque_nm": 60,
+      "torque_reference": "Stark video caption 580 s",
+      "caption_start": 580.0
+    },
+    {
+      "timestamp": 642,
+      "name": "step_37_clean-both-caps",
+      "title": "Clean both caps",
+      "body": "Remove residue from both cap threads.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 600.0
+    },
+    {
+      "timestamp": 701,
+      "name": "step_38_review-cap-tightening",
+      "title": "Review cap tightening",
+      "body": "The caption gives **5 Nm**. Confirm the exact cap type.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Swingarm caps",
+      "torque_nm": 5,
+      "torque_reference": "Stark video caption 680 s",
+      "caption_start": 680.0
+    },
+    {
+      "timestamp": 724,
+      "name": "step_39_refit-the-rear-caliper",
+      "title": "Refit the rear caliper",
+      "body": "Seat it at the swingarm mount.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "caption_start": 720.0
+    },
+    {
+      "timestamp": 725,
+      "name": "step_40_secure-the-brake-hose",
+      "title": "Secure the brake hose",
+      "body": "Verify the hose is in its holder without tension.",
+      "section": "Swingarm installation review",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 720.0
+    },
+    {
+      "timestamp": 739,
+      "name": "step_41_position-the-shock",
+      "title": "Position the shock",
+      "body": "Support the shock while aligning the mounts.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "caption_start": 732.0
+    },
+    {
+      "timestamp": 752,
+      "name": "step_42_insert-the-upper-shaft",
+      "title": "Insert the upper shaft",
+      "body": "Confirm seating at the subframe.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "caption_start": 745.0
+    },
+    {
+      "timestamp": 773,
+      "name": "step_43_align-the-lower-shaft",
+      "title": "Align the lower shaft",
+      "body": "Verify support without the rear wheel.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 760.0
+    },
+    {
+      "timestamp": 797,
+      "name": "step_44_review-the-top-fixing",
+      "title": "Review the top fixing",
+      "body": "The upper nut specification is **40 Nm**. Resolve loading first.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Upper shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 790.0
+    },
+    {
+      "timestamp": 809,
+      "name": "step_45_review-the-bottom-fixing",
+      "title": "Review the bottom fixing",
+      "body": "The lower nut specification is **40 Nm**. Resolve loading first.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Lower shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 801.0
+    },
+    {
+      "timestamp": 817,
+      "name": "step_46_position-the-rear-fender",
+      "title": "Position the rear fender",
+      "body": "Slide the fender above the tire and align the holes.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "caption_start": 815.0
+    },
+    {
+      "timestamp": 836,
+      "name": "step_47_verify-all-four-bolt-positions",
+      "title": "Verify all four bolt positions",
+      "body": "The owner manual lists lower bolts only. Confirm the upper bolt specification.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 820.0
+    },
+    {
+      "timestamp": 899,
+      "name": "step_48_align-the-rear-wheel",
+      "title": "Align the rear wheel",
+      "body": "Guide the disc between the pads.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 890.0
+    },
+    {
+      "timestamp": 909,
+      "name": "step_49_insert-the-axle",
+      "title": "Insert the axle",
+      "body": "Keep the hub aligned with the swingarm.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 904.0
+    },
+    {
+      "timestamp": 922,
+      "name": "step_50_fit-the-tensioner-and-nut",
+      "title": "Fit the tensioner and nut",
+      "body": "Seat the tensioner before starting the lock nut.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 904.0
+    },
+    {
+      "timestamp": 947,
+      "name": "step_51_route-the-chain",
+      "title": "Route the chain",
+      "body": "Follow the sprockets and guides. Turn the wheel only by hand.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 930.0
+    },
+    {
+      "timestamp": 982,
+      "name": "step_52_prepare-the-master-link",
+      "title": "Prepare the master link",
+      "body": "Lubricate the new link and locate the inner seals.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 970.0
+    },
+    {
+      "timestamp": 1008,
+      "name": "step_53_join-the-ends",
+      "title": "Join the ends",
+      "body": "Insert pins from the wheel side. Check O-ring placement.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 970.0
+    },
+    {
+      "timestamp": 1039,
+      "name": "step_54_press-the-side-plate",
+      "title": "Press the side plate",
+      "body": "Match the width of adjacent links.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 1020.0
+    },
+    {
+      "timestamp": 1077,
+      "name": "step_55_stop-before-riveting",
+      "title": "Stop before riveting",
+      "body": "The transcript diameter range is corrupted. Verify the exact chain specification before flaring either pin.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 1055.0
+    },
+    {
+      "timestamp": 1116,
+      "name": "step_56_check-articulation",
+      "title": "Check articulation",
+      "body": "Confirm the joined link moves without binding.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 1110.0
+    },
+    {
+      "timestamp": 1147,
+      "name": "step_57_set-chain-slack",
+      "title": "Set chain slack",
+      "body": "MX 1.2 owner manual p. 94 gives 45-50 mm at the chain slider end.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 1120.0
+    },
+    {
+      "timestamp": 1162,
+      "name": "step_58_seat-the-adjusters",
+      "title": "Seat the adjusters",
+      "body": "Keep fingers clear. Use a cloth at the rear sprocket with manual wheel rotation only.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 1160.0
+    },
+    {
+      "timestamp": 1170,
+      "name": "step_59_review-the-rear-axle-setting",
+      "title": "Review the rear axle setting",
+      "body": "09.015.01 p. 5 and the owner manual agree on **80 Nm**.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Rear axle lock nut",
+      "torque_nm": 80,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 1165.0
+    },
+    {
+      "timestamp": 1175,
+      "name": "step_60_remove-the-cloth",
+      "title": "Remove the cloth",
+      "body": "09.015.01 requires cloth removal before rotating the wheel. This is not visible.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 1165.0
+    },
+    {
+      "timestamp": 1179,
+      "name": "step_61_recheck-chain-slack",
+      "title": "Recheck chain slack",
+      "body": "Confirm tension after tightening. The chain is outside this close view.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 1178.0
+    },
+    {
+      "timestamp": 1181,
+      "name": "step_62_test-the-rear-brake",
+      "title": "Test the rear brake",
+      "body": "Confirm normal operation before riding.",
+      "section": "Rear wheel and chain",
+      "reviewed": true,
+      "caption_start": 1178.0
+    },
+    {
+      "timestamp": 1189,
+      "name": "step_63_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 1185.0
+    },
+    {
+      "timestamp": 1223,
+      "name": "step_64_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 1193.0
+    },
+    {
+      "timestamp": 1253,
+      "name": "step_65_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 1240.0
+    },
+    {
+      "timestamp": 1277,
+      "name": "step_66_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "Confirm support points with Stark. Use a chain breaker matched to the chain and a new master link. Never power the chain during work. Keep hands away from sprockets."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. Swingarm axle 45 Nm on MX 1.2 owner manual p. 64 versus 60 Nm in the film. Caption 1055 has a corrupt rivet range. Resolve against 03.011.02 p. 6 and exact chain specification. The captions refer to lifting the wheel after wheel removal. Verify support, fastener identity, thread direction and compound placement."
+}

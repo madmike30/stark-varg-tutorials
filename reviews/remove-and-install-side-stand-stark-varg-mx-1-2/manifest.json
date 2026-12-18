@@ -1,0 +1,353 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-side-stand-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Side Stand - Stark VARG MX 1.2",
+  "source_sha256": "117002cc6e2a27f8bbba21ca3b88230957c59fe3559096fb34c4a64364f804ce",
+  "video_url": "https://www.youtube.com/watch?v=fdXu24nS1u8",
+  "pdf_output": "output/pdf/remove-and-install-side-stand-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 22,
+      "name": "step_01_remove-the-four-front-spoiler-bolts",
+      "title": "Remove the four front spoiler bolts",
+      "body": "Release the front mounts on both sides.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 4.0
+    },
+    {
+      "timestamp": 55,
+      "name": "step_02_remove-the-seat-base-bolt",
+      "title": "Remove the seat base bolt",
+      "body": "Reach under the rear fender.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.23,
+        "y": 0.39,
+        "label": "Rear center bolt"
+      },
+      "caption_start": 48.0
+    },
+    {
+      "timestamp": 73,
+      "name": "step_03_undo-the-two-side-fasteners",
+      "title": "Undo the two side fasteners",
+      "body": "Keep the assembly supported.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 64.0
+    },
+    {
+      "timestamp": 95,
+      "name": "step_04_slide-the-spoiler-assembly-off",
+      "title": "Slide the spoiler assembly off",
+      "body": "Move the seat unit rearward.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 88.0
+    },
+    {
+      "timestamp": 104,
+      "name": "step_05_release-the-retaining-strap",
+      "title": "Release the retaining strap",
+      "body": "Free the rubber strap from the leg and fender.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 100.0
+    },
+    {
+      "timestamp": 111,
+      "name": "step_06_support-the-leg-and-undo-the-pivot-bolt",
+      "title": "Support the leg and undo the pivot bolt",
+      "body": "Do not rely on the stand to hold the bike.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 108.0
+    },
+    {
+      "timestamp": 116,
+      "name": "step_07_stop-for-spring-release",
+      "title": "Stop for spring release",
+      "body": "Verify the spring unloading method before separating the leg.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 115.0
+    },
+    {
+      "timestamp": 118,
+      "name": "step_08_remove-the-leg",
+      "title": "Remove the leg",
+      "body": "The view shows the bracket after separation.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 115.0
+    },
+    {
+      "timestamp": 131,
+      "name": "step_09_undo-both-bracket-bolts",
+      "title": "Undo both bracket bolts",
+      "body": "Hold the bracket against the frame.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 120.0
+    },
+    {
+      "timestamp": 148,
+      "name": "step_10_remove-the-stand-bracket",
+      "title": "Remove the stand bracket",
+      "body": "Lift it clear of the frame.",
+      "section": "Remove the side stand",
+      "reviewed": true,
+      "caption_start": 120.0
+    },
+    {
+      "timestamp": 162,
+      "name": "step_11_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 154.0
+    },
+    {
+      "timestamp": 194,
+      "name": "step_12_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 164.0
+    },
+    {
+      "timestamp": 221,
+      "name": "step_13_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 212.0
+    },
+    {
+      "timestamp": 249,
+      "name": "step_14_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 230.0
+    },
+    {
+      "timestamp": 271,
+      "name": "step_15_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "The installation film starts again with bodywork fitted.",
+      "section": "Prepare for separate installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 263.0
+    },
+    {
+      "timestamp": 285,
+      "name": "step_16_release-the-seat-base",
+      "title": "Release the seat base",
+      "body": "Undo the center bolt from below the fender.",
+      "section": "Prepare for separate installation",
+      "reviewed": true,
+      "caption_start": 283.0
+    },
+    {
+      "timestamp": 312,
+      "name": "step_17_remove-all-four-front-bolts",
+      "title": "Remove all four front bolts",
+      "body": "Free both front spoiler mounting points.",
+      "section": "Prepare for separate installation",
+      "reviewed": true,
+      "caption_start": 290.0
+    },
+    {
+      "timestamp": 330,
+      "name": "step_18_slide-the-spoiler-unit-back",
+      "title": "Slide the spoiler unit back",
+      "body": "Lift it clear of the rear fender.",
+      "section": "Prepare for separate installation",
+      "reviewed": true,
+      "caption_start": 326.0
+    },
+    {
+      "timestamp": 343,
+      "name": "step_19_seat-the-rubber-strap",
+      "title": "Seat the rubber strap",
+      "body": "Check the strap sits fully in the rear fender.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "caption_start": 336.0
+    },
+    {
+      "timestamp": 365,
+      "name": "step_20_prepare-both-mounting-bolts",
+      "title": "Prepare both mounting bolts",
+      "body": "The film calls for thread locker. Verify bushing and seal preparation in 05.038.01.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 355.0
+    },
+    {
+      "timestamp": 389,
+      "name": "step_21_fit-the-bracket",
+      "title": "Fit the bracket",
+      "body": "Align its two frame holes.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "caption_start": 355.0
+    },
+    {
+      "timestamp": 411,
+      "name": "step_22_tighten-the-bracket-bolts",
+      "title": "Tighten the bracket bolts",
+      "body": "Both mounting bolts are specified at **20 Nm**.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Side stand bracket bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 355.0
+    },
+    {
+      "timestamp": 432,
+      "name": "step_23_prepare-the-countersunk-bolt",
+      "title": "Prepare the countersunk bolt",
+      "body": "Clean the threads and use medium-strength thread locker.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 425.0
+    },
+    {
+      "timestamp": 451,
+      "name": "step_24_stop-to-verify-spring-order",
+      "title": "Stop to verify spring order",
+      "body": "The technical manual hooks springs after final leg tightening. The film describes a different order.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 425.0
+    },
+    {
+      "timestamp": 455,
+      "name": "step_25_fit-the-leg-pivot-bolt",
+      "title": "Fit the leg pivot bolt",
+      "body": "Keep the stand supported while engaging the pivot.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "caption_start": 425.0
+    },
+    {
+      "timestamp": 464,
+      "name": "step_26_review-leg-torque",
+      "title": "Review leg torque",
+      "body": "The specified pivot bolt torque is **35 Nm**.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Side stand leg bolt",
+      "torque_nm": 35,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 425.0
+    },
+    {
+      "timestamp": 472,
+      "name": "step_27_secure-the-rubber-strap",
+      "title": "Secure the rubber strap",
+      "body": "Check that it retains the folded leg.",
+      "section": "Install the stand",
+      "reviewed": true,
+      "caption_start": 470.0
+    },
+    {
+      "timestamp": 480,
+      "name": "step_28_seat-the-bodywork",
+      "title": "Seat the bodywork",
+      "body": "Slide it forward and down.",
+      "section": "Restore bodywork",
+      "reviewed": true,
+      "caption_start": 474.0
+    },
+    {
+      "timestamp": 499,
+      "name": "step_29_tighten-the-side-bolts",
+      "title": "Tighten the side bolts",
+      "body": "The side mount setting is **20 Nm**.",
+      "section": "Restore bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 487.0
+    },
+    {
+      "timestamp": 519,
+      "name": "step_30_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Resolve the seat base setting with Stark.",
+      "section": "Restore bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 510.0
+    },
+    {
+      "timestamp": 579,
+      "name": "step_31_review-front-bolt-torque",
+      "title": "Review front bolt torque",
+      "body": "The four front bolts are specified at **5 Nm**.",
+      "section": "Restore bodywork",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "TRX 45, spring hook, lithium grease and medium-strength thread locker per 05.038.01. Support the bike independently of the leg."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The film and technical instructions differ on spring order. Confirm spring retention, bushings and O-rings before using this sequence."
+}

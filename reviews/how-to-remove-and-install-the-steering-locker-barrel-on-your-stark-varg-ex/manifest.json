@@ -1,0 +1,54 @@
+{
+  "slug": "how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex",
+  "source_sha256": "d358f97015e2f614d76d04641ce2e8153bb1ea3e9ae0b37fb4f9fed7f4806109",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "The EX manual identifies the steering lock on p. 29, but its fasteners and inspection limits are absent from the general torque table pp. 68\u201370. Confirm hardware and post-installation lock function.",
+  "title": "How to remove and install the Steering Locker Barrel",
+  "applicable_models": [
+    "EX"
+  ],
+  "source_family": "EX",
+  "video_url": "https://www.youtube.com/watch?v=FmNoajqid1w",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 15,
+      "title": "Under steering head"
+    },
+    {
+      "timestamp": 31,
+      "title": "Cover fasteners"
+    },
+    {
+      "timestamp": 62,
+      "title": "Cover movement"
+    },
+    {
+      "timestamp": 93,
+      "title": "Lower clamp access"
+    },
+    {
+      "timestamp": 108,
+      "title": "Barrel housing"
+    },
+    {
+      "timestamp": 155,
+      "title": "Alignment under head"
+    },
+    {
+      "timestamp": 170,
+      "title": "Housing fastener"
+    },
+    {
+      "timestamp": 217,
+      "title": "Cover fitted"
+    },
+    {
+      "timestamp": 232,
+      "title": "Cover fasteners"
+    }
+  ]
+}

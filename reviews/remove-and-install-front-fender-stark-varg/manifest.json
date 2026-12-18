@@ -20,229 +20,64 @@
   ],
   "frames": [
     {
-      "name": "step_01_locate-the-four-fasteners",
-      "title": "Locate the four fasteners",
-      "body": "Look up under the fender between the forks. Have a hand ready to catch loose bolts and bushings.",
-      "timestamp": 8.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_remove-the-lower-right-bolt",
-      "title": "Remove the lower right bolt",
-      "body": "Unscrew the bolt with the TRX 30. This location is already empty in the close-up. The tool is on the adjacent bolt.",
-      "timestamp": 9.5,
-      "reviewed": true,
-      "reference_view": true,
-      "annotation": {
-        "x": 0.727,
-        "y": 0.616,
-        "label": "Lower right"
-      }
-    },
-    {
-      "name": "step_03_loosen-the-lower-left-bolt",
-      "title": "Loosen the lower left bolt",
-      "body": "Unscrew the lower left fastener. Support the fender as you work.",
-      "timestamp": 10.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.506,
-        "y": 0.613,
-        "label": "Lower left"
-      }
-    },
-    {
-      "name": "step_04_withdraw-the-lower-left-bolt",
-      "title": "Withdraw the lower left bolt",
-      "body": "Bring the bolt clear and keep its bushing with it.",
+      "name": "step_01_remove-the-four-fasteners",
+      "title": "Remove the four fasteners",
+      "body": "Use TRX 30. Hold the fender before removing the last bolt. Collect the bushings.",
       "timestamp": 11.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_remove-the-upper-left-bolt",
-      "title": "Remove the upper left bolt",
-      "body": "Unscrew and remove this bolt. The film shows its location, then cuts away.",
-      "timestamp": 11.5,
       "reviewed": true,
-      "reference_view": true,
-      "annotation": {
-        "x": 0.474,
-        "y": 0.229,
-        "label": "Upper left"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_06_support-the-fender",
-      "title": "Support the fender",
-      "body": "Hold the fender so it cannot fall when the last bolt comes out.",
-      "timestamp": 12.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_07_remove-the-upper-right-bolt",
-      "title": "Remove the upper right bolt",
-      "body": "Remove the last bolt while supporting the fender. The close-up identifies the bolt but does not show its removal.",
-      "timestamp": 10.5,
-      "reviewed": true,
-      "reference_view": true,
-      "annotation": {
-        "x": 0.688,
-        "y": 0.225,
-        "label": "Upper right"
-      }
-    },
-    {
-      "name": "step_08_account-for-the-bushings",
-      "title": "Account for the bushings",
-      "body": "Retain any loose bushings with their bolts. The film does not show them separately. See page 3.",
-      "timestamp": 12.7,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_09_lower-the-fender",
+      "name": "step_02_lower-the-fender",
       "title": "Lower the fender",
-      "body": "Ease the fender down from the mounting points.",
+      "body": "Clear the mounting points and slide the fender out between the fork legs.",
       "timestamp": 14.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_10_withdraw-the-fender",
-      "title": "Withdraw the fender",
-      "body": "Guide the fender forward between the fork legs until clear.",
-      "timestamp": 15.3,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_feed-the-fender-between-the-forks",
-      "title": "Feed the fender between the forks",
-      "body": "Guide the rear section of the front fender into the space between the fork legs.",
-      "timestamp": 22.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_12_align-the-number-plate-studs",
-      "title": "Align the number plate studs",
-      "body": "Match the front number plate studs to the fender holes. Their engagement is hidden in this view. See page 4.",
+      "name": "step_03_engage-the-number-plate-studs",
+      "title": "Engage the number plate studs",
+      "body": "Slide the fender between the forks. Match the studs to the fender holes.",
       "timestamp": 23.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_13_align-the-triple-clamp",
-      "title": "Align the triple clamp",
-      "body": "Lift the fender into position and match the mounting holes to the triple clamp.",
-      "timestamp": 24.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_hold-the-fender-in-place",
-      "title": "Hold the fender in place",
-      "body": "Keep the mounting holes aligned while reaching under the fender.",
+      "name": "step_04_align-the-fender",
+      "title": "Align the fender",
+      "body": "Hold it against the triple clamp and line up all four holes.",
       "timestamp": 25.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Installation"
     },
     {
-      "name": "step_15_fit-the-first-bolt-with-its-bushing",
-      "title": "Fit the first bolt with its bushing",
-      "body": "Start one bolt with its bushing and tighten enough to hold the fender. The fastener is hidden from this angle.",
+      "name": "step_05_start-all-four-bolts",
+      "title": "Start all four bolts",
+      "body": "Each bolt needs its bushing. Engage all four before final tightening.",
       "timestamp": 26.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_16_fit-the-second-bolt-with-its-bushing",
-      "title": "Fit the second bolt with its bushing",
-      "body": "Start another bolt by hand with its bushing in place. The edit does not isolate this bolt.",
-      "timestamp": 26.8,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_17_fit-the-third-bolt-with-its-bushing",
-      "title": "Fit the third bolt with its bushing",
-      "body": "Fit the next bolt and bushing by hand. The underside is partly hidden.",
-      "timestamp": 27.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_18_fit-the-last-bolt-with-its-bushing",
-      "title": "Fit the last bolt with its bushing",
-      "body": "Start the remaining bolt by hand. Verify all four bushings are in place before final tightening.",
-      "timestamp": 28.6,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.721,
-        "y": 0.472,
-        "label": "Bolt"
-      }
-    },
-    {
-      "name": "step_19_torque-the-lower-right-bolt",
-      "title": "Torque the lower right bolt",
-      "body": "Tighten the lower right bolt in this view to **8 Nm**.",
-      "timestamp": 32.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Front fender lower right in image",
-      "torque_nm": 8,
-      "torque_reference": "01.005.01 (2023-06), p. 4",
-      "annotation": {
-        "x": 0.699,
-        "y": 0.576,
-        "label": "Lower right"
-      }
-    },
-    {
-      "name": "step_20_torque-the-lower-left-bolt",
-      "title": "Torque the lower left bolt",
-      "body": "Tighten this bolt to **8 Nm**. The marker identifies the position. The film shows the tool on its neighbor.",
+      "name": "step_06_tighten-the-fender-bolts",
+      "title": "Tighten the fender bolts",
+      "body": "Tighten all four bolts to **8 Nm** each.",
       "timestamp": 34.0,
       "reviewed": true,
       "reference_view": true,
       "torque_source": "manual",
-      "component": "Front fender lower left in image",
+      "component": "Four fender bolts",
       "torque_nm": 8,
       "torque_reference": "01.005.01 (2023-06), p. 4",
       "annotation": {
         "x": 0.527,
         "y": 0.565,
         "label": "Lower left"
-      }
-    },
-    {
-      "name": "step_21_torque-the-upper-left-bolt",
-      "title": "Torque the upper left bolt",
-      "body": "Tighten the upper left bolt in this view to **8 Nm**.",
-      "timestamp": 36.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Front fender upper left in image",
-      "torque_nm": 8,
-      "torque_reference": "01.005.01 (2023-06), p. 4",
-      "annotation": {
-        "x": 0.504,
-        "y": 0.261,
-        "label": "Upper left"
-      }
-    },
-    {
-      "name": "step_22_torque-the-upper-right-bolt",
-      "title": "Torque the upper right bolt",
-      "body": "Tighten this bolt to **8 Nm**. The tool is on the adjacent bolt in this reference view.",
-      "timestamp": 38.0,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Front fender upper right in image",
-      "torque_nm": 8,
-      "torque_reference": "01.005.01 (2023-06), p. 4",
-      "annotation": {
-        "x": 0.68,
-        "y": 0.233,
-        "label": "Upper right"
-      }
+      },
+      "section": "Installation"
     }
   ],
   "status": "draft",

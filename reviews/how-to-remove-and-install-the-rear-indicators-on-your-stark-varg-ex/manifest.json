@@ -1,0 +1,78 @@
+{
+  "slug": "how-to-remove-and-install-the-rear-indicators-on-your-stark-varg-ex",
+  "source_sha256": "3c06eced3b2d8041cd68c142916e7b3e0ea6ec9e2363b30e3719f659490d09d6",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "Rear indicator fasteners and harness routing require confirmation for the market version. No indicator torque in the EX manual pp. 68\u201370. See road equipment and light variants pp. 32\u201335.",
+  "title": "How to remove and install the Rear Indicators",
+  "applicable_models": [
+    "EX"
+  ],
+  "source_family": "EX",
+  "video_url": "https://www.youtube.com/watch?v=dm2rDAD4Esc",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 50,
+      "title": "Rear carrier"
+    },
+    {
+      "timestamp": 100,
+      "title": "Forward connection"
+    },
+    {
+      "timestamp": 150,
+      "title": "Cable routing"
+    },
+    {
+      "timestamp": 200,
+      "title": "Rear loom"
+    },
+    {
+      "timestamp": 250,
+      "title": "Carrier on bench"
+    },
+    {
+      "timestamp": 300,
+      "title": "Indicator stalk fastener"
+    },
+    {
+      "timestamp": 350,
+      "title": "Indicator separation"
+    },
+    {
+      "timestamp": 400,
+      "title": "Wire passage"
+    },
+    {
+      "timestamp": 451,
+      "title": "Retainer"
+    },
+    {
+      "timestamp": 501,
+      "title": "Carrier underside"
+    },
+    {
+      "timestamp": 551,
+      "title": "Carrier returned"
+    },
+    {
+      "timestamp": 651,
+      "title": "Rear panel"
+    },
+    {
+      "timestamp": 701,
+      "title": "Carrier fasteners"
+    },
+    {
+      "timestamp": 751,
+      "title": "Front wiring"
+    },
+    {
+      "timestamp": 801,
+      "title": "Final cable routing"
+    }
+  ]
+}

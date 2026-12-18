@@ -1,0 +1,62 @@
+{
+  "slug": "how-to-remove-and-install-the-hand-guards-on-your-stark-varg-ex",
+  "source_sha256": "0d9a3902c796c2ee65f20cbcf4381b3702750f4a54c1ddf0605dedcd33a88106",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "The guard uses hardware next to the lever pivot. No hand guard fastening specification in the EX tables pp. 68-70. Do not infer the value from master cylinder clamp bolts. No published captions.",
+  "title": "How to remove and install the Hand Guards",
+  "applicable_models": [
+    "EX"
+  ],
+  "source_family": "EX",
+  "video_url": "https://www.youtube.com/watch?v=L_xPYdc5tjw",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 13,
+      "title": "Lever clamp area"
+    },
+    {
+      "timestamp": 22,
+      "title": "Fastener below guard"
+    },
+    {
+      "timestamp": 40,
+      "title": "Opposite grip"
+    },
+    {
+      "timestamp": 67,
+      "title": "Guard supported"
+    },
+    {
+      "timestamp": 85,
+      "title": "Pivot hardware"
+    },
+    {
+      "timestamp": 103,
+      "title": "Guard removed"
+    },
+    {
+      "timestamp": 130,
+      "title": "Bracket and lever alignment"
+    },
+    {
+      "timestamp": 139,
+      "title": "Fastener through bracket"
+    },
+    {
+      "timestamp": 148,
+      "title": "Tool on guard"
+    },
+    {
+      "timestamp": 184,
+      "title": "Other side hardware"
+    },
+    {
+      "timestamp": 202,
+      "title": "Final position"
+    }
+  ]
+}

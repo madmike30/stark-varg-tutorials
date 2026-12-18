@@ -1,0 +1,106 @@
+{
+  "slug": "remove-and-install-brake-pedal-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=k-nXZX6ZC_s",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-brake-pedal-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "draft",
+  "title": "DRAFT - Rear foot brake pedal - MX 1.2",
+  "source_sha256": "8abaa218e4ff59badbb527566a36d7fe5d61a9abba31ce6efe669fd81486c89c",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "This is a visual review of a motorcycle equipped with the foot brake. The owner manual p. 62 lists pedal link, sway and peg fasteners separately. Keep the spring and its housing together when removing the linkage."
+  ],
+  "critical_checks": [
+    "The closing caption requires an operational check of both the pedal and complete brake system."
+  ],
+  "frames": [
+    {
+      "name": "step_01_disconnect-the-pedal-link",
+      "timestamp": 10.0,
+      "title": "Disconnect the pedal link",
+      "body": "Hold the spring while removing the link bolt. Retain the spring and its housing.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_02_remove-the-pivot-bolt",
+      "timestamp": 25.0,
+      "title": "Remove the pivot bolt",
+      "body": "Support the pedal and remove the sway bolt behind the footpeg.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_03_slide-the-pedal-clear",
+      "timestamp": 50.0,
+      "title": "Slide the pedal clear",
+      "body": "Guide it forward through the gap between the side plate and battery.",
+      "reviewed": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_04_align-the-replacement-pedal",
+      "timestamp": 70.0,
+      "title": "Align the replacement pedal",
+      "body": "Slide the pedal into place and align the pivot.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_05_secure-the-pivot",
+      "timestamp": 110.0,
+      "title": "Secure the pivot",
+      "body": "Start the sway bolt by hand and tighten to **20 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 owner manual p. 62",
+      "torque_nm": 20,
+      "component": "Brake pedal sway bolt",
+      "section": "Installation"
+    },
+    {
+      "name": "step_06_reassemble-the-link",
+      "timestamp": 120.0,
+      "title": "Reassemble the link",
+      "body": "Seat the spring and housing on the pushrod and line up the link.",
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_07_secure-the-link",
+      "timestamp": 145.0,
+      "title": "Secure the link",
+      "body": "Install the link bolt while holding the spring in position. Tighten to **10 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 owner manual p. 62",
+      "torque_nm": 10,
+      "component": "Brake pedal link bolt",
+      "section": "Installation"
+    },
+    {
+      "name": "step_08_brake-operation",
+      "timestamp": 165.0,
+      "title": "Brake operation",
+      "body": "Verify proper operation of the pedal and the entire brake system. This shot does not establish the result.",
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Installation"
+    }
+  ]
+}

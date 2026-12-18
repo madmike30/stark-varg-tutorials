@@ -1,0 +1,227 @@
+{
+  "slug": "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2",
+  "video_url": "https://www.youtube.com/watch?v=QmTcjvOdRrY",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-vcu-on-your-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - VCU evidence - blocked - MX 1.2",
+  "source_sha256": "71395f278e715184046f0bcbf4a56d66165907dde0e12c968e7435cebaaa06a8",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "The carbon spoiler reassembly caption disagrees with the MX 1.2 manual p. 62. This visual timeline does not establish electrical isolation and is not a service procedure.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version.",
+    "Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+  ],
+  "critical_checks": [
+    "Resolve the carbon fastener specification before use. The recording does not establish completion of a VCU diagnostic test."
+  ],
+  "frames": [
+    {
+      "name": "step_01_outer-side-bolts",
+      "timestamp": 11.0,
+      "title": "Outer side bolts",
+      "body": "The technician removes the red spoiler side fasteners.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+        }
+      ]
+    },
+    {
+      "name": "step_02_rear-seat-fixing",
+      "timestamp": 28.8,
+      "title": "Rear seat fixing",
+      "body": "The caption identifies the fastener beneath the rear fender. The tool contact is obscured.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_03_front-bolts",
+      "timestamp": 45.92,
+      "title": "Front bolts",
+      "body": "The operator removes four fasteners beside the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_outer-assembly-release",
+      "timestamp": 71.2,
+      "title": "Outer assembly release",
+      "body": "The bodywork slides backward off the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_carbon-fasteners",
+      "timestamp": 91.72,
+      "title": "Carbon fasteners",
+      "body": "The upper and lower frame hardware is removed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_carbon-removal",
+      "timestamp": 122.88,
+      "title": "Carbon removal",
+      "body": "The carbon spoiler is off the frame. The operator returns to the motorcycle.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_07_front-fender-bolts",
+      "timestamp": 127.92,
+      "title": "Front fender bolts",
+      "body": "Four screws secure the front fender to the lower triple clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_fender-removal",
+      "timestamp": 147.16,
+      "title": "Fender removal",
+      "body": "The operator lowers the fender. The caption warns that the bushings can fall out.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_vcu-center-bolt",
+      "timestamp": 160.08,
+      "title": "VCU center bolt",
+      "body": "The operator reaches behind the fork to release the upper center bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_vcu-side-bolts",
+      "timestamp": 188.36,
+      "title": "VCU side bolts",
+      "body": "The operator removes the two side fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_harness-disconnection",
+      "timestamp": 197.68,
+      "title": "Harness disconnection",
+      "body": "The wiring connector is detached from the VCU.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_vcu-removal",
+      "timestamp": 205.56,
+      "title": "VCU removal",
+      "body": "The module is lifted out of the mounting area.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_connector-retention",
+      "timestamp": 217.32,
+      "title": "Connector retention",
+      "body": "The caption requires securing the connector before fastening the module. Its latch is not clear here.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_side-fasteners",
+      "timestamp": 223.64,
+      "title": "Side fasteners",
+      "body": "The side screws have a separate specification from the center screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_center-fastener",
+      "timestamp": 237.48,
+      "title": "Center fastener",
+      "body": "The wrench is centered at the top of the VCU.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_fender-alignment",
+      "timestamp": 279.52,
+      "title": "Fender alignment",
+      "body": "The fender fits under the lower clamp and into the number plate inserts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_fender-bushings",
+      "timestamp": 289.64,
+      "title": "Fender bushings",
+      "body": "All bushings must be in place before the four screws are tightened.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_fender-tightening",
+      "timestamp": 314.64,
+      "title": "Fender tightening",
+      "body": "The technician tightens the four fender screws.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_carbon-positioning",
+      "timestamp": 333.32,
+      "title": "Carbon positioning",
+      "body": "The carbon assembly returns above the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_upper-bolt-length",
+      "timestamp": 338.6,
+      "title": "Upper bolt length",
+      "body": "The two shorter bolts belong in the upper positions, one on each side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_disputed-carbon-torque",
+      "timestamp": 359.76,
+      "title": "Disputed carbon torque",
+      "body": "The caption conflicts with p. 62 of the MX 1.2 manual. The carbon part is separate from the front fender.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_22_outer-panels",
+      "timestamp": 382.04,
+      "title": "Outer panels",
+      "body": "The bodywork slides forward and down.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_front-spoiler-fastening",
+      "timestamp": 408.04,
+      "title": "Front spoiler fastening",
+      "body": "The operator secures the four front bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_rear-center-fastener",
+      "timestamp": 442.64,
+      "title": "Rear center fastener",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64"
+    },
+    {
+      "name": "step_25_side-panel-fasteners",
+      "timestamp": 477.6,
+      "title": "Side panel fasteners",
+      "body": "The operator fastens the red side panels.",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Carbon fiber spoiler frame bolt conflict at 05:32 vs MX 1.2 manual p. 62. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+}

@@ -1,0 +1,342 @@
+{
+  "slug": "remove-and-install-wiring-harness-stark-varg-mx-1-2",
+  "title": "DRAFT - Replace the wiring harness - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=SW23dNSCWpA",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-wiring-harness-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_release-the-upper-side-plates",
+      "title": "Release the upper side plates",
+      "body": "Remove both upper side plate fasteners.",
+      "timestamp": 22.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_release-the-seat-base",
+      "title": "Release the seat base",
+      "body": "Undo the rear center bolt under the rear fender.",
+      "timestamp": 33.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.807,
+        "y": 0.35,
+        "label": "Rear bolt"
+      }
+    },
+    {
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both fasteners on each front spoiler.",
+      "timestamp": 72.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide it back and lift clear.",
+      "timestamp": 75.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_05_stop-for-electrical-isolation",
+      "title": "Stop for electrical isolation",
+      "body": "Only a trained high-voltage technician may proceed. Resolve the battery disconnection order first.",
+      "timestamp": 80.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_verify-socket-protection",
+      "title": "Verify socket protection",
+      "body": "Have the technician verify the isolated battery sockets are protected before harness work.",
+      "timestamp": 86.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_remove-the-subframe-holder",
+      "title": "Remove the subframe holder",
+      "body": "Undo the bolt and lift away the cable retainer.",
+      "timestamp": 93.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_disconnect-the-fan-and-pump",
+      "title": "Disconnect the fan and pump",
+      "body": "Unplug both branches from the harness.",
+      "timestamp": 109.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_release-the-cables",
+      "title": "Release the cables",
+      "body": "Unclip the wiring from the frame holder.",
+      "timestamp": 140.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_release-the-first-fasteners",
+      "title": "Release the first fasteners",
+      "body": "Undo the first pair of cable holder bolts.",
+      "timestamp": 148.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.557,
+        "y": 0.47,
+        "label": "Holder bolt"
+      }
+    },
+    {
+      "name": "step_11_verify-battery-can-isolation",
+      "title": "Verify battery CAN isolation",
+      "body": "The film shows a late CAN disconnection here. Stop if isolation has not been confirmed.",
+      "timestamp": 171.2,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_release-the-optional-brake-hose",
+      "title": "Release the optional brake hose",
+      "body": "Free the rear hand brake hose from the frame holder if fitted.",
+      "timestamp": 174.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_disconnect-the-inverter-can-plug",
+      "title": "Disconnect the inverter CAN plug",
+      "body": "Unclip the connector from the holder and separate the two halves.",
+      "timestamp": 183.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_release-the-remaining-fasteners",
+      "title": "Release the remaining fasteners",
+      "body": "Remove the remaining frame holder bolts and retain the bushings.",
+      "timestamp": 202.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_remove-the-frame-holder",
+      "title": "Remove the frame holder",
+      "body": "Lift it clear of the harness and hoses.",
+      "timestamp": 225.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_release-the-front-holder",
+      "title": "Release the front holder",
+      "body": "Undo the front holder bolt near the steering head.",
+      "timestamp": 233.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_disconnect-the-charging-module",
+      "title": "Disconnect the charging module",
+      "body": "Free the connector and optional rear brake hose from the bracket. Unplug the connector.",
+      "timestamp": 243.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_route-the-loom-forward",
+      "title": "Route the loom forward",
+      "body": "Feed the cables forward along the frame without pulling on the plugs.",
+      "timestamp": 264.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_release-the-vcu-connector",
+      "title": "Release the VCU connector",
+      "body": "Disengage the safety lock before unplugging the connector.",
+      "timestamp": 273.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_20_remove-the-harness",
+      "title": "Remove the harness",
+      "body": "Withdraw the freed loom from the frame.",
+      "timestamp": 280.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_21_connect-the-replacement-harness",
+      "title": "Connect the replacement harness",
+      "body": "Seat the VCU plug and engage its safety lock.",
+      "timestamp": 293.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_22_route-the-loom-rearward",
+      "title": "Route the loom rearward",
+      "body": "Follow the original path along the frame.",
+      "timestamp": 314.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_23_connect-the-charging-module",
+      "title": "Connect the charging module",
+      "body": "Reconnect the wireless charging module lead.",
+      "timestamp": 335.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_24_fit-the-front-bracket",
+      "title": "Fit the front bracket",
+      "body": "Clip the connector and optional rear brake hose into the bracket.",
+      "timestamp": 340.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_25_torque-the-front-holder",
+      "title": "Torque the front holder",
+      "body": "The MX 1.2 video specifies **5 Nm** for the front bracket bolt.",
+      "timestamp": 355.5,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Front frame cable holder bolt",
+      "torque_nm": 5,
+      "torque_reference": "Video SW23dNSCWpA at 05:44"
+    },
+    {
+      "name": "step_26_align-the-can-connector",
+      "title": "Align the CAN connector",
+      "body": "Face the arrows toward one another and join the inverter CAN connector.",
+      "timestamp": 362.7,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_position-the-frame-holder",
+      "title": "Position the frame holder",
+      "body": "Set the holder in its original position.",
+      "timestamp": 373.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_28_clip-in-the-wiring",
+      "title": "Clip in the wiring",
+      "body": "Seat the cables in their channels without trapping them under the holder.",
+      "timestamp": 400.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_29_connect-the-pump-and-fan",
+      "title": "Connect the pump and fan",
+      "body": "Reconnect both harness branches.",
+      "timestamp": 467.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_30_seat-the-subframe-retainer",
+      "title": "Seat the subframe retainer",
+      "body": "Clip the wiring into the subframe bracket.",
+      "timestamp": 479.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_31_torque-the-subframe-holder",
+      "title": "Torque the subframe holder",
+      "body": "The MX 1.2 video specifies **5 Nm** for the retaining bolt.",
+      "timestamp": 500.8,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Subframe cable holder bolt",
+      "torque_nm": 5,
+      "torque_reference": "Video SW23dNSCWpA at 08:05"
+    },
+    {
+      "name": "step_32_stop-for-battery-reconnection",
+      "title": "Stop for battery reconnection",
+      "body": "Leave high-voltage reconnection and safety lock verification to a qualified technician.",
+      "timestamp": 513.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_33_verify-the-battery-can-lock",
+      "title": "Verify the battery CAN lock",
+      "body": "Have the technician confirm the CAN plug is secured under the approved sequence.",
+      "timestamp": 520.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_34_inspect-the-four-bushings",
+      "title": "Inspect the four bushings",
+      "body": "Confirm each bushing is seated before tightening the frame cable holder.",
+      "timestamp": 579.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_35_torque-the-four-holder-bolts",
+      "title": "Torque the four holder bolts",
+      "body": "The MX 1.2 video specifies **5 Nm** for each bolt.",
+      "timestamp": 591.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Frame cable holder bolts",
+      "torque_nm": 5,
+      "torque_reference": "Video SW23dNSCWpA at 08:45"
+    },
+    {
+      "name": "step_36_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down into position.",
+      "timestamp": 605.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_37_torque-the-front-bolts",
+      "title": "Torque the front bolts",
+      "body": "Tighten all four front fasteners to **5 Nm**.",
+      "timestamp": 616.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler front bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    },
+    {
+      "name": "step_38_hold-rear-seat-base-torque",
+      "title": "Hold rear seat base torque",
+      "body": "Confirm the rear center bolt setting with Stark before tightening.",
+      "timestamp": 662.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_39_torque-the-upper-side-bolts",
+      "title": "Torque the upper side bolts",
+      "body": "Once cleared, tighten both fasteners to **20 Nm**.",
+      "timestamp": 678.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler upper side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "dd529a5c09cc68e4e8ef8b6a374e22ca3f15f23c17a29c5fa81c3f43153753a7",
+  "preparation": [
+    "BLOCKED. High-voltage work is restricted to specially trained technicians. Obtain the approved MX 1.2 isolation and reconnection sequence from Stark first.",
+    "Switch off and disconnect the charger. Never probe, cut or modify high-voltage wiring."
+  ],
+  "critical_checks": [
+    "Have the technician verify locks, cable clearance, bushing placement and system status before returning the motorcycle to service."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. MX 1.2 Owners Manual Rev. 2 p. 42 limits HV service to specially trained technicians. Stark 07.005.01 p. 4 lists battery CAN disconnection and protection before the HV plug. Video SW23dNSCWpA at 01:18 disconnects HV before battery CAN at 02:44. Confirm isolation and power restoration sequence. Both removal captions at 02:25 and 03:10 say left. Confirm holder sides. The MX-only harness sheet 04.027.01 p. 7 gives 3 Nm for subframe and front bracket bolts, not applicable proof for MX 1.2 video settings of 5 Nm.",
+  "review_blockers": [
+    "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. MX 1.2 Owners Manual Rev. 2 p. 42 limits HV service to specially trained technicians. Stark 07.005.01 p. 4 lists battery CAN disconnection and protection before the HV plug. Video SW23dNSCWpA at 01:18 disconnects HV before battery CAN at 02:44. Confirm isolation and power restoration sequence. Both removal captions at 02:25 and 03:10 say left. Confirm holder sides. The MX-only harness sheet 04.027.01 p. 7 gives 3 Nm for subframe and front bracket bolts, not applicable proof for MX 1.2 video settings of 5 Nm."
+  ]
+}

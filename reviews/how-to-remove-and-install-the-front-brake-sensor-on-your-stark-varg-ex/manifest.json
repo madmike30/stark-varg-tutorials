@@ -1,0 +1,179 @@
+{
+  "slug": "how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex",
+  "video_url": "https://www.youtube.com/watch?v=9rKa7Zdby4A",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "EX",
+  "applicability_label": "EX",
+  "applicable_models": [
+    "EX"
+  ],
+  "playlist_title": "Stark VARG EX Tutorials",
+  "ex_review": "EX source family. Market and hardware revision require confirmation.",
+  "source_scope": "Visual review only. The local file has no timed text or audio track.",
+  "status": "blocked",
+  "title": "DRAFT - Front brake sensor evidence - blocked - EX",
+  "source_sha256": "80eb3854d481214a3c4144a657afb6a6431ce4369e07c81530558a82d673ab3e",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=30",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=68",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=69",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=70"
+  ],
+  "preparation": [
+    "Stark VARG EX visual review. Video-only draft. Not approved for service.",
+    "EX controls are identified on p. 30. The owner table does not identify a sensor-specific setting. This timeline cannot establish terminal identification or sensor adjustment."
+  ],
+  "critical_checks": [
+    "Obtain model-specific fastening, cable routing, lever clearance and brake light test requirements before treating this as a procedure."
+  ],
+  "frames": [
+    {
+      "name": "step_01_top-fastener",
+      "timestamp": 23.44,
+      "title": "Top fastener",
+      "body": "The technician works behind the headlamp near the upper clamp.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "name": "step_02_headlamp-access",
+      "timestamp": 33.8,
+      "title": "Headlamp access",
+      "body": "The white assembly moves forward to expose the wiring.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_handguard-fastener",
+      "timestamp": 45.2,
+      "title": "Handguard fastener",
+      "body": "The driver engages the upper handguard mounting point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_handguard-removal",
+      "timestamp": 56.8,
+      "title": "Handguard removal",
+      "body": "The operator supports the guard while separating the mount.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_plug-release",
+      "timestamp": 65.96,
+      "title": "Plug release",
+      "body": "A connector is released beneath the handlebar area. Its pinout is not established.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_harness-access",
+      "timestamp": 80.6,
+      "title": "Harness access",
+      "body": "The lead is drawn out of its front routing path.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_lead-restraint",
+      "timestamp": 93.2,
+      "title": "Lead restraint",
+      "body": "The operator releases a wiring retainer by the brake assembly.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_sensor-area",
+      "timestamp": 108.8,
+      "title": "Sensor area",
+      "body": "The camera shows the lever-side mounting area.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_cable-routing",
+      "timestamp": 119.16,
+      "title": "Cable routing",
+      "body": "The operator feeds a lead near the upper clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_connector-alignment",
+      "timestamp": 141.6,
+      "title": "Connector alignment",
+      "body": "The replacement lead is aligned with the sockets under the bar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_connector-seating",
+      "timestamp": 151.6,
+      "title": "Connector seating",
+      "body": "The plug is pressed into position.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_handlebar-retention",
+      "timestamp": 177.16,
+      "title": "Handlebar retention",
+      "body": "The technician secures the lead beside the lever.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_handguard-placement",
+      "timestamp": 198.12,
+      "title": "Handguard placement",
+      "body": "The handguard is brought back to the lever assembly.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_lower-fastener",
+      "timestamp": 212.88,
+      "title": "Lower fastener",
+      "body": "A driver engages hardware below the handguard. No torque is visible.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_15_front-bracket",
+      "timestamp": 269.0,
+      "title": "Front bracket",
+      "body": "The operator aligns the front assembly at the upper clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_headlamp-placement",
+      "timestamp": 278.0,
+      "title": "Headlamp placement",
+      "body": "The headlamp shell is held against the front of the motorcycle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_upper-fastening",
+      "timestamp": 288.32,
+      "title": "Upper fastening",
+      "body": "The upper fixing is secured behind the light.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_dock-seating",
+      "timestamp": 312.12,
+      "title": "Dock seating",
+      "body": "The phone cradle returns above the handlebar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_final-hardware",
+      "timestamp": 323.0,
+      "title": "Final hardware",
+      "body": "The operator works inside the dock. Brake sensor operation cannot be verified here.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Sensor routing and retention specifications not established."
+}

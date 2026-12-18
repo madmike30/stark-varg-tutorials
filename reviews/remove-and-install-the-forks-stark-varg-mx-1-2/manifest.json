@@ -1,0 +1,319 @@
+{
+  "slug": "remove-and-install-the-forks-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and install the fork legs - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=FoGSZn_VOdI",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-the-forks-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.022.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.003.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_loosen-the-left-axle-clamps",
+      "title": "Loosen the left axle clamps",
+      "body": "Loosen the two left fork bottom bolts.",
+      "timestamp": 9.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_loosen-the-axle-lock-bolt",
+      "title": "Loosen the axle lock bolt",
+      "body": "Back off the bolt without removing it.",
+      "timestamp": 23.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_loosen-the-right-axle-clamps",
+      "title": "Loosen the right axle clamps",
+      "body": "Loosen the two bolts on the opposite fork bottom.",
+      "timestamp": 35.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-axle-lock-bolt",
+      "title": "Remove the axle lock bolt",
+      "body": "Push inward to expose the axle on the far side before withdrawing the lock bolt.",
+      "timestamp": 55.2,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.485,
+        "y": 0.522,
+        "label": "Lock bolt"
+      }
+    },
+    {
+      "name": "step_05_withdraw-the-axle",
+      "title": "Withdraw the axle",
+      "body": "Support the front wheel as the axle slides free.",
+      "timestamp": 58.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_remove-the-wheel",
+      "title": "Remove the wheel",
+      "body": "Guide the disc out from between the pads and move the wheel clear.",
+      "timestamp": 65.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_release-the-hose-bracket",
+      "title": "Release the hose bracket",
+      "body": "Remove its screws and free the hose without twisting it.",
+      "timestamp": 75.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_remove-the-fork-protector-bolts",
+      "title": "Remove the fork protector bolts",
+      "body": "Remove three bolts from each protector.",
+      "timestamp": 97.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_lift-off-both-protectors",
+      "title": "Lift off both protectors",
+      "body": "Retain the guards with their mounting hardware.",
+      "timestamp": 126.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_remove-both-caliper-bolts",
+      "title": "Remove both caliper bolts",
+      "body": "Hold the caliper while undoing the mounting bolts.",
+      "timestamp": 139.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_support-the-caliper",
+      "title": "Support the caliper",
+      "body": "Rest it on the stand without straining the line.",
+      "timestamp": 159.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_release-the-lower-triple-clamp",
+      "title": "Release the lower triple clamp",
+      "body": "Loosen both lower bolts on the selected leg.",
+      "timestamp": 166.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.472,
+        "y": 0.66,
+        "label": "Lower clamp"
+      }
+    },
+    {
+      "name": "step_13_release-the-upper-clamp",
+      "title": "Release the upper clamp",
+      "body": "Hold the leg firmly before loosening its last upper bolt.",
+      "timestamp": 172.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_withdraw-both-legs-in-turn",
+      "title": "Withdraw both legs in turn",
+      "body": "Slide each leg down under control. Leave the other leg supported until its own removal.",
+      "timestamp": 208.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_insert-the-fork-legs",
+      "title": "Insert the fork legs",
+      "body": "Guide each tube through both clamps. Support it until at least one bolt holds it.",
+      "timestamp": 216.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_match-height-and-orientation",
+      "title": "Match height and orientation",
+      "body": "Use the top reference lines. Align the bleed screws toward the front per 08.022.01 p. 5.",
+      "timestamp": 225.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_check-the-upper-clamp-marking",
+      "title": "Check the upper clamp marking",
+      "body": "The film gives **20 Nm** in alternating passes. Confirm the engraved value on this clamp before tightening.",
+      "timestamp": 229.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Upper triple clamp bolts",
+      "torque_nm": 20,
+      "torque_reference": "Video FoGSZn_VOdI at 03:41. Verify marking per 08.022.01 p. 5"
+    },
+    {
+      "name": "step_18_check-the-lower-clamp-marking",
+      "title": "Check the lower clamp marking",
+      "body": "The film gives **17 Nm** in alternating passes. Confirm the engraved value on this clamp before tightening.",
+      "timestamp": 266.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Lower triple clamp bolts",
+      "torque_nm": 17,
+      "torque_reference": "Video FoGSZn_VOdI at 03:55. Verify marking per 08.022.01 p. 5"
+    },
+    {
+      "name": "step_19_install-the-caliper-bolts",
+      "title": "Install the caliper bolts",
+      "body": "Clean both bolts, apply medium-strength threadlocker and start them by hand through the left fork mounts.",
+      "timestamp": 348.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_20_torque-both-caliper-bolts",
+      "title": "Torque both caliper bolts",
+      "body": "Tighten both to **25 Nm**.",
+      "timestamp": 385.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front brake caliper bolts",
+      "torque_nm": 25,
+      "torque_reference": "02.005.01 p. 4 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_21_seat-both-fork-protectors",
+      "title": "Seat both fork protectors",
+      "body": "Position the covers and start three bolts per guard.",
+      "timestamp": 454.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_22_torque-the-protector-bolts",
+      "title": "Torque the protector bolts",
+      "body": "Tighten all three bolts on each protector to **10 Nm**.",
+      "timestamp": 470.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Fork protector bolts",
+      "torque_nm": 10,
+      "torque_reference": "01.003.01 p. 4"
+    },
+    {
+      "name": "step_23_align-the-brake-hose",
+      "title": "Align the brake hose",
+      "body": "Seat the metal end in the left guard bracket without crushing the hose.",
+      "timestamp": 486.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_24_hold-bracket-torque",
+      "title": "Hold bracket torque",
+      "body": "Confirm the screw setting with Stark before tightening.",
+      "timestamp": 497.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_25_return-the-wheel",
+      "title": "Return the wheel",
+      "body": "Guide the front disc between the brake pads.",
+      "timestamp": 533.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_26_insert-the-axle",
+      "title": "Insert the axle",
+      "body": "Clean and grease the axle per 09.001.01 p. 4. Insert it from the right through the aligned fork and hub.",
+      "timestamp": 541.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_start-the-lock-bolt",
+      "title": "Start the lock bolt",
+      "body": "Remove play by hand while supporting the wheel.",
+      "timestamp": 548.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_28_resolve-the-temporary-clamp-setting",
+      "title": "Resolve the temporary clamp setting",
+      "body": "The video and wheel document use different temporary bolts and settings. Stop until confirmed.",
+      "timestamp": 559.9,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_29_torque-the-axle-lock-bolt",
+      "title": "Torque the axle lock bolt",
+      "body": "After the temporary clamp procedure is confirmed, tighten the axle lock bolt to **35 Nm**.",
+      "timestamp": 571.1,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front axle lock bolt",
+      "torque_nm": 35,
+      "torque_reference": "09.001.01 p. 5 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_30_release-the-temporary-clamp",
+      "title": "Release the temporary clamp",
+      "body": "Loosen the temporary fastener or fasteners per the confirmed procedure.",
+      "timestamp": 578.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_31_align-the-axle",
+      "title": "Align the axle",
+      "body": "Compress the suspension several times as shown. Confirm the alignment procedure with Stark.",
+      "timestamp": 586.7,
+      "reviewed": true
+    },
+    {
+      "name": "step_32_finish-the-right-axle-clamps",
+      "title": "Finish the right axle clamps",
+      "body": "Alternate between the right fork bottom bolts to reach **15 Nm**.",
+      "timestamp": 608.1,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Right axle clamp bolts",
+      "torque_nm": 15,
+      "torque_reference": "09.001.01 p. 5 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_33_finish-the-left-axle-clamps",
+      "title": "Finish the left axle clamps",
+      "body": "Alternate between the left fork bottom bolts to reach **15 Nm**.",
+      "timestamp": 627.7,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Left axle clamp bolts",
+      "torque_nm": 15,
+      "torque_reference": "09.001.01 p. 5 and MX 1.2 Rev. 2 p. 63"
+    },
+    {
+      "name": "step_34_check-the-brake",
+      "title": "Check the brake",
+      "body": "Verify the front brake works before riding.",
+      "timestamp": 633.7,
+      "reviewed": true
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "c168761818a86539a7b144beba7ac896e22ae407307fa9a00cb7c3444df8e3ae",
+  "preparation": [
+    "BLOCKED. Resolve bracket and temporary axle tightening conflicts with Stark first. This MX 1.2 film removes the wheel before the brake hardware, unlike 08.022.01 pp. 3-4.",
+    "Switch off, disconnect the charger, support the motorcycle and wear protective equipment. Use TRX 25, 30 and 45, HEX 10, torque wrenches, lithium grease and medium-strength threadlocker.",
+    "Note the original fork height marks on both legs. Check the torque engraved on each triple clamp per 08.022.01 p. 5. Never substitute video numbers for a different marking."
+  ],
+  "critical_checks": [
+    "Verify equal fork height, orientation and fastener settings. Check free suspension travel and brake operation before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Fork brake line bracket screws: MX 1.2 Owners Manual Rev. 2 p. 62 lists 5 Nm. Stark 02.011.01 p. 4 and the film specify 3 Nm. Temporary axle clamping: video at 09:16 uses one outer bolt at 10 Nm, while 09.001.01 p. 5 specifies both right clamp bolts at 5 Nm. Wheel-first removal also differs from 08.022.01 pp. 3-4. Confirm triple clamp engravings per p. 5.",
+  "review_blockers": [
+    "Fork brake line bracket screws: MX 1.2 Owners Manual Rev. 2 p. 62 lists 5 Nm. Stark 02.011.01 p. 4 and the film specify 3 Nm. Temporary axle clamping: video at 09:16 uses one outer bolt at 10 Nm, while 09.001.01 p. 5 specifies both right clamp bolts at 5 Nm. Wheel-first removal also differs from 08.022.01 pp. 3-4. Confirm triple clamp engravings per p. 5."
+  ]
+}

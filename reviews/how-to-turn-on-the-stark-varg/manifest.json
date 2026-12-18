@@ -31,45 +31,20 @@
   ],
   "frames": [
     {
-      "name": "step_01_locate-the-power-button",
-      "timestamp": 3.0,
-      "title": "Locate the power button",
-      "body": "Find the red button on the left handlebar control switch.",
-      "reviewed": true,
-      "related": [
-        {
-          "title": "MX owners manual",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
-        }
-      ]
-    },
-    {
-      "name": "step_02_press-and-hold-power",
+      "name": "step_01_hold-the-red-power-button",
       "timestamp": 4.0,
-      "title": "Press and hold power",
-      "body": "Hold the red button until the indicator lights. The MX manual page 77 specifies two seconds for power-on.",
-      "reviewed": true
+      "title": "Hold the red power button",
+      "body": "Hold for two seconds, until the indicator lights, then release.",
+      "reviewed": true,
+      "section": "Power on"
     },
     {
-      "name": "step_03_watch-for-illumination",
-      "timestamp": 5.0,
-      "title": "Watch for illumination",
-      "body": "Check that the small indicator above the red button lights up.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_release-the-power-button",
-      "timestamp": 6.0,
-      "title": "Release the power button",
-      "body": "The operator removes their finger after the light appears.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_verify-neutral",
+      "name": "step_02_verify-neutral",
       "timestamp": 8.4,
       "title": "Verify neutral",
       "body": "Watch for repeated green flashes. A single photo cannot show the blinking pattern.",
-      "reviewed": true
+      "reviewed": true,
+      "section": "Power on"
     }
   ]
 }

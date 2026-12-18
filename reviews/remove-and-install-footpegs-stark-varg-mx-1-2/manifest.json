@@ -1,0 +1,113 @@
+{
+  "slug": "remove-and-install-footpegs-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and install both foot pegs - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=3jf77p82xLY",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-footpegs-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-right-peg",
+      "title": "Remove the right peg",
+      "body": "Support the peg and avoid its sharp teeth. Unscrew and withdraw the pin. Retain the spring.",
+      "timestamp": 17.6,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_02_remove-the-left-peg",
+      "title": "Remove the left peg",
+      "body": "Support the peg, withdraw the pin and keep the spring with the peg.",
+      "timestamp": 38.0,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.556,
+        "y": 0.506,
+        "label": "Pin"
+      },
+      "section": "Removal"
+    },
+    {
+      "name": "step_03_prepare-both-pins",
+      "title": "Prepare both pins",
+      "body": "Clean the pins. Use lithium grease on the smooth shanks only and medium-strength threadlocker on the threads.",
+      "timestamp": 49.5,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_04_seat-the-right-peg-and-spring",
+      "title": "Seat the right peg and spring",
+      "body": "Align the mounting holes before sliding in the pin.",
+      "timestamp": 53.6,
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_05_torque-the-right-foot-peg-pin",
+      "title": "Torque the right foot peg pin",
+      "body": "Tighten the right foot peg pin to **20 Nm**.",
+      "timestamp": 68.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Right foot peg pin",
+      "torque_nm": 20,
+      "torque_reference": "05.015.01 p. 5 and MX 1.2 Rev. 2 p. 62",
+      "annotation": {
+        "x": 0.492,
+        "y": 0.54,
+        "label": "Pin"
+      },
+      "section": "Installation"
+    },
+    {
+      "name": "step_06_seat-the-left-peg-and-spring",
+      "title": "Seat the left peg and spring",
+      "body": "Check spring engagement, align the holes and insert the pin.",
+      "timestamp": 79.3,
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_07_torque-the-left-foot-peg-pin",
+      "title": "Torque the left foot peg pin",
+      "body": "Tighten the left foot peg pin to **20 Nm**.",
+      "timestamp": 91.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Left foot peg pin",
+      "torque_nm": 20,
+      "torque_reference": "05.015.01 p. 5 and MX 1.2 Rev. 2 p. 62",
+      "annotation": {
+        "x": 0.725,
+        "y": 0.716,
+        "label": "Pin"
+      },
+      "section": "Installation"
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "7acdb3adf02d218750f792d8bec6175a1f6117e2a6e776f20e19d3e16a828132",
+  "preparation": [
+    "MX 1.2 only. Refer to 05.015.01 (June 2023), pp. 2-5 and MX 1.2 Owners Manual Rev. 2, p. 62. Switch off, disconnect the charger and secure the motorcycle. Wear protective gear and beware of the sharp peg teeth.",
+    "Use TRX 45, a suitable torque wrench, a clean cloth, lithium grease and medium-strength threadlocker. Keep the pins and springs with their respective sides."
+  ],
+  "critical_checks": [
+    "Check the spring on each side sits correctly. Verify both pins are secured and the foot pegs move and return freely."
+  ]
+}

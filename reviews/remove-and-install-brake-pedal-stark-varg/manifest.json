@@ -20,116 +20,46 @@
   ],
   "frames": [
     {
-      "name": "step_01_hold-the-pedal-spring",
-      "title": "Hold the pedal spring",
-      "body": "Keep control of the spring below the master cylinder before releasing the link. The film shows the grip after the tool shot.",
-      "timestamp": 9.8,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.505,
-        "y": 0.326,
-        "label": "Spring"
-      }
-    },
-    {
-      "name": "step_02_loosen-the-link-bolt",
-      "title": "Loosen the link bolt",
-      "body": "Undo the bolt connecting the pedal link while retaining the spring.",
+      "name": "step_01_release-the-pedal-link",
+      "title": "Release the pedal link",
+      "body": "Hold the spring, undo the link bolt and retain the link and spring together.",
       "timestamp": 8.0,
       "reviewed": true,
       "annotation": {
         "x": 0.515,
         "y": 0.497,
         "label": "Link bolt"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_03_remove-the-link-bolt",
-      "title": "Remove the link bolt",
-      "body": "Withdraw the loosened bolt and catch the link parts. The hand partly hides the fastener.",
-      "timestamp": 11.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_04_remove-the-link-assembly",
-      "title": "Remove the link assembly",
-      "body": "Keep the spring and link together and note their orientation.",
-      "timestamp": 12.3,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_undo-the-pedal-sway-bolt",
-      "title": "Undo the pedal sway bolt",
-      "body": "Reach behind the footpeg mount and loosen the sway bolt.",
-      "timestamp": 17.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.35,
-        "y": 0.367,
-        "label": "Sway bolt"
-      }
-    },
-    {
-      "name": "step_06_remove-the-sway-bolt",
-      "title": "Remove the sway bolt",
-      "body": "Retain the pedal while withdrawing its pivot fastener.",
+      "name": "step_02_remove-the-pivot-bolt",
+      "title": "Remove the pivot bolt",
+      "body": "Support the pedal and unscrew the sway bolt.",
       "timestamp": 20.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_07_free-the-pedal",
-      "title": "Free the pedal",
-      "body": "Guide the pedal out of its mounting point.",
-      "timestamp": 23.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_08_slide-the-pedal-forward",
+      "name": "step_03_slide-the-pedal-forward",
       "title": "Slide the pedal forward",
-      "body": "Move it through the gap between the battery and side plate.",
+      "body": "Guide the pedal out between the battery and side plate.",
       "timestamp": 26.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_09_remove-the-pedal",
-      "title": "Remove the pedal",
-      "body": "Clear the forward end without forcing it against the covers.",
-      "timestamp": 27.7,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_feed-the-pedal-back-into-the-gap",
-      "title": "Feed the pedal back into the gap",
-      "body": "Guide the pedal between the side plate and battery.",
+      "name": "step_04_position-the-brake-pedal",
+      "title": "Position the brake pedal",
+      "body": "Slide the pedal back through the gap and line up the pivot.",
       "timestamp": 34.3,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Installation"
     },
     {
-      "name": "step_11_position-the-pedal-pivot",
-      "title": "Position the pedal pivot",
-      "body": "Bring the rear of the pedal into line with the pivot mounting point.",
-      "timestamp": 38.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_12_insert-the-sway-bolt",
-      "title": "Insert the sway bolt",
-      "body": "Fit the bolt through the aligned pedal pivot.",
-      "timestamp": 41.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_start-the-sway-bolt",
-      "title": "Start the sway bolt",
-      "body": "Turn it by hand with the pedal held in position.",
-      "timestamp": 44.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_torque-the-sway-bolt",
-      "title": "Torque the sway bolt",
-      "body": "Tighten the pedal sway bolt to **20 Nm**.",
+      "name": "step_05_install-the-pivot-bolt",
+      "title": "Install the pivot bolt",
+      "body": "Start the sway bolt by hand, then tighten to **20 Nm**.",
       "timestamp": 50.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -140,46 +70,21 @@
         "x": 0.36,
         "y": 0.59,
         "label": "Sway bolt"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_15_prepare-the-pedal-link",
-      "title": "Prepare the pedal link",
-      "body": "Assemble the pedal link with its spring in the original orientation.",
-      "timestamp": 53.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.6,
-        "y": 0.423,
-        "label": "Link"
-      }
-    },
-    {
-      "name": "step_16_fit-the-link-assembly",
-      "title": "Fit the link assembly",
-      "body": "Position the link under the master cylinder.",
+      "name": "step_06_refit-the-pedal-link",
+      "title": "Refit the pedal link",
+      "body": "Keep the spring under control and align the link assembly with the pedal.",
       "timestamp": 54.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_17_hold-the-spring-and-link",
-      "title": "Hold the spring and link",
-      "body": "Keep the assembly aligned with the pedal while retaining the spring.",
-      "timestamp": 56.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_18_install-the-link-bolt",
-      "title": "Install the link bolt",
-      "body": "Start the bolt with the link aligned. The glove hides initial engagement.",
-      "timestamp": 59.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Installation"
     },
     {
-      "name": "step_19_torque-the-link-bolt",
-      "title": "Torque the link bolt",
-      "body": "Tighten the brake pedal link bolt to **10 Nm**.",
+      "name": "step_07_secure-the-link",
+      "title": "Secure the link",
+      "body": "Hold the link in position. Fit the bolt and tighten to **10 Nm**.",
       "timestamp": 68.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -190,15 +95,17 @@
         "x": 0.689,
         "y": 0.55,
         "label": "Link bolt"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_20_test-the-rear-brake",
+      "name": "step_08_test-the-rear-brake",
       "title": "Test the rear brake",
       "body": "Verify brake operation before riding. The caption gives a reminder only.",
       "timestamp": 71.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     }
   ],
   "status": "draft",

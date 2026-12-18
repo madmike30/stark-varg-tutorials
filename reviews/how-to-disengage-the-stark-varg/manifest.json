@@ -31,54 +31,18 @@
   ],
   "frames": [
     {
-      "name": "step_01_identify-the-engaged-state",
-      "timestamp": 4.0,
-      "title": "Identify the engaged state",
-      "body": "Check for steady green on the left control switch. The throttle is live in this state.",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.446,
-        "y": 0.45,
-        "label": "LED"
-      },
-      "related": [
-        {
-          "title": "MX owners manual",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
-        }
-      ]
-    },
-    {
-      "name": "step_02_hold-the-power-button",
+      "name": "step_01_disengage-from-steady-green",
       "timestamp": 6.0,
-      "title": "Hold the power button",
-      "body": "Press and hold the red power button on the switch as shown in the video.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_release-the-button",
-      "timestamp": 8.0,
-      "title": "Release the button",
-      "body": "The operator lifts their finger. The power button is visible again.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_check-the-dashboard-if-fitted",
-      "timestamp": 10.0,
-      "title": "Check the dashboard if fitted",
-      "body": "The video shows an N on the display as the bike enters neutral.",
+      "title": "Disengage from steady green",
+      "body": "Hold the red power button as shown, then release it.",
       "reviewed": true,
-      "annotation": {
-        "x": 0.45,
-        "y": 0.47,
-        "label": "Neutral"
-      }
+      "section": "Disengage"
     },
     {
-      "name": "step_05_check-for-flashing-green",
+      "name": "step_02_check-neutral",
       "timestamp": 11.8,
-      "title": "Check for flashing green",
-      "body": "Watch the LED over time. Blinking green means neutral and the throttle is inactive (MX manual p. 29).",
+      "title": "Check neutral",
+      "body": "Confirm flashing green and, if fitted, N on the dashboard. The throttle should now be inactive.",
       "reviewed": true,
       "related": [
         {
@@ -86,7 +50,8 @@
           "slug": "how-to-turn-off-the-stark-varg",
           "url": "https://www.youtube.com/watch?v=PWP1QAd6Mcw"
         }
-      ]
+      ],
+      "section": "Disengage"
     }
   ]
 }

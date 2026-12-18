@@ -1,0 +1,212 @@
+{
+  "slug": "mx-1-2-unboxing",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/mx-1-2-unboxing.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "video_url": "https://www.youtube.com/watch?v=0Ssr0jnhGEU",
+  "source_scope": "Sampled visual chapter references only. No audio or timed text track in this copy. No assembly or roadworthiness approval.",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "The VARG MX 1.2 manual refers to the assembly video. The sampled frames do not establish each fastener and sequence against the torque tables on pp. 62-64.",
+  "title": "DRAFT - Unboxing chapter references - MX 1.2",
+  "source_sha256": "048ecb1b4b0ba90ef657bdf6654d1ed2752789d00bfe20bb57a6ad3364f609cc",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=48",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
+    "https://starkfuture.com/manuals/assembly-instructions"
+  ],
+  "preparation": [
+    "Visual chapter index only. Not approved for assembly.",
+    "VARG MX 1.2 owner manual p. 48 directs the owner to the carton QR code for assembly. Tools are included."
+  ],
+  "critical_checks": [
+    "Confirm model-specific fasteners, torques, brake setup and pre-ride checks before issuing instructions."
+  ],
+  "frames": [
+    {
+      "name": "step_01_outer-carton",
+      "timestamp": 35.84,
+      "title": "Outer carton",
+      "body": "The presenter opens the carton near the lower edge.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=48"
+        }
+      ]
+    },
+    {
+      "name": "step_02_packing-straps",
+      "timestamp": 67.76,
+      "title": "Packing straps",
+      "body": "The strap buckle is visible on the inner package.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_03_pallet-layout",
+      "timestamp": 184.32,
+      "title": "Pallet layout",
+      "body": "The uncovered MX 1.2 sits on the pallet with the long box over the seat.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_parts-box",
+      "timestamp": 215.04,
+      "title": "Parts box",
+      "body": "The long carton opens to reveal the wrapped parts.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_shipping-tube",
+      "timestamp": 248.8,
+      "title": "Shipping tube",
+      "body": "The bar clamp still holds the cardboard tube.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_06_handlebar-placement",
+      "timestamp": 311.52,
+      "title": "Handlebar placement",
+      "body": "The black bar sits across the lower clamps.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_07_upper-mount",
+      "timestamp": 340.2,
+      "title": "Upper mount",
+      "body": "A tool engages a fastener beside the central holder.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_08_front-cable-guide",
+      "timestamp": 394.24,
+      "title": "Front cable guide",
+      "body": "The black cable guide sits against the upper fork bridge.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_09_control-routing",
+      "timestamp": 424.96,
+      "title": "Control routing",
+      "body": "A cable loops over the bar towards the right of the image.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_10_lever-clamp",
+      "timestamp": 455.68,
+      "title": "Lever clamp",
+      "body": "The camera shows the clamp beside the reservoir.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_pallet-transfer",
+      "timestamp": 486.4,
+      "title": "Pallet transfer",
+      "body": "Two people support the bike at the bars and tail.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_service-stand",
+      "timestamp": 547.84,
+      "title": "Service stand",
+      "body": "The stand is shown on its side with the base exposed.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_13_wheel-hub",
+      "timestamp": 634.88,
+      "title": "Wheel hub",
+      "body": "A close-up shows the collar at the hub on the brake disc side.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_axle-hardware",
+      "timestamp": 666.6,
+      "title": "Axle hardware",
+      "body": "The front wheel is between the fork legs with a wrench at the axle.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_15_fork-end",
+      "timestamp": 696.32,
+      "title": "Fork end",
+      "body": "The camera moves to a smaller fastener beside the axle opening.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_16_front-fender",
+      "timestamp": 757.76,
+      "title": "Front fender",
+      "body": "The red front fender is shown before fitting.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_17_fender-mounting-points",
+      "timestamp": 788.48,
+      "title": "Fender mounting points",
+      "body": "The underside view shows the fender holes between the forks.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_front-number-plate",
+      "timestamp": 814.08,
+      "title": "Front number plate",
+      "body": "The white number plate sits in front of the forks.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_19_handguard-bracket",
+      "timestamp": 845.96,
+      "title": "Handguard bracket",
+      "body": "The mounting hardware is shown next to the lever.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_20_guard-attachment",
+      "timestamp": 936.96,
+      "title": "Guard attachment",
+      "body": "A driver engages the recessed fastener beneath the white guard.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_21_cockpit-overview",
+      "timestamp": 998.4,
+      "title": "Cockpit overview",
+      "body": "The finished controls and empty central holder are visible.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ]
+}

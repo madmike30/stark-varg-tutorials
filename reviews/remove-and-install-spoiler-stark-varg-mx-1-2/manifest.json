@@ -1,0 +1,114 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Spoiler - Stark VARG MX 1.2",
+  "source_sha256": "a7e66692cfb2447e97a8bb4c39d63acf3045aa8aaf1b853c4ddbbd0f6be124de",
+  "video_url": "https://www.youtube.com/watch?v=PepXYSDov4Y",
+  "pdf_output": "output/pdf/remove-and-install-spoiler-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 12,
+      "name": "step_01_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Support the panel while freeing the side mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 8.0
+    },
+    {
+      "timestamp": 33,
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 30.0
+    },
+    {
+      "timestamp": 53,
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both front spoiler mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 35.0
+    },
+    {
+      "timestamp": 74,
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide the complete unit backward to free it.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 88,
+      "name": "step_05_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 85.0
+    },
+    {
+      "timestamp": 116,
+      "name": "step_06_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 92.0
+    },
+    {
+      "timestamp": 150,
+      "name": "step_07_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 142.0
+    },
+    {
+      "timestamp": 172,
+      "name": "step_08_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "TRX 30 and TRX 45 per the linked technical document. Confirm applicability before work."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4."
+}

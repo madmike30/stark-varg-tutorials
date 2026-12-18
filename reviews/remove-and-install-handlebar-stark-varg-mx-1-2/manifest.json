@@ -1,0 +1,546 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-handlebar-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Handlebar - Stark VARG MX 1.2",
+  "source_sha256": "24e4c1c42f0198b68b5164495280af464f0fda99466785c47333e4f7b37e27bd",
+  "video_url": "https://www.youtube.com/watch?v=BDqmEHqy_vQ",
+  "pdf_output": "output/pdf/remove-and-install-handlebar-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 8,
+      "name": "step_01_undo-the-number-plate-bolt",
+      "title": "Undo the number plate bolt",
+      "body": "The upper bolt passes into the upper triple clamp.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 5.0
+    },
+    {
+      "timestamp": 21,
+      "name": "step_02_release-the-brake-hose",
+      "title": "Release the brake hose",
+      "body": "The hose leaves the plate guides.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.47,
+        "y": 0.44,
+        "label": "Brake hose"
+      },
+      "caption_start": 20.0
+    },
+    {
+      "timestamp": 24,
+      "name": "step_03_press-the-upper-release-pad",
+      "title": "Press the upper release pad",
+      "body": "The release action is obscured.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 23.0
+    },
+    {
+      "timestamp": 27,
+      "name": "step_04_remove-the-arkenstone",
+      "title": "Remove the Arkenstone",
+      "body": "The device lifts free of its dock.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 27.0
+    },
+    {
+      "timestamp": 30,
+      "name": "step_05_lift-the-foam-out",
+      "title": "Lift the foam out",
+      "body": "The foam is hidden by the hand.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 27.0
+    },
+    {
+      "timestamp": 40,
+      "name": "step_06_remove-the-connector-cover",
+      "title": "Remove the connector cover",
+      "body": "The wide shot does not show the cover clearly.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 39.0
+    },
+    {
+      "timestamp": 44,
+      "name": "step_07_disconnect-the-switch",
+      "title": "Disconnect the switch",
+      "body": "The connector group is underneath the charging module.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 42.0
+    },
+    {
+      "timestamp": 50,
+      "name": "step_08_free-the-rubber-guide",
+      "title": "Free the rubber guide",
+      "body": "The guide is handled above the steering head.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 46.0
+    },
+    {
+      "timestamp": 59,
+      "name": "step_09_undo-the-switch-bolt",
+      "title": "Undo the switch bolt",
+      "body": "The switch clamp is beside the grip.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 54.0
+    },
+    {
+      "timestamp": 65,
+      "name": "step_10_remove-the-control-switch",
+      "title": "Remove the control switch",
+      "body": "The close view shows the wire path rather than the switch.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 62.0
+    },
+    {
+      "timestamp": 75,
+      "name": "step_11_undo-the-splitter-holder-screw",
+      "title": "Undo the splitter holder screw",
+      "body": "The driver engages the upper triple clamp.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.47,
+        "label": "Holder screw"
+      },
+      "caption_start": 71.0
+    },
+    {
+      "timestamp": 81,
+      "name": "step_12_remove-the-holder",
+      "title": "Remove the holder",
+      "body": "The bracket is removed from the triple clamp.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 80.0
+    },
+    {
+      "timestamp": 92,
+      "name": "step_13_unplug-the-throttle",
+      "title": "Unplug the throttle",
+      "body": "The charging module connection is partly hidden.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 90.0
+    },
+    {
+      "timestamp": 96,
+      "name": "step_14_free-the-throttle-lead",
+      "title": "Free the throttle lead",
+      "body": "The lead comes out of the silicone guide.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 95.0
+    },
+    {
+      "timestamp": 102,
+      "name": "step_15_remove-the-strap",
+      "title": "Remove the strap",
+      "body": "The cable strap is obscured by the hand.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 100.0
+    },
+    {
+      "timestamp": 109,
+      "name": "step_16_undo-the-throttle-housing-bolt",
+      "title": "Undo the throttle housing bolt",
+      "body": "The driver points down into the housing.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 106.0
+    },
+    {
+      "timestamp": 115,
+      "name": "step_17_slide-the-throttle-off",
+      "title": "Slide the throttle off",
+      "body": "The operator withdraws the grip assembly.",
+      "section": "Number plate and cockpit removal",
+      "reviewed": true,
+      "caption_start": 111.0
+    },
+    {
+      "timestamp": 126,
+      "name": "step_18_undo-the-front-master-cylinder-bolts",
+      "title": "Undo the front master cylinder bolts",
+      "body": "The two bracket bolts secure the front brake control.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 118.0
+    },
+    {
+      "timestamp": 142,
+      "name": "step_19_lift-off-the-front-bracket",
+      "title": "Lift off the front bracket",
+      "body": "The upper clamp half is removed.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 118.0
+    },
+    {
+      "timestamp": 149,
+      "name": "step_20_free-the-front-master-cylinder",
+      "title": "Free the front master cylinder",
+      "body": "The wide shot does not show the hose supports.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 118.0
+    },
+    {
+      "timestamp": 159,
+      "name": "step_21_undo-the-rear-master-cylinder-bolts",
+      "title": "Undo the rear master cylinder bolts",
+      "body": "The film shows the rear hand brake variant.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 153.0
+    },
+    {
+      "timestamp": 176,
+      "name": "step_22_remove-the-rear-bracket",
+      "title": "Remove the rear bracket",
+      "body": "The clamp is separated at the lever.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 153.0
+    },
+    {
+      "timestamp": 185,
+      "name": "step_23_free-the-rear-master-cylinder",
+      "title": "Free the rear master cylinder",
+      "body": "The hose stays connected.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 153.0
+    },
+    {
+      "timestamp": 193,
+      "name": "step_24_loosen-the-docking-mechanism",
+      "title": "Loosen the docking mechanism",
+      "body": "The operator works across the four clamp fasteners.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 190.0
+    },
+    {
+      "timestamp": 226,
+      "name": "step_25_remove-the-docking-bolts",
+      "title": "Remove the docking bolts",
+      "body": "The four bolt positions are exposed.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 190.0
+    },
+    {
+      "timestamp": 235,
+      "name": "step_26_release-the-handlebar",
+      "title": "Release the handlebar",
+      "body": "The upper mechanism lifts away from the bar.",
+      "section": "Handlebar removal",
+      "reviewed": true,
+      "caption_start": 235.0
+    },
+    {
+      "timestamp": 247,
+      "name": "step_27_position-the-handlebar",
+      "title": "Position the handlebar",
+      "body": "The bar rests on the lower brackets.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 244.0
+    },
+    {
+      "timestamp": 260,
+      "name": "step_28_place-the-upper-mechanism",
+      "title": "Place the upper mechanism",
+      "body": "The docking mechanism fits over the bar.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 250.0
+    },
+    {
+      "timestamp": 276,
+      "name": "step_29_start-the-four-bolts",
+      "title": "Start the four bolts",
+      "body": "The operator threads the clamp bolts by hand.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 250.0
+    },
+    {
+      "timestamp": 293,
+      "name": "step_30_review-docking-torque",
+      "title": "Review docking torque",
+      "body": "The specified sequence is important. The manual confirms **30 Nm**.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Docking station bolts",
+      "torque_nm": 30,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 62",
+      "caption_start": 250.0
+    },
+    {
+      "timestamp": 310,
+      "name": "step_31_position-the-rear-brake-control",
+      "title": "Position the rear brake control",
+      "body": "The arrow must face forward. The marking is obscured.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 306.0
+    },
+    {
+      "timestamp": 327,
+      "name": "step_32_fit-the-rear-brake-clamp",
+      "title": "Fit the rear brake clamp",
+      "body": "The two bolts retain the rear hand brake bracket.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 306.0
+    },
+    {
+      "timestamp": 343,
+      "name": "step_33_check-rear-clamp-torque",
+      "title": "Check rear clamp torque",
+      "body": "The caption specifies **6 Nm**.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Hand brake master cylinder clamp",
+      "torque_nm": 6,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 306.0
+    },
+    {
+      "timestamp": 377,
+      "name": "step_34_position-the-front-brake-control",
+      "title": "Position the front brake control",
+      "body": "Confirm the forward orientation of the arrow.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 363.0
+    },
+    {
+      "timestamp": 394,
+      "name": "step_35_review-front-clamp-tightening",
+      "title": "Review front clamp tightening",
+      "body": "The caption specifies **6 Nm**.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front master cylinder clamp",
+      "torque_nm": 6,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 363.0
+    },
+    {
+      "timestamp": 410,
+      "name": "step_36_slide-on-the-throttle",
+      "title": "Slide on the throttle",
+      "body": "The throttle body sits against the grip.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 408.0
+    },
+    {
+      "timestamp": 420,
+      "name": "step_37_review-throttle-torque",
+      "title": "Review throttle torque",
+      "body": "The throttle body bolt is shown at **2.5 Nm**. Distinguish the throttle clip.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Throttle bolt",
+      "torque_nm": 2.5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 415.0
+    },
+    {
+      "timestamp": 425,
+      "name": "step_38_route-the-throttle-cable",
+      "title": "Route the throttle cable",
+      "body": "The lead goes through the silicone guide.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 424.0
+    },
+    {
+      "timestamp": 430,
+      "name": "step_39_connect-the-throttle",
+      "title": "Connect the throttle",
+      "body": "The charging module sockets are visible behind the cables.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 428.0
+    },
+    {
+      "timestamp": 438,
+      "name": "step_40_fit-the-rubber-strap",
+      "title": "Fit the rubber strap",
+      "body": "The strap captures the lead at the bar.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 433.0
+    },
+    {
+      "timestamp": 444,
+      "name": "step_41_clip-the-splitter-in-place",
+      "title": "Clip the splitter in place",
+      "body": "The splitter sits in its holder.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 443.0
+    },
+    {
+      "timestamp": 453,
+      "name": "step_42_review-splitter-holder-torque",
+      "title": "Review splitter holder torque",
+      "body": "The caption gives **5 Nm** for the holder screw.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Throttle splitter holder screw",
+      "torque_nm": 5,
+      "torque_reference": "Stark video caption 450 s",
+      "caption_start": 450.0
+    },
+    {
+      "timestamp": 489,
+      "name": "step_43_guide-the-switch-cable",
+      "title": "Guide the switch cable",
+      "body": "Feed the cable through the handlebar openings without trapping the wire.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 485.0
+    },
+    {
+      "timestamp": 502,
+      "name": "step_44_review-control-switch-torque",
+      "title": "Review control switch torque",
+      "body": "The control switch fixing is listed at **2.5 Nm**.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Control switch bolt",
+      "torque_nm": 2.5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 62",
+      "caption_start": 500.0
+    },
+    {
+      "timestamp": 528,
+      "name": "step_45_seat-the-cable-guide",
+      "title": "Seat the cable guide",
+      "body": "The rubber guide belongs at the center opening.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 520.0
+    },
+    {
+      "timestamp": 535,
+      "name": "step_46_connect-the-control-switch",
+      "title": "Connect the control switch",
+      "body": "The plug enters the charging module.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 530.0
+    },
+    {
+      "timestamp": 544,
+      "name": "step_47_fit-the-plastic-cover",
+      "title": "Fit the plastic cover",
+      "body": "The cover protects the connector group.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 540.0
+    },
+    {
+      "timestamp": 552,
+      "name": "step_48_replace-the-foam",
+      "title": "Replace the foam",
+      "body": "The insert sits inside the dock.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 550.0
+    },
+    {
+      "timestamp": 558,
+      "name": "step_49_dock-the-arkenstone",
+      "title": "Dock the Arkenstone",
+      "body": "The device seats in the holder.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 555.0
+    },
+    {
+      "timestamp": 567,
+      "name": "step_50_refit-the-brake-hose",
+      "title": "Refit the brake hose",
+      "body": "The hose sits in the plate guides.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 564.0
+    },
+    {
+      "timestamp": 574,
+      "name": "step_51_align-the-number-plate",
+      "title": "Align the number plate",
+      "body": "The plate sits over the fender inserts.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "caption_start": 570.0
+    },
+    {
+      "timestamp": 595,
+      "name": "step_52_stop-before-final-plate-tightening",
+      "title": "Stop before final plate tightening",
+      "body": "MX 1.2 owner manual p. 63 lists the front number plate bolt at 5 Nm. The caption and 01.006.01 p. 4 say 8 Nm.",
+      "section": "Handlebar installation",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "Confirm the prescribed clamp sequence and exact tool sizes. This film shows a rear hand brake."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "MX 1.2 owner manual p. 63 lists the front number plate bolt at 5 Nm. The caption and 01.006.01 p. 4 say 8 Nm. No exact MX 1.2 handlebar procedure located for internal wiring, bolt order or tools."
+}

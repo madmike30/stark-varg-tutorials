@@ -1,0 +1,450 @@
+{
+  "slug": "remove-and-install-rear-hand-brake-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=KCcWJrdij60",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rear-hand-brake-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Rear hand brake evidence - blocked - MX 1.2",
+  "source_sha256": "9a110ca2f3ae0eae9d84f5a7ed280361c5fa36e9bedd96e9a233aea2c2b92184",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "The footage contains unresolved front plate, carbon spoiler and seat fastener specifications. The complete hydraulic procedure has not been validated.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version.",
+    "Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+  ],
+  "critical_checks": [
+    "This record cannot establish that the brake is free of air or safe to operate. The final test must be verified independently."
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-side-bolts",
+      "timestamp": 17.24,
+      "title": "Remove the side bolts",
+      "body": "Release both red side panels at their lower corners.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+        }
+      ]
+    },
+    {
+      "name": "step_02_remove-the-center-bolt",
+      "timestamp": 31.52,
+      "title": "Remove the center bolt",
+      "body": "Undo the seat base fastener under the rear fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_remove-the-front-hardware",
+      "timestamp": 54.08,
+      "title": "Remove the front hardware",
+      "body": "Remove both front spoiler bolts on each side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_lift-off-the-spoiler",
+      "timestamp": 74.0,
+      "title": "Lift off the spoiler",
+      "body": "Slide the assembly backward to release it from the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_carbon-assembly-removal",
+      "timestamp": 100.2,
+      "title": "Carbon assembly removal",
+      "body": "The technician removes the carbon mounting hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_carbon-part-removed",
+      "timestamp": 119.48,
+      "title": "Carbon part removed",
+      "body": "The operator carries the released panel away.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_number-plate-release",
+      "timestamp": 128.8,
+      "title": "Number plate release",
+      "body": "The top fixing is released near the dock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_brake-hose-guides",
+      "timestamp": 136.68,
+      "title": "Brake hose guides",
+      "body": "The front line separates from the plate retainers.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_rear-axle-release",
+      "timestamp": 147.88,
+      "title": "Rear axle release",
+      "body": "The rear axle lock nut is loosened.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_axle-withdrawal",
+      "timestamp": 162.2,
+      "title": "Axle withdrawal",
+      "body": "The shaft is withdrawn from the wheel.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_chain-release",
+      "timestamp": 166.44,
+      "title": "Chain release",
+      "body": "The chain clears the rear sprocket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_wheel-removal",
+      "timestamp": 173.44,
+      "title": "Wheel removal",
+      "body": "The rear wheel slides out of the swingarm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_reservoir-lid",
+      "timestamp": 189.0,
+      "title": "Reservoir lid",
+      "body": "The technician opens the rear hand brake reservoir.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_bleed-screw-access",
+      "timestamp": 199.88,
+      "title": "Bleed screw access",
+      "body": "The rear caliper rubber cap is lifted clear.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_collection-hose",
+      "timestamp": 203.92,
+      "title": "Collection hose",
+      "body": "The wrench and hose are positioned at the rear caliper.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_fluid-drainage",
+      "timestamp": 212.96,
+      "title": "Fluid drainage",
+      "body": "The rear bleed screw is worked while fluid drains.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_hose-removal",
+      "timestamp": 238.28,
+      "title": "Hose removal",
+      "body": "The collection hose is detached and the work area cleaned.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_banjo-release",
+      "timestamp": 277.52,
+      "title": "Banjo release",
+      "body": "A cloth catches fluid from the disconnected master cylinder hose.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_lower-retention",
+      "timestamp": 305.96,
+      "title": "Lower retention",
+      "body": "The hose is released from the frame and lower rubber strap.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_caliper-and-hose-release",
+      "timestamp": 335.32,
+      "title": "Caliper and hose release",
+      "body": "The technician draws the line clear of the bike.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_reservoir-protection",
+      "timestamp": 363.84,
+      "title": "Reservoir protection",
+      "body": "The reservoir is covered during the remaining work.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_lever-clamp-release",
+      "timestamp": 383.24,
+      "title": "Lever clamp release",
+      "body": "The two clamp screws are removed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_cylinder-removed",
+      "timestamp": 392.6,
+      "title": "Cylinder removed",
+      "body": "The left grip is exposed after removal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_replacement-cylinder",
+      "timestamp": 405.44,
+      "title": "Replacement cylinder",
+      "body": "The new master cylinder is positioned on the bar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_lever-angle",
+      "timestamp": 421.04,
+      "title": "Lever angle",
+      "body": "The operator adjusts the lever position before securing the clamp.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_reservoir-cover",
+      "timestamp": 438.72,
+      "title": "Reservoir cover",
+      "body": "The cover is lifted off the replacement assembly.",
+      "reviewed": true
+    },
+    {
+      "name": "step_27_hose-routing",
+      "timestamp": 465.72,
+      "title": "Hose routing",
+      "body": "The line passes through the frame toward the handlebar.",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_rear-caliper-refit",
+      "timestamp": 483.84,
+      "title": "Rear caliper refit",
+      "body": "The caption specifies the swingarm bracket. The caliper is obscured.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_29_lower-rubber-strap",
+      "timestamp": 499.72,
+      "title": "Lower rubber strap",
+      "body": "The hose is retained at the lower frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_frame-clips",
+      "timestamp": 518.76,
+      "title": "Frame clips",
+      "body": "The caption calls for the hose clips. Their seating cannot be verified here.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_31_new-sealing-washers",
+      "timestamp": 534.04,
+      "title": "New sealing washers",
+      "body": "The technician fits new copper washers at the banjo connection.",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_banjo-attachment",
+      "timestamp": 550.68,
+      "title": "Banjo attachment",
+      "body": "The tool engages the master cylinder fitting.",
+      "reviewed": true
+    },
+    {
+      "name": "step_33_rear-wheel-alignment",
+      "timestamp": 572.44,
+      "title": "Rear wheel alignment",
+      "body": "The disc and wheel return between the swingarm legs.",
+      "reviewed": true
+    },
+    {
+      "name": "step_34_chain-refit",
+      "timestamp": 577.8,
+      "title": "Chain refit",
+      "body": "The chain is seated on the rear sprocket.",
+      "reviewed": true
+    },
+    {
+      "name": "step_35_axle-and-tensioner",
+      "timestamp": 592.48,
+      "title": "Axle and tensioner",
+      "body": "The axle hardware is refitted at the brake side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_36_axle-tightening",
+      "timestamp": 615.36,
+      "title": "Axle tightening",
+      "body": "The wheel lock nut is secured after taking up chain slack.",
+      "reviewed": true
+    },
+    {
+      "name": "step_37_reservoir-filling",
+      "timestamp": 638.64,
+      "title": "Reservoir filling",
+      "body": "The video specifies DOT 4 for this configuration.",
+      "reviewed": true
+    },
+    {
+      "name": "step_38_rear-bleed-hose",
+      "timestamp": 644.96,
+      "title": "Rear bleed hose",
+      "body": "The collection hose is connected again.",
+      "reviewed": true
+    },
+    {
+      "name": "step_39_bleed-operation",
+      "timestamp": 651.92,
+      "title": "Bleed operation",
+      "body": "The operator works the rear lever and caliper bleeder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_40_fluid-level",
+      "timestamp": 668.44,
+      "title": "Fluid level",
+      "body": "Fluid is added during the filmed procedure.",
+      "reviewed": true
+    },
+    {
+      "name": "step_41_air-removal",
+      "timestamp": 695.0,
+      "title": "Air removal",
+      "body": "The technician moves the handlebar and taps the hose.",
+      "reviewed": true
+    },
+    {
+      "name": "step_42_reservoir-level",
+      "timestamp": 714.76,
+      "title": "Reservoir level",
+      "body": "The caption calls for a final level check. The mark cannot be read here.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_43_bleeder-disconnect",
+      "timestamp": 726.32,
+      "title": "Bleeder disconnect",
+      "body": "The hose and wrench are removed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_44_bleeder-cleaning",
+      "timestamp": 746.36,
+      "title": "Bleeder cleaning",
+      "body": "The fitting is wiped before its cap returns.",
+      "reviewed": true
+    },
+    {
+      "name": "step_45_bleeder-tightening",
+      "timestamp": 760.56,
+      "title": "Bleeder tightening",
+      "body": "The wrench engages the rear bleed screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_46_protector-cap",
+      "timestamp": 769.64,
+      "title": "Protector cap",
+      "body": "The caption refers to refitting the rubber cap. The close view is missing.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_47_reservoir-closure",
+      "timestamp": 793.52,
+      "title": "Reservoir closure",
+      "body": "Both lid screws are fitted.",
+      "reviewed": true
+    },
+    {
+      "name": "step_48_master-cylinder-cleaning",
+      "timestamp": 818.88,
+      "title": "Master cylinder cleaning",
+      "body": "The technician wipes the hydraulic assembly.",
+      "reviewed": true
+    },
+    {
+      "name": "step_49_front-line-routing",
+      "timestamp": 831.44,
+      "title": "Front line routing",
+      "body": "The front hose is routed through the number plate guides.",
+      "reviewed": true
+    },
+    {
+      "name": "step_50_disputed-front-plate-bolt",
+      "timestamp": 842.04,
+      "title": "Disputed front plate bolt",
+      "body": "The front plate caption differs from the MX 1.2 manual p. 63.",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_51_carbon-assembly-placement",
+      "timestamp": 873.76,
+      "title": "Carbon assembly placement",
+      "body": "The upper bodywork is positioned at the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_52_disputed-carbon-hardware",
+      "timestamp": 900.96,
+      "title": "Disputed carbon hardware",
+      "body": "The frame bolt caption differs from the generic owner table. Technical manual 01.021.01 distinguishes the wiring screw.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_53_outer-bodywork",
+      "timestamp": 928.6,
+      "title": "Outer bodywork",
+      "body": "The spoiler slides forward and down.",
+      "reviewed": true
+    },
+    {
+      "name": "step_54_front-hardware",
+      "timestamp": 959.68,
+      "title": "Front hardware",
+      "body": "The technician fastens the four front spoiler bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_55_rear-center-bolt",
+      "timestamp": 990.52,
+      "title": "Rear center bolt",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64"
+    },
+    {
+      "name": "step_56_side-bolts",
+      "timestamp": 1022.04,
+      "title": "Side bolts",
+      "body": "The operator secures the outer side panels.",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Unresolved front plate and carbon torque discrepancies. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version. Technical manual 01.021.01 distinguishes carbon assembly hardware from a wiring screw. The generic MX 1.2 owner table p. 62 does not clarify that distinction."
+}

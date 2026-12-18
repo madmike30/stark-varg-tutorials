@@ -20,50 +20,9 @@
   ],
   "frames": [
     {
-      "name": "step_01_switch-the-bike-off",
-      "title": "Switch the bike off",
-      "body": "Confirm power is off before handling the bike. The video gives this warning without showing the switch.",
-      "timestamp": 4.0,
-      "reviewed": true,
-      "related": [
-        {
-          "title": "Stark 07.019.06",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
-        }
-      ],
-      "reference_view": true,
-      "section": "Support and safety"
-    },
-    {
-      "name": "step_02_disconnect-the-charger",
-      "title": "Disconnect the charger",
-      "body": "Confirm the charger is disconnected. The warning appears on screen. The connector is not shown.",
-      "timestamp": 5.0,
-      "reviewed": true,
-      "reference_view": true,
-      "section": "Support and safety"
-    },
-    {
-      "name": "step_03_wait-until-the-bike-is-cool",
-      "title": "Wait until the bike is cool",
-      "body": "Do not start immediately after riding. Hot oil can burn you. The photo shows the starting setup only.",
-      "timestamp": 7.0,
-      "reviewed": true,
-      "reference_view": true,
-      "section": "Support and safety"
-    },
-    {
-      "name": "step_04_take-the-bike-off-the-workshop-stand",
-      "title": "Take the bike off the workshop stand",
-      "body": "Keep the bike supported as it comes off the central stand.",
-      "timestamp": 8.0,
-      "reviewed": true,
-      "section": "Support and safety"
-    },
-    {
-      "name": "step_05_secure-the-bike",
-      "title": "Secure the bike",
-      "body": "The video shows a rear support. For skid plate work, Stark specifies the side stand if fitted or a second person to hold the bike.",
+      "name": "step_01_support-the-bike-securely",
+      "title": "Support the bike securely",
+      "body": "Switch off, disconnect the charger and let the motor cool. Use the side stand or a helper before moving the workshop stand away.",
       "timestamp": 9.4,
       "reviewed": true,
       "annotation": {
@@ -71,61 +30,20 @@
         "y": 0.46,
         "label": "Rear support"
       },
-      "section": "Support and safety"
+      "section": "Preparation"
     },
     {
-      "name": "step_06_clear-the-workshop-stand",
-      "title": "Clear the workshop stand",
-      "body": "Move the central stand away while the bike remains supported.",
-      "timestamp": 11.6,
-      "reviewed": true,
-      "section": "Support and safety"
-    },
-    {
-      "name": "step_07_loosen-the-right-side-bolt",
-      "title": "Loosen the right side bolt",
-      "body": "Use the TRX 45 on the side of the skid plate next to the right motor cover.",
-      "timestamp": 16.0,
-      "reviewed": true,
-      "related": [
-        {
-          "title": "Stark 05.041.01",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf"
-        },
-        {
-          "title": "Remove and install the skid plate",
-          "slug": "remove-and-install-skid-plate-stark-varg",
-          "url": "https://www.youtube.com/watch?v=N0Fm4B5MsLw"
-        }
-      ],
-      "annotation": {
-        "x": 0.53,
-        "y": 0.59,
-        "label": "Side bolt"
-      },
-      "section": "Skid plate removal"
-    },
-    {
-      "name": "step_08_remove-the-right-side-bolt",
-      "title": "Remove the right side bolt",
-      "body": "Withdraw the bolt and keep it with the skid plate hardware.",
+      "name": "step_02_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Remove the skid plate bolt on each side with the TRX 45.",
       "timestamp": 19.0,
       "reviewed": true,
-      "section": "Skid plate removal"
+      "section": "Preparation"
     },
     {
-      "name": "step_09_remove-the-left-side-bolt",
-      "title": "Remove the left side bolt",
-      "body": "Undo and withdraw the matching fastener on the other side. The video cuts away. This requirement comes from 05.041.01 page 3.",
-      "timestamp": 21.0,
-      "reviewed": true,
-      "reference_view": true,
-      "section": "Skid plate removal"
-    },
-    {
-      "name": "step_10_remove-the-first-underside-bolt",
-      "title": "Remove the first underside bolt",
-      "body": "Remove the rear underside bolt beside the footpeg shown here.",
+      "name": "step_03_remove-both-underside-bolts",
+      "title": "Remove both underside bolts",
+      "body": "Support the skid plate as the last bolt comes out.",
       "timestamp": 26.0,
       "reviewed": true,
       "annotation": {
@@ -133,39 +51,18 @@
         "y": 0.53,
         "label": "First bolt"
       },
-      "section": "Skid plate removal"
+      "section": "Preparation"
     },
     {
-      "name": "step_11_remove-the-second-underside-bolt",
-      "title": "Remove the second underside bolt",
-      "body": "Support the plate and remove the other rear underside bolt. All four bolts should now be out.",
-      "timestamp": 32.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.49,
-        "y": 0.51,
-        "label": "Second bolt"
-      },
-      "section": "Skid plate removal"
-    },
-    {
-      "name": "step_12_push-the-skid-plate-down",
-      "title": "Push the skid plate down",
-      "body": "Support the plate with both hands and push it down to release it.",
-      "timestamp": 37.0,
-      "reviewed": true,
-      "section": "Skid plate removal"
-    },
-    {
-      "name": "step_13_take-the-plate-clear",
-      "title": "Take the plate clear",
-      "body": "Move the freed plate out from under the bike.",
+      "name": "step_04_lower-the-skid-plate",
+      "title": "Lower the skid plate",
+      "body": "Push down to release it and pull it clear of the motor.",
       "timestamp": 38.0,
       "reviewed": true,
-      "section": "Skid plate removal"
+      "section": "Preparation"
     },
     {
-      "name": "step_14_place-the-drain-pan",
+      "name": "step_05_place-the-drain-pan",
       "title": "Place the drain pan",
       "body": "Position a suitable container directly under the drain plug.",
       "timestamp": 42.0,
@@ -175,12 +72,12 @@
         "y": 0.65,
         "label": "Drain pan"
       },
-      "section": "Oil drain and flush"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_15_loosen-the-drain-plug",
-      "title": "Loosen the drain plug",
-      "body": "Turn the plug loose using the tool under the motor near the footpeg.",
+      "name": "step_06_remove-the-drain-plug",
+      "title": "Remove the drain plug",
+      "body": "Keep the pan directly underneath as you unscrew the plug and let the oil drain.",
       "timestamp": 51.0,
       "reviewed": true,
       "annotation": {
@@ -188,33 +85,12 @@
         "y": 0.56,
         "label": "Drain plug"
       },
-      "section": "Oil drain and flush"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_16_withdraw-the-drain-plug",
-      "title": "Withdraw the drain plug",
-      "body": "Finish unscrewing the plug and lift it clear of the oil stream.",
-      "timestamp": 55.0,
-      "reviewed": true,
-      "section": "Oil drain and flush"
-    },
-    {
-      "name": "step_17_let-the-oil-drain",
-      "title": "Let the oil drain",
-      "body": "Keep the pan under the stream of used oil.",
-      "timestamp": 60.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.49,
-        "y": 0.47,
-        "label": "Drain outlet"
-      },
-      "section": "Oil drain and flush"
-    },
-    {
-      "name": "step_18_loosen-the-filler-cap",
-      "title": "Loosen the filler cap",
-      "body": "Loosen the metal cap on the right motor cover.",
+      "name": "step_07_remove-the-filler-cap",
+      "title": "Remove the filler cap",
+      "body": "Unscrew the metal cap on the right motor cover.",
       "timestamp": 64.0,
       "reviewed": true,
       "annotation": {
@@ -222,65 +98,28 @@
         "y": 0.44,
         "label": "Filler cap"
       },
-      "section": "Oil drain and flush"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_19_remove-the-filler-cap",
-      "title": "Remove the filler cap",
-      "body": "Lift the cap clear. The round opening shown is the fill port.",
-      "timestamp": 68.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.5,
-        "y": 0.43,
-        "label": "Fill port"
-      },
-      "section": "Oil drain and flush"
-    },
-    {
-      "name": "step_20_position-the-funnel",
-      "title": "Position the funnel",
-      "body": "Seat the funnel in the fill port with the pan still underneath.",
-      "timestamp": 69.0,
-      "reviewed": true,
-      "section": "Oil drain and flush"
-    },
-    {
-      "name": "step_21_flush-with-fresh-oil",
-      "title": "Flush with fresh oil",
-      "body": "Pour a little clean gear oil through the funnel to flush out old oil.",
+      "name": "step_08_flush-the-motor",
+      "title": "Flush the motor",
+      "body": "Use a funnel to pour a little fresh oil through the filler opening.",
       "timestamp": 72.0,
       "reviewed": true,
-      "section": "Oil drain and flush"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_22_lean-the-bike-slightly-right",
-      "title": "Lean the bike slightly right",
-      "body": "Keep the bike supported. Tilt it slightly right to help the remaining oil drain.",
+      "name": "step_09_drain-the-remaining-oil",
+      "title": "Drain the remaining oil",
+      "body": "Lean the supported bike slightly to the right until the remaining oil drains.",
       "timestamp": 75.0,
       "reviewed": true,
-      "section": "Oil drain and flush"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_23_let-the-last-oil-drain",
-      "title": "Let the last oil drain",
-      "body": "Allow the remaining oil to flow into the pan.",
-      "timestamp": 78.0,
-      "reviewed": true,
-      "section": "Oil drain and flush"
-    },
-    {
-      "name": "step_24_remove-the-old-drain-washer",
-      "title": "Remove the old drain washer",
-      "body": "Lift the old copper washer off the drain plug.",
-      "timestamp": 79.0,
-      "reviewed": true,
-      "section": "Drain plug installation"
-    },
-    {
-      "name": "step_25_fit-a-new-drain-washer",
-      "title": "Fit a new drain washer",
-      "body": "Slide one new washer onto the drain plug.",
+      "name": "step_10_replace-the-drain-plug-washer",
+      "title": "Replace the drain plug washer",
+      "body": "Discard the old washer and fit a new one.",
       "timestamp": 82.4,
       "reviewed": true,
       "annotation": {
@@ -288,40 +127,24 @@
         "y": 0.47,
         "label": "New washer"
       },
-      "section": "Drain plug installation"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_26_install-the-drain-plug",
-      "title": "Install the drain plug",
-      "body": "Start the drain plug in the drain opening with its new washer in place.",
-      "timestamp": 86.0,
-      "reviewed": true,
-      "section": "Drain plug installation"
-    },
-    {
-      "name": "step_27_tighten-the-drain-plug",
-      "title": "Tighten the drain plug",
-      "body": "Tighten the drain plug to **15 Nm**.",
+      "name": "step_11_refit-the-drain-plug",
+      "title": "Refit the drain plug",
+      "body": "Start the plug with the new washer, then tighten it to **15 Nm**.",
       "timestamp": 90.0,
       "reviewed": true,
       "torque_source": "manual",
       "component": "Drain plug",
       "torque_nm": 15,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Drain plug installation"
+      "section": "Drain and flush"
     },
     {
-      "name": "step_28_remove-the-used-oil-pan",
-      "title": "Remove the used oil pan",
-      "body": "Move the used oil container out carefully and retain the oil for disposal.",
-      "timestamp": 93.0,
-      "reviewed": true,
-      "section": "Drain plug installation"
-    },
-    {
-      "name": "step_29_loosen-the-oil-level-bolt",
-      "title": "Loosen the oil level bolt",
-      "body": "Use the level bolt lower on the motor housing. This is separate from the drain plug.",
+      "name": "step_12_remove-the-oil-level-bolt",
+      "title": "Remove the oil level bolt",
+      "body": "Move the used oil pan clear. Unscrew the level bolt low on the motor housing.",
       "timestamp": 96.0,
       "reviewed": true,
       "annotation": {
@@ -329,28 +152,12 @@
         "y": 0.52,
         "label": "Oil level bolt"
       },
-      "section": "Level bolt and filling"
+      "section": "Fill and close"
     },
     {
-      "name": "step_30_remove-the-oil-level-bolt",
-      "title": "Remove the oil level bolt",
-      "body": "Withdraw the bolt to open the level port.",
-      "timestamp": 100.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_31_remove-the-old-level-washer",
-      "title": "Remove the old level washer",
-      "body": "Separate the used copper washer from the level bolt.",
-      "timestamp": 102.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_32_fit-a-new-level-washer",
-      "title": "Fit a new level washer",
-      "body": "Fit a new washer to the level bolt. Keep the bolt out until filling is complete.",
+      "name": "step_13_replace-the-level-bolt-washer",
+      "title": "Replace the level bolt washer",
+      "body": "Remove the old washer and fit a new one.",
       "timestamp": 104.5,
       "reviewed": true,
       "annotation": {
@@ -358,88 +165,40 @@
         "y": 0.61,
         "label": "Level bolt"
       },
-      "section": "Level bolt and filling"
+      "section": "Fill and close"
     },
     {
-      "name": "step_33_place-a-pan-under-the-level-port",
-      "title": "Place a pan under the level port",
-      "body": "Catch oil that runs out of the level opening.",
-      "timestamp": 108.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_34_set-the-bike-level",
-      "title": "Set the bike level",
-      "body": "Return the bike to a fully level position and maintain it during filling. The video caption specifies this position.",
+      "name": "step_14_level-the-bike",
+      "title": "Level the bike",
+      "body": "Position a pan below the open level port. Keep the bike level while filling.",
       "timestamp": 110.0,
       "reviewed": true,
-      "section": "Level bolt and filling"
+      "section": "Fill and close"
     },
     {
-      "name": "step_35_set-the-funnel-in-the-fill-port",
-      "title": "Set the funnel in the fill port",
-      "body": "Use the opening on the right motor cover. Leave the level opening clear.",
-      "timestamp": 111.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_36_pour-in-fresh-gear-oil",
-      "title": "Pour in fresh gear oil",
-      "body": "Add synthetic 75W-90 through the funnel with the bike level.",
+      "name": "step_15_fill-to-the-level-opening",
+      "title": "Fill to the level opening",
+      "body": "Pour fresh oil through the funnel. Stop when oil starts coming out of the level opening.",
       "timestamp": 114.0,
       "reviewed": true,
-      "section": "Level bolt and filling"
+      "section": "Fill and close"
     },
     {
-      "name": "step_37_stop-at-the-first-overflow",
-      "title": "Stop at the first overflow",
-      "body": "Stop adding oil when it starts to come out of the level opening. The video does not specify a fixed volume.",
-      "timestamp": 120.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_38_remove-the-funnel",
-      "title": "Remove the funnel",
-      "body": "Clear the filler opening before reinstalling the cap.",
-      "timestamp": 122.0,
-      "reviewed": true,
-      "section": "Level bolt and filling"
-    },
-    {
-      "name": "step_39_install-the-oil-level-bolt",
-      "title": "Install the oil level bolt",
-      "body": "Start the level bolt with its new washer in the level port.",
-      "timestamp": 124.0,
-      "reviewed": true,
-      "section": "Closing the motor"
-    },
-    {
-      "name": "step_40_tighten-the-level-bolt",
-      "title": "Tighten the level bolt",
-      "body": "Tighten the level bolt to **5 Nm**.",
+      "name": "step_16_refit-the-level-bolt",
+      "title": "Refit the level bolt",
+      "body": "Remove the funnel. Install the level bolt with its new washer and tighten to **5 Nm**.",
       "timestamp": 131.0,
       "reviewed": true,
       "torque_source": "manual",
       "component": "Oil level bolt",
       "torque_nm": 5,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Closing the motor"
+      "section": "Fill and close"
     },
     {
-      "name": "step_41_install-the-filler-cap",
-      "title": "Install the filler cap",
-      "body": "Start the metal cap in the right motor cover opening.",
-      "timestamp": 134.7,
-      "reviewed": true,
-      "section": "Closing the motor"
-    },
-    {
-      "name": "step_42_tighten-the-filler-cap",
-      "title": "Tighten the filler cap",
-      "body": "Tighten the cap to **5 Nm**.",
+      "name": "step_17_refit-the-filler-cap",
+      "title": "Refit the filler cap",
+      "body": "Start the metal cap by hand, then tighten to **5 Nm**.",
       "timestamp": 138.0,
       "reviewed": true,
       "annotation": {
@@ -451,37 +210,29 @@
       "component": "Right motor cover cap",
       "torque_nm": 5,
       "torque_reference": "07.019.06 (2023-07), p. 4",
-      "section": "Closing the motor"
+      "section": "Fill and close"
     },
     {
-      "name": "step_43_clean-the-motor-housing",
+      "name": "step_18_clean-the-motor-housing",
       "title": "Clean the motor housing",
       "body": "Wipe away residual oil. The caption specifies cleaning, but the picture shows the preceding cap operation.",
       "timestamp": 144.5,
       "reviewed": true,
       "reference_view": true,
-      "section": "Closing the motor"
+      "section": "Fill and close"
     },
     {
-      "name": "step_44_bring-the-skid-plate-into-position",
-      "title": "Bring the skid plate into position",
-      "body": "Support the bike as for removal. Lift the plate under the motor.",
-      "timestamp": 147.0,
-      "reviewed": true,
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_45_align-the-mounting-holes",
-      "title": "Align the mounting holes",
-      "body": "Press the plate into position until the underside and side holes align.",
+      "name": "step_19_align-the-skid-plate",
+      "title": "Align the skid plate",
+      "body": "Hold the plate under the motor and line up the mounting holes.",
       "timestamp": 150.0,
       "reviewed": true,
-      "section": "Skid plate installation"
+      "section": "Refit the skid plate"
     },
     {
-      "name": "step_46_install-the-first-underside-bolt",
-      "title": "Install the first underside bolt",
-      "body": "Start the rear underside bolt shown in this view. Leave final tightening until all four are installed.",
+      "name": "step_20_start-all-four-bolts",
+      "title": "Start all four bolts",
+      "body": "Fit the two underside bolts and both side bolts before tightening any of them.",
       "timestamp": 153.0,
       "reviewed": true,
       "annotation": {
@@ -489,112 +240,28 @@
         "y": 0.46,
         "label": "First bolt"
       },
-      "section": "Skid plate installation"
+      "section": "Refit the skid plate"
     },
     {
-      "name": "step_47_install-the-second-underside-bolt",
-      "title": "Install the second underside bolt",
-      "body": "Start the other rear underside bolt.",
-      "timestamp": 157.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.31,
-        "y": 0.31,
-        "label": "Second bolt"
-      },
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_48_install-the-right-side-bolt",
-      "title": "Install the right side bolt",
-      "body": "Start the side bolt next to the right motor cover.",
-      "timestamp": 163.0,
-      "reviewed": true,
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_49_install-the-left-side-bolt",
-      "title": "Install the left side bolt",
-      "body": "Fit the matching bolt on the opposite side. The right side is shown for reference. See 05.041.01 pages 3-4.",
-      "timestamp": 166.0,
-      "reviewed": true,
-      "reference_view": true,
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_50_tighten-the-first-underside-bolt",
-      "title": "Tighten the first underside bolt",
-      "body": "Tighten the first rear underside bolt to **15 Nm**.",
-      "timestamp": 169.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Skid plate underside bolt 1",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4",
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_51_tighten-the-second-underside-bolt",
-      "title": "Tighten the second underside bolt",
-      "body": "Tighten the other rear underside bolt to **15 Nm**.",
+      "name": "step_21_tighten-the-skid-plate",
+      "title": "Tighten the skid plate",
+      "body": "Tighten all four mounting bolts to **15 Nm** each.",
       "timestamp": 170.0,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Skid plate underside bolt 2",
+      "component": "Four skid plate bolts",
       "torque_nm": 15,
       "torque_reference": "05.041.01 (2023-06), p. 4",
-      "section": "Skid plate installation"
+      "section": "Refit the skid plate"
     },
     {
-      "name": "step_52_tighten-the-right-side-bolt",
-      "title": "Tighten the right side bolt",
-      "body": "Tighten the right side bolt to **15 Nm**.",
-      "timestamp": 172.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Skid plate right side bolt",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4",
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_53_tighten-the-left-side-bolt",
-      "title": "Tighten the left side bolt",
-      "body": "Tighten the matching left bolt to **15 Nm**. The photo shows the right side for reference.",
-      "timestamp": 175.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Skid plate left side bolt",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4",
-      "reference_view": true,
-      "section": "Skid plate installation"
-    },
-    {
-      "name": "step_54_position-the-workshop-stand",
-      "title": "Position the workshop stand",
-      "body": "Bring the workshop stand back under the bike, keeping the bike supported.",
-      "timestamp": 177.0,
-      "reviewed": true,
-      "section": "Finish"
-    },
-    {
-      "name": "step_55_return-the-bike-to-the-stand",
+      "name": "step_22_return-the-bike-to-the-stand",
       "title": "Return the bike to the stand",
-      "body": "The video ends with the bike back on the workshop stand. The transition is shown only in part.",
+      "body": "Support the motorcycle as the workshop stand goes back underneath. Dispose of used oil according to local rules.",
       "timestamp": 181.6,
       "reviewed": true,
       "reference_view": true,
-      "section": "Finish"
-    },
-    {
-      "name": "step_56_dispose-of-used-oil",
-      "title": "Dispose of used oil",
-      "body": "Follow local requirements for used oil disposal. The final caption gives the reminder. Disposal is not shown.",
-      "timestamp": 183.0,
-      "reviewed": true,
-      "reference_view": true,
-      "section": "Finish"
+      "section": "Refit the skid plate"
     }
   ],
   "status": "draft",

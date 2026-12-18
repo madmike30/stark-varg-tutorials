@@ -1,0 +1,317 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-pull-rod-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Pull Rod - Stark VARG MX 1.2",
+  "source_sha256": "decf3d1cae8157d9174e6ad5ceea0ac9bc4b50db0694db7565d48fe82d877636",
+  "video_url": "https://www.youtube.com/watch?v=6JpfQIFO_rE",
+  "pdf_output": "output/pdf/remove-and-install-pull-rod-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 21,
+      "name": "step_01_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Support the panel while freeing the side mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 7.0
+    },
+    {
+      "timestamp": 31,
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 28.0
+    },
+    {
+      "timestamp": 64,
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both front spoiler mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 35.0
+    },
+    {
+      "timestamp": 78,
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide the complete unit backward to free it.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 92,
+      "name": "step_05_undo-the-lower-shock-nut",
+      "title": "Undo the lower shock nut",
+      "body": "Support the rear wheel and shock.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 92.0
+    },
+    {
+      "timestamp": 94,
+      "name": "step_06_release-the-rocker-shaft-nut",
+      "title": "Release the rocker shaft nut",
+      "body": "Confirm shaft identity before removal.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "caption_start": 92.0
+    },
+    {
+      "timestamp": 106,
+      "name": "step_07_undo-the-rocker-spindle-nut",
+      "title": "Undo the rocker spindle nut",
+      "body": "Keep track of which mounting point each fastener came from.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "caption_start": 105.0
+    },
+    {
+      "timestamp": 125,
+      "name": "step_08_withdraw-the-lower-shock-shaft",
+      "title": "Withdraw the lower shock shaft",
+      "body": "Unload the shaft by lifting the wheel slightly. Lower the wheel carefully once clear.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "caption_start": 124.0
+    },
+    {
+      "timestamp": 136,
+      "name": "step_09_release-the-upper-shock-nut",
+      "title": "Release the upper shock nut",
+      "body": "Steady the shock before removing the upper fixing.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.53,
+        "y": 0.46,
+        "label": "Upper mount"
+      },
+      "caption_start": 134.0
+    },
+    {
+      "timestamp": 152,
+      "name": "step_10_withdraw-the-top-shaft",
+      "title": "Withdraw the top shaft",
+      "body": "Support the shock as the shaft comes free.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "caption_start": 150.0
+    },
+    {
+      "timestamp": 159,
+      "name": "step_11_lift-out-the-shock",
+      "title": "Lift out the shock",
+      "body": "Guide the shock clear of the frame.",
+      "section": "Release suspension",
+      "reviewed": true,
+      "caption_start": 155.0
+    },
+    {
+      "timestamp": 169,
+      "name": "step_12_release-the-rocker-spindle",
+      "title": "Release the rocker spindle",
+      "body": "Keep the linkage supported.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 168.0
+    },
+    {
+      "timestamp": 177,
+      "name": "step_13_withdraw-the-rocker-shaft",
+      "title": "Withdraw the rocker shaft",
+      "body": "Retain the linkage hardware in order.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "caption_start": 168.0
+    },
+    {
+      "timestamp": 185,
+      "name": "step_14_remove-the-pull-rod",
+      "title": "Remove the pull rod",
+      "body": "Check both empty pivot locations.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 168.0
+    },
+    {
+      "timestamp": 212,
+      "name": "step_15_clean-and-prepare-both-shafts",
+      "title": "Clean and prepare both shafts",
+      "body": "Confirm grease and thread locker locations with Stark before treatment.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 200.0
+    },
+    {
+      "timestamp": 240,
+      "name": "step_16_align-the-pull-rod-and-rocker",
+      "title": "Align the pull rod and rocker",
+      "body": "Seat the shaft through the aligned pivot.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "caption_start": 236.0
+    },
+    {
+      "timestamp": 256,
+      "name": "step_17_locate-the-motor-case-pivot",
+      "title": "Locate the motor case pivot",
+      "body": "Support the wheel while aligning the spindle.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "caption_start": 250.0
+    },
+    {
+      "timestamp": 282,
+      "name": "step_18_check-spindle-nut-identity",
+      "title": "Check spindle nut identity",
+      "body": "The caption gives a torque without resolving the exact rocker fastener. Stop for confirmation.",
+      "section": "Pull rod replacement",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 280.0
+    },
+    {
+      "timestamp": 293,
+      "name": "step_19_position-the-rear-shock",
+      "title": "Position the rear shock",
+      "body": "Support it between the subframe and linkage.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "caption_start": 288.0
+    },
+    {
+      "timestamp": 305,
+      "name": "step_20_insert-the-top-shaft",
+      "title": "Insert the top shaft",
+      "body": "Check that the shaft seats fully in the subframe.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "caption_start": 296.0
+    },
+    {
+      "timestamp": 313,
+      "name": "step_21_review-the-upper-nut-setting",
+      "title": "Review the upper nut setting",
+      "body": "The upper shock nut is listed at **40 Nm**. Resolve suspension loading before tightening.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Upper shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 310.0
+    },
+    {
+      "timestamp": 333,
+      "name": "step_22_insert-the-lower-shaft",
+      "title": "Insert the lower shaft",
+      "body": "Support the rear wheel to align the shock and rocker arm.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "caption_start": 320.0
+    },
+    {
+      "timestamp": 342,
+      "name": "step_23_review-the-lower-nut-setting",
+      "title": "Review the lower nut setting",
+      "body": "The lower shock nut is listed at **40 Nm**. Confirm suspension loading first.",
+      "section": "Shock installation",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Lower shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 340.0
+    },
+    {
+      "timestamp": 378,
+      "name": "step_24_stop-at-rocker-shaft-tightening",
+      "title": "Stop at rocker shaft tightening",
+      "body": "The picture shows a tool at the rear axle during the rocker nut caption. Confirm the correct fastener.",
+      "section": "Linkage review",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "unresolved",
+      "caption_start": 370.0
+    },
+    {
+      "timestamp": 403,
+      "name": "step_25_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 398.0
+    },
+    {
+      "timestamp": 446,
+      "name": "step_26_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 406.0
+    },
+    {
+      "timestamp": 460,
+      "name": "step_27_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 455.0
+    },
+    {
+      "timestamp": 489,
+      "name": "step_28_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "Confirm tools, grease, thread locker and independent wheel support before service."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. Confirm rocker spindle versus shaft fastener identity. Rear axle tooling is visible in the rocker tightening caption interval. The owner manual distinguishes pull rod nuts, rocker main shaft and reverse lock nut."
+}

@@ -608,5 +608,6 @@
   "review_blockers": [
     "Installation order differs between Stark video and manual 08.022.01 page 6. Verify the sequence before use."
   ],
-  "publication_blocked": true
+  "publication_blocked": true,
+  "block_reason": "08.022.01 (2023-07), p. 6 requires caliper, line bracket, then wheel. Video g8WfkgsCqBI installs the wheel at 110 s, caliper at 137 s and line bracket at 188 s. Resolve the order with Stark before use."
 }

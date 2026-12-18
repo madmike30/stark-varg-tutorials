@@ -20,233 +20,122 @@
   ],
   "frames": [
     {
-      "name": "step_01_check-the-bike-support",
-      "title": "Check the bike support",
-      "body": "Verify the bike is stable on the stand with the rear tire clear. The video starts with the bike already supported.",
-      "timestamp": 5.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.414,
-        "y": 0.81,
-        "label": "Stand"
-      }
-    },
-    {
-      "name": "step_02_loosen-the-rear-axle-lock-bolt",
-      "title": "Loosen the rear axle lock bolt",
-      "body": "Start on the brake disc side. Loosen the fastener with the ALN 10 tool.",
+      "name": "step_01_loosen-the-axle-lock-bolt",
+      "title": "Loosen the axle lock bolt",
+      "body": "Support the bike with the tire clear. Loosen the bolt on the disc side, leaving a few threads engaged.",
       "timestamp": 11.0,
       "reviewed": true,
       "annotation": {
         "x": 0.566,
         "y": 0.48,
         "label": "Lock bolt"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_03_back-the-lock-bolt-out-partway",
-      "title": "Back the lock bolt out partway",
-      "body": "Leave the bolt engaged so it can push the axle through.",
-      "timestamp": 14.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_04_push-the-bolt-inward",
-      "title": "Push the bolt inward",
-      "body": "Press on the lock bolt to expose the axle on the sprocket side.",
+      "name": "step_02_push-the-axle-through",
+      "title": "Push the axle through",
+      "body": "Press the bolt inward until the axle protrudes on the sprocket side.",
       "timestamp": 17.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_remove-the-lock-bolt",
-      "title": "Remove the lock bolt",
-      "body": "Finish unscrewing the fastener. The adjuster comes away alongside the bolt in the film.",
-      "timestamp": 18.2,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_remove-the-chain-tension-adjuster",
-      "title": "Remove the chain tension adjuster",
-      "body": "Lift the adjuster out of the recess at the swingarm end.",
-      "timestamp": 19.3,
       "reviewed": true,
-      "annotation": {
-        "x": 0.441,
-        "y": 0.373,
-        "label": "Adjuster"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_07_grip-the-axle-end",
-      "title": "Grip the axle end",
-      "body": "Support the wheel as you take hold of the exposed axle on the sprocket side.",
-      "timestamp": 21.3,
-      "reviewed": true
+      "name": "step_03_remove-the-lock-bolt-and-adjuster",
+      "title": "Remove the lock bolt and adjuster",
+      "body": "Unscrew the bolt completely and retain the chain tension adjuster.",
+      "timestamp": 18.2,
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_08_withdraw-the-axle",
-      "title": "Withdraw the axle",
-      "body": "Pull the axle clear of the hub.",
+      "name": "step_04_withdraw-the-rear-axle",
+      "title": "Withdraw the rear axle",
+      "body": "Keep the wheel supported as you pull the axle out.",
       "timestamp": 22.6,
       "reviewed": true,
       "annotation": {
         "x": 0.314,
         "y": 0.59,
         "label": "Rear axle"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_09_release-the-chain",
-      "title": "Release the chain",
-      "body": "Lift the chain clear of the rear sprocket. Keep your fingers away from the pinch point. The close contact is partly obscured.",
+      "name": "step_05_lift-the-chain-off-the-sprocket",
+      "title": "Lift the chain off the sprocket",
+      "body": "Keep fingers clear of the pinch point.",
       "timestamp": 25.2,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Removal"
     },
     {
-      "name": "step_10_slide-the-wheel-out",
+      "name": "step_06_slide-the-wheel-out",
       "title": "Slide the wheel out",
       "body": "Move the wheel rearward out of the swingarm.",
       "timestamp": 26.6,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_clean-the-rear-axle",
-      "title": "Clean the rear axle",
-      "body": "Remove debris from the axle. Page 4 requires cleaning before installation. The film shows only the axle being picked up.",
-      "timestamp": 44.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Removal"
     },
     {
-      "name": "step_12_grease-the-clean-axle",
-      "title": "Grease the clean axle",
-      "body": "Apply lithium grease as specified on page 4. The film skips greasing.",
+      "name": "step_07_prepare-the-axle",
+      "title": "Prepare the axle",
+      "body": "Clean away debris and apply lithium grease per the manual, page 4.",
       "timestamp": 45.5,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_13_orient-the-wheel",
-      "title": "Orient the wheel",
-      "body": "Face the disc toward the rear brake caliper.",
-      "timestamp": 32.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.107,
-        "y": 0.48,
-        "label": "Brake disc"
-      }
-    },
-    {
-      "name": "step_14_slide-the-wheel-into-place",
+      "name": "step_08_slide-the-wheel-into-place",
       "title": "Slide the wheel into place",
-      "body": "Guide the wheel into the swingarm between its two sides.",
+      "body": "Guide the brake disc between the pads as the hub enters the swingarm.",
       "timestamp": 35.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_guide-the-disc-between-the-pads",
-      "title": "Guide the disc between the pads",
-      "body": "Make sure the disc runs between the two pads as the hub moves into place.",
-      "timestamp": 39.0,
       "reviewed": true,
-      "annotation": {
-        "x": 0.487,
-        "y": 0.36,
-        "label": "Disc and caliper"
-      }
+      "section": "Installation"
     },
     {
-      "name": "step_16_fit-the-chain",
-      "title": "Fit the chain",
-      "body": "Place the chain over the teeth of the rear sprocket. Keep fingers clear of the pinch point.",
+      "name": "step_09_refit-the-chain",
+      "title": "Refit the chain",
+      "body": "Check that the chain is fully seated on the sprocket teeth.",
       "timestamp": 40.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_17_check-chain-engagement",
-      "title": "Check chain engagement",
-      "body": "Check the chain sits on the sprocket teeth before inserting the axle.",
-      "timestamp": 41.0,
       "reviewed": true,
-      "annotation": {
-        "x": 0.425,
-        "y": 0.36,
-        "label": "Chain"
-      }
+      "section": "Installation"
     },
     {
-      "name": "step_18_start-the-rear-axle",
-      "title": "Start the rear axle",
-      "body": "Align the wheel and push the axle through from the sprocket side. Move the wheel gently to help alignment if needed.",
+      "name": "step_10_insert-the-axle",
+      "title": "Insert the axle",
+      "body": "Align the wheel and push the axle fully home.",
       "timestamp": 47.0,
       "reviewed": true,
       "annotation": {
         "x": 0.488,
         "y": 0.48,
         "label": "Axle"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_19_seat-the-axle-end",
-      "title": "Seat the axle end",
-      "body": "Push the axle fully home so the end sits in the swingarm recess.",
-      "timestamp": 50.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_20_fit-the-chain-tension-adjuster",
-      "title": "Fit the chain tension adjuster",
-      "body": "Position the adjuster on the brake side of the swingarm.",
-      "timestamp": 52.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_21_fit-the-lock-bolt",
-      "title": "Fit the lock bolt",
-      "body": "Start the axle lock bolt through the adjuster. The hand obscures initial thread engagement.",
+      "name": "step_11_fit-the-adjuster-and-lock-bolt",
+      "title": "Fit the adjuster and lock bolt",
+      "body": "Seat the adjuster on the brake side and start the lock bolt. Leave final tightening until the chain is tensioned.",
       "timestamp": 54.6,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_22_engage-the-tool",
-      "title": "Engage the tool",
-      "body": "Seat the tool in the center of the bolt.",
-      "timestamp": 59.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.491,
-        "y": 0.48,
-        "label": "Lock bolt"
-      }
-    },
-    {
-      "name": "step_23_take-up-the-slack",
-      "title": "Take up the slack",
-      "body": "Turn the lock bolt as shown. Leave final torque until after the chain tensioning step.",
-      "timestamp": 62.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_24_insert-the-cloth",
-      "title": "Insert the cloth",
-      "body": "Keep hands away from the nip point. Place a cloth between the chain and rear sprocket. The camera looks through the wheel, obscuring contact.",
-      "timestamp": 64.5,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_25_turn-the-wheel-backward",
-      "title": "Turn the wheel backward",
-      "body": "Turn the wheel backward by hand until the chain is tensioned. See page 5 for the direction. Keep hands clear of the chain and sprocket.",
+      "name": "step_12_tension-the-chain",
+      "title": "Tension the chain",
+      "body": "Insert a cloth between chain and rear sprocket. Turn the wheel backward by hand. Keep fingers clear.",
       "timestamp": 65.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_26_torque-the-rear-axle-lock-bolt",
+      "name": "step_13_torque-the-rear-axle-lock-bolt",
       "title": "Torque the rear axle lock bolt",
       "body": "Tighten the rear axle lock bolt to **80 Nm** with the cloth still in position.",
       "timestamp": 71.0,
@@ -259,30 +148,25 @@
         "x": 0.671,
         "y": 0.697,
         "label": "Lock bolt"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_27_remove-the-cloth",
+      "name": "step_14_remove-the-cloth",
       "title": "Remove the cloth",
-      "body": "Extract the cloth completely. Keep fingers clear of the sprocket teeth.",
+      "body": "Clear the cloth from the chain and sprocket before turning the wheel.",
       "timestamp": 76.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_28_spin-the-wheel-by-hand",
-      "title": "Spin the wheel by hand",
-      "body": "Turn the rear wheel several times by hand. Page 5 calls for this check. The video does not clearly show the full test.",
-      "timestamp": 78.8,
       "reviewed": true,
-      "reference_view": true
+      "section": "Installation"
     },
     {
-      "name": "step_29_check-the-rear-brake",
-      "title": "Check the rear brake",
-      "body": "Verify that the rear brake works before riding. The film ends with a reminder rather than a demonstration.",
+      "name": "step_15_check-wheel-and-brake-operation",
+      "title": "Check wheel and brake operation",
+      "body": "Spin the wheel by hand and confirm the rear brake works before riding.",
       "timestamp": 80.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     }
   ],
   "status": "draft",

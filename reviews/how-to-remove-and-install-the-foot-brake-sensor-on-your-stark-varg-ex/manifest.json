@@ -1,0 +1,207 @@
+{
+  "slug": "how-to-remove-and-install-the-foot-brake-sensor-on-your-stark-varg-ex",
+  "video_url": "https://www.youtube.com/watch?v=QTWNRv_P3KQ",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-foot-brake-sensor-on-your-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "EX",
+  "applicability_label": "EX",
+  "applicable_models": [
+    "EX"
+  ],
+  "playlist_title": "Stark VARG EX Tutorials",
+  "ex_review": "EX source family. Market and hardware revision require confirmation.",
+  "source_scope": "Visual review only. The local file has no timed text or audio track.",
+  "status": "blocked",
+  "title": "DRAFT - Foot brake sensor evidence - blocked - EX",
+  "source_sha256": "b15db5b3550571f671198ea993986ca1a9a48269a5bf09b770df86a9b1449cff",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=30",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=68",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=69",
+    "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=70"
+  ],
+  "preparation": [
+    "Stark VARG EX visual review. Video-only draft. Not approved for service.",
+    "The EX owner manual pp. 68-70 does not identify this sensor connection separately. No torque, washer stack or hydraulic procedure can be inferred from the pictures."
+  ],
+  "critical_checks": [
+    "Resolve the exact part, sealing hardware, fluid handling, bleeding requirements and brake light test with Stark. The film does not establish a successful safety check."
+  ],
+  "frames": [
+    {
+      "name": "step_01_access-to-the-side-panel",
+      "timestamp": 12.88,
+      "title": "Access to the side panel",
+      "body": "The operator loosens the bodywork at the side of the EX.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf#page=30"
+        }
+      ]
+    },
+    {
+      "name": "step_02_underside-hardware",
+      "timestamp": 32.96,
+      "title": "Underside hardware",
+      "body": "The driver engages a fastener under the rear bodywork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_rear-mounting-bolts",
+      "timestamp": 56.96,
+      "title": "Rear mounting bolts",
+      "body": "The technician removes further fasteners below the fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_front-spoiler-release",
+      "timestamp": 87.08,
+      "title": "Front spoiler release",
+      "body": "The socket engages the near front mounting point behind the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_opposite-front-mount",
+      "timestamp": 101.52,
+      "title": "Opposite front mount",
+      "body": "The operator reaches behind the other fork tube.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_bodywork-removed",
+      "timestamp": 124.04,
+      "title": "Bodywork removed",
+      "body": "The upper frame is now exposed.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_sensor-lead",
+      "timestamp": 134.96,
+      "title": "Sensor lead",
+      "body": "The operator releases wiring near the upper frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_fluid-containment",
+      "timestamp": 155.04,
+      "title": "Fluid containment",
+      "body": "A cloth is placed around the foot brake master cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_sensor-connection",
+      "timestamp": 166.68,
+      "title": "Sensor connection",
+      "body": "The operator works at the wired fitting beside the rear shock.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_lead-separation",
+      "timestamp": 187.72,
+      "title": "Lead separation",
+      "body": "The detached fitting and lead are held above the cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_replacement-part",
+      "timestamp": 227.12,
+      "title": "Replacement part",
+      "body": "The technician brings the new wired fitting to the right side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_fitting-placement",
+      "timestamp": 240.28,
+      "title": "Fitting placement",
+      "body": "The fitting is aligned with the master cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_unverified-fastening",
+      "timestamp": 268.24,
+      "title": "Unverified fastening",
+      "body": "The wrench engages the connection. The setting is not visible.",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "name": "step_14_harness-routing",
+      "timestamp": 282.24,
+      "title": "Harness routing",
+      "body": "The wiring follows the frame toward the upper connection.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_connector-seating",
+      "timestamp": 292.08,
+      "title": "Connector seating",
+      "body": "The plug is fitted beneath the upper frame rail.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_lead-retention",
+      "timestamp": 307.56,
+      "title": "Lead retention",
+      "body": "The operator returns the cable to its routing point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_area-cleaning",
+      "timestamp": 320.24,
+      "title": "Area cleaning",
+      "body": "The fitting and surrounding cylinder are wiped.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_bodywork-placement",
+      "timestamp": 343.4,
+      "title": "Bodywork placement",
+      "body": "The upper panels return over the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_side-mounting",
+      "timestamp": 355.04,
+      "title": "Side mounting",
+      "body": "A driver engages the side attachment.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_underside-fastening",
+      "timestamp": 393.76,
+      "title": "Underside fastening",
+      "body": "The operator secures the underside mounting points.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_front-mounting",
+      "timestamp": 438.56,
+      "title": "Front mounting",
+      "body": "The driver engages the front hardware behind the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_rear-fastening",
+      "timestamp": 515.8,
+      "title": "Rear fastening",
+      "body": "The operator returns to the fasteners below the rear bodywork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_front-hardware-check",
+      "timestamp": 539.32,
+      "title": "Front hardware check",
+      "body": "The camera shows a front mounting point. No functional brake test is established.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "EX sensor fitting, hydraulic and test specifications unresolved."
+}

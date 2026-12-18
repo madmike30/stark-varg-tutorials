@@ -1,0 +1,186 @@
+{
+  "slug": "remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2",
+  "title": "DRAFT - Replace the front brake master cylinder - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=BZ6Wk-h8_fA",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_open-the-reservoir",
+      "title": "Open the reservoir",
+      "body": "Keep the master cylinder level. Remove both cap screws, then lift the cap and seal clear. Keep them clean.",
+      "timestamp": 18.0,
+      "reviewed": true,
+      "section": "Drain the circuit"
+    },
+    {
+      "name": "step_02_connect-the-drain-hose",
+      "title": "Connect the drain hose",
+      "body": "Remove the dust cap. Fit the bleed wrench first and route the hose to a collection container.",
+      "timestamp": 34.0,
+      "reviewed": true,
+      "section": "Drain the circuit"
+    },
+    {
+      "name": "step_03_drain-the-fluid",
+      "title": "Drain the fluid",
+      "body": "Open the bleed screw and operate the lever to move fluid into the container. Close the screw before detaching the hose.",
+      "timestamp": 55.0,
+      "reviewed": true,
+      "section": "Drain the circuit"
+    },
+    {
+      "name": "step_04_disconnect-the-brake-hose",
+      "title": "Disconnect the brake hose",
+      "body": "Remove the banjo bolt and discard both copper washers. Protect both open ports against contamination.",
+      "timestamp": 119.0,
+      "reviewed": true,
+      "section": "Replacement"
+    },
+    {
+      "name": "step_05_remove-the-master-cylinder",
+      "title": "Remove the master cylinder",
+      "body": "Support the assembly while removing both clamp bolts and the clamp.",
+      "timestamp": 137.0,
+      "reviewed": true,
+      "section": "Replacement"
+    },
+    {
+      "name": "step_06_fit-the-replacement-cylinder",
+      "title": "Fit the replacement cylinder",
+      "body": "Point the bridge arrow forward. Start both clamp bolts by hand.",
+      "timestamp": 175.0,
+      "reviewed": true,
+      "section": "Replacement"
+    },
+    {
+      "name": "step_07_check-lever-clearance",
+      "title": "Check lever clearance",
+      "body": "Ensure the adjustment screw clears the throttle body throughout lever travel.",
+      "timestamp": 187.0,
+      "reviewed": true,
+      "section": "Replacement"
+    },
+    {
+      "name": "step_08_torque-the-bridge-bolts",
+      "title": "Torque the bridge bolts",
+      "body": "Tighten both bolts to **6 Nm**.",
+      "timestamp": 196.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front master cylinder bridge bolts",
+      "torque_nm": 6,
+      "torque_reference": "02.009.01 p. 5 and MX 1.2 Owners Manual Rev. 2 p. 63",
+      "section": "Replacement"
+    },
+    {
+      "name": "step_09_refit-the-hose",
+      "title": "Refit the hose",
+      "body": "Uncover the ports. Fit new copper washers on both sides of the hose eye and start the banjo bolt.",
+      "timestamp": 221.7,
+      "reviewed": true,
+      "section": "Replacement"
+    },
+    {
+      "name": "step_10_torque-the-master-cylinder-banjo-bolt",
+      "title": "Torque the master cylinder banjo bolt",
+      "body": "Tighten the hose fitting to **25 Nm** per the film.",
+      "timestamp": 243.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Master cylinder banjo bolt",
+      "torque_nm": 25,
+      "torque_reference": "Video BZ6Wk-h8_fA at 03:30",
+      "section": "Replacement"
+    },
+    {
+      "name": "step_11_reconnect-the-bleed-hose",
+      "title": "Reconnect the bleed hose",
+      "body": "Position the wrench first, then fit the hose over the caliper bleed screw.",
+      "timestamp": 252.3,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_12_fill-the-reservoir",
+      "title": "Fill the reservoir",
+      "body": "Add the specified brake fluid. Keep the level from dropping too low throughout bleeding.",
+      "timestamp": 264.5,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_13_pump-and-hold-the-lever",
+      "title": "Pump and hold the lever",
+      "body": "Pump several times, then keep the front brake lever pulled.",
+      "timestamp": 278.0,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_14_bleed-the-circuit",
+      "title": "Bleed the circuit",
+      "body": "With the lever held, open the bleed screw. Close it before releasing the lever. Maintain fluid level throughout each cycle.",
+      "timestamp": 300.2,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_15_secure-the-bleeder",
+      "title": "Secure the bleeder",
+      "body": "Close the screw and remove the hose. Confirm the applicable setting with Stark before tightening.",
+      "timestamp": 369.0,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_16_clean-and-cover-the-bleeder",
+      "title": "Clean and cover the bleeder",
+      "body": "Wipe away spilled fluid and replace the dust cap.",
+      "timestamp": 409.4,
+      "reviewed": true,
+      "reference_view": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_17_close-the-reservoir",
+      "title": "Close the reservoir",
+      "body": "Verify the level, seat the seal, refit the cap and tighten both screws. Clean off all spills.",
+      "timestamp": 433.0,
+      "reviewed": true,
+      "section": "Bleeding"
+    },
+    {
+      "name": "step_18_test-the-brake",
+      "title": "Test the brake",
+      "body": "Confirm a firm lever, full travel without interference and no leaks before riding.",
+      "timestamp": 460.0,
+      "reviewed": true,
+      "section": "Bleeding"
+    }
+  ],
+  "status": "draft",
+  "source_sha256": "87edcaae2936accea922e511b12e5114e1903905c37cbf510b6b9b605faf9bfa",
+  "preparation": [
+    "MX 1.2 only. Switch off, disconnect the charger and secure the motorcycle. Wear eye protection and gloves. Keep brake fluid off pads and discs. Have a drain container, hose and new copper washers ready.",
+    "The linked procedure covers the mount. The hydraulic sequence and banjo torque come from the official film. Confirm the fluid grade, level and bleeder setting with Stark before work. Never reuse drained fluid.",
+    "Prepare HEX 8 for the clamp, a suitable bleed wrench and torque wrenches for the specified settings."
+  ],
+  "critical_checks": [
+    "Stop if the lever feels soft, a connection leaks, the reservoir runs low or fluid reaches the pads or disc. Do not ride until braking is verified."
+  ]
+}

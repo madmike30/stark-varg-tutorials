@@ -1,0 +1,254 @@
+{
+  "slug": "how-to-bleed-the-cooling-system-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=iItNWwhdmEQ",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-bleed-the-cooling-system-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Bleed the cooling system - MX 1.2",
+  "source_sha256": "fcd11ad747a7e13c3230f949e23b7913a20f544c5ffe6ef125132dec7fe6ca58",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=33",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "These 2023 technical PDFs do not explicitly establish MX 1.2 applicability. Matching numbers alone cannot establish the same procedure.",
+    "Radiator cap conflict at 05:20 vs 10.003.05 p. 4. The 2023 manual also describes flange bleeding absent from the MX 1.2 video. Confirm hardware applicability.",
+    "Power off, charger disconnected. Allow the bike to cool before service.",
+    "Use glycol-based coolant (MX 1.2 manual p. 33), a new copper drain washer, a catch container, a funnel and a torque wrench. Confirm that the cooling system is cold before opening it.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+  ],
+  "critical_checks": [
+    "Check that all caps and fasteners are secured and inspect for leaks. The video does not show a pressure test.",
+    "Manual 10.002.04 p. 6 requires smooth pump operation and leak inspection. Technical manual 10.003.01 covers pump replacement only."
+  ],
+  "frames": [
+    {
+      "name": "step_01_release-the-side-panels",
+      "timestamp": 9.84,
+      "title": "Release the side panels",
+      "body": "Remove the side bolts on both sides of the spoiler.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=33"
+        }
+      ]
+    },
+    {
+      "name": "step_02_remove-the-rear-center-bolt",
+      "timestamp": 31.0,
+      "title": "Remove the rear center bolt",
+      "body": "Access the seat base fixing under the rear fender.",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.47,
+        "y": 0.44,
+        "label": "Seat bolt"
+      }
+    },
+    {
+      "name": "step_03_remove-the-four-front-bolts",
+      "timestamp": 47.64,
+      "title": "Remove the four front bolts",
+      "body": "Release the front spoiler fixings on both sides of the fork.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-bodywork",
+      "timestamp": 72.0,
+      "title": "Remove the bodywork",
+      "body": "Slide the complete assembly back and lift it clear.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_support-the-bike",
+      "timestamp": 74.28,
+      "title": "Support the bike",
+      "body": "The video uses a rear stand to leave the underside clear.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_release-the-skid-plate-sides",
+      "timestamp": 79.96,
+      "title": "Release the skid plate sides",
+      "body": "Remove the side fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_remove-the-lower-screws",
+      "timestamp": 88.2,
+      "title": "Remove the lower screws",
+      "body": "Support the plate as the remaining underside screws come out. There are four fasteners in total.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_remove-the-skid-plate",
+      "timestamp": 119.0,
+      "title": "Remove the skid plate",
+      "body": "Lower it carefully away from the battery.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_position-a-catch-container",
+      "timestamp": 129.0,
+      "title": "Position a catch container",
+      "body": "Place the container under the coolant drain point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_remove-the-drain-bolt",
+      "timestamp": 148.08,
+      "title": "Remove the drain bolt",
+      "body": "Unscrew the coolant drain bolt and discard the used copper washer.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_loosen-the-radiator-cap",
+      "timestamp": 170.0,
+      "title": "Loosen the radiator cap",
+      "body": "Allow the coolant to drain into the container.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_collect-the-coolant",
+      "timestamp": 186.96,
+      "title": "Collect the coolant",
+      "body": "Keep the container under the outlet until draining finishes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_fit-a-new-washer",
+      "timestamp": 225.52,
+      "title": "Fit a new washer",
+      "body": "Replace the copper washer on the drain bolt.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_tighten-the-drain-bolt",
+      "timestamp": 242.92,
+      "title": "Tighten the drain bolt",
+      "body": "Tighten to **5 Nm** (video).",
+      "reviewed": true,
+      "torque_source": "video",
+      "torque_reference": "10.002.04 p. 4 (2023), matches MX 1.2 video (2023 PDF model scope uncertain)",
+      "torque_nm": 5,
+      "component": "Coolant drain bolt"
+    },
+    {
+      "name": "step_15_position-the-funnel",
+      "timestamp": 272.08,
+      "title": "Position the funnel",
+      "body": "Place it in the filler neck.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_fill-the-cooling-system",
+      "timestamp": 285.92,
+      "title": "Fill the cooling system",
+      "body": "Fill to the top with glycol-based coolant.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_circulate-the-coolant",
+      "timestamp": 305.96,
+      "title": "Circulate the coolant",
+      "body": "The video cycles power on and off as needed to run the pump and purge air. The switch action is not visible.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_check-the-level",
+      "timestamp": 311.0,
+      "title": "Check the level",
+      "body": "Inspect the coolant level at the filler neck.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_tighten-the-radiator-cap",
+      "timestamp": 324.8,
+      "title": "Tighten the radiator cap",
+      "body": "The radiator cap torque in the clip conflicts with the linked manual. No setting is approved here.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "10.003.05 p. 4 vs MX 1.2 caption 05:20",
+      "component": "Radiator cap"
+    },
+    {
+      "name": "step_20_refit-the-skid-plate",
+      "timestamp": 339.44,
+      "title": "Refit the skid plate",
+      "body": "Hold it against the underside and align its mounting holes.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_fasten-the-skid-plate",
+      "timestamp": 382.56,
+      "title": "Fasten the skid plate",
+      "body": "Install all four screws and tighten each to **15 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 64",
+      "torque_nm": 15,
+      "component": "Skid plate bolts"
+    },
+    {
+      "name": "step_22_refit-the-spoiler",
+      "timestamp": 415.16,
+      "title": "Refit the spoiler",
+      "body": "Slide the assembly forward and down.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_tighten-the-four-front-bolts",
+      "timestamp": 422.44,
+      "title": "Tighten the four front bolts",
+      "body": "Tighten each to **5 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 64",
+      "torque_nm": 5,
+      "component": "Front spoiler bolts"
+    },
+    {
+      "name": "step_24_tighten-the-seat-base-bolt",
+      "timestamp": 470.72,
+      "title": "Tighten the seat base bolt",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64",
+      "component": "Seat base center bolt"
+    },
+    {
+      "name": "step_25_tighten-the-side-bolts",
+      "timestamp": 499.6,
+      "title": "Tighten the side bolts",
+      "body": "Tighten each spoiler side panel bolt to **20 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 64",
+      "torque_nm": 20,
+      "component": "Spoiler side bolts"
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Radiator cap conflict at 05:20 vs 10.003.05 p. 4. The 2023 manual also describes flange bleeding absent from the MX 1.2 video. Confirm hardware applicability. These 2023 technical PDFs do not explicitly establish MX 1.2 applicability. Matching numbers alone cannot establish the same procedure. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+}

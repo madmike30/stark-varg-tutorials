@@ -31,50 +31,20 @@
   ],
   "frames": [
     {
-      "name": "step_01_locate-the-power-button",
-      "timestamp": 4.0,
-      "title": "Locate the power button",
-      "body": "Identify the red power button beside the two silver controls.",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.668,
-        "y": 0.45,
-        "label": "Power"
-      },
-      "related": [
-        {
-          "title": "MX owners manual",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28"
-        }
-      ]
-    },
-    {
-      "name": "step_02_hold-the-power-button",
+      "name": "step_01_hold-the-red-button",
       "timestamp": 6.0,
-      "title": "Hold the power button",
-      "body": "Press and hold the red button while watching the small LED above it.",
-      "reviewed": true
+      "title": "Hold the red button",
+      "body": "Release when the indicator turns red.",
+      "reviewed": true,
+      "section": "Standby"
     },
     {
-      "name": "step_03_wait-for-red",
-      "timestamp": 8.0,
-      "title": "Wait for red",
-      "body": "Keep the button pressed until the indicator turns red.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_release-the-power-button",
-      "timestamp": 9.0,
-      "title": "Release the power button",
-      "body": "Lift your finger once the indicator is red.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_check-for-a-slow-red-flash",
+      "name": "step_02_check-for-a-slow-red-flash",
       "timestamp": 11.4,
       "title": "Check for a slow red flash",
       "body": "The video specifies a red flash every three seconds. The MX manual page 29 identifies red before stopping.",
-      "reviewed": true
+      "reviewed": true,
+      "section": "Standby"
     }
   ]
 }

@@ -1,0 +1,112 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "draft",
+  "slug": "remove-and-install-skidplate-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Skid Plate - Stark VARG MX 1.2",
+  "source_sha256": "b54ba93d9463cfbb5da5de932a97eb81c8c4f6119d084244553cf0a1b7291615",
+  "video_url": "https://www.youtube.com/watch?v=Mwtx8YGQqe8",
+  "pdf_output": "output/pdf/remove-and-install-skidplate-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 5,
+      "name": "step_01_secure-the-bike",
+      "title": "Secure the bike",
+      "body": "Switch off and disconnect the charger. Keep the bike stable with the underside clear.",
+      "section": "Removal",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "timestamp": 10,
+      "name": "step_02_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Undo one bolt on each side of the plate.",
+      "section": "Removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.31,
+        "y": 0.21,
+        "label": "Side bolt"
+      },
+      "caption_start": 7.0
+    },
+    {
+      "timestamp": 41,
+      "name": "step_03_remove-the-two-rear-bolts",
+      "title": "Remove the two rear bolts",
+      "body": "Support the plate while releasing the bolts underneath.",
+      "section": "Removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.38,
+        "y": 0.34,
+        "label": "Rear fixing"
+      },
+      "caption_start": 7.0
+    },
+    {
+      "timestamp": 52,
+      "name": "step_04_lower-the-skid-plate",
+      "title": "Lower the skid plate",
+      "body": "Pull the plate down and clear of the battery.",
+      "section": "Removal",
+      "reviewed": true,
+      "caption_start": 49.0
+    },
+    {
+      "timestamp": 61.5,
+      "name": "step_05_align-the-skid-plate",
+      "title": "Align the skid plate",
+      "body": "Push the plate up until all four mounting holes line up.",
+      "section": "Installation",
+      "reviewed": true,
+      "caption_start": 60.0
+    },
+    {
+      "timestamp": 76,
+      "name": "step_06_start-all-four-bolts",
+      "title": "Start all four bolts",
+      "body": "Start both side bolts and both rear bolts before final tightening.",
+      "section": "Installation",
+      "reviewed": true
+    },
+    {
+      "timestamp": 94,
+      "name": "step_07_tighten-all-four-bolts",
+      "title": "Tighten all four bolts",
+      "body": "Torque the two side and two rear fasteners to **15 Nm**.",
+      "section": "Installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.34,
+        "y": 0.35,
+        "label": "Side bolt"
+      },
+      "torque_source": "manual",
+      "component": "Skid plate bolts",
+      "torque_nm": 15,
+      "torque_reference": "05.041.01 p. 4 and MX 1.2 owner manual p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "TRX 45 bit and torque wrench. Use the side stand if fitted or have another person hold the bike steady. See Stark 05.041.01 pp. 2-4."
+  ],
+  "critical_checks": [
+    "Check that all four bolts are in place and the plate sits securely beneath the battery."
+  ]
+}

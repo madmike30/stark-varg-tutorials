@@ -1,0 +1,279 @@
+{
+  "slug": "remove-and-install-rockerarm-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=0FoKLSbUFF4",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rockerarm-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Rocker arm evidence - blocked - MX 1.2",
+  "source_sha256": "86dea0d4adeb02510c5f23bf9508639efb0907c0ac320b7d2c64d8f8b4d8e1b0",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "The seat base fastener specification requires model confirmation. The linkage includes a reverse-threaded insert. This timeline is not a service procedure.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+  ],
+  "critical_checks": [
+    "Verify the linkage and shock mounting hardware independently and resolve the bodywork discrepancy before use."
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-side-bolts",
+      "timestamp": 17.24,
+      "title": "Remove the side bolts",
+      "body": "Release both red side panels at their lower corners.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "name": "step_02_remove-the-center-bolt",
+      "timestamp": 31.52,
+      "title": "Remove the center bolt",
+      "body": "Undo the seat base fastener under the rear fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_remove-the-front-hardware",
+      "timestamp": 54.48,
+      "title": "Remove the front hardware",
+      "body": "Remove both front spoiler bolts on each side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_lift-off-the-spoiler",
+      "timestamp": 74.04,
+      "title": "Lift off the spoiler",
+      "body": "Slide the assembly backward to release it from the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_lower-shock-nut",
+      "timestamp": 85.96,
+      "title": "Lower shock nut",
+      "body": "The operator loosens the nut under the rear suspension.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_rocker-shaft-nut",
+      "timestamp": 98.12,
+      "title": "Rocker shaft nut",
+      "body": "The rocker fastener is released separately.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_lower-shaft-withdrawal",
+      "timestamp": 108.08,
+      "title": "Lower shaft withdrawal",
+      "body": "The operator raises the wheel slightly to free the shaft and lowers it carefully.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_upper-nut-release",
+      "timestamp": 123.24,
+      "title": "Upper nut release",
+      "body": "The wrench engages the shock mount at the subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_upper-shaft-withdrawal",
+      "timestamp": 135.76,
+      "title": "Upper shaft withdrawal",
+      "body": "The technician holds the shock while withdrawing the shaft.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_shock-removal",
+      "timestamp": 142.0,
+      "title": "Shock removal",
+      "body": "The shock is removed from the opening.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_left-swingarm-cap",
+      "timestamp": 152.8,
+      "title": "Left swingarm cap",
+      "body": "The operator releases the left spindle cap.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_right-swingarm-cap",
+      "timestamp": 161.76,
+      "title": "Right swingarm cap",
+      "body": "The opposite opening is visible after cap removal.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_rocker-spindle",
+      "timestamp": 180.24,
+      "title": "Rocker spindle",
+      "body": "The spindle is loosened from the side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_right-insert",
+      "timestamp": 199.84,
+      "title": "Right insert",
+      "body": "The caption identifies a reverse thread on the right insert.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_spindle-extraction",
+      "timestamp": 207.64,
+      "title": "Spindle extraction",
+      "body": "The spindle is pushed through with a pin punch.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_rocker-removal",
+      "timestamp": 214.04,
+      "title": "Rocker removal",
+      "body": "The shaft and rocker are withdrawn.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_hardware-preparation",
+      "timestamp": 251.04,
+      "title": "Hardware preparation",
+      "body": "The operator cleans the parts. The caption calls for grease and thread locker but does not specify the exact application surfaces.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_rocker-shaft-alignment",
+      "timestamp": 276.8,
+      "title": "Rocker shaft alignment",
+      "body": "The shaft passes through the pull rod and rocker.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_spindle-seating",
+      "timestamp": 287.56,
+      "title": "Spindle seating",
+      "body": "The spindle is inserted from the side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_threaded-insert",
+      "timestamp": 302.84,
+      "title": "Threaded insert",
+      "body": "The reverse-threaded insert is refitted.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_spindle-fastening",
+      "timestamp": 318.4,
+      "title": "Spindle fastening",
+      "body": "The wrench is applied to the spindle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_cap-cleaning",
+      "timestamp": 332.04,
+      "title": "Cap cleaning",
+      "body": "Both swingarm caps are cleaned before installation.",
+      "reviewed": true
+    },
+    {
+      "name": "step_23_cap-fitting",
+      "timestamp": 392.04,
+      "title": "Cap fitting",
+      "body": "The threads are cleaned and the caps refitted.",
+      "reviewed": true
+    },
+    {
+      "name": "step_24_shock-placement",
+      "timestamp": 411.76,
+      "title": "Shock placement",
+      "body": "The shock returns to the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_25_upper-shaft-alignment",
+      "timestamp": 424.84,
+      "title": "Upper shaft alignment",
+      "body": "The upper shaft seats in the subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_26_upper-shock-nut",
+      "timestamp": 442.0,
+      "title": "Upper shock nut",
+      "body": "The upper mounting nut is secured. The fastener is obscured.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_27_lower-shaft-alignment",
+      "timestamp": 454.52,
+      "title": "Lower shaft alignment",
+      "body": "The wheel is lifted slightly to align the shock and rocker arm.",
+      "reviewed": true
+    },
+    {
+      "name": "step_28_lower-shock-nut",
+      "timestamp": 472.0,
+      "title": "Lower shock nut",
+      "body": "The operator tightens the bottom mounting hardware.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_29_rocker-shaft-nut",
+      "timestamp": 506.84,
+      "title": "Rocker shaft nut",
+      "body": "The shaft nut is secured separately from the spindle.",
+      "reviewed": true
+    },
+    {
+      "name": "step_30_spoiler-return",
+      "timestamp": 522.36,
+      "title": "Spoiler return",
+      "body": "The bodywork slides forward and down.",
+      "reviewed": true
+    },
+    {
+      "name": "step_31_front-bolts",
+      "timestamp": 556.08,
+      "title": "Front bolts",
+      "body": "The operator fastens the outer front hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_32_rear-center-discrepancy",
+      "timestamp": 582.04,
+      "title": "Rear center discrepancy",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64"
+    },
+    {
+      "name": "step_33_side-bolts",
+      "timestamp": 612.0,
+      "title": "Side bolts",
+      "body": "The side panel bolts are secured.",
+      "reviewed": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear seat fixing unresolved. Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+}

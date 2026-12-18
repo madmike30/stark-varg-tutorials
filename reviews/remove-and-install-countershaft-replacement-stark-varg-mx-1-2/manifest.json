@@ -1,0 +1,438 @@
+{
+  "slug": "remove-and-install-countershaft-replacement-stark-varg-mx-1-2",
+  "title": "DRAFT - Countershaft replacement - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=N5_INHPwDQ0",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-countershaft-replacement-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-skid-plate-bolts",
+      "title": "Remove the skid plate bolts",
+      "body": "Remove both side bolts and both rear underside bolts.",
+      "timestamp": 19.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_lower-the-skid-plate",
+      "title": "Lower the skid plate",
+      "body": "Support the plate and lift it clear of the battery.",
+      "timestamp": 52.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_position-the-collection-container",
+      "title": "Position the collection container",
+      "body": "Set it under the drain before withdrawing the plug.",
+      "timestamp": 67.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-drain-plug",
+      "title": "Remove the drain plug",
+      "body": "Withdraw the plug and discard its copper washer.",
+      "timestamp": 75,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.661,
+        "y": 0.51,
+        "label": "Drain"
+      }
+    },
+    {
+      "name": "step_05_open-the-motor-case-side-cap",
+      "title": "Open the motor case side cap",
+      "body": "Remove the side cap and allow the oil to drain.",
+      "timestamp": 83.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_undo-the-right-motor-cover-bolts",
+      "title": "Undo the right motor cover bolts",
+      "body": "Remove all eight bolts while supporting the cover.",
+      "timestamp": 123.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_remove-the-cover-and-gasket",
+      "title": "Remove the cover and gasket",
+      "body": "Lift the cover away and discard the old gasket.",
+      "timestamp": 136.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_secure-the-gears",
+      "title": "Secure the gears",
+      "body": "The film shows a holding fixture. Confirm the approved method before applying load.",
+      "timestamp": 149.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_09_remove-the-front-sprocket-guard",
+      "title": "Remove the front sprocket guard",
+      "body": "Undo the guard bolts and lift it clear.",
+      "timestamp": 163.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_loosen-the-sprocket-bolt",
+      "title": "Loosen the sprocket bolt",
+      "body": "Apply the rear brake and have a helper secure the wheel as needed.",
+      "timestamp": 193.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_remove-the-front-sprocket",
+      "title": "Remove the front sprocket",
+      "body": "Retain the hardware and note the sprocket orientation.",
+      "timestamp": 204.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_release-the-countershaft-retainer",
+      "title": "Release the countershaft retainer",
+      "body": "Open the retaining device without damaging the adjacent surfaces.",
+      "timestamp": 218.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_remove-the-countershaft-nut",
+      "title": "Remove the countershaft nut",
+      "body": "Collect the nut and retaining hardware.",
+      "timestamp": 232.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_remove-the-motor-core-gear-bolt",
+      "title": "Remove the motor core gear bolt",
+      "body": "Keep the gears secured while loosening the bolt.",
+      "timestamp": 245.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_remove-the-holding-fixture",
+      "title": "Remove the holding fixture",
+      "body": "Clear the gears before lifting them out.",
+      "timestamp": 251.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_withdraw-the-main-shaft-gear",
+      "title": "Withdraw the main shaft gear",
+      "body": "Keep the gear and its hardware in order.",
+      "timestamp": 261.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_remove-the-countershaft-gear",
+      "title": "Remove the countershaft gear",
+      "body": "Support the gear and lift it clear.",
+      "timestamp": 272.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_remove-the-bearing-retainer",
+      "title": "Remove the bearing retainer",
+      "body": "Remove the three retaining screws and lift the retainer free.",
+      "timestamp": 310.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_remove-the-spacer-bushing",
+      "title": "Remove the spacer bushing",
+      "body": "Note the original orientation before withdrawal.",
+      "timestamp": 333.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_20_extract-the-shaft-and-bearings",
+      "title": "Extract the shaft and bearings",
+      "body": "The film uses a rubber mallet. Confirm the prescribed support and removal direction first.",
+      "timestamp": 354.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_21_remove-the-shaft-seal",
+      "title": "Remove the shaft seal",
+      "body": "Protect the seal housing during removal.",
+      "timestamp": 361.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_22_remove-the-roller-bearing",
+      "title": "Remove the roller bearing",
+      "body": "The film shows a punch. Obtain the proper support and contact locations before proceeding.",
+      "timestamp": 374.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_23_clean-the-housings",
+      "title": "Clean the housings",
+      "body": "Remove debris from the seating surfaces.",
+      "timestamp": 434.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_24_check-roller-bearing-orientation",
+      "title": "Check roller bearing orientation",
+      "body": "Confirm the required orientation and seating depth before fitting. The view alone does not establish them.",
+      "timestamp": 464.4,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_25_fit-the-ball-bearings",
+      "title": "Fit the ball bearings",
+      "body": "Verify bearing orientation and approved fitting method with Stark.",
+      "timestamp": 486.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_26_secure-the-bearing",
+      "title": "Secure the bearing",
+      "body": "Fit the circlip and verify it is seated in the groove.",
+      "timestamp": 514.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_position-the-shaft-spacer",
+      "title": "Position the shaft spacer",
+      "body": "Confirm the bushing orientation before fitting.",
+      "timestamp": 523.6,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_28_check-the-housing-heat-limit",
+      "title": "Check the housing heat limit",
+      "body": "The clip shows warming the housing but gives no temperature limit. Obtain the applicable specification.",
+      "timestamp": 542.5,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_29_install-the-shaft-assembly",
+      "title": "Install the shaft assembly",
+      "body": "Guide the assembly into the prepared housing.",
+      "timestamp": 573.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_30_check-the-gear-and-retainer-alignment",
+      "title": "Check the gear and retainer alignment",
+      "body": "The film shows the large gear in place. The captions do not fully document gear retention.",
+      "timestamp": 597.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_31_prepare-the-three-retainer-bolts",
+      "title": "Prepare the three retainer bolts",
+      "body": "Apply threadlocker to the bearing retainer fasteners.",
+      "timestamp": 621.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_32_torque-the-retainer-bolts",
+      "title": "Torque the retainer bolts",
+      "body": "The video specifies **5 Nm** for each of the three bolts.",
+      "timestamp": 669.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Motor bearing retainer bolts",
+      "torque_nm": 5,
+      "torque_reference": "Video N5_INHPwDQ0 at 09:50"
+    },
+    {
+      "name": "step_33_verify-countershaft-retention",
+      "title": "Verify countershaft retention",
+      "body": "Stop. The new nut, retaining device and final setting are not established by the available instructions.",
+      "timestamp": 690.0,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_34_clean-the-motor-core-gear-bolt",
+      "title": "Clean the motor core gear bolt",
+      "body": "Prepare the bolt and check all associated parts.",
+      "timestamp": 725.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_35_install-the-main-shaft-gear",
+      "title": "Install the main shaft gear",
+      "body": "Confirm the gear orientation and mesh before fitting the bolt.",
+      "timestamp": 732.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_36_torque-the-motor-core-gear-bolt",
+      "title": "Torque the motor core gear bolt",
+      "body": "The film specifies threadlocker and **80 Nm** with rotation restrained.",
+      "timestamp": 764.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Motor core gear bolt",
+      "torque_nm": 80,
+      "torque_reference": "Video N5_INHPwDQ0 at 11:50"
+    },
+    {
+      "name": "step_37_seat-the-countershaft-seal",
+      "title": "Seat the countershaft seal",
+      "body": "Confirm the correct depth and orientation. This wide view obscures the seating surface.",
+      "timestamp": 783.7,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_38_fit-the-o-ring",
+      "title": "Fit the O-ring",
+      "body": "Seat the O-ring on the shaft.",
+      "timestamp": 799.7,
+      "reviewed": true
+    },
+    {
+      "name": "step_39_install-the-outer-spacer-bushing",
+      "title": "Install the outer spacer bushing",
+      "body": "Check orientation against the applicable parts drawing.",
+      "timestamp": 808.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_40_fit-the-front-sprocket",
+      "title": "Fit the front sprocket",
+      "body": "Confirm the sprocket orientation and chain position.",
+      "timestamp": 824.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_41_position-the-washer",
+      "title": "Position the washer",
+      "body": "Check that the washer sits correctly on the bushing.",
+      "timestamp": 845.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_42_torque-the-front-sprocket-bolt",
+      "title": "Torque the front sprocket bolt",
+      "body": "The film specifies threadlocker and **80 Nm** with the rear brake applied. This is not the rear sprocket specification.",
+      "timestamp": 860.2,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Front sprocket bolt",
+      "torque_nm": 80,
+      "torque_reference": "Video N5_INHPwDQ0 at 13:55"
+    },
+    {
+      "name": "step_43_secure-the-sprocket-guard",
+      "title": "Secure the sprocket guard",
+      "body": "The video specifies **5 Nm** for both guard bolts.",
+      "timestamp": 900.2,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Front sprocket guard bolts",
+      "torque_nm": 5,
+      "torque_reference": "Video N5_INHPwDQ0 at 14:30"
+    },
+    {
+      "name": "step_44_fit-a-new-gasket",
+      "title": "Fit a new gasket",
+      "body": "Align the gasket and right motor cover.",
+      "timestamp": 918.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_45_secure-the-right-motor-cover",
+      "title": "Secure the right motor cover",
+      "body": "The video specifies **5 Nm** for the eight cover bolts.",
+      "timestamp": 953.8,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Right motor cover bolts",
+      "torque_nm": 5,
+      "torque_reference": "Video N5_INHPwDQ0 at 15:12"
+    },
+    {
+      "name": "step_46_fit-the-drain-plug",
+      "title": "Fit the drain plug",
+      "body": "Use a new copper washer and tighten to **15 Nm**.",
+      "timestamp": 977.5,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Oil drain plug",
+      "torque_nm": 15,
+      "torque_reference": "07.019.06 p. 4"
+    },
+    {
+      "name": "step_47_confirm-the-oil-level-procedure",
+      "title": "Confirm the oil level procedure",
+      "body": "The clip specifies 80 ml of SAE 75W-90. Stark 07.019.06 p. 4 uses the level opening. Confirm the post-repair procedure before filling.",
+      "timestamp": 999.5,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_48_torque-the-side-cap",
+      "title": "Torque the side cap",
+      "body": "Tighten the right motor cover cap to **5 Nm**.",
+      "timestamp": 1013.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Motor cover side cap",
+      "torque_nm": 5,
+      "torque_reference": "07.019.06 p. 4"
+    },
+    {
+      "name": "step_49_align-the-skid-plate",
+      "title": "Align the skid plate",
+      "body": "Seat the plate and start all four fasteners.",
+      "timestamp": 1048.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_50_torque-the-skid-plate-bolts",
+      "title": "Torque the skid plate bolts",
+      "body": "Tighten all four bolts to **15 Nm**.",
+      "timestamp": 1106.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Skid plate bolts",
+      "torque_nm": 15,
+      "torque_reference": "05.041.01 p. 4 and MX 1.2 Rev. 2 p. 64"
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "545d97d6a7d17be42264fe4c3409a20f85dc2a4721043bcff850c1714638ab57",
+  "preparation": [
+    "BLOCKED. Internal powertrain work. Do not use as a repair procedure. The public sources checked do not establish the full countershaft retention, bearing orientation and setup requirements.",
+    "MX 1.2 only. Use a qualified Stark workshop. Switch off, disconnect the charger, allow the bike to cool and follow the applicable powertrain isolation procedure. Support the motorcycle independently of the skid plate.",
+    "Visible supplies include a drain container, clean cloths, threadlocker, bearing tools, a rubber mallet, heat gun, replacement gasket, seal and copper washer. Verify parts and installation limits against current workshop information."
+  ],
+  "critical_checks": [
+    "Resolve shaft retention, bearing fit, installation limits and lubricant quantity with Stark. Confirm all temporary holding tools have been removed.",
+    "Check oil level, leakage, sprocket alignment, chain and rear brake function. Do not operate until reviewed by a qualified technician."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Countershaft nut removal is captioned at 03:49 but the final retention method and torque are not documented in the reviewed public sources. No specific countershaft procedure in the 61-document index. Confirm bearing and heat limits, shaft retention and post-repair fill requirements with Stark.",
+  "review_blockers": [
+    "Countershaft nut removal is captioned at 03:49 but the final retention method and torque are not documented in the reviewed public sources. No specific countershaft procedure in the 61-document index. Confirm bearing and heat limits, shaft retention and post-repair fill requirements with Stark."
+  ]
+}

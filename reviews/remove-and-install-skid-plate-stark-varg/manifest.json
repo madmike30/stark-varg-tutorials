@@ -28,228 +28,63 @@
         "x": 0.682,
         "y": 0.272,
         "label": "Helper"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_02_identify-the-side-fasteners",
-      "title": "Identify the side fasteners",
-      "body": "Find the mounting tabs on the two sides of the skid plate. The close-up shows the side facing the camera.",
-      "timestamp": 6.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.51,
-        "y": 0.409,
-        "label": "Side bolt"
-      }
-    },
-    {
-      "name": "step_03_loosen-the-visible-side-bolt",
-      "title": "Loosen the visible side bolt",
-      "body": "Use the TRX 45 to loosen the bolt at the top of the side tab.",
-      "timestamp": 8.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.506,
-        "y": 0.449,
-        "label": "Side bolt"
-      }
-    },
-    {
-      "name": "step_04_remove-the-side-bolt",
-      "title": "Remove the side bolt",
-      "body": "Withdraw the bolt from its tab and retain it.",
+      "name": "step_02_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Unscrew the side bolt on each side of the plate.",
       "timestamp": 14.8,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_loosen-the-opposite-side-bolt",
-      "title": "Loosen the opposite side bolt",
-      "body": "Loosen the matching bolt on the opposite side. The film uses a single side as the example. See page 3.",
-      "timestamp": 10.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Removal"
     },
     {
-      "name": "step_06_remove-the-opposite-bolt",
-      "title": "Remove the opposite bolt",
-      "body": "Take the other bolt out. The empty hole shown is on the example side only.",
-      "timestamp": 15.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_07_locate-the-underside-bolts",
-      "title": "Locate the underside bolts",
-      "body": "Find the two rear underside fasteners. This view shows the one near the chain side footpeg.",
-      "timestamp": 18.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.68,
-        "y": 0.529,
-        "label": "Underside"
-      }
-    },
-    {
-      "name": "step_08_loosen-the-visible-underside-bolt",
-      "title": "Loosen the visible underside bolt",
-      "body": "Engage the TRX 45 from below and loosen the bolt.",
-      "timestamp": 20.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.676,
-        "y": 0.539,
-        "label": "Bolt"
-      }
-    },
-    {
-      "name": "step_09_remove-the-first-underside-bolt",
-      "title": "Remove the first underside bolt",
-      "body": "Support the plate as you take the loosened fastener out. The glove obscures the end of removal.",
+      "name": "step_03_remove-both-underside-bolts",
+      "title": "Remove both underside bolts",
+      "body": "Support the plate as the last bolt comes out.",
       "timestamp": 22.9,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Removal"
     },
     {
-      "name": "step_10_loosen-the-other-underside-bolt",
-      "title": "Loosen the other underside bolt",
-      "body": "Loosen the matching rear underside fastener on the opposite side. Only the example side is visible.",
-      "timestamp": 21.6,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_11_remove-the-last-bolt",
-      "title": "Remove the last bolt",
-      "body": "Support the plate and take out the last underside bolt. This view shows the example location only.",
-      "timestamp": 23.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_12_lower-the-skid-plate",
+      "name": "step_04_lower-the-skid-plate",
       "title": "Lower the skid plate",
-      "body": "Push the plate downward to separate it from the motorcycle.",
+      "body": "Push down to free the plate, then move it clear.",
       "timestamp": 24.8,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_move-the-plate-clear",
-      "title": "Move the plate clear",
-      "body": "Slide the loose plate out from under the bike.",
-      "timestamp": 25.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_position-the-plate",
-      "title": "Position the plate",
-      "body": "Bring the plate under the motorcycle with its side tabs facing upward.",
-      "timestamp": 31.6,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_lift-the-plate-into-place",
-      "title": "Lift the plate into place",
-      "body": "Push upward while the bike remains supported.",
-      "timestamp": 32.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_align-the-mounting-holes",
-      "title": "Align the mounting holes",
-      "body": "Match the underside holes and side tabs to the corresponding mounts.",
-      "timestamp": 33.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_17_install-the-first-underside-bolt",
-      "title": "Install the first underside bolt",
-      "body": "Start the rear underside bolt below the chain side footpeg.",
-      "timestamp": 35.6,
       "reviewed": true,
-      "annotation": {
-        "x": 0.67,
-        "y": 0.591,
-        "label": "Underside"
-      }
+      "section": "Removal"
     },
     {
-      "name": "step_18_install-the-other-underside-bolt",
-      "title": "Install the other underside bolt",
-      "body": "Start the matching rear underside bolt. This image shows the example location on the chain side.",
+      "name": "step_05_align-the-skid-plate",
+      "title": "Align the skid plate",
+      "body": "Lift the plate into place and align the side and underside holes.",
+      "timestamp": 33.5,
+      "reviewed": true,
+      "section": "Installation"
+    },
+    {
+      "name": "step_06_start-all-four-bolts",
+      "title": "Start all four bolts",
+      "body": "Fit the two underside bolts and both side bolts before tightening any of them.",
       "timestamp": 39.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Installation"
     },
     {
-      "name": "step_19_install-the-first-side-bolt",
-      "title": "Install the first side bolt",
-      "body": "Fit a bolt through the side tab into the aligned mounting hole.",
-      "timestamp": 42.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_20_install-the-opposite-side-bolt",
-      "title": "Install the opposite side bolt",
-      "body": "Fit the other side bolt. The far side is not visible in this view.",
-      "timestamp": 44.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_21_torque-the-first-underside-bolt",
-      "title": "Torque the first underside bolt",
-      "body": "Tighten the rear underside bolt shown to **15 Nm**.",
-      "timestamp": 46.7,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Skid plate chain side underside bolt",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4",
-      "annotation": {
-        "x": 0.494,
-        "y": 0.451,
-        "label": "Bolt"
-      }
-    },
-    {
-      "name": "step_22_torque-the-second-underside-bolt",
-      "title": "Torque the second underside bolt",
-      "body": "Tighten the opposite rear underside bolt to **15 Nm**. The camera shows the first bolt for reference.",
+      "name": "step_07_tighten-the-four-bolts",
+      "title": "Tighten the four bolts",
+      "body": "Tighten all four skid plate bolts to **15 Nm** each.",
       "timestamp": 47.6,
       "reviewed": true,
       "reference_view": true,
       "torque_source": "manual",
-      "component": "Skid plate opposite underside bolt",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4"
-    },
-    {
-      "name": "step_23_torque-the-first-side-bolt",
-      "title": "Torque the first side bolt",
-      "body": "Tighten the side fastener shown to **15 Nm**.",
-      "timestamp": 50.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Skid plate first side bolt",
+      "component": "Four skid plate bolts",
       "torque_nm": 15,
       "torque_reference": "05.041.01 (2023-06), p. 4",
-      "annotation": {
-        "x": 0.507,
-        "y": 0.451,
-        "label": "Bolt"
-      }
-    },
-    {
-      "name": "step_24_torque-the-opposite-side-bolt",
-      "title": "Torque the opposite side bolt",
-      "body": "Tighten the matching bolt on the opposite side to **15 Nm**. The same example side remains in view.",
-      "timestamp": 51.0,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Skid plate opposite side bolt",
-      "torque_nm": 15,
-      "torque_reference": "05.041.01 (2023-06), p. 4"
+      "section": "Installation"
     }
   ],
   "status": "draft",

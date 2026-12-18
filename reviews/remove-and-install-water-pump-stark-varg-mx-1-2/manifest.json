@@ -1,0 +1,339 @@
+{
+  "slug": "remove-and-install-water-pump-stark-varg-mx-1-2",
+  "title": "DRAFT - Replace the water pump - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=aTduBP2kUcI",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-water-pump-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "name": "step_01_release-the-side-plates",
+      "title": "Release the side plates",
+      "body": "Remove both upper side plate bolts.",
+      "timestamp": 11.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_02_release-the-seat-base",
+      "title": "Release the seat base",
+      "body": "Remove the rear center bolt under the fender.",
+      "timestamp": 31.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Undo both front spoiler bolts on each side.",
+      "timestamp": 45.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_04_remove-the-spoiler-assembly",
+      "title": "Remove the spoiler assembly",
+      "body": "Slide it backward and lift clear.",
+      "timestamp": 72.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_05_release-the-skid-plate",
+      "title": "Release the skid plate",
+      "body": "Remove all four bolts while supporting the plate.",
+      "timestamp": 89.7,
+      "reviewed": true
+    },
+    {
+      "name": "step_06_lift-the-plate-away",
+      "title": "Lift the plate away",
+      "body": "Ease the skid plate off the battery.",
+      "timestamp": 118.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_07_catch-the-coolant",
+      "title": "Catch the coolant",
+      "body": "Place a container directly below the drain.",
+      "timestamp": 130.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_08_open-the-drain",
+      "title": "Open the drain",
+      "body": "Remove the drain plug and discard the used copper washer.",
+      "timestamp": 157.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_09_vent-the-cold-radiator",
+      "title": "Vent the cold radiator",
+      "body": "Loosen and remove the cap to let coolant drain.",
+      "timestamp": 169.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_10_wait-for-flow-to-stop",
+      "title": "Wait for flow to stop",
+      "body": "Keep the container in place until draining finishes.",
+      "timestamp": 176.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_11_confirm-pump-access",
+      "title": "Confirm pump access",
+      "body": "Stop for Stark confirmation. The video removes four rear fender bolts with the subframe installed.",
+      "timestamp": 206.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_12_withdraw-the-rear-fender",
+      "title": "Withdraw the rear fender",
+      "body": "After access approval, slide the released fender clear of the rear wheel.",
+      "timestamp": 235.1,
+      "reviewed": true
+    },
+    {
+      "name": "step_13_free-the-bleed-hose",
+      "title": "Free the bleed hose",
+      "body": "Release its clamp and separate the hose from the pump.",
+      "timestamp": 256.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_14_disconnect-the-pump",
+      "title": "Disconnect the pump",
+      "body": "Unplug the pump connector.",
+      "timestamp": 264.3,
+      "reviewed": true
+    },
+    {
+      "name": "step_15_release-the-rubber-strap",
+      "title": "Release the rubber strap",
+      "body": "Unhook the strap from the pump.",
+      "timestamp": 267.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_16_move-the-hose-clamps",
+      "title": "Move the hose clamps",
+      "body": "Slide both clamps back from the pump. Avoid the sharp edges.",
+      "timestamp": 286.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_17_detach-the-hoses",
+      "title": "Detach the hoses",
+      "body": "Pull the hoses back off the pump outlets.",
+      "timestamp": 300.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_18_remove-the-pump",
+      "title": "Remove the pump",
+      "body": "Ease the pump out between the frame members.",
+      "timestamp": 310.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_19_position-the-pump",
+      "title": "Position the pump",
+      "body": "Seat the replacement in its original orientation.",
+      "timestamp": 326.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_20_reconnect-the-hoses",
+      "title": "Reconnect the hoses",
+      "body": "Push both hoses fully onto the pump fittings.",
+      "timestamp": 342.2,
+      "reviewed": true
+    },
+    {
+      "name": "step_21_secure-the-pump",
+      "title": "Secure the pump",
+      "body": "Refit the rubber retaining strap.",
+      "timestamp": 347.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_22_reconnect-the-pump",
+      "title": "Reconnect the pump",
+      "body": "Seat the electrical connector.",
+      "timestamp": 353.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_23_restore-clamp-positions",
+      "title": "Restore clamp positions",
+      "body": "Return the clamps to their original positions. Keep cables clear of the edges.",
+      "timestamp": 380.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_24_reconnect-the-bleed-hose",
+      "title": "Reconnect the bleed hose",
+      "body": "Push the radiator bleed hose onto the pump fitting.",
+      "timestamp": 403.6,
+      "reviewed": true
+    },
+    {
+      "name": "step_25_secure-the-bleed-hose",
+      "title": "Secure the bleed hose",
+      "body": "Return its clamp to the original position.",
+      "timestamp": 407.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_26_position-the-rear-fender",
+      "title": "Position the rear fender",
+      "body": "Guide the fender between the subframe and wheel.",
+      "timestamp": 417.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_27_torque-the-fender-bolts",
+      "title": "Torque the fender bolts",
+      "body": "Tighten all four lower rear fender bolts to **5 Nm**.",
+      "timestamp": 445.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Lower rear fender bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 Owners Manual Rev. 2 p. 63"
+    },
+    {
+      "name": "step_28_renew-the-drain-seal",
+      "title": "Renew the drain seal",
+      "body": "Fit a new copper washer to the coolant drain plug.",
+      "timestamp": 531.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_29_seal-the-drain",
+      "title": "Seal the drain",
+      "body": "Tighten the plug to **5 Nm**.",
+      "timestamp": 555.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Coolant drain plug",
+      "torque_nm": 5,
+      "torque_reference": "Stark 10.002.04 p. 4"
+    },
+    {
+      "name": "step_30_fill-the-cold-radiator",
+      "title": "Fill the cold radiator",
+      "body": "Add glycol-based coolant slowly. Let air escape until bubbles stop and coolant reaches the top.",
+      "timestamp": 587.5,
+      "reviewed": true
+    },
+    {
+      "name": "step_31_confirm-the-bleeding-method",
+      "title": "Confirm the bleeding method",
+      "body": "Stop for an approved MX 1.2 bleed procedure. The film cycles pump power.",
+      "timestamp": 611.6,
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_32_inspect-the-fill-level",
+      "title": "Inspect the fill level",
+      "body": "After bleeding, confirm the coolant reaches the top.",
+      "timestamp": 620.8,
+      "reviewed": true
+    },
+    {
+      "name": "step_33_torque-the-radiator-cap",
+      "title": "Torque the radiator cap",
+      "body": "The film specifies **7 Nm** for the cap.",
+      "timestamp": 638.0,
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Radiator cap",
+      "torque_nm": 7,
+      "torque_reference": "Video aTduBP2kUcI at 10:27"
+    },
+    {
+      "name": "step_34_position-the-skid-plate",
+      "title": "Position the skid plate",
+      "body": "Align the plate with the battery mounts.",
+      "timestamp": 647.4,
+      "reviewed": true
+    },
+    {
+      "name": "step_35_torque-the-four-skid-plate-bolts",
+      "title": "Torque the four skid plate bolts",
+      "body": "Tighten the bolts to **15 Nm**.",
+      "timestamp": 696.2,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Skid plate bolts",
+      "torque_nm": 15,
+      "torque_reference": "Stark 05.041.01 p. 4 and MX 1.2 Owners Manual Rev. 2 p. 64"
+    },
+    {
+      "name": "step_36_fit-the-spoiler-assembly",
+      "title": "Fit the spoiler assembly",
+      "body": "Slide the assembly forward and down until seated.",
+      "timestamp": 724.9,
+      "reviewed": true
+    },
+    {
+      "name": "step_37_torque-the-four-front-bolts",
+      "title": "Torque the four front bolts",
+      "body": "Tighten the four fasteners to **5 Nm**.",
+      "timestamp": 742.1,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler front bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    },
+    {
+      "name": "step_38_hold-rear-seat-base-torque",
+      "title": "Hold rear seat base torque",
+      "body": "Confirm the rear center bolt setting with Stark before tightening.",
+      "timestamp": 781.0,
+      "reviewed": true
+    },
+    {
+      "name": "step_39_torque-the-upper-side-fasteners",
+      "title": "Torque the upper side fasteners",
+      "body": "Once cleared, tighten both upper side bolts to **20 Nm**.",
+      "timestamp": 798.0,
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler upper side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 portal 01.007.02 p. 4 and Owners Manual Rev. 2 p. 64"
+    }
+  ],
+  "status": "blocked",
+  "source_sha256": "60d63472c7013dc62496f2e2b28f7a9aacfb8d0bbbb80a9cf6e18fca7c56ab03",
+  "preparation": [
+    "BLOCKED. Confirm the pump access method, bleed procedure and rear center torque before work.",
+    "Trained technicians only. Secure the bike, switch it off, disconnect the charger and let the system cool completely.",
+    "Wear eye and hand protection. Prepare a catch pan, fresh drain washer and glycol-based coolant."
+  ],
+  "critical_checks": [
+    "Inspect hose seating, clamp clearance and coolant level. Confirm smooth pump operation and no leaks."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. Stark 10.003.01 pp. 3-4 requires subframe removal and refit. Video aTduBP2kUcI at 03:16 removes only the rear fender. Confirm fender side hardware visible at 08:13. Stark 10.002.04 pp. 4-6 fits the skid plate before filling and links MX-only 10.003.05 for bleeding. Video fills and cycles power before fitting the plate. Confirm MX 1.2 sequence and bleed procedure.",
+  "review_blockers": [
+    "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. Stark 10.003.01 pp. 3-4 requires subframe removal and refit. Video aTduBP2kUcI at 03:16 removes only the rear fender. Confirm fender side hardware visible at 08:13. Stark 10.002.04 pp. 4-6 fits the skid plate before filling and links MX-only 10.003.05 for bleeding. Video fills and cycles power before fitting the plate. Confirm MX 1.2 sequence and bleed procedure."
+  ]
+}

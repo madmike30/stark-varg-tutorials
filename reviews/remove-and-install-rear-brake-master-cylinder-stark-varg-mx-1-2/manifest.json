@@ -1,0 +1,199 @@
+{
+  "slug": "remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=_zuf6jAthuo",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Rear brake master cylinder evidence - blocked - MX 1.2",
+  "source_sha256": "7ce9535a9514965430c2478df9fb994a2fe876583457677438caafcee496cab4",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "The caption at 06:43 refers to the front caliper and a hand lever in a rear foot brake procedure. The recording cannot establish a safe bleeding sequence."
+  ],
+  "critical_checks": [
+    "Do not use this timeline for brake service. Resolve the hydraulic circuit, fittings, fluid and bleed procedure before any functional test."
+  ],
+  "frames": [
+    {
+      "name": "step_01_bleeder-cover",
+      "timestamp": 13.0,
+      "title": "Bleeder cover",
+      "body": "The technician lifts the rubber protector from the rear bleed screw.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=62"
+        }
+      ]
+    },
+    {
+      "name": "step_02_drain-connection",
+      "timestamp": 21.2,
+      "title": "Drain connection",
+      "body": "The caption describes the wrench and drain hose. The shot is on the pedal side.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_03_fluid-drainage",
+      "timestamp": 33.76,
+      "title": "Fluid drainage",
+      "body": "The bottle receives fluid from the rear caliper.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_drain-hose-removal",
+      "timestamp": 48.92,
+      "title": "Drain hose removal",
+      "body": "The technician disconnects the collection hose.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_reservoir-cap",
+      "timestamp": 66.0,
+      "title": "Reservoir cap",
+      "body": "The cap is removed above the rear master cylinder.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_hose-connection",
+      "timestamp": 128.08,
+      "title": "Hose connection",
+      "body": "The banjo bolt comes out. The caption calls for discarding both copper washers.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_pedal-linkage",
+      "timestamp": 151.0,
+      "title": "Pedal linkage",
+      "body": "The linkage bolt is released. The spring and spring housing must be retained.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_cylinder-bracket",
+      "timestamp": 179.76,
+      "title": "Cylinder bracket",
+      "body": "The technician removes both mounting bolts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_cylinder-removal",
+      "timestamp": 214.44,
+      "title": "Cylinder removal",
+      "body": "The rear cylinder is shown away from its mounting point.",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_cylinder-refitting",
+      "timestamp": 268.4,
+      "title": "Cylinder refitting",
+      "body": "The caption identifies thread locker on both bracket fasteners.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_bracket-tightening",
+      "timestamp": 277.08,
+      "title": "Bracket tightening",
+      "body": "The cylinder bracket fasteners are distinct from the hydraulic fitting.",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_spring-and-pushrod",
+      "timestamp": 316.68,
+      "title": "Spring and pushrod",
+      "body": "The spring and housing return around the pushrod.",
+      "reviewed": true
+    },
+    {
+      "name": "step_13_link-bolt",
+      "timestamp": 335.04,
+      "title": "Link bolt",
+      "body": "The driver engages the pedal link.",
+      "reviewed": true
+    },
+    {
+      "name": "step_14_banjo-fitting",
+      "timestamp": 363.28,
+      "title": "Banjo fitting",
+      "body": "The caption requires fresh copper washers on both sides and hose clearance from the right plate.",
+      "reviewed": true
+    },
+    {
+      "name": "step_15_rear-bleeder-connection",
+      "timestamp": 387.56,
+      "title": "Rear bleeder connection",
+      "body": "The collection hose returns to the rear caliper.",
+      "reviewed": true
+    },
+    {
+      "name": "step_16_fluid-addition",
+      "timestamp": 399.8,
+      "title": "Fluid addition",
+      "body": "The operator fills the rear reservoir.",
+      "reviewed": true
+    },
+    {
+      "name": "step_17_conflicting-bleeding-instruction",
+      "timestamp": 408.04,
+      "title": "Conflicting bleeding instruction",
+      "body": "The written instruction names the front circuit despite the rear hardware. No bleed sequence is approved.",
+      "reviewed": true
+    },
+    {
+      "name": "step_18_reservoir-monitoring",
+      "timestamp": 441.04,
+      "title": "Reservoir monitoring",
+      "body": "The technician replenishes fluid during the filmed sequence.",
+      "reviewed": true
+    },
+    {
+      "name": "step_19_reservoir-closing",
+      "timestamp": 493.24,
+      "title": "Reservoir closing",
+      "body": "The reservoir cap is secured.",
+      "reviewed": true
+    },
+    {
+      "name": "step_20_rear-bleeder-cleanup",
+      "timestamp": 524.32,
+      "title": "Rear bleeder cleanup",
+      "body": "The operator removes the hose and cleans the rear fitting.",
+      "reviewed": true
+    },
+    {
+      "name": "step_21_protector-fitting",
+      "timestamp": 545.0,
+      "title": "Protector fitting",
+      "body": "The rubber cap returns to the rear bleed screw.",
+      "reviewed": true
+    },
+    {
+      "name": "step_22_final-cleaning",
+      "timestamp": 565.0,
+      "title": "Final cleaning",
+      "body": "The caption calls for a brake test. A successful result is not established.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Front caliper bleed cue at 06:43 conflicts with rear foot brake circuit."
+}

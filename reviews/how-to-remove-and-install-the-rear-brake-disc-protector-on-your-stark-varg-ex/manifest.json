@@ -1,0 +1,66 @@
+{
+  "slug": "how-to-remove-and-install-the-rear-brake-disc-protector-on-your-stark-varg-ex",
+  "source_sha256": "01e4d412c67e23763553c44450c75887a37d0c9eb26e10e350a80f898f8a9166",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "No dedicated EX rear disc protector fastener value in the portal or the owner manual pp. 68\u201370. Brake disc bolts are different hardware. Verify carrier alignment and retention before drafting.",
+  "title": "How to remove and install the Rear Brake Disc Protector",
+  "applicable_models": [
+    "EX"
+  ],
+  "source_family": "EX",
+  "video_url": "https://www.youtube.com/watch?v=SSy8KthLilc",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 22,
+      "title": "Rear axle"
+    },
+    {
+      "timestamp": 44,
+      "title": "Wheel clear"
+    },
+    {
+      "timestamp": 66,
+      "title": "Rear caliper"
+    },
+    {
+      "timestamp": 88,
+      "title": "Protector on workbench"
+    },
+    {
+      "timestamp": 132,
+      "title": "Carrier separated"
+    },
+    {
+      "timestamp": 154,
+      "title": "Protector placement"
+    },
+    {
+      "timestamp": 176,
+      "title": "Carrier hardware"
+    },
+    {
+      "timestamp": 243,
+      "title": "Assembly returned to mount"
+    },
+    {
+      "timestamp": 265,
+      "title": "Rear caliper position"
+    },
+    {
+      "timestamp": 309,
+      "title": "Wheel returned"
+    },
+    {
+      "timestamp": 331,
+      "title": "Axle adjuster"
+    },
+    {
+      "timestamp": 353,
+      "title": "Axle end"
+    }
+  ]
+}

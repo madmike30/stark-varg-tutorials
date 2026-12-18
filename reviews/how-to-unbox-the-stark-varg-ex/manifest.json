@@ -1,0 +1,212 @@
+{
+  "slug": "how-to-unbox-the-stark-varg-ex",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-unbox-the-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "EX",
+  "applicability_label": "EX",
+  "applicable_models": [
+    "EX"
+  ],
+  "playlist_title": "Stark VARG EX Tutorials",
+  "video_url": "https://www.youtube.com/watch?v=nBx43Dxl2og",
+  "source_scope": "Sampled visual chapter references only. No audio or timed text track in this copy. No assembly or roadworthiness approval.",
+  "status": "blocked",
+  "publication_blocked": true,
+  "block_reason": "The VARG EX manual refers to the assembly video. The sampled frames do not establish each fastener and sequence against the torque tables on pp. 68-70.",
+  "title": "DRAFT - Unboxing chapter references - EX",
+  "source_sha256": "a42ed0dab1b38a54eb80d98711e13c613d094829908a1b0e437582c00517c89e",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=54",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+    "https://starkfuture.com/manuals/assembly-instructions"
+  ],
+  "preparation": [
+    "Visual chapter index only. Not approved for assembly.",
+    "VARG EX owner manual p. 54 directs the owner to the carton QR code for assembly. Tools are included."
+  ],
+  "critical_checks": [
+    "Confirm model-specific fasteners, torques, brake setup and pre-ride checks before issuing instructions."
+  ],
+  "frames": [
+    {
+      "name": "step_01_shipping-carton",
+      "timestamp": 6.2,
+      "title": "Shipping carton",
+      "body": "The EX arrives boxed on its pallet.",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=54"
+        }
+      ]
+    },
+    {
+      "name": "step_02_fork-restraints",
+      "timestamp": 82.96,
+      "title": "Fork restraints",
+      "body": "The lower fork legs are wrapped and secured to the front support.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_03_protective-wrapping",
+      "timestamp": 160.16,
+      "title": "Protective wrapping",
+      "body": "The left side panel is exposed as the foam comes off.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_bar-controls",
+      "timestamp": 235.48,
+      "title": "Bar controls",
+      "body": "The brake assembly is shown at the handlebar.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_central-mount",
+      "timestamp": 314.16,
+      "title": "Central mount",
+      "body": "A close-up shows the central holder between the cables.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_06_connector-routing",
+      "timestamp": 349.36,
+      "title": "Connector routing",
+      "body": "The wiring passes under the central holder.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_07_rear-restraint",
+      "timestamp": 424.4,
+      "title": "Rear restraint",
+      "body": "The rear wheel remains on the pallet as the tie is released.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_08_stand-assembly",
+      "timestamp": 458.36,
+      "title": "Stand assembly",
+      "body": "The stand components are shown beside the pallet.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_09_handguards",
+      "timestamp": 540.88,
+      "title": "Handguards",
+      "body": "The camera shows the underside of the white handguard and its bracket.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_10_guard-spacer",
+      "timestamp": 616.56,
+      "title": "Guard spacer",
+      "body": "A sleeve sits between the upper and lower mounting points.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_11_front-wheel",
+      "timestamp": 730.68,
+      "title": "Front wheel",
+      "body": "A wrench engages the axle end beside the front brake disc.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_12_side-stand",
+      "timestamp": 766.64,
+      "title": "Side stand",
+      "body": "The close-up shows the stand spring and pivot beside the footrest.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_13_front-indicators",
+      "timestamp": 844.6,
+      "title": "Front indicators",
+      "body": "A loose indicator and its lead are shown in front of the forks.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_14_light-connectors",
+      "timestamp": 920.72,
+      "title": "Light connectors",
+      "body": "The wiring connectors are shown behind the white front panel.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_15_rear-carrier",
+      "timestamp": 992.32,
+      "title": "Rear carrier",
+      "body": "The black rear assembly is shown on the bench with the indicator stalks.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_16_rear-wiring",
+      "timestamp": 1069.52,
+      "title": "Rear wiring",
+      "body": "The connectors are grouped under the rear panel.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_17_plate-support",
+      "timestamp": 1143.0,
+      "title": "Plate support",
+      "body": "The metal support is held against the underside of the rear carrier.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_18_handlebar-accessory",
+      "timestamp": 1221.24,
+      "title": "Handlebar accessory",
+      "body": "The camera returns to the mounting hardware beside the grip.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_19_side-reflector",
+      "timestamp": 1258.84,
+      "title": "Side reflector",
+      "body": "The orange reflector is shown under the side panel.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_20_chain-guard",
+      "timestamp": 1299.8,
+      "title": "Chain guard",
+      "body": "The black guard runs above the chain along the swingarm.",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_21_cockpit-overview",
+      "timestamp": 1337.32,
+      "title": "Cockpit overview",
+      "body": "The final view shows the handlebar and central holder.",
+      "reviewed": true,
+      "reference_view": true
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-radiator-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Radiator - Stark VARG MX 1.2",
+  "source_sha256": "9511e5a66fddd0e86b93b8010f4b9990d187167144e5086dde5acc8ba8504bdf",
+  "video_url": "https://www.youtube.com/watch?v=NoN5L__G2m8",
+  "pdf_output": "output/pdf/remove-and-install-radiator-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 14,
+      "name": "step_01_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Support the panel while freeing the side mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 8.0
+    },
+    {
+      "timestamp": 32,
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 30.0
+    },
+    {
+      "timestamp": 40,
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both front spoiler mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 35.0
+    },
+    {
+      "timestamp": 73,
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide the complete unit backward to free it.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 84,
+      "name": "step_05_remove-all-four-skid-plate-screws",
+      "title": "Remove all four skid plate screws",
+      "body": "Support the plate as the screws come free.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "caption_start": 78.0
+    },
+    {
+      "timestamp": 118,
+      "name": "step_06_lower-the-skid-plate",
+      "title": "Lower the skid plate",
+      "body": "Move it clear of the battery.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "caption_start": 117.0
+    },
+    {
+      "timestamp": 127,
+      "name": "step_07_position-a-drain-container",
+      "title": "Position a drain container",
+      "body": "Place it under the coolant drain.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 125.0
+    },
+    {
+      "timestamp": 139,
+      "name": "step_08_remove-the-drain-plug",
+      "title": "Remove the drain plug",
+      "body": "Confirm the system is cold first.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 132.0
+    },
+    {
+      "timestamp": 159,
+      "name": "step_09_discard-the-copper-washer",
+      "title": "Discard the copper washer",
+      "body": "The used seal must not be reused.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 132.0
+    },
+    {
+      "timestamp": 169,
+      "name": "step_10_loosen-the-radiator-cap",
+      "title": "Loosen the radiator cap",
+      "body": "Never open a hot or pressurized system.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "caption_start": 168.0
+    },
+    {
+      "timestamp": 177,
+      "name": "step_11_wait-for-drainage-to-stop",
+      "title": "Wait for drainage to stop",
+      "body": "Collect the coolant for appropriate disposal.",
+      "section": "Drain coolant",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.51,
+        "y": 0.67,
+        "label": "Catch container"
+      },
+      "caption_start": 168.0
+    },
+    {
+      "timestamp": 201,
+      "name": "step_12_remove-the-four-fender-bolts",
+      "title": "Remove the four fender bolts",
+      "body": "Support the fender as the last bolt comes out.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 196.0
+    },
+    {
+      "timestamp": 233,
+      "name": "step_13_withdraw-the-rear-fender",
+      "title": "Withdraw the rear fender",
+      "body": "Guide it clear of the subframe and wheel.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 230.0
+    },
+    {
+      "timestamp": 250,
+      "name": "step_14_release-the-bleed-hose-clamp",
+      "title": "Release the bleed hose clamp",
+      "body": "Keep fingers clear of sharp clamp edges.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 247.0
+    },
+    {
+      "timestamp": 264,
+      "name": "step_15_disconnect-the-fan",
+      "title": "Disconnect the fan",
+      "body": "Release its plug from the subframe holder.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 260.0
+    },
+    {
+      "timestamp": 277,
+      "name": "step_16_move-the-hose-clamps-back",
+      "title": "Move the hose clamps back",
+      "body": "Slide the clamps away from their seats.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 272.0
+    },
+    {
+      "timestamp": 298,
+      "name": "step_17_release-the-pump-strap",
+      "title": "Release the pump strap",
+      "body": "Support the pump as the strap comes off.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 295.0
+    },
+    {
+      "timestamp": 308,
+      "name": "step_18_detach-the-radiator-hoses",
+      "title": "Detach the radiator hoses",
+      "body": "Pull the hoses back, clear of the clamps.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 300.0
+    },
+    {
+      "timestamp": 321,
+      "name": "step_19_remove-the-radiator-bolts",
+      "title": "Remove the radiator bolts",
+      "body": "Support the assembly. Confirm whether the subframe must first come off.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "caption_start": 318.0
+    },
+    {
+      "timestamp": 370,
+      "name": "step_20_withdraw-the-radiator",
+      "title": "Withdraw the radiator",
+      "body": "The film shows an in-place approach. Confirm applicability before proceeding.",
+      "section": "Radiator removal",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 365.0
+    },
+    {
+      "timestamp": 385,
+      "name": "step_21_position-the-radiator",
+      "title": "Position the radiator",
+      "body": "Check that no wiring is trapped.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 383.0
+    },
+    {
+      "timestamp": 415,
+      "name": "step_22_review-radiator-bolt-torque",
+      "title": "Review radiator bolt torque",
+      "body": "The three bolts are listed at **5 Nm**.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Radiator bolts",
+      "torque_nm": 5,
+      "torque_reference": "10.010.01, p. 4",
+      "caption_start": 410.0
+    },
+    {
+      "timestamp": 457,
+      "name": "step_23_connect-the-bleed-hose",
+      "title": "Connect the bleed hose",
+      "body": "Seat the small hose at the water pump.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 454.0
+    },
+    {
+      "timestamp": 463,
+      "name": "step_24_seat-the-radiator-hoses",
+      "title": "Seat the radiator hoses",
+      "body": "Keep clear of the sharp clamp edges.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 460.0
+    },
+    {
+      "timestamp": 469,
+      "name": "step_25_reattach-the-pump-strap",
+      "title": "Reattach the pump strap",
+      "body": "Check that the rubber strap sits in its groove.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 468.0
+    },
+    {
+      "timestamp": 511,
+      "name": "step_26_secure-the-bleed-hose-clamp",
+      "title": "Secure the bleed hose clamp",
+      "body": "Check the clamp location on the smaller hose.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 505.0
+    },
+    {
+      "timestamp": 522,
+      "name": "step_27_return-the-main-hose-clamps",
+      "title": "Return the main hose clamps",
+      "body": "Keep wires away from clamp edges.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 515.0
+    },
+    {
+      "timestamp": 544,
+      "name": "step_28_connect-and-retain-the-fan-plug",
+      "title": "Connect and retain the fan plug",
+      "body": "Seat the plug in its subframe bracket.",
+      "section": "Radiator installation",
+      "reviewed": true,
+      "caption_start": 542.0
+    },
+    {
+      "timestamp": 557,
+      "name": "step_29_position-the-rear-fender",
+      "title": "Position the rear fender",
+      "body": "Slide the fender above the tire and align the holes.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "caption_start": 550.0
+    },
+    {
+      "timestamp": 629,
+      "name": "step_30_verify-all-four-bolt-positions",
+      "title": "Verify all four bolt positions",
+      "body": "The owner manual lists lower bolts only. Confirm the upper bolt specification.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "torque_source": "unresolved"
+    },
+    {
+      "timestamp": 674,
+      "name": "step_31_fit-a-new-drain-washer",
+      "title": "Fit a new drain washer",
+      "body": "The copper washer is obscured by the operator.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 667.0
+    },
+    {
+      "timestamp": 683,
+      "name": "step_32_review-drain-plug-torque",
+      "title": "Review drain plug torque",
+      "body": "The coolant drain plug is specified at **5 Nm**.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Coolant drain plug",
+      "torque_nm": 5,
+      "torque_reference": "10.002.04, p. 4",
+      "caption_start": 667.0
+    },
+    {
+      "timestamp": 727,
+      "name": "step_33_fill-the-radiator",
+      "title": "Fill the radiator",
+      "body": "Use approved glycol-based coolant and allow trapped air to escape.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "caption_start": 720.0
+    },
+    {
+      "timestamp": 757,
+      "name": "step_34_stop-for-the-bleeding-procedure",
+      "title": "Stop for the bleeding procedure",
+      "body": "Obtain the specified bleed procedure before powering the pump. Confirm normal operation and check for leaks.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 743.0
+    },
+    {
+      "timestamp": 771,
+      "name": "step_35_verify-the-radiator-cap-setting",
+      "title": "Verify the radiator cap setting",
+      "body": "The caption gives **7 Nm**. No matching value was found in the linked cooling procedure.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Radiator cap",
+      "torque_nm": 7,
+      "torque_reference": "Stark video caption 765 s",
+      "caption_start": 765.0
+    },
+    {
+      "timestamp": 785,
+      "name": "step_36_align-the-skid-plate",
+      "title": "Align the skid plate",
+      "body": "Match all four mounting holes.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "caption_start": 781.0
+    },
+    {
+      "timestamp": 817,
+      "name": "step_37_tighten-the-four-plate-bolts",
+      "title": "Tighten the four plate bolts",
+      "body": "The manual and 05.041.01 agree on **15 Nm**.",
+      "section": "Coolant review",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Skid plate bolts",
+      "torque_nm": 15,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 790.0
+    },
+    {
+      "timestamp": 859,
+      "name": "step_38_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 855.0
+    },
+    {
+      "timestamp": 870,
+      "name": "step_39_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 865.0
+    },
+    {
+      "timestamp": 924,
+      "name": "step_40_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 913.0
+    },
+    {
+      "timestamp": 939,
+      "name": "step_41_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "Only work on a cold system. TRX 45, 25 and 30, drain container, new copper washer and approved coolant per 10.002.04. Confirm clamp tools. Use the side stand if fitted or a second person for skid plate work."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. Cooling assembly document 10.010.01 calls for subframe removal. Film shows in-place work. Bleeding procedure 10.003.05 not indexed. Verify radiator cap torque, purge sequence and pump operation."
+}

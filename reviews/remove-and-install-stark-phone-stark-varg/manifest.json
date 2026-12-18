@@ -22,10 +22,10 @@
   "frames": [
     {
       "timestamp": 7.6,
-      "name": "step_01_press-the-release-lever",
-      "title": "Press the release lever",
-      "body": "Press the lever down at the right end of the docking station.",
-      "section": "Phone removal",
+      "name": "step_01_release-the-phone",
+      "title": "Release the phone",
+      "body": "Press the release lever and lift the phone clear of the dock.",
+      "section": "Removal",
       "reviewed": true,
       "annotation": {
         "x": 0.57,
@@ -34,24 +34,11 @@
       }
     },
     {
-      "timestamp": 8,
-      "name": "step_02_lift-the-phone-out",
-      "title": "Lift the phone out",
-      "body": "Lift the released end and take the phone clear of the cradle.",
-      "section": "Phone removal",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.39,
-        "y": 0.45,
-        "label": "Phone"
-      }
-    },
-    {
       "timestamp": 18.7,
-      "name": "step_03_insert-the-left-edge-first",
-      "title": "Insert the left edge first",
-      "body": "Engage the left side of the phone in the docking station first.",
-      "section": "Phone installation",
+      "name": "step_02_fit-the-left-edge-first",
+      "title": "Fit the left edge first",
+      "body": "Press the phone into the dock until it seats securely.",
+      "section": "Installation",
       "reviewed": true,
       "annotation": {
         "x": 0.39,
@@ -60,24 +47,11 @@
       }
     },
     {
-      "timestamp": 19.5,
-      "name": "step_04_press-the-phone-into-place",
-      "title": "Press the phone into place",
-      "body": "Gently press down on the free side to engage the lock.",
-      "section": "Phone installation",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.55,
-        "y": 0.47,
-        "label": "Locking end"
-      }
-    },
-    {
       "timestamp": 21.5,
-      "name": "step_05_check-that-the-phone-is-secure",
+      "name": "step_03_check-that-the-phone-is-secure",
       "title": "Check that the phone is secure",
       "body": "Confirm the phone is retained before operating the bike. The view shows the seated phone only.",
-      "section": "Phone installation",
+      "section": "Installation",
       "reviewed": true,
       "reference_view": true
     }

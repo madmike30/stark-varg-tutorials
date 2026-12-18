@@ -1,0 +1,403 @@
+{
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "status": "blocked",
+  "slug": "remove-and-install-subframe-stark-varg-mx-1-2",
+  "title": "DRAFT - Remove and Install Subframe - Stark VARG MX 1.2",
+  "source_sha256": "cf6abda856ddc22b4494bbed3aa92f24a3d5bed101780717e6fe7b3e2c756044",
+  "video_url": "https://www.youtube.com/watch?v=BqxuHpaQHlE",
+  "pdf_output": "output/pdf/remove-and-install-subframe-stark-varg-mx-1-2.pdf",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.022.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.010.01_EN.pdf"
+  ],
+  "frames": [
+    {
+      "timestamp": 11,
+      "name": "step_01_remove-both-side-bolts",
+      "title": "Remove both side bolts",
+      "body": "Support the panel while freeing the side mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 7.0
+    },
+    {
+      "timestamp": 33,
+      "name": "step_02_remove-the-rear-center-bolt",
+      "title": "Remove the rear center bolt",
+      "body": "Reach under the rear fender to release the seat base.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 28.0
+    },
+    {
+      "timestamp": 55,
+      "name": "step_03_remove-the-four-front-bolts",
+      "title": "Remove the four front bolts",
+      "body": "Release both front spoiler mounts.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 35.0
+    },
+    {
+      "timestamp": 74,
+      "name": "step_04_lift-off-the-spoiler-assembly",
+      "title": "Lift off the spoiler assembly",
+      "body": "Slide the complete unit backward to free it.",
+      "section": "Remove bodywork",
+      "reviewed": true,
+      "caption_start": 70.0
+    },
+    {
+      "timestamp": 100,
+      "name": "step_05_remove-the-four-fender-bolts",
+      "title": "Remove the four fender bolts",
+      "body": "Support the fender as the last bolt comes out.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 79.0
+    },
+    {
+      "timestamp": 118,
+      "name": "step_06_withdraw-the-rear-fender",
+      "title": "Withdraw the rear fender",
+      "body": "Guide it clear of the subframe and wheel.",
+      "section": "Rear fender removal",
+      "reviewed": true,
+      "caption_start": 116.0
+    },
+    {
+      "timestamp": 131,
+      "name": "step_07_fan-connector-bracket-removal",
+      "title": "Fan connector bracket removal",
+      "body": "The bracket is released from the subframe.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 125.0
+    },
+    {
+      "timestamp": 151,
+      "name": "step_08_cable-holder-removal",
+      "title": "Cable holder removal",
+      "body": "The cable retainer is obscured.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 142.0
+    },
+    {
+      "timestamp": 175,
+      "name": "step_09_radiator-bolt-removal",
+      "title": "Radiator bolt removal",
+      "body": "Three mounting bolts retain the radiator.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 161.0
+    },
+    {
+      "timestamp": 204,
+      "name": "step_10_radiator-bushing-removal",
+      "title": "Radiator bushing removal",
+      "body": "The bushings come out separately.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 161.0
+    },
+    {
+      "timestamp": 223,
+      "name": "step_11_breather-strap-removal",
+      "title": "Breather strap removal",
+      "body": "The straps release the breather hose.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 213.0
+    },
+    {
+      "timestamp": 239,
+      "name": "step_12_lower-shock-nut-removal",
+      "title": "Lower shock nut removal",
+      "body": "The tool reaches the lower linkage.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 230.0
+    },
+    {
+      "timestamp": 249,
+      "name": "step_13_lower-shaft-withdrawal",
+      "title": "Lower shaft withdrawal",
+      "body": "The rear wheel needs support during removal and lowering.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 245.0
+    },
+    {
+      "timestamp": 264,
+      "name": "step_14_upper-shock-nut-removal",
+      "title": "Upper shock nut removal",
+      "body": "The fastener is inside the top mount.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 254.0
+    },
+    {
+      "timestamp": 273,
+      "name": "step_15_upper-shaft-withdrawal",
+      "title": "Upper shaft withdrawal",
+      "body": "The shaft passes through the subframe.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 270.0
+    },
+    {
+      "timestamp": 280,
+      "name": "step_16_subframe-removal",
+      "title": "Subframe removal",
+      "body": "The frame lifts clear with the radiator left on the bike.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 279.0
+    },
+    {
+      "timestamp": 288,
+      "name": "step_17_bushing-removal",
+      "title": "Bushing removal",
+      "body": "The inserts separate from the subframe.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "caption_start": 283.0
+    },
+    {
+      "timestamp": 290,
+      "name": "step_18_silent-block-removal",
+      "title": "Silent block removal",
+      "body": "The caption identifies the rubber mounts. Separation is hidden.",
+      "section": "Subframe removal observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 283.0
+    },
+    {
+      "timestamp": 310,
+      "name": "step_19_seat-the-silent-blocks",
+      "title": "Seat the silent blocks",
+      "body": "Check the rubber mounts are fully seated.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 303.0
+    },
+    {
+      "timestamp": 329,
+      "name": "step_20_insert-the-bushings",
+      "title": "Insert the bushings",
+      "body": "Align each sleeve with its rubber mount.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 303.0
+    },
+    {
+      "timestamp": 347,
+      "name": "step_21_position-the-subframe",
+      "title": "Position the subframe",
+      "body": "Keep wiring and hoses clear of the frame.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 342.0
+    },
+    {
+      "timestamp": 362,
+      "name": "step_22_fit-the-upper-shaft",
+      "title": "Fit the upper shaft",
+      "body": "Confirm it seats through the shock and subframe.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 355.0
+    },
+    {
+      "timestamp": 374,
+      "name": "step_23_review-the-upper-shock-setting",
+      "title": "Review the upper shock setting",
+      "body": "The owner manual lists **40 Nm**. Resolve suspension loading first.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Upper shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 370.0
+    },
+    {
+      "timestamp": 386,
+      "name": "step_24_align-the-lower-shaft",
+      "title": "Align the lower shaft",
+      "body": "Support the wheel while aligning the rocker and shock.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 378.0
+    },
+    {
+      "timestamp": 413,
+      "name": "step_25_review-the-lower-shock-setting",
+      "title": "Review the lower shock setting",
+      "body": "The owner manual lists **40 Nm**. Confirm suspension loading.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "manual",
+      "component": "Lower shock nut",
+      "torque_nm": 40,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 63",
+      "caption_start": 398.0
+    },
+    {
+      "timestamp": 452,
+      "name": "step_26_refit-radiator-bushings",
+      "title": "Refit radiator bushings",
+      "body": "The film shows the radiator retained inside the bike.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "reference_view": true,
+      "caption_start": 433.0
+    },
+    {
+      "timestamp": 498,
+      "name": "step_27_tighten-the-radiator-bolts",
+      "title": "Tighten the radiator bolts",
+      "body": "All three are listed at **5 Nm**.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Radiator bolts",
+      "torque_nm": 5,
+      "torque_reference": "10.010.01, p. 4"
+    },
+    {
+      "timestamp": 534,
+      "name": "step_28_check-the-fan-bracket-fixing",
+      "title": "Check the fan bracket fixing",
+      "body": "Video only. The bracket bolt is shown at **5 Nm**.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Fan connector bracket",
+      "torque_nm": 5,
+      "torque_reference": "Stark video caption 523 s",
+      "caption_start": 523.0
+    },
+    {
+      "timestamp": 555,
+      "name": "step_29_check-the-cable-holder-fixing",
+      "title": "Check the cable holder fixing",
+      "body": "Video only. The holder bolt is shown at **5 Nm**.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "torque_source": "video",
+      "component": "Cable holder bolt",
+      "torque_nm": 5,
+      "torque_reference": "Stark video caption 542 s",
+      "caption_start": 542.0
+    },
+    {
+      "timestamp": 585,
+      "name": "step_30_secure-the-breather-hose",
+      "title": "Secure the breather hose",
+      "body": "Locate the rubber straps around the subframe.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 568.0
+    },
+    {
+      "timestamp": 614,
+      "name": "step_31_check-harness-retention",
+      "title": "Check harness retention",
+      "body": "Keep the harness supported and clear of pinch points.",
+      "section": "Subframe installation observations",
+      "reviewed": true,
+      "caption_start": 568.0
+    },
+    {
+      "timestamp": 629,
+      "name": "step_32_position-the-rear-fender",
+      "title": "Position the rear fender",
+      "body": "Slide the fender above the tire and align the holes.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "caption_start": 625.0
+    },
+    {
+      "timestamp": 680,
+      "name": "step_33_verify-all-four-bolt-positions",
+      "title": "Verify all four bolt positions",
+      "body": "The owner manual lists lower bolts only. Confirm the upper bolt specification.",
+      "section": "Rear fender installation",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 635.0
+    },
+    {
+      "timestamp": 714,
+      "name": "step_34_seat-the-spoiler-assembly",
+      "title": "Seat the spoiler assembly",
+      "body": "Slide it forward and down. Keep wiring clear.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "caption_start": 708.0
+    },
+    {
+      "timestamp": 738,
+      "name": "step_35_tighten-the-four-front-bolts",
+      "title": "Tighten the four front bolts",
+      "body": "Set each front fastener to **5 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Front spoiler bolts",
+      "torque_nm": 5,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
+      "caption_start": 720.0
+    },
+    {
+      "timestamp": 779,
+      "name": "step_36_stop-at-the-rear-center-bolt",
+      "title": "Stop at the rear center bolt",
+      "body": "Confirm the correct seat base specification with Stark.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "caption_start": 770.0
+    },
+    {
+      "timestamp": 804,
+      "name": "step_37_review-the-side-mount-setting",
+      "title": "Review the side mount setting",
+      "body": "Both side bolts are listed at **20 Nm**.",
+      "section": "Refit bodywork",
+      "reviewed": true,
+      "torque_source": "manual",
+      "component": "Spoiler side bolts",
+      "torque_nm": 20,
+      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+    }
+  ],
+  "preparation": [
+    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
+    "High voltage components require qualified personnel. Confirm correct procedure and electrical isolation with Stark. 05.022.01 lists HEX 13, special pliers, grease and tools for linked operations."
+  ],
+  "critical_checks": [
+    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
+  ],
+  "publication_blocked": true,
+  "block_reason": "Rear center fastener conflict. MX 1.2 owner manual p. 64 and film show 10 Nm. The PDF indexed under 01.007.02 has internal 01.007.01 markings and specifies 8 Nm on p. 4. The shock PDF 08.058.01 has water pump page headers and calls for tightening with weight on the bike. The film shows the bike on a stand. Confirm support and loading. 05.022.01 calls for draining coolant and disconnecting charging port power, CAN, pump and fan. The film releases radiator mounts instead. Electrical isolation, variant and installation sequence need confirmation."
+}

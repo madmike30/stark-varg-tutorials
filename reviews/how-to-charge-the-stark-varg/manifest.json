@@ -24,165 +24,104 @@
       "body": "Balance the bike on the skid plate on the charger stand. This is a view of the setup from the side.",
       "timestamp": 5.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Connect"
     },
     {
-      "name": "step_02_lift-the-cap-lever",
-      "title": "Lift the cap lever",
-      "body": "Lift the small lever on the charging port cap under the seat panel.",
-      "timestamp": 13.5,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.513,
-        "y": 0.494,
-        "label": "Cap lever"
-      }
-    },
-    {
-      "name": "step_03_unlock-the-cap",
-      "title": "Unlock the cap",
-      "body": "Turn the cap one quarter turn counterclockwise as directed on page 65. The hand obscures the rotation.",
+      "name": "step_02_remove-the-charging-cap",
+      "title": "Remove the charging cap",
+      "body": "Lift the lever, turn the cap a quarter turn counterclockwise and pull it out.",
       "timestamp": 15.4,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Connect"
     },
     {
-      "name": "step_04_remove-the-cap",
-      "title": "Remove the cap",
-      "body": "Pull the unlocked cap clear of the port.",
-      "timestamp": 16.2,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_open-the-charger-box",
-      "title": "Open the charger box",
-      "body": "Lower the front cover to reach the cables.",
-      "timestamp": 5.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_free-the-power-cable",
-      "title": "Free the power cable",
-      "body": "Take the mains lead out of the box. Leave it unplugged for now.",
-      "timestamp": 8.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_07_uncoil-the-bike-lead",
-      "title": "Uncoil the bike lead",
-      "body": "Draw the remaining charging lead out of the box.",
+      "name": "step_03_uncoil-the-charger-leads",
+      "title": "Uncoil the charger leads",
+      "body": "Open the charger box. Leave the mains cable unplugged.",
       "timestamp": 11.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Connect"
     },
     {
-      "name": "step_08_insert-the-charger-plug",
-      "title": "Insert the charger plug",
-      "body": "Fit the charging connector into the bike port.",
+      "name": "step_04_connect-the-bike-first",
+      "title": "Connect the bike first",
+      "body": "Push the charging plug fully into the port and check that it is seated.",
       "timestamp": 18.7,
       "reviewed": true,
       "annotation": {
         "x": 0.56,
         "y": 0.598,
         "label": "Plug"
-      }
+      },
+      "section": "Connect"
     },
     {
-      "name": "step_09_check-the-connector",
-      "title": "Check the connector",
-      "body": "Check that the connector is seated in the port.",
-      "timestamp": 21.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.58,
-        "y": 0.59,
-        "label": "Connector"
-      }
-    },
-    {
-      "name": "step_10_connect-the-ac-supply",
+      "name": "step_05_connect-the-ac-supply",
       "title": "Connect the AC supply",
       "body": "Connect the supply cable to a suitable grounded outlet with earth leakage protection. The outlet is not shown. See page 65.",
       "timestamp": 12.4,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Connect"
     },
     {
-      "name": "step_11_start-charging-from-off",
-      "title": "Start charging from off",
-      "body": "Hold the red On/Off button until the control switch light turns blue.",
+      "name": "step_06_start-charging",
+      "title": "Start charging",
+      "body": "With the bike off, hold the red On/Off button until the indicator turns blue.",
       "timestamp": 32.0,
       "reviewed": true,
       "annotation": {
         "x": 0.272,
         "y": 0.5,
         "label": "On/Off"
-      }
+      },
+      "section": "Charge"
     },
     {
-      "name": "step_12_check-the-switch-light",
-      "title": "Check the switch light",
-      "body": "Look for steady dark blue to confirm charging without active cooling. Use the actual light as the color reference.",
-      "timestamp": 35.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_confirm-charging-on-the-display",
-      "title": "Confirm charging on the display",
-      "body": "Check for the charging indicator. The example percentage in the film is not a target.",
+      "name": "step_07_confirm-charging",
+      "title": "Confirm charging",
+      "body": "Check the charging symbol on the display. Steady dark blue means charging without active cooling.",
       "timestamp": 26.0,
       "reviewed": true,
       "annotation": {
         "x": 0.49,
         "y": 0.45,
         "label": "Charging"
-      }
+      },
+      "section": "Charge"
     },
     {
-      "name": "step_14_optional-enable-cooling",
-      "title": "Optional - enable cooling",
-      "body": "While charging, press the upper plus button until the light becomes steady light blue. This action comes from the video.",
+      "name": "step_08_optional-cooling",
+      "title": "Optional cooling",
+      "body": "Hold the plus button until the light stays light blue. Briefly press plus again to turn cooling off.",
       "timestamp": 44.8,
       "reviewed": true,
       "annotation": {
         "x": 0.249,
         "y": 0.47,
         "label": "Plus"
-      }
+      },
+      "section": "Charge"
     },
     {
-      "name": "step_15_check-the-cooling-indicator",
-      "title": "Check the cooling indicator",
-      "body": "Light blue indicates charging with cooling active. The two blue shades can look similar in this frame.",
-      "timestamp": 47.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_optional-turn-cooling-off",
-      "title": "Optional - turn cooling off",
-      "body": "To disengage cooling, briefly press the plus button as shown in the video.",
-      "timestamp": 51.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.25,
-        "y": 0.47,
-        "label": "Plus"
-      }
-    },
-    {
-      "name": "step_17_disconnect-the-bike-at-completion",
+      "name": "step_09_disconnect-the-bike-at-completion",
       "title": "Disconnect the bike at completion",
       "body": "Disconnect the charger from the bike immediately after charging. Page 63 requires this. The film shows the connector being fitted, not removed.",
       "timestamp": 29.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Disconnect"
     },
     {
-      "name": "step_18_disconnect-the-ac-supply",
+      "name": "step_10_disconnect-the-ac-supply",
       "title": "Disconnect the AC supply",
       "body": "Immediately disconnect the charger from the AC socket as well. The film shows the lead only. See page 63.",
       "timestamp": 9.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Disconnect"
     }
   ],
   "status": "draft",

@@ -24,492 +24,193 @@
   ],
   "frames": [
     {
-      "name": "step_01_locate-the-upper-plate-fastener",
-      "title": "Locate the upper plate fastener",
-      "body": "Reach down behind the front number plate with the TRX 30 driver.",
-      "timestamp": 8.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_loosen-the-number-plate-bolt",
-      "title": "Loosen the number plate bolt",
-      "body": "Unscrew the single upper mounting bolt while holding the plate.",
+      "name": "step_01_remove-the-top-number-plate-bolt",
+      "title": "Remove the top number plate bolt",
+      "body": "Hold the plate and unscrew the top bolt.",
       "timestamp": 11.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_03_remove-the-bolt",
-      "title": "Remove the bolt",
-      "body": "Take the bolt out and retain it. The edit cuts to the plate before the bolt is fully withdrawn.",
-      "timestamp": 12.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Free the brake line"
     },
     {
-      "name": "step_04_lift-the-number-plate",
-      "title": "Lift the number plate",
-      "body": "Lift the plate to free its lower mounting points from the front fender.",
+      "name": "step_02_lift-the-plate-clear",
+      "title": "Lift the plate clear",
+      "body": "Disengage the lower tabs from the fender and tip the plate forward.",
       "timestamp": 14.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Free the brake line"
     },
     {
-      "name": "step_05_move-the-plate-outward",
-      "title": "Move the plate outward",
-      "body": "Pull the plate forward just enough to reach the brake line behind it.",
-      "timestamp": 15.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_free-the-line-at-the-upper-bracket",
-      "title": "Free the line at the upper bracket",
-      "body": "Guide the brake line out of the upper retaining tab behind the plate.",
-      "timestamp": 16.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_07_clear-the-remaining-bracket",
-      "title": "Clear the remaining bracket",
-      "body": "Ease the line clear of the lower retainer. The glove partly obscures the release.",
+      "name": "step_03_release-the-brake-line",
+      "title": "Release the brake line",
+      "body": "Unclip the line from both retainers and set the plate aside.",
       "timestamp": 17.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Free the brake line"
     },
     {
-      "name": "step_08_set-the-number-plate-aside",
-      "title": "Set the number plate aside",
-      "body": "With the plate clear, leave the brake line connected to the bike.",
-      "timestamp": 18.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_09_find-the-front-brake-line-bracket",
-      "title": "Find the front brake line bracket",
-      "body": "Follow the line down to its clamp on the fork protector.",
-      "timestamp": 20.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_engage-the-bracket-screw",
-      "title": "Engage the bracket screw",
-      "body": "Seat the TRX 25 tool in the screw head while supporting the small parts.",
-      "timestamp": 21.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_loosen-the-bracket-fasteners",
-      "title": "Loosen the bracket fasteners",
-      "body": "Unscrew each bracket fastener. Take care to catch parts as they come free.",
-      "timestamp": 22.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_12_remove-the-screws",
-      "title": "Remove the screws",
-      "body": "Withdraw the loosened hardware and keep it for reassembly. Only one tool position is visible.",
+      "name": "step_04_remove-the-fork-bracket",
+      "title": "Remove the fork bracket",
+      "body": "Remove the screws and lift the bracket away from the line.",
       "timestamp": 23.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Free the brake line"
     },
     {
-      "name": "step_13_remove-the-bracket",
-      "title": "Remove the bracket",
-      "body": "Lift the bracket clear of the line without pulling on the hose.",
-      "timestamp": 24.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_loosen-the-lower-caliper-bolt",
-      "title": "Loosen the lower caliper bolt",
-      "body": "Use TRX 45 on the lower caliper mounting bolt.",
-      "timestamp": 26.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_loosen-the-upper-caliper-bolt",
-      "title": "Loosen the upper caliper bolt",
-      "body": "Loosen the upper mounting bolt while supporting the caliper.",
+      "name": "step_05_remove-both-caliper-bolts",
+      "title": "Remove both caliper bolts",
+      "body": "Support the caliper while loosening and withdrawing the bolts.",
       "timestamp": 29.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_remove-the-lower-caliper-bolt",
-      "title": "Remove the lower caliper bolt",
-      "body": "Withdraw the lower bolt.",
-      "timestamp": 32.0,
       "reviewed": true,
-      "annotation": {
-        "x": 0.583,
-        "y": 0.64,
-        "label": "Lower bolt"
-      }
+      "section": "Remove the brake"
     },
     {
-      "name": "step_17_remove-the-upper-caliper-bolt",
-      "title": "Remove the upper caliper bolt",
-      "body": "Retain the upper bolt. The edit does not clearly show its withdrawal.",
-      "timestamp": 33.2,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_18_slide-the-caliper-off-the-disc",
+      "name": "step_06_slide-the-caliper-off-the-disc",
       "title": "Slide the caliper off the disc",
-      "body": "Lift the caliper off the disc with the line connected.",
+      "body": "Keep the caliper supported without loading the hose.",
       "timestamp": 34.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_19_support-the-caliper",
-      "title": "Support the caliper",
-      "body": "Keep it supported while working on the other end of the line.",
-      "timestamp": 35.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_20_support-the-lever-and-master-cylinder",
-      "title": "Support the lever and master cylinder",
-      "body": "Hold the assembly while working on its handlebar clamp.",
-      "timestamp": 38.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_21_undo-one-clamp-bolt",
-      "title": "Undo one clamp bolt",
-      "body": "Loosen the first clamp bolt with the HEX 8 tool.",
-      "timestamp": 41.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_22_undo-the-other-clamp-bolt",
-      "title": "Undo the other clamp bolt",
-      "body": "Loosen the remaining clamp bolt, still holding the assembly.",
-      "timestamp": 42.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_23_remove-the-clamp-hardware",
-      "title": "Remove the clamp hardware",
-      "body": "Withdraw each bolt without dropping the hardware. The hand partly obscures removal.",
-      "timestamp": 44.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Remove the brake"
     },
     {
-      "name": "step_24_lift-off-the-clamp",
-      "title": "Lift off the clamp",
-      "body": "Keep the clamp and bolts together as you separate the clamp halves.",
-      "timestamp": 47.0,
-      "reviewed": true
+      "name": "step_07_release-the-master-cylinder-clamp",
+      "title": "Release the master cylinder clamp",
+      "body": "Support the lever and remove both clamp bolts.",
+      "timestamp": 41.0,
+      "reviewed": true,
+      "section": "Remove the brake"
     },
     {
-      "name": "step_25_move-the-master-cylinder-clear",
-      "title": "Move the master cylinder clear",
-      "body": "Lift the supported assembly away from the handlebar. Leave the hose attached.",
+      "name": "step_08_lift-away-the-brake-assembly",
+      "title": "Lift away the brake assembly",
+      "body": "Remove the clamp and lift the cylinder, hose and caliper clear together.",
       "timestamp": 48.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Remove the brake"
     },
     {
-      "name": "step_26_remove-the-brake-assembly",
-      "title": "Remove the brake assembly",
-      "body": "Lift away the complete hydraulic assembly supporting both ends.",
-      "timestamp": 50.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_27_return-the-assembly-to-the-bike",
-      "title": "Return the assembly to the bike",
-      "body": "Keep the caliper supported while positioning the handlebar control.",
-      "timestamp": 56.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_28_position-the-master-cylinder",
-      "title": "Position the master cylinder",
-      "body": "Bring the lever and master cylinder back against the handlebar.",
-      "timestamp": 57.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_29_hold-the-assembly-steady",
-      "title": "Hold the assembly steady",
-      "body": "Keep it in position while fitting the clamp.",
-      "timestamp": 58.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_30_fit-the-clamp",
-      "title": "Fit the clamp",
-      "body": "Align both clamp bolt holes with the master cylinder mount.",
+      "name": "step_09_fit-the-handlebar-clamp",
+      "title": "Fit the handlebar clamp",
+      "body": "Hold the master cylinder in position. Fit the clamp and start both bolts.",
       "timestamp": 60.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Refit the lever"
     },
     {
-      "name": "step_31_start-the-first-clamp-bolt",
-      "title": "Start the first clamp bolt",
-      "body": "Engage the bolt by hand without final tightening.",
-      "timestamp": 61.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_32_start-the-second-clamp-bolt",
-      "title": "Start the second clamp bolt",
-      "body": "Fit the other bolt by hand. Leave enough movement to set the lever position.",
-      "timestamp": 62.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_33_set-the-lever-position",
+      "name": "step_10_set-the-lever-position",
       "title": "Set the lever position",
-      "body": "Choose a lever position before final torque. Page 4 describes this adjustment. The frame shows the lever area only.",
+      "body": "Make sure the lever has full travel without touching another control.",
       "timestamp": 59.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Refit the lever"
     },
     {
-      "name": "step_34_check-full-lever-travel",
-      "title": "Check full lever travel",
-      "body": "Confirm the lever can be fully pressed without touching the other controls. This is required by page 4 and not demonstrated.",
-      "timestamp": 63.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_35_torque-the-first-clamp-bolt",
-      "title": "Torque the first clamp bolt",
-      "body": "Tighten the first clamp bolt to **6 Nm**. The tool position is partly obscured.",
+      "name": "step_11_secure-the-clamp",
+      "title": "Secure the clamp",
+      "body": "Tighten both clamp bolts to **6 Nm** each.",
       "timestamp": 64.0,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Hand brake master cylinder clamp bolt 1",
+      "component": "Both clamp bolts",
       "torque_nm": 6,
-      "torque_reference": "02.009.01 (2024-10), p. 5"
+      "torque_reference": "02.009.01 (2024-10), p. 5",
+      "section": "Refit the lever"
     },
     {
-      "name": "step_36_torque-the-other-clamp-bolt",
-      "title": "Torque the other clamp bolt",
-      "body": "Tighten the remaining clamp bolt to **6 Nm**. The close-up does not clearly distinguish both bolt heads.",
-      "timestamp": 67.0,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Hand brake master cylinder clamp bolt 2",
-      "torque_nm": 6,
-      "torque_reference": "02.009.01 (2024-10), p. 5"
-    },
-    {
-      "name": "step_37_clean-the-caliper-bolts",
-      "title": "Clean the caliper bolts",
-      "body": "Clean both mounting bolts as required by 02.005.01 p. 4. The film shows the bolts during removal only.",
-      "timestamp": 31.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_38_apply-threadlocker",
-      "title": "Apply threadlocker",
-      "body": "Apply medium-strength threadlocker to the clean bolt threads. The image identifies the area only.",
+      "name": "step_12_prepare-both-caliper-bolts",
+      "title": "Prepare both caliper bolts",
+      "body": "Clean the threads and apply medium-strength threadlocker.",
       "timestamp": 30.5,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Refit the caliper"
     },
     {
-      "name": "step_39_bring-the-caliper-to-the-fork",
-      "title": "Bring the caliper to the fork",
-      "body": "Guide the assembly down to the front disc.",
-      "timestamp": 68.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_40_slide-the-caliper-onto-the-disc",
-      "title": "Slide the caliper onto the disc",
-      "body": "Guide the disc into the caliper while supporting its weight.",
+      "name": "step_13_fit-the-caliper",
+      "title": "Fit the caliper",
+      "body": "Slide the caliper onto the disc and line up the fork mounts.",
       "timestamp": 70.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_41_align-the-mounting-holes",
-      "title": "Align the mounting holes",
-      "body": "Line up both bolt holes with the fork mounts.",
-      "timestamp": 72.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_42_start-the-upper-mounting-bolt",
-      "title": "Start the upper mounting bolt",
-      "body": "Engage the upper bolt by hand while holding the caliper.",
-      "timestamp": 75.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_43_seat-the-upper-bolt-by-hand",
-      "title": "Seat the upper bolt by hand",
-      "body": "Turn it enough to retain the caliper.",
-      "timestamp": 79.0,
       "reviewed": true,
-      "annotation": {
-        "x": 0.685,
-        "y": 0.35,
-        "label": "Upper bolt"
-      }
+      "section": "Refit the caliper"
     },
     {
-      "name": "step_44_start-the-lower-mounting-bolt",
-      "title": "Start the lower mounting bolt",
-      "body": "Engage the lower bolt by hand.",
-      "timestamp": 82.0,
-      "reviewed": true
+      "name": "step_14_start-both-caliper-bolts",
+      "title": "Start both caliper bolts",
+      "body": "Seat the upper and lower mounting bolts by hand.",
+      "timestamp": 75.0,
+      "reviewed": true,
+      "section": "Refit the caliper"
     },
     {
-      "name": "step_45_seat-the-lower-bolt-by-hand",
-      "title": "Seat the lower bolt by hand",
-      "body": "Make sure the caliper is retained before letting go.",
-      "timestamp": 84.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_46_torque-the-lower-bolt",
-      "title": "Torque the lower bolt",
-      "body": "Tighten the lower front brake caliper bolt to **25 Nm**.",
+      "name": "step_15_secure-the-caliper",
+      "title": "Secure the caliper",
+      "body": "Tighten both mounting bolts to **25 Nm** each.",
       "timestamp": 86.0,
       "reviewed": true,
       "torque_source": "manual",
-      "component": "Lower front brake caliper bolt",
+      "component": "Both caliper bolts",
       "torque_nm": 25,
-      "torque_reference": "02.005.01 (2023-06), p. 4"
+      "torque_reference": "02.005.01 (2023-06), p. 4",
+      "section": "Refit the caliper"
     },
     {
-      "name": "step_47_torque-the-upper-bolt",
-      "title": "Torque the upper bolt",
-      "body": "Tighten the upper front brake caliper bolt to **25 Nm**.",
-      "timestamp": 89.0,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Upper front brake caliper bolt",
-      "torque_nm": 25,
-      "torque_reference": "02.005.01 (2023-06), p. 4"
-    },
-    {
-      "name": "step_48_position-the-brake-line",
-      "title": "Position the brake line",
-      "body": "Guide the hose into the fork bracket without trapping it.",
-      "timestamp": 92.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_49_fit-the-line-bracket",
-      "title": "Fit the line bracket",
-      "body": "Hold the bracket in place around the hose.",
+      "name": "step_16_fit-the-brake-line-bracket",
+      "title": "Fit the brake line bracket",
+      "body": "Center the line in its channel so the bracket cannot crush it.",
       "timestamp": 93.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_50_check-the-alignment",
-      "title": "Check the alignment",
-      "body": "Make sure the line cannot be crushed by the bracket.",
-      "timestamp": 95.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_51_start-the-bracket-screws",
-      "title": "Start the bracket screws",
-      "body": "Hold the bracket while engaging its screws. The hand hides initial engagement.",
-      "timestamp": 96.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Secure the line and plate"
     },
     {
-      "name": "step_52_seat-the-tool-on-the-bracket",
-      "title": "Seat the tool on the bracket",
-      "body": "Keep the line aligned as the driver engages the screw head.",
-      "timestamp": 97.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_53_torque-the-bracket-screws",
-      "title": "Torque the bracket screws",
-      "body": "Tighten each brake line bracket screw to **3 Nm**. The value is from the manual. The clip does not show the torque setting.",
+      "name": "step_17_tighten-the-bracket-screws",
+      "title": "Tighten the bracket screws",
+      "body": "Start both screws and tighten each to **3 Nm**.",
       "timestamp": 101.0,
       "reviewed": true,
       "torque_source": "manual",
       "component": "Front brake line bracket screws",
       "torque_nm": 3,
-      "torque_reference": "02.011.01 (2023-06), p. 4"
+      "torque_reference": "02.011.01 (2023-06), p. 4",
+      "section": "Secure the line and plate"
     },
     {
-      "name": "step_54_bring-the-plate-back-to-the-line",
-      "title": "Bring the plate back to the line",
-      "body": "Hold the rear of the number plate toward the brake line.",
-      "timestamp": 103.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_55_guide-the-line-into-the-brackets",
-      "title": "Guide the line into the brackets",
-      "body": "Route the line back behind the retaining tabs on the rear face of the plate.",
+      "name": "step_18_route-the-line-behind-the-plate",
+      "title": "Route the line behind the plate",
+      "body": "Engage both retaining tabs.",
       "timestamp": 104.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_56_seat-the-line-in-both-retainers",
-      "title": "Seat the line in both retainers",
-      "body": "Make sure the upper and lower tabs capture the line. The lower seating point is partly hidden.",
-      "timestamp": 106.0,
       "reviewed": true,
-      "reference_view": true
+      "section": "Secure the line and plate"
     },
     {
-      "name": "step_57_turn-the-plate-into-position",
-      "title": "Turn the plate into position",
-      "body": "Bring the plate around in front of the fork assembly without trapping the line.",
-      "timestamp": 107.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_58_engage-the-fender-slots",
-      "title": "Engage the fender slots",
-      "body": "Slide the lower mounting points into the slots on top of the front fender.",
+      "name": "step_19_seat-the-plate",
+      "title": "Seat the plate",
+      "body": "Fit the lower tabs into the fender slots and align the top hole.",
       "timestamp": 110.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Secure the line and plate"
     },
     {
-      "name": "step_59_align-the-top-mounting-holes",
-      "title": "Align the top mounting holes",
-      "body": "Hold the plate steady with the hole in the upper tab aligned to the mount.",
-      "timestamp": 112.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_60_start-the-mounting-bolt",
-      "title": "Start the mounting bolt",
-      "body": "Fit the bolt through the aligned tab and engage its threads.",
-      "timestamp": 114.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_61_torque-the-number-plate-bolt",
-      "title": "Torque the number plate bolt",
-      "body": "Tighten the front number plate bolt to **8 Nm**.",
+      "name": "step_20_secure-the-number-plate",
+      "title": "Secure the number plate",
+      "body": "Start the upper bolt and tighten it to **8 Nm**.",
       "timestamp": 116.0,
       "reviewed": true,
       "torque_source": "manual",
       "component": "Front number plate bolt",
       "torque_nm": 8,
-      "torque_reference": "01.006.01 (2023-06), p. 4"
+      "torque_reference": "01.006.01 (2023-06), p. 4",
+      "section": "Secure the line and plate"
     },
     {
-      "name": "step_62_check-the-seated-bolt",
-      "title": "Check the seated bolt",
-      "body": "Check the bolt head sits against the upper mounting tab.",
-      "timestamp": 119.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_63_verify-brake-operation",
+      "name": "step_21_verify-brake-operation",
       "title": "Verify brake operation",
       "body": "Check full lever travel and correct braking before riding. The caption does not demonstrate a functional test.",
       "timestamp": 122.0,
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "section": "Secure the line and plate"
     }
   ],
   "status": "draft",

@@ -20,147 +20,69 @@
   ],
   "frames": [
     {
-      "name": "step_01_locate-the-upper-plate-fastener",
-      "title": "Locate the upper plate fastener",
-      "body": "Reach down behind the front number plate with the TRX 30 driver.",
-      "timestamp": 10.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_loosen-the-number-plate-bolt",
-      "title": "Loosen the number plate bolt",
-      "body": "Unscrew the single upper mounting bolt while holding the plate.",
+      "name": "step_01_remove-the-top-mounting-bolt",
+      "title": "Remove the top mounting bolt",
+      "body": "Support the number plate while unscrewing the upper bolt.",
       "timestamp": 12.0,
       "reviewed": true,
       "annotation": {
         "x": 0.49,
         "y": 0.52,
         "label": "Plate bolt"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_03_remove-the-bolt",
-      "title": "Remove the bolt",
-      "body": "Take the bolt out and retain it. The edit cuts to the plate before the bolt is fully withdrawn.",
-      "timestamp": 12.8,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_04_lift-the-number-plate",
+      "name": "step_02_lift-the-number-plate",
       "title": "Lift the number plate",
-      "body": "Lift the plate to free its lower mounting points from the front fender.",
+      "body": "Lift the lower tabs clear of the fender and pull the plate forward slightly.",
       "timestamp": 14.0,
-      "reviewed": true
+      "reviewed": true,
+      "section": "Removal"
     },
     {
-      "name": "step_05_move-the-plate-outward",
-      "title": "Move the plate outward",
-      "body": "Pull the plate forward just enough to reach the brake line behind it.",
-      "timestamp": 14.8,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_free-the-line-at-the-upper-bracket",
-      "title": "Free the line at the upper bracket",
-      "body": "Guide the brake line out of the upper retaining tab behind the plate.",
+      "name": "step_03_free-the-brake-line",
+      "title": "Free the brake line",
+      "body": "Release the upper and lower retainers behind the plate. Set the plate aside.",
       "timestamp": 15.7,
       "reviewed": true,
       "annotation": {
         "x": 0.405,
         "y": 0.34,
         "label": "Upper tab"
-      }
+      },
+      "section": "Removal"
     },
     {
-      "name": "step_07_clear-the-remaining-bracket",
-      "title": "Clear the remaining bracket",
-      "body": "Ease the line clear of the lower retainer. The glove partly obscures the release.",
-      "timestamp": 16.6,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_08_set-the-number-plate-aside",
-      "title": "Set the number plate aside",
-      "body": "With the plate clear, leave the brake line connected to the bike.",
-      "timestamp": 17.1,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.484,
-        "y": 0.36,
-        "label": "Brake line"
-      }
-    },
-    {
-      "name": "step_09_bring-the-plate-back-to-the-line",
-      "title": "Bring the plate back to the line",
-      "body": "Hold the rear of the number plate toward the brake line.",
-      "timestamp": 22.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_guide-the-line-into-the-brackets",
-      "title": "Guide the line into the brackets",
-      "body": "Route the line back behind the retaining tabs on the rear face of the plate.",
+      "name": "step_04_route-the-brake-line",
+      "title": "Route the brake line",
+      "body": "Seat the line in both retainers behind the plate.",
       "timestamp": 22.8,
       "reviewed": true,
       "annotation": {
         "x": 0.548,
         "y": 0.364,
         "label": "Line guide"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_11_seat-the-line-in-both-retainers",
-      "title": "Seat the line in both retainers",
-      "body": "Make sure the upper and lower tabs capture the line. The lower seating point is partly hidden.",
-      "timestamp": 24.0,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_12_turn-the-plate-into-position",
-      "title": "Turn the plate into position",
-      "body": "Bring the plate around in front of the fork assembly without trapping the line.",
-      "timestamp": 26.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_engage-the-fender-slots",
+      "name": "step_05_engage-the-fender-slots",
       "title": "Engage the fender slots",
-      "body": "Slide the lower mounting points into the slots on top of the front fender.",
+      "body": "Fit the lower tabs into the fender and align the top mounting hole.",
       "timestamp": 28.0,
       "reviewed": true,
       "annotation": {
         "x": 0.536,
         "y": 0.79,
         "label": "Plate base"
-      }
+      },
+      "section": "Installation"
     },
     {
-      "name": "step_14_align-the-top-mounting-holes",
-      "title": "Align the top mounting holes",
-      "body": "Hold the plate steady with the hole in the upper tab aligned to the mount.",
-      "timestamp": 30.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_start-the-mounting-bolt",
-      "title": "Start the mounting bolt",
-      "body": "Fit the bolt through the aligned tab and engage its threads.",
-      "timestamp": 32.6,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.495,
-        "y": 0.55,
-        "label": "Plate bolt"
-      }
-    },
-    {
-      "name": "step_16_torque-the-number-plate-bolt",
-      "title": "Torque the number plate bolt",
-      "body": "Tighten the front number plate bolt to **8 Nm**.",
+      "name": "step_06_secure-the-number-plate",
+      "title": "Secure the number plate",
+      "body": "Start the upper bolt by hand and tighten it to **8 Nm**. Check that the plate is seated.",
       "timestamp": 36.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -171,19 +93,8 @@
         "x": 0.5,
         "y": 0.51,
         "label": "Plate bolt"
-      }
-    },
-    {
-      "name": "step_17_check-the-seated-bolt",
-      "title": "Check the seated bolt",
-      "body": "Check the bolt head sits against the upper mounting tab.",
-      "timestamp": 38.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.5,
-        "y": 0.484,
-        "label": "Bolt head"
-      }
+      },
+      "section": "Installation"
     }
   ],
   "status": "draft",

@@ -1,0 +1,56 @@
+{
+  "slug": "remove-and-install-the-arkenstone-phone-stark-varg-mx-1-2",
+  "status": "draft",
+  "source_sha256": "05544cefb1bd63649120d0a71eb5722d4bc9a648d9f80dd43da1d4c860f59717",
+  "video_url": "https://www.youtube.com/watch?v=ZPb7d-8MR3o",
+  "source_family": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "applicability_label": "MX 1.2",
+  "title": "DRAFT - Arkenstone phone - MX 1.2",
+  "pdf_output": "output/pdf/remove-and-install-the-arkenstone-phone-stark-varg-mx-1-2.pdf",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
+  ],
+  "preparation": [
+    "Use the supplied Stark phone. Switch off and secure the bike. The phone is the dashboard. The MX 1.2 manual pp. 53-54 shows a TX10 locking bolt. The film starts with the release mechanism unlocked."
+  ],
+  "critical_checks": [
+    "Check secure retention and the dashboard display. Confirm the locking mechanism for your dock with Stark before riding."
+  ],
+  "frames": [
+    {
+      "name": "step_01_phone",
+      "title": "Release the dock",
+      "body": "If secured, undo the TX10 locking bolt first (manual p. 53). Press down on the top release pad.",
+      "reviewed": true,
+      "timestamp": 5.2,
+      "reference_view": true,
+      "section": "Removal"
+    },
+    {
+      "name": "step_02_phone",
+      "title": "Lift out the Arkenstone",
+      "body": "Keep hold of the phone as it clears the dock.",
+      "reviewed": true,
+      "timestamp": 8.1,
+      "reference_view": false,
+      "section": "Removal"
+    },
+    {
+      "name": "step_03_phone",
+      "title": "Reseat the phone",
+      "body": "Position the phone in the dock and check that the latch holds it securely.",
+      "reviewed": true,
+      "timestamp": 19.6,
+      "reference_view": false,
+      "section": "Installation"
+    }
+  ]
+}

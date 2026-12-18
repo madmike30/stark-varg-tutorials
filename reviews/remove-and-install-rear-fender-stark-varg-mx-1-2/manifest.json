@@ -1,0 +1,150 @@
+{
+  "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
+  "video_url": "https://www.youtube.com/watch?v=tFFOnzXoS5U",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/remove-and-install-rear-fender-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
+  "source_family": "MX 1.2",
+  "applicability_label": "MX 1.2",
+  "applicable_models": [
+    "MX 1.2"
+  ],
+  "playlist_title": "Stark VARG MX 1.2 Tutorials",
+  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
+  "source_scope": "Visual review of video-only stream and separate timed captions.",
+  "status": "blocked",
+  "title": "DRAFT - Rear fender - MX 1.2",
+  "source_sha256": "7dedabd4040327281c61933863e8836bb6f74febc7d4a9ce500655fcfc47a0ee",
+  "references": [
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63",
+    "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+  ],
+  "preparation": [
+    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
+    "Support the motorcycle securely with power off and the charger disconnected. The MX 1.2 manual p. 64 and this model's video agree on the rear center bolt. Older 01.007.01 p. 4 differs and does not identify MX 1.2.",
+    "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+  ],
+  "critical_checks": [
+    "Check that the fender is seated between the subframe and rear wheel and that all four fender fasteners are accounted for."
+  ],
+  "frames": [
+    {
+      "name": "step_01_remove-the-side-bolts",
+      "timestamp": 17.24,
+      "title": "Remove the side bolts",
+      "body": "Release both red side panels at their lower corners.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark reference",
+          "url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "name": "step_02_remove-the-center-bolt",
+      "timestamp": 31.52,
+      "title": "Remove the center bolt",
+      "body": "Undo the seat base fastener under the rear fender.",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_remove-the-front-hardware",
+      "timestamp": 54.48,
+      "title": "Remove the front hardware",
+      "body": "Remove both front spoiler bolts on each side.",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_lift-off-the-spoiler",
+      "timestamp": 73.2,
+      "title": "Lift off the spoiler",
+      "body": "Slide the assembly backward to release it from the frame.",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_remove-the-underside-bolts",
+      "timestamp": 96.88,
+      "title": "Remove the underside bolts",
+      "body": "Support the rear fender while releasing its underside hardware.",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_release-the-side-mounts",
+      "timestamp": 112.0,
+      "title": "Release the side mounts",
+      "body": "Remove the remaining fender fasteners. There are four in total.",
+      "reviewed": true
+    },
+    {
+      "name": "step_07_remove-the-fender",
+      "timestamp": 123.6,
+      "title": "Remove the fender",
+      "body": "Withdraw the fender from beneath the subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_position-the-replacement",
+      "timestamp": 134.24,
+      "title": "Position the replacement",
+      "body": "Slide the rear fender between the rear wheel and subframe.",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_secure-the-fender",
+      "timestamp": 170.0,
+      "title": "Secure the fender",
+      "body": "Fit all four bolts and tighten each to **5 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 63",
+      "torque_nm": 5,
+      "component": "Lower rear fender bolts"
+    },
+    {
+      "name": "step_10_seat-the-spoiler",
+      "timestamp": 217.16,
+      "title": "Seat the spoiler",
+      "body": "Slide the assembly forward and downward onto its mounts.",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_fasten-the-front-panels",
+      "timestamp": 247.16,
+      "title": "Fasten the front panels",
+      "body": "Tighten all four front bolts to **5 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 64",
+      "torque_nm": 5,
+      "component": "Front spoiler bolts"
+    },
+    {
+      "name": "step_12_fasten-the-seat-base",
+      "timestamp": 276.04,
+      "title": "Fasten the seat base",
+      "body": "The under-seat fixing has a disputed specification. No value is approved.",
+      "reviewed": true,
+      "torque_source": "unresolved",
+      "torque_reference": "Portal 01.007.02 internal 01.007.01 p. 4 vs MX 1.2 p. 64",
+      "component": "Seat base center bolt"
+    },
+    {
+      "name": "step_13_fasten-the-side-panels",
+      "timestamp": 299.04,
+      "title": "Fasten the side panels",
+      "body": "Tighten the side bolts to **20 Nm**.",
+      "reviewed": true,
+      "torque_source": "manual",
+      "torque_reference": "MX 1.2 manual p. 64",
+      "torque_nm": 20,
+      "component": "Spoiler side bolts"
+    }
+  ],
+  "publication_blocked": true,
+  "block_reason": "Portal entry 01.007.02 contains 01.007.01 p. 4. Its rear center bolt specification conflicts with the MX 1.2 video and owner manual p. 64. Confirm the hardware version."
+}
