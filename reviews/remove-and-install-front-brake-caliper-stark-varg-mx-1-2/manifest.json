@@ -95,19 +95,26 @@
       "body": "Clean the fitting. Place a new copper washer on each side of the hose eye and start the banjo bolt.",
       "timestamp": 257.0,
       "reviewed": true,
-      "section": "Replacement"
+      "section": "Replacement",
+      "related": [
+        {
+          "title": "Stark part SMX1-BR-FW-05",
+          "url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-and-brake-line-copper-washer"
+        }
+      ]
     },
     {
       "name": "step_10_torque-the-caliper-banjo-bolt",
       "title": "Torque the caliper banjo bolt",
-      "body": "Tighten to **25 Nm** per the film. This is a separate specification from the mounting bolts.",
+      "body": "For the matching Brembo banjo bolt, the film and Stark parts catalog agree on **25 Nm**. This is the hose union.",
       "timestamp": 272.0,
       "reviewed": true,
-      "torque_source": "video",
+      "torque_source": "part",
       "component": "Front caliper banjo bolt",
       "torque_nm": 25,
-      "torque_reference": "Video QYF3S5mr1m8 at 04:14",
-      "section": "Replacement"
+      "torque_reference": "SMX1-BR-FW-06",
+      "section": "Replacement",
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-for-hand-master-cylinder-and-front-caliper"
     },
     {
       "name": "step_11_reconnect-the-bleed-hose",
@@ -178,9 +185,9 @@
   "status": "draft",
   "source_sha256": "627223ed70d83869f9b71ffb5a42a472feda4ac68c6215f996d48d4b599a6d2f",
   "preparation": [
-    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
+    "Brembo hand master cylinder and front caliper only. Verify banjo bolt SMX1-BR-FW-06. No specification here for a rear caliper or foot-operated master cylinder.",
     "MX 1.2 only. Switch off, disconnect the charger and secure the motorcycle. Wear eye protection and gloves. Keep brake fluid off pads and discs. Have a drain container, hose and new copper washers ready.",
-    "The linked procedure covers the mount. The hydraulic sequence and banjo torque come from the official film. Confirm the fluid grade, level and bleeder setting with Stark before work. Never reuse drained fluid.",
+    "The film covers bleeding. Verify the fluid grade, fill level and bleed screw setting for this circuit before work. Never reuse drained fluid.",
     "Prepare TRX 45, a suitable bleed wrench, torque wrench and medium-strength threadlocker."
   ],
   "critical_checks": [

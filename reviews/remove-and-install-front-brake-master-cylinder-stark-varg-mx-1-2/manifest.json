@@ -78,7 +78,7 @@
     {
       "name": "step_08_torque-the-bridge-bolts",
       "title": "Torque the bridge bolts",
-      "body": "Tighten both bolts to **6 Nm**.",
+      "body": "The manual specifies **6 Nm** for the pair. The parts listing conflicts. Stop before tightening until the exact clamp is identified.",
       "timestamp": 196.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -86,7 +86,14 @@
       "torque_nm": 6,
       "torque_reference": "02.009.01 p. 5 and MX 1.2 Owners Manual Rev. 2 p. 63",
       "section": "Replacement",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-BR-FW-07",
+          "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp"
+        }
+      ]
     },
     {
       "name": "step_09_refit-the-hose",
@@ -94,19 +101,26 @@
       "body": "Uncover the ports. Fit new copper washers on both sides of the hose eye and start the banjo bolt.",
       "timestamp": 221.7,
       "reviewed": true,
-      "section": "Replacement"
+      "section": "Replacement",
+      "related": [
+        {
+          "title": "Stark part SMX1-BR-FW-05",
+          "url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-and-brake-line-copper-washer"
+        }
+      ]
     },
     {
       "name": "step_10_torque-the-master-cylinder-banjo-bolt",
       "title": "Torque the master cylinder banjo bolt",
-      "body": "Tighten the hose fitting to **25 Nm** per the film.",
+      "body": "For the matching Brembo banjo bolt, the film and Stark parts catalog agree on **25 Nm**. This is the hose union.",
       "timestamp": 243.0,
       "reviewed": true,
-      "torque_source": "video",
+      "torque_source": "part",
       "component": "Master cylinder banjo bolt",
       "torque_nm": 25,
-      "torque_reference": "Video BZ6Wk-h8_fA at 03:30",
-      "section": "Replacement"
+      "torque_reference": "SMX1-BR-FW-06",
+      "section": "Replacement",
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-for-hand-master-cylinder-and-front-caliper"
     },
     {
       "name": "step_11_reconnect-the-bleed-hose",
@@ -177,9 +191,10 @@
   "status": "draft",
   "source_sha256": "87edcaae2936accea922e511b12e5114e1903905c37cbf510b6b9b605faf9bfa",
   "preparation": [
-    "Review only. This recording contains a torque setting without a matching public specification. Confirm the exact hardware with Stark before service.",
+    "Brembo hand master cylinder and front caliper only. Verify banjo bolt SMX1-BR-FW-06. No specification here for a rear caliper or foot-operated master cylinder.",
+    "Hand brake clamp. The parts catalog lists 7 Nm, while the service sheet and owner table give 6 Nm. Identify the clamp revision before work.",
     "MX 1.2 only. Switch off, disconnect the charger and secure the motorcycle. Wear eye protection and gloves. Keep brake fluid off pads and discs. Have a drain container, hose and new copper washers ready.",
-    "The linked procedure covers the mount. The hydraulic sequence and banjo torque come from the official film. Confirm the fluid grade, level and bleeder setting with Stark before work. Never reuse drained fluid.",
+    "The film covers bleeding. Verify the fluid grade, fill level and bleed screw setting for this circuit before work. Never reuse drained fluid.",
     "Prepare HEX 8 for the clamp, a suitable bleed wrench and torque wrenches for the specified settings."
   ],
   "critical_checks": [

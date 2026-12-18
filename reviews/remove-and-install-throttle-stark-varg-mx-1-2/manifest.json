@@ -1,6 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-throttle-stark-varg-mx-1-2",
-  "title": "DRAFT - Replace the throttle - Stark VARG MX 1.2",
+  "title": "DRAFT - Throttle - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=iWtOpqtUmMo",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -15,207 +16,145 @@
   "pdf_output": "output/pdf/remove-and-install-throttle-stark-varg-mx-1-2.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
   ],
   "frames": [
     {
       "name": "step_01_release-the-number-plate",
-      "title": "Release the number plate",
-      "body": "Remove the bolt at the top triple clamp.",
-      "timestamp": 9.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_free-the-brake-hose",
-      "title": "Free the brake hose",
-      "body": "Lift the plate off the fender inserts and release the hose from its guides.",
       "timestamp": 19.6,
-      "reviewed": true
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     },
     {
-      "name": "step_03_empty-the-dock",
-      "title": "Empty the dock",
-      "body": "Remove the Arkenstone and foam insert.",
-      "timestamp": 31.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_04_expose-the-connectors",
-      "title": "Expose the connectors",
-      "body": "Pull the plastic cover off the wireless charging module.",
+      "name": "step_02_expose-the-connectors",
       "timestamp": 39.5,
+      "title": "Expose the connectors",
+      "body": "Release the phone, remove the foam and unclip the protective cover. Record the wiring layout.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_05_unbolt-the-splitter-holder",
-      "title": "Unbolt the splitter holder",
-      "body": "Undo its bolt at the top triple clamp.",
-      "timestamp": 45.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_06_release-the-holder",
-      "title": "Release the holder",
-      "body": "Carefully unclip the throttle splitter from its holder.",
+      "name": "step_03_release-the-splitter-holder",
       "timestamp": 52.9,
+      "title": "Release the splitter holder",
+      "body": "Remove the screw attaching the holder to the upper triple clamp and lift the holder away.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_07_release-the-strap",
-      "title": "Release the strap",
-      "body": "Unhook the rubber cable strap from the handlebar.",
-      "timestamp": 56.9,
-      "reviewed": true
-    },
-    {
-      "name": "step_08_disconnect-the-throttle",
-      "title": "Disconnect the throttle",
-      "body": "Unplug the throttle at the charging module.",
+      "name": "step_04_free-the-throttle-lead",
       "timestamp": 59.4,
+      "title": "Free the throttle lead",
+      "body": "Release the rubber strap and unplug the throttle. Ease the lead out of the silicone guide.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_09_free-the-throttle-cable",
-      "title": "Free the throttle cable",
-      "body": "Ease it out of the silicone guide on the top clamp.",
-      "timestamp": 66.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_loosen-the-throttle-body",
-      "title": "Loosen the throttle body",
-      "body": "Undo the housing bolt.",
-      "timestamp": 70.2,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.655,
-        "y": 0.49,
-        "label": "Housing bolt"
-      }
-    },
-    {
-      "name": "step_11_remove-the-throttle",
-      "title": "Remove the throttle",
-      "body": "Slide the assembly off the handlebar.",
+      "name": "step_05_remove-the-throttle",
       "timestamp": 75.7,
+      "title": "Remove the throttle",
+      "body": "Loosen the housing bolt. Slide the assembly off the bar without straining the lead.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_12_fit-the-throttle",
-      "title": "Fit the throttle",
-      "body": "Slide the assembly onto the handlebar and align the housing.",
-      "timestamp": 84.2,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_torque-the-housing",
-      "title": "Torque the housing",
-      "body": "Tighten the throttle body bolt to **2.5 Nm**.",
+      "name": "step_06_fit-the-housing",
       "timestamp": 88.0,
+      "title": "Fit the housing",
+      "body": "Slide the throttle onto the bar, align the housing and tighten its bolt to **2.5 Nm**. Check free return.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "component": "Throttle bolt",
+      "component": "Throttle housing bolt",
       "torque_nm": 2.5,
-      "torque_reference": "MX 1.2 Owners Manual Rev. 2 p. 64"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64",
+      "related": [
+        {
+          "title": "Stark part SEX1-HB-05",
+          "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-2-ex-sm-throttle"
+        }
+      ]
     },
     {
-      "name": "step_14_check-throttle-return",
-      "title": "Check throttle return",
-      "body": "Release the grip and confirm it returns freely.",
-      "timestamp": 101.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_15_route-the-splitter",
-      "title": "Route the splitter",
-      "body": "Feed the cable through the silicone guide on the top clamp.",
-      "timestamp": 104.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_reconnect-the-throttle",
-      "title": "Reconnect the throttle",
-      "body": "Seat the connector in the wireless charging module.",
+      "name": "step_07_route-the-splitter",
       "timestamp": 111.2,
+      "title": "Route the splitter",
+      "body": "Pass the splitter through the silicone guide at the upper clamp. Reconnect the throttle and restore the rubber strap.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_17_secure-the-cable",
-      "title": "Secure the cable",
-      "body": "Refit the rubber strap around the handlebar.",
-      "timestamp": 115.9,
-      "reviewed": true
-    },
-    {
-      "name": "step_18_clip-in-the-splitter",
-      "title": "Clip in the splitter",
-      "body": "Seat it in its holder below the top clamp.",
+      "name": "step_08_clip-in-the-splitter",
       "timestamp": 127.4,
+      "title": "Clip in the splitter",
+      "body": "Seat the splitter in its holder. Check for trapped wiring before starting the screw.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_19_confirm-the-holder-setting",
-      "title": "Confirm the holder setting",
-      "body": "Verify the exact fastener and torque with Stark before tightening.",
+      "name": "step_09_check-the-splitter-fixing",
       "timestamp": 150.3,
-      "reviewed": true
+      "title": "Check the splitter fixing",
+      "body": "The film gives **5 Nm** for the single holder screw at the upper clamp. The clip entry on p. 62 may conflict. Verify the fixing before tightening.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "video",
+      "torque_nm": 5,
+      "component": "Splitter holder to upper triple clamp",
+      "torque_reference": "Video 02:13",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 62",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
+        }
+      ]
     },
     {
-      "name": "step_20_protect-the-connectors",
-      "title": "Protect the connectors",
-      "body": "Refit the charging module cover.",
+      "name": "step_10_protect-the-connectors",
       "timestamp": 158.8,
+      "title": "Protect the connectors",
+      "body": "Check every latch. Clip the cover back in place, seat the foam and lock the phone in the dock.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_21_refit-the-foam",
-      "title": "Refit the foam",
-      "body": "Seat the foam in the docking station.",
-      "timestamp": 168.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_22_dock-the-arkenstone",
-      "title": "Dock the Arkenstone",
-      "body": "Push the unit into the dock until seated.",
-      "timestamp": 172.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_23_route-the-brake-hose",
-      "title": "Route the brake hose",
-      "body": "Feed it through the number plate guides.",
-      "timestamp": 181.3,
-      "reviewed": true
-    },
-    {
-      "name": "step_24_seat-the-plate",
-      "title": "Seat the plate",
-      "body": "Align the lower edge with the front fender inserts.",
+      "name": "step_11_refit-the-number-plate",
       "timestamp": 185.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_25_confirm-the-plate-setting",
-      "title": "Confirm the plate setting",
-      "body": "Stop until Stark confirms the correct number plate torque.",
-      "timestamp": 190.7,
-      "reviewed": true
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     }
   ],
-  "status": "blocked",
+  "status": "draft",
   "source_sha256": "f32ee0240e49ac5391df77062695e9288ffaf9f92b324d1a7d4e9275425bd386",
   "preparation": [
-    "BLOCKED. Verify the splitter holder and number plate specifications with Stark.",
-    "MX 1.2 only. Secure the motorcycle and switch it off."
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Review only. The MX 1.2 plate specification differs between sources. Identify the fixing before work and stop if its setting cannot be confirmed.",
+    "Use the MX 1.2 throttle, not the MX 1.0 unit. Identify the splitter holder before work. The table names clip bolts at 3 Nm, not a single holder screw."
   ],
   "critical_checks": [
-    "Check free throttle return and full steering travel without cable tension before use."
-  ],
-  "publication_blocked": true,
-  "block_reason": "Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use. Video iWtOpqtUmMo at 02:13 gives 5 Nm for the throttle splitter holder. MX 1.2 Owners Manual Rev. 2 p. 62 lists throttle clip bolts at 3 Nm. Confirm whether these identify the same part.",
-  "review_blockers": [
-    "Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use. Video iWtOpqtUmMo at 02:13 gives 5 Nm for the throttle splitter holder. MX 1.2 Owners Manual Rev. 2 p. 62 lists throttle clip bolts at 3 Nm. Confirm whether these identify the same part."
+    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
+    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding.",
+    "Verify unassisted throttle return at center and both steering stops with power off."
   ]
 }

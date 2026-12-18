@@ -37,12 +37,26 @@ class ReviewTests(unittest.TestCase):
                     self.assertTrue(f["title"] and f["body"])
                     self.assertGreaterEqual(f["timestamp"],0)
                     if f.get("torque_nm") or re.search(r"\d\s*N\s*m\b",str(f),re.I):
-                        self.assertIn(f["torque_source"], ["manual","video"])
+                        self.assertIn(f["torque_source"], ["manual","video","part"])
                         self.assertTrue(f["torque_reference"] and f["component"])
                         self.assertIn(f"**{f['torque_nm']} Nm**",f["body"])
                     if "annotation" in f:
                         a = f["annotation"]
                         self.assertTrue(a["label"] and all(0 <= a[k] <= 1 for k in ["x","y"]))
+
+    def test_parts_and_exceptions(self):
+        parts = json.loads((ROOT/"data/stark_parts.json").read_text(encoding="utf8"))
+        by_url = {part["url"]: part for part in parts.values()}
+        for path in (ROOT/"reviews").glob("*/manifest.json"):
+            m = json.loads(path.read_text(encoding="utf8"))
+            for f in m["frames"]:
+                if f.get("torque_source") == "part":
+                    part = by_url[f["part_url"]]
+                    self.assertEqual(part["torque_nm"], f["torque_nm"])
+                    self.assertIn(part["sku"], f["torque_reference"])
+                if f.get("disputed"):
+                    self.assertIn("conflict", f["body"].lower())
+                    self.assertTrue(any("#page=" in r["url"] or r["url"] in by_url for r in f["related"]))
 
     def test_review_report_is_current(self):
         self.assertEqual(report(), (ROOT/"WORKSHOP_REVIEW.md").read_text(encoding="utf8"))

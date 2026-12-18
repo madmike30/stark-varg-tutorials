@@ -18,7 +18,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/frame-motor-side-plate-bolt"
   ],
   "frames": [
     {
@@ -328,7 +329,7 @@
     "Verify structural mounting, shock fasteners, peg return and spoiler retention with Stark. Check brake operation before riding."
   ],
   "publication_blocked": true,
-  "block_reason": "The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground.",
+  "block_reason": "The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground. The frame/motor bolt listing is not a universal value for the entire plate.",
   "review_blockers": [
     "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. The 03:24 subtitle names the left plate during right plate removal. Shock tightening shown on the stand conflicts with 08.058.01 p. 4 requiring own weight on the ground."
   ]

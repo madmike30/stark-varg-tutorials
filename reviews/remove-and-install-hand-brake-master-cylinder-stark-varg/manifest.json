@@ -55,7 +55,7 @@
     {
       "name": "step_05_tighten-both-clamp-bolts",
       "title": "Tighten both clamp bolts",
-      "body": "Tighten both bolts to **6 Nm** each.",
+      "body": "The manual specifies **6 Nm** for the pair. The parts listing conflicts. Stop before tightening until the exact clamp is identified.",
       "timestamp": 31.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -63,7 +63,14 @@
       "torque_nm": 6,
       "torque_reference": "02.009.01 (2024-10), p. 5",
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-BR-FW-07",
+          "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp"
+        }
+      ]
     },
     {
       "name": "step_06_check-the-brake",
@@ -79,6 +86,7 @@
   "source_sha256": "75b16ffd7694cd45e176fbe8dd69389e90e89596c670847925c59641c2ac3317",
   "preparation": [
     "Original MX. Use 02.009.01 (October 2024), pp. 2-5 and MX Owners Manual Rev. 9, p. 73. Switch the bike off, disconnect the charger, stabilize the bike and wear protective gear.",
+    "Hand brake clamp. The parts catalog lists 7 Nm, while the service sheet and owner table give 6 Nm. Identify the clamp revision before work.",
     "Prepare HEX 8 and a torque wrench suitable for 6 Nm. Support the assembly throughout. This procedure does not open the hydraulic system."
   ],
   "critical_checks": [

@@ -1,6 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-front-brake-stark-varg-mx-1-2",
-  "title": "DRAFT - Remove and install the front brake assembly - Stark VARG MX 1.2",
+  "title": "DRAFT - Complete front brake assembly - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=pJ9P35kyWkI",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -16,246 +17,166 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.004.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_remove-the-number-plate-bolt",
-      "title": "Remove the number plate bolt",
-      "body": "Unscrew the bolt at the top triple clamp.",
-      "timestamp": 9.5,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.477,
-        "y": 0.505,
-        "label": "Plate bolt"
-      }
-    },
-    {
-      "name": "step_02_lift-the-plate-free",
-      "title": "Lift the plate free",
-      "body": "Release the lower tabs and bring the plate forward.",
+      "name": "step_01_release-the-number-plate",
       "timestamp": 19.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_03_free-the-brake-hose",
-      "title": "Free the brake hose",
-      "body": "Ease the hose out of the plate guides.",
-      "timestamp": 22.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_04_undo-the-hose-bracket-screws",
-      "title": "Undo the hose bracket screws",
-      "body": "Support the bracket while removing the screws from the fork guard.",
-      "timestamp": 32.1,
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Remove",
       "reviewed": true,
-      "annotation": {
-        "x": 0.627,
-        "y": 0.484,
-        "label": "Bracket"
-      }
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     },
     {
-      "name": "step_05_remove-the-bracket",
-      "title": "Remove the bracket",
-      "body": "Lift the bracket away and free the hose.",
+      "name": "step_02_free-the-fork-hose-guide",
       "timestamp": 41.0,
+      "title": "Free the fork hose guide",
+      "body": "Remove the two screws on the fork guard. Lift off the guide without bending the line.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_06_remove-both-caliper-bolts",
-      "title": "Remove both caliper bolts",
-      "body": "Support the caliper and undo the two bolts on the left fork leg.",
-      "timestamp": 54.2,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.482,
-        "y": 0.498,
-        "label": "Lower bolt"
-      }
-    },
-    {
-      "name": "step_07_lift-the-caliper-off-the-disc",
-      "title": "Lift the caliper off the disc",
-      "body": "Avoid twisting the hose.",
+      "name": "step_03_support-the-caliper",
       "timestamp": 65.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_08_support-the-caliper",
       "title": "Support the caliper",
-      "body": "Rest the caliper on the stand.",
-      "timestamp": 72.0,
+      "body": "Remove both caliper bolts. Slide the caliper off the disc and support it independently of the hose.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_09_undo-the-handlebar-clamp-bolts",
-      "title": "Undo the handlebar clamp bolts",
-      "body": "Support the master cylinder while loosening both bolts.",
-      "timestamp": 86.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_10_remove-the-clamp",
-      "title": "Remove the clamp",
-      "body": "Keep the two fasteners with the handlebar clamp.",
-      "timestamp": 97.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_lift-off-the-master-cylinder",
-      "title": "Lift off the master cylinder",
-      "body": "Carry both ends of the connected assembly clear of the bike.",
+      "name": "step_04_remove-the-lever-assembly",
       "timestamp": 104.0,
+      "title": "Remove the lever assembly",
+      "body": "Hold the master cylinder upright, remove both clamp bolts and the clamp. Lift the complete circuit away without opening any fittings.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_12_support-the-caliper-on-the-stand",
-      "title": "Support the caliper on the stand",
-      "body": "Keep the hose free while returning the master cylinder to the bar.",
-      "timestamp": 112.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_13_position-the-master-cylinder",
-      "title": "Position the master cylinder",
-      "body": "Hold the lever at its mounting position.",
-      "timestamp": 119.6,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_fit-the-handlebar-clamp",
-      "title": "Fit the handlebar clamp",
-      "body": "Start both clamp bolts by hand.",
+      "name": "step_05_fit-the-master-cylinder",
       "timestamp": 126.0,
+      "title": "Fit the master cylinder",
+      "body": "Place the cylinder on the bar and start both clamp bolts by hand. Set lever reach and angle. Check that full travel clears the throttle.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_15_set-the-lever-position",
-      "title": "Set the lever position",
-      "body": "Adjust the lever before applying final torque.",
-      "timestamp": 144.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_16_check-lever-clearance",
-      "title": "Check lever clearance",
-      "body": "Verify the regulator clears the throttle body throughout the full stroke.",
-      "timestamp": 148,
-      "reviewed": true
-    },
-    {
-      "name": "step_17_torque-the-clamp-bolts",
-      "title": "Torque the clamp bolts",
-      "body": "Tighten both bolts to **6 Nm**.",
+      "name": "step_06_secure-the-lever-clamp",
       "timestamp": 155,
+      "title": "Secure the lever clamp",
+      "body": "Set the lever angle and check travel. The manual specifies **6 Nm** for the pair. The parts listing conflicts. Stop before tightening until the exact clamp is identified.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
       "component": "Front master cylinder clamp bolts",
       "torque_nm": 6,
-      "torque_reference": "02.009.01 p. 5 and MX 1.2 Owners Manual Rev. 2 p. 63"
-    },
-    {
-      "name": "step_18_prepare-the-caliper-bolts",
-      "title": "Prepare the caliper bolts",
-      "body": "Clean both bolts and apply medium-strength threadlocker per 02.005.01 p. 4. This preparation is off camera.",
-      "timestamp": 164,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_19_guide-the-caliper-over-the-disc",
-      "title": "Guide the caliper over the disc",
-      "body": "Align the caliper with the left fork mounts.",
-      "timestamp": 168.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_20_fit-the-mounting-bolts",
-      "title": "Fit the mounting bolts",
-      "body": "Start both bolts by hand with the caliper held in place.",
-      "timestamp": 173.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_21_torque-the-caliper-bolts",
-      "title": "Torque the caliper bolts",
-      "body": "Tighten both bolts to **25 Nm**.",
-      "timestamp": 201.7,
-      "reviewed": true,
       "torque_source": "manual",
-      "component": "Front brake caliper bolts",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5",
+      "torque_reference": "02.009.01 p. 5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-BR-FW-07",
+          "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp"
+        }
+      ]
+    },
+    {
+      "name": "step_07_prepare-the-caliper-bolts",
+      "timestamp": 164,
+      "title": "Prepare the caliper bolts",
+      "body": "Clean both threads and apply medium-strength threadlocker to the mounting bolts.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_08_seat-the-caliper",
+      "timestamp": 168.0,
+      "title": "Seat the caliper",
+      "body": "Guide the disc between the pads and start both mounting bolts by hand.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_secure-the-caliper",
+      "timestamp": 201.7,
+      "title": "Secure the caliper",
+      "body": "Tighten both mounting bolts to **25 Nm**. Leave the hose union closed.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Front caliper mounting bolts",
       "torque_nm": 25,
-      "torque_reference": "02.005.01 p. 4 and MX 1.2 Owners Manual Rev. 2 p. 63",
-      "annotation": {
-        "x": 0.523,
-        "y": 0.407,
-        "label": "Caliper bolt"
-      }
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.005.01_EN.pdf#page=4",
+      "torque_reference": "02.005.01 p. 4"
     },
     {
-      "name": "step_22_position-the-hose-bracket",
-      "title": "Position the hose bracket",
-      "body": "Seat the hose metal end at the bracket without pinching the line.",
-      "timestamp": 218.0,
-      "reviewed": true
-    },
-    {
-      "name": "step_23_stop-before-tightening-the-bracket",
-      "title": "Stop before tightening the bracket",
-      "body": "Obtain the correct setting from Stark. The published values conflict.",
+      "name": "step_10_align-the-hose-guide",
       "timestamp": 248.0,
+      "title": "Align the hose guide",
+      "body": "Seat the hose without crushing it. The fork cover screw listing, service sheet and film agree on **3 Nm**. Owner p. 62 conflicts. Confirm both screws match.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "component": "Fork cover hose guide screws",
+      "torque_nm": 3,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.011.01_EN.pdf#page=4",
+      "torque_reference": "02.011.01 p. 4",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 62",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
+        },
+        {
+          "title": "Stark part STD-SC-0014",
+          "url": "https://starkfuture.com/parts-and-accessories/product/fork-cover-brake-line-holder-screw"
+        }
+      ]
     },
     {
-      "name": "step_24_route-the-hose-into-the-plate",
-      "title": "Route the hose into the plate",
-      "body": "Fit the hose into the number plate guides.",
-      "timestamp": 281.8,
-      "reviewed": true
-    },
-    {
-      "name": "step_25_engage-the-lower-plate-tabs",
-      "title": "Engage the lower plate tabs",
-      "body": "Align the plate with the front fender and upper mounting hole.",
+      "name": "step_11_refit-the-number-plate",
       "timestamp": 288.1,
-      "reviewed": true
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     },
     {
-      "name": "step_26_verify-the-plate-setting",
-      "title": "Verify the plate setting",
-      "body": "Do not torque the number plate bolt until Stark resolves the discrepancy.",
-      "timestamp": 299.6,
+      "name": "step_12_test-the-front-brake",
+      "timestamp": 315.3,
+      "title": "Test the front brake",
+      "body": "With the wheel secure and the bike stationary, check that the front brake applies and releases correctly.",
+      "section": "Install",
       "reviewed": true,
       "reference_view": true
-    },
-    {
-      "name": "step_27_check-front-brake-operation",
-      "title": "Check front brake operation",
-      "body": "Verify the brake functions correctly before riding.",
-      "timestamp": 315.3,
-      "reviewed": true
     }
   ],
-  "status": "blocked",
+  "status": "draft",
   "source_sha256": "9b6cf2942f598af48cc296f4a01cbb8f57896f8f45b8fa95736055766983ff80",
   "preparation": [
-    "BLOCKED. Resolve both torque conflicts before use. MX 1.2 only. Switch the bike off, disconnect the charger and support the motorcycle. Wear protective equipment.",
-    "Use HEX 8, TRX 45, TRX 30 and TRX 25 tools, a torque wrench, cleaning materials and medium-strength threadlocker. Leave hydraulic fittings connected."
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Hand brake clamp. The parts catalog lists 7 Nm, while the service sheet and owner table give 6 Nm. Identify the clamp revision before work.",
+    "Review only. The MX 1.2 plate specification differs between sources. Identify the fixing before work and stop if its setting cannot be confirmed.",
+    "Closed hydraulic circuit only. Have supports for both ends. Never pull the lever with the caliper off the disc. Keep threadlocker off the pads and disc.",
+    "The two fork cover screws match OEM STD-SC-0014. Owner p. 62 lists 5 Nm. Verify hardware before starting."
   ],
   "critical_checks": [
-    "Confirm the master cylinder, caliper, hose routing and plate are secure. Verify full brake travel before riding."
-  ],
-  "publication_blocked": true,
-  "block_reason": "Fork brake line bracket screws: MX 1.2 Owners Manual Rev. 2 p. 62 lists 5 Nm. Stark 02.011.01 p. 4 and the film specify 3 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use.",
-  "review_blockers": [
-    "Fork brake line bracket screws: MX 1.2 Owners Manual Rev. 2 p. 62 lists 5 Nm. Stark 02.011.01 p. 4 and the film specify 3 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use."
+    "Check hose clearance through full steering travel, caliper retention and firm lever pressure. Stop for any leak, drag, interference or loss of braking."
   ]
 }

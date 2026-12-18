@@ -109,7 +109,7 @@
     {
       "name": "step_11_secure-the-clamp",
       "title": "Secure the clamp",
-      "body": "Tighten both clamp bolts to **6 Nm** each.",
+      "body": "The manual specifies **6 Nm** for the pair. The parts listing conflicts. Stop before tightening until the exact clamp is identified.",
       "timestamp": 64.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -117,7 +117,14 @@
       "torque_nm": 6,
       "torque_reference": "02.009.01 (2024-10), p. 5",
       "section": "Refit the lever",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-BR-FW-07",
+          "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp"
+        }
+      ]
     },
     {
       "name": "step_12_prepare-both-caliper-bolts",
@@ -221,6 +228,7 @@
   "source_sha256": "05bf319ec770e933ffbf830d8d4e79d8457e716aadfee2a33f9b066a71d3d24a",
   "preparation": [
     "Original MX. Follow Stark 02.004.01 (June 2023), pp. 2-6 and the individual documents listed below. Switch the bike off and disconnect the charger. Support the motorcycle securely and wear protective equipment.",
+    "Hand brake clamp. The parts catalog lists 7 Nm, while the service sheet and owner table give 6 Nm. Identify the clamp revision before work.",
     "Prepare HEX 8, TRX 45, TRX 30 and TRX 25 tools, suitable torque wrenches covering 3-25 Nm, cleaning materials and medium-strength threadlocker.",
     "Keep the hydraulic system connected. Support the caliper and lever assembly so their weight never pulls on the hose. Keep track of all clamp and bracket hardware."
   ],

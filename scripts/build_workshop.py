@@ -43,10 +43,14 @@ def workshop(directory, manifest, draft=False):
         annotation = frame.get("annotation")
         if annotation and not (annotation["label"] and all(0 <= annotation[k] <= 1 for k in ("x","y"))):
             raise ValueError(f"Invalid annotation for {name}")
+        if frame.get("disputed") and not draft:
+            raise ValueError(f"Resolve conflicting specifications before publication for {name}")
         source = frame.get("torque_source")
         if source or frame.get("torque_nm") or re.search(r"\d\s*N\s*m\b", str(frame), re.I):
-            if source not in ("manual", "video") or not frame.get("torque_reference"):
+            if source not in ("manual", "video", "part") or not frame.get("torque_reference"):
                 raise ValueError(f"Unresolved torque for {name}")
+            if source == "part" and not frame.get("part_url", "").startswith("https://starkfuture.com/parts-and-accessories/product/"):
+                raise ValueError(f"Missing Stark part link for {name}")
             if not frame.get("component") or not isinstance(frame.get("torque_nm"), (int,float)) or frame["torque_nm"] <= 0:
                 raise ValueError(f"Missing fastener or value for {name}")
     return dict(steps=steps, images=images, references=manifest.get("references", []), preparation=manifest["preparation"], checks=manifest.get("critical_checks", []),

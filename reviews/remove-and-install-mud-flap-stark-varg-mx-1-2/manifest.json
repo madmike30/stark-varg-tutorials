@@ -1,4 +1,8 @@
 {
+  "legacy_blocked": true,
+  "slug": "remove-and-install-mud-flap-stark-varg-mx-1-2",
+  "title": "DRAFT - Rear mud flap - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=Xw7sG88qKC8",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
@@ -9,194 +13,102 @@
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",
   "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "slug": "remove-and-install-mud-flap-stark-varg-mx-1-2",
-  "title": "DRAFT - Remove and Install Mud Flap - Stark VARG MX 1.2",
-  "source_sha256": "5b05f566f44ce901d71eddf4792d6fe4c0ae833e8b365fec209df46390089a2b",
-  "video_url": "https://www.youtube.com/watch?v=Xw7sG88qKC8",
   "pdf_output": "output/pdf/remove-and-install-mud-flap-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf"
   ],
   "frames": [
     {
-      "timestamp": 10,
-      "name": "step_01_remove-both-side-bolts",
-      "title": "Remove both side bolts",
-      "body": "Support the panel while freeing the side mounts.",
-      "section": "Remove bodywork",
-      "reviewed": true,
-      "caption_start": 7.0
-    },
-    {
-      "timestamp": 32,
-      "name": "step_02_remove-the-rear-center-bolt",
-      "title": "Remove the rear center bolt",
-      "body": "Reach under the rear fender to release the seat base.",
-      "section": "Remove bodywork",
-      "reviewed": true,
-      "caption_start": 28.0
-    },
-    {
-      "timestamp": 40,
-      "name": "step_03_remove-the-four-front-bolts",
-      "title": "Remove the four front bolts",
-      "body": "Release both front spoiler mounts.",
-      "section": "Remove bodywork",
-      "reviewed": true,
-      "caption_start": 35.0
-    },
-    {
-      "timestamp": 74,
-      "name": "step_04_lift-off-the-spoiler-assembly",
-      "title": "Lift off the spoiler assembly",
-      "body": "Slide the complete unit backward to free it.",
-      "section": "Remove bodywork",
-      "reviewed": true,
-      "caption_start": 70.0
-    },
-    {
-      "timestamp": 97,
-      "name": "step_05_remove-the-four-fender-bolts",
-      "title": "Remove the four fender bolts",
-      "body": "Support the fender as the last bolt comes out.",
-      "section": "Rear fender removal",
-      "reviewed": true,
-      "caption_start": 79.0
-    },
-    {
+      "name": "step_01_remove-the-lower-fender",
       "timestamp": 120,
-      "name": "step_06_withdraw-the-rear-fender",
-      "title": "Withdraw the rear fender",
-      "body": "Guide it clear of the subframe and wheel.",
-      "section": "Rear fender removal",
+      "title": "Remove the lower fender",
+      "body": "Remove the outer spoiler unit and the four lower fender bolts. Withdraw the fender.",
+      "section": "Remove",
       "reviewed": true,
-      "caption_start": 116.0
+      "related": [
+        {
+          "title": "Remove and Install Rear Fender",
+          "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=tFFOnzXoS5U"
+        }
+      ]
     },
     {
+      "name": "step_02_release-the-flap",
       "timestamp": 132,
-      "name": "step_07_remove-both-mud-flap-screws",
-      "title": "Remove both mud flap screws",
-      "body": "Hold the flap against the detached fender as the screws come out.",
-      "section": "Mud flap replacement",
+      "title": "Release the flap",
+      "body": "Support the flap and undo the two retaining screws, one on each side.",
+      "section": "Remove",
       "reviewed": true,
-      "caption_start": 126.0
+      "related": [
+        {
+          "title": "Stark part STD-SC-0019",
+          "url": "https://starkfuture.com/parts-and-accessories/product/6x12-t30-delta-screw"
+        }
+      ]
     },
     {
+      "name": "step_03_slide-the-flap-out",
       "timestamp": 149,
-      "name": "step_08_slide-the-flap-out",
       "title": "Slide the flap out",
-      "body": "Withdraw the flap along the molded guides.",
-      "section": "Mud flap replacement",
-      "reviewed": true,
-      "caption_start": 146.0
+      "body": "Push toward the front to release the edges from the fender grooves. Slide the flap clear.",
+      "section": "Remove",
+      "reviewed": true
     },
     {
+      "name": "step_04_engage-both-grooves",
       "timestamp": 161,
-      "name": "step_09_insert-the-replacement-flap",
-      "title": "Insert the replacement flap",
-      "body": "Engage the edges in both fender grooves.",
-      "section": "Mud flap replacement",
-      "reviewed": true,
-      "caption_start": 158.0
+      "title": "Engage both grooves",
+      "body": "Guide both edges into their tracks. Slide rearward until the holes line up and start both screws by hand.",
+      "section": "Install",
+      "reviewed": true
     },
     {
-      "timestamp": 177,
-      "name": "step_10_align-both-screw-holes",
-      "title": "Align both screw holes",
-      "body": "Seat the flap fully before starting the screws.",
-      "section": "Mud flap replacement",
-      "reviewed": true,
-      "caption_start": 167.0
-    },
-    {
+      "name": "step_05_check-the-screw-type",
       "timestamp": 189,
-      "name": "step_11_stop-at-mud-flap-tightening",
-      "title": "Stop at mud flap tightening",
-      "body": "Resolve the conflicting screw settings with Stark.",
-      "section": "Mud flap replacement",
+      "title": "Check the screw type",
+      "body": "Owner table and film specify **3 Nm**. The earlier component sheet conflicts. Verify the hardware revision before tightening.",
+      "section": "Install",
       "reviewed": true,
-      "annotation": {
-        "x": 0.47,
-        "y": 0.47,
-        "label": "Flap mounting"
-      },
-      "torque_source": "unresolved",
-      "caption_start": 167.0
+      "component": "Mud flap screws",
+      "torque_nm": 3,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 3",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.012.01_EN.pdf#page=3"
+        }
+      ]
     },
     {
-      "timestamp": 223,
-      "name": "step_12_position-the-rear-fender",
-      "title": "Position the rear fender",
-      "body": "Slide the fender above the tire and align the holes.",
-      "section": "Rear fender installation",
-      "reviewed": true,
-      "caption_start": 215.0
-    },
-    {
+      "name": "step_06_restore-the-fender-and-panels",
       "timestamp": 292,
-      "name": "step_13_verify-all-four-bolt-positions",
-      "title": "Verify all four bolt positions",
-      "body": "The owner manual lists lower bolts only. Confirm the upper bolt specification.",
-      "section": "Rear fender installation",
+      "title": "Restore the fender and panels",
+      "body": "Seat the lower fender, refit its four bolts and restore the outer assembly following the linked procedure.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved"
-    },
-    {
-      "timestamp": 303,
-      "name": "step_14_seat-the-spoiler-assembly",
-      "title": "Seat the spoiler assembly",
-      "body": "Slide it forward and down. Keep wiring clear.",
-      "section": "Refit bodywork",
-      "reviewed": true,
-      "caption_start": 297.0
-    },
-    {
-      "timestamp": 338,
-      "name": "step_15_tighten-the-four-front-bolts",
-      "title": "Tighten the four front bolts",
-      "body": "Set each front fastener to **5 Nm**.",
-      "section": "Refit bodywork",
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Front spoiler bolts",
-      "torque_nm": 5,
-      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64",
-      "caption_start": 308.0
-    },
-    {
-      "timestamp": 361,
-      "name": "step_16_stop-at-the-rear-center-bolt",
-      "title": "Stop at the rear center bolt",
-      "body": "Confirm the correct seat base specification with Stark.",
-      "section": "Refit bodywork",
-      "reviewed": true,
-      "torque_source": "unresolved",
-      "caption_start": 358.0
-    },
-    {
-      "timestamp": 383,
-      "name": "step_17_review-the-side-mount-setting",
-      "title": "Review the side mount setting",
-      "body": "Both side bolts are listed at **20 Nm**.",
-      "section": "Refit bodywork",
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Spoiler side bolts",
-      "torque_nm": 20,
-      "torque_reference": "MX 1.2 owner manual (2025-08 Rev 2), p. 64"
+      "related": [
+        {
+          "title": "Remove and Install Rear Fender",
+          "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=tFFOnzXoS5U"
+        }
+      ]
     }
   ],
+  "status": "draft",
+  "source_sha256": "5b05f566f44ce901d71eddf4792d6fe4c0ae833e8b365fec209df46390089a2b",
   "preparation": [
-    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
-    "TRX 30 and TRX 45 per linked documents. Confirm the correct fender hardware."
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "TRX 30. The film and model table agree on 3 Nm. The 2023 sheet gives 2 Nm. Confirm hardware before work.",
+    "Follow the lower rear fender procedure for access."
   ],
   "critical_checks": [
-    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
-  ],
-  "publication_blocked": true,
-  "block_reason": "Mud flap screws are listed at 3 Nm in the film and owner manual p. 63 versus 2 Nm in 01.012.01 p. 3. Only lower fender bolts are named on p. 63."
+    "Verify both edges engage their grooves, both screws are secure and the flap clears the tire."
+  ]
 }

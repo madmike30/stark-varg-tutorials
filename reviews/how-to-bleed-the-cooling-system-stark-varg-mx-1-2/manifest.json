@@ -24,7 +24,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.002.04_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.05_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/10.003.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/radiator-bleeding-nozzle"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
@@ -250,5 +251,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "10.003.05 is indexed only for MX. The shared 10.002.04 p. 6 refers to it. No matching MX 1.2 bleed procedure confirms the cap or pump sequence."
+  "block_reason": "10.003.05 is indexed only for MX. The shared 10.002.04 p. 6 refers to it. No matching MX 1.2 bleed procedure confirms the cap or pump sequence. The nozzle fits flat-top radiators with an external expansion tank only. Pump operation and cap setting remain unverified for the filmed version."
 }

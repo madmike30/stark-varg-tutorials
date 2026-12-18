@@ -20,7 +20,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/side-stand-inner-spring"
   ],
   "frames": [
     {
@@ -349,5 +350,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "05.038.01 pp. 3 and 6 separates spring release and refitting from pivot bolt removal and final tightening. Confirm which spring and retention kit the film shows."
+  "block_reason": "05.038.01 pp. 3 and 6 separates spring release and refitting from pivot bolt removal and final tightening. Confirm which spring and retention kit the film shows. The catalog has separate inner and outer springs. The single spring caption cannot establish the tension release sequence."
 }

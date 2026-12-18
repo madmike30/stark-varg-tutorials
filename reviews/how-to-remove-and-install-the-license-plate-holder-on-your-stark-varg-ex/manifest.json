@@ -1,4 +1,8 @@
 {
+  "legacy_blocked": true,
+  "slug": "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex",
+  "title": "DRAFT - EX license plate carrier - Stark VARG EX",
+  "video_url": "https://www.youtube.com/watch?v=-GyfgsF6rUk",
   "source_family": "EX",
   "applicability_label": "EX",
   "applicable_models": [
@@ -9,251 +13,163 @@
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",
   "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "slug": "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex",
-  "title": "DRAFT - Remove and Install License Plate Holder - Stark VARG EX",
-  "source_sha256": "90e6e5a50ae18822569bcb8de501231a55a5a9eaff40fb02442a5731bc8da5e6",
-  "video_url": "https://www.youtube.com/watch?v=-GyfgsF6rUk",
   "pdf_output": "output/pdf/how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
   ],
   "frames": [
     {
-      "timestamp": 6,
-      "name": "step_01_undo-the-side-panel-bolts",
-      "title": "Undo the side panel bolts",
-      "body": "Release both side mounts.",
-      "section": "Open the tail",
-      "reviewed": true
-    },
-    {
-      "timestamp": 44,
-      "name": "step_02_undo-the-rear-seat-bolt",
-      "title": "Undo the rear seat bolt",
-      "body": "Work beneath the fender.",
-      "section": "Open the tail",
-      "reviewed": true
-    },
-    {
-      "timestamp": 93,
-      "name": "step_03_remove-the-front-spoiler-bolts",
-      "title": "Remove the front spoiler bolts",
-      "body": "Release the front mounts beside the fork legs.",
-      "section": "Open the tail",
-      "reviewed": true
-    },
-    {
+      "name": "step_01_remove-the-outer-panels",
       "timestamp": 118,
-      "name": "step_04_withdraw-the-spoiler-assembly",
-      "title": "Withdraw the spoiler assembly",
-      "body": "Slide the side panels and seat back together.",
-      "section": "Open the tail",
+      "title": "Remove the outer panels",
+      "body": "Remove the two side, single rear center and four front fasteners. Slide the spoiler assembly rearward and lift it clear.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "timestamp": 131,
-      "name": "step_05_release-the-fender-bolts",
-      "title": "Release the fender bolts",
-      "body": "Support the fender as the underside fasteners come out.",
-      "section": "Open the tail",
-      "reviewed": true
-    },
-    {
+      "name": "step_02_access-the-wiring",
       "timestamp": 168,
-      "name": "step_06_free-the-rear-fender",
-      "title": "Free the rear fender",
-      "body": "Leave slack in the wiring harness.",
-      "section": "Open the tail",
+      "title": "Access the wiring",
+      "body": "Support the rear fender while removing the lower fender fasteners. Ease it away without stretching the harness.",
+      "section": "Remove",
       "reviewed": true
     },
     {
+      "name": "step_03_support-the-carrier",
       "timestamp": 180,
-      "name": "step_07_remove-the-underside-fixings",
-      "title": "Remove the underside fixings",
-      "body": "Hold the carrier beneath the fender.",
-      "section": "License plate holder removal",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.6,
-        "y": 0.53,
-        "label": "Carrier fixing"
-      }
-    },
-    {
-      "timestamp": 205,
-      "name": "step_08_release-the-electrical-connections",
-      "title": "Release the electrical connections",
-      "body": "Identify each plug at the rear distribution block before separation.",
-      "section": "License plate holder removal",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.63,
-        "y": 0.36,
-        "label": "Rear connectors"
-      }
-    },
-    {
-      "timestamp": 211,
-      "name": "step_09_support-the-carrier",
       "title": "Support the carrier",
-      "body": "Keep the holder close enough to avoid tension on the leads.",
-      "section": "License plate holder removal",
+      "body": "Hold the carrier against the underside and remove its mounting screws. Group them by position.",
+      "section": "Remove",
       "reviewed": true
     },
     {
+      "name": "step_04_disconnect-the-leads",
+      "timestamp": 205,
+      "title": "Disconnect the leads",
+      "body": "Identify the rear connectors by tracing each lead. Release the latches and separate the housings.",
+      "section": "Remove",
+      "reviewed": true
+    },
+    {
+      "name": "step_05_remove-the-carrier",
       "timestamp": 226,
-      "name": "step_10_withdraw-the-wiring",
-      "title": "Withdraw the wiring",
-      "body": "Feed the loose leads through the fender opening.",
-      "section": "License plate holder removal",
+      "title": "Remove the carrier",
+      "body": "Feed the plugs through the opening and lower the carrier clear of the fender.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "timestamp": 230,
-      "name": "step_11_lift-the-carrier-clear",
-      "title": "Lift the carrier clear",
-      "body": "The detached holder is visible in the wide view.",
-      "section": "License plate holder removal",
-      "reviewed": true
-    },
-    {
-      "timestamp": 239,
-      "name": "step_12_align-the-holder",
-      "title": "Align the holder",
-      "body": "Offer the carrier to the underside of the fender.",
-      "section": "Holder installation",
-      "reviewed": true
-    },
-    {
+      "name": "step_06_route-the-leads",
       "timestamp": 250,
-      "name": "step_13_feed-the-leads-through",
-      "title": "Feed the leads through",
-      "body": "Route the leads without trapping insulation at the mounting face.",
-      "section": "Holder installation",
+      "title": "Route the leads",
+      "body": "Offer up the carrier and feed each lead through the fender opening. Keep the insulation clear of the mounting faces.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "timestamp": 261,
-      "name": "step_14_check-plug-routing",
-      "title": "Check plug routing",
-      "body": "Identify the regional harness. Do not infer socket assignment from color alone.",
-      "section": "Holder installation",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
+      "name": "step_07_align-the-carrier",
       "timestamp": 280,
-      "name": "step_15_position-the-fender-hardware",
-      "title": "Position the fender hardware",
-      "body": "Align the paired mounting holes on both sides.",
-      "section": "Holder installation",
+      "title": "Align the carrier",
+      "body": "Seat the holder flush and start the fasteners by hand. Check both sides for trapped wiring.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "timestamp": 323,
-      "name": "step_16_fit-the-underside-fasteners",
-      "title": "Fit the underside fasteners",
-      "body": "Hold the carrier against the mounting face.",
-      "section": "Holder installation",
-      "reviewed": true
-    },
-    {
+      "name": "step_08_identify-the-rear-pair",
       "timestamp": 354,
-      "name": "step_17_stop-before-final-carrier-torque",
-      "title": "Stop before final carrier torque",
-      "body": "The socket is visible but the setting is unconfirmed.",
-      "section": "Holder installation",
+      "title": "Identify the rear pair",
+      "body": "Use **5 Nm** only for the two EX 6 x 18 T30 rear-end screws in the linked listing. The wrench setting is not visible.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved"
-    },
-    {
-      "timestamp": 375,
-      "name": "step_18_seat-the-rear-connectors",
-      "title": "Seat the rear connectors",
-      "body": "Confirm each latch engages with its intended socket.",
-      "section": "Holder installation",
-      "reviewed": true
-    },
-    {
-      "timestamp": 387,
-      "name": "step_19_check-cable-retention",
-      "title": "Check cable retention",
-      "body": "Keep the harness flat in its guides, away from the tire.",
-      "section": "Holder installation",
-      "reviewed": true
-    },
-    {
-      "timestamp": 398,
-      "name": "step_20_seat-the-rear-bodywork",
-      "title": "Seat the rear bodywork",
-      "body": "Check harness clearance beneath the seat.",
-      "section": "Close the tail",
-      "reviewed": true
-    },
-    {
-      "timestamp": 404,
-      "name": "step_21_align-both-side-panels",
-      "title": "Align both side panels",
-      "body": "Locate the tabs before starting the side bolts.",
-      "section": "Close the tail",
-      "reviewed": true
-    },
-    {
-      "timestamp": 446,
-      "name": "step_22_start-the-rear-center-bolt",
-      "title": "Start the rear center bolt",
-      "body": "Access the seat base through the fender.",
-      "section": "Close the tail",
-      "reviewed": true
-    },
-    {
-      "timestamp": 516,
-      "name": "step_23_tighten-the-front-spoiler-bolts",
-      "title": "Tighten the front spoiler bolts",
-      "body": "The EX manual specifies **5 Nm**.",
-      "section": "Close the tail",
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Front spoiler bolts",
+      "reference_view": true,
+      "torque_source": "part",
       "torque_nm": 5,
-      "torque_reference": "EX owner manual (2026-11), p. 70"
+      "component": "EX rear-end carrier bolts",
+      "torque_reference": "STD-SC-0040",
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/6x18-t30-delta-screw-for-homologation-license-plate-holder"
     },
     {
+      "name": "step_09_latch-the-connectors",
+      "timestamp": 375,
+      "title": "Latch the connectors",
+      "body": "Reconnect each labeled plug to its original socket. Do not infer function from color alone.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_retain-the-wiring",
+      "timestamp": 387,
+      "title": "Retain the wiring",
+      "body": "Seat the harness in its guides, clear of the tire. Refit the lower fender and tighten its bolts to **5 Nm**.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Lower rear fender bolts",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
+      "torque_reference": "ex-manual p. 69"
+    },
+    {
+      "name": "step_11_seat-the-outer-unit",
+      "timestamp": 398,
+      "title": "Seat the outer unit",
+      "body": "Slide the bodywork forward into place. Start the rear center and remaining bolts before tightening.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_12_secure-the-front-fixings",
+      "timestamp": 516,
+      "title": "Secure the front fixings",
+      "body": "Tighten the spoiler front hardware to **5 Nm**.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Spoiler front hardware",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+      "torque_reference": "ex-manual p. 70"
+    },
+    {
+      "name": "step_13_secure-the-side-fixings",
       "timestamp": 529,
-      "name": "step_24_tighten-the-spoiler-side-bolts",
-      "title": "Tighten the spoiler side bolts",
-      "body": "The EX manual specifies **20 Nm**.",
-      "section": "Close the tail",
+      "title": "Secure the side fixings",
+      "body": "Tighten the spoiler side hardware to **20 Nm**.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "component": "Spoiler side bolts",
+      "reference_view": true,
+      "component": "Spoiler side hardware",
       "torque_nm": 20,
-      "torque_reference": "EX owner manual (2026-11), p. 70"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+      "torque_reference": "ex-manual p. 70"
     },
     {
+      "name": "step_14_secure-the-rear-center-fixing",
       "timestamp": 547,
-      "name": "step_25_check-the-rear-center-bolt",
-      "title": "Check the rear center bolt",
-      "body": "The seat base specification is **10 Nm**. Keep this separate from the holder fixings.",
-      "section": "Close the tail",
+      "title": "Secure the rear center fixing",
+      "body": "Tighten the spoiler rear center hardware to **10 Nm**.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "component": "Spoiler rear center bolt",
+      "reference_view": true,
+      "component": "Spoiler rear center hardware",
       "torque_nm": 10,
-      "torque_reference": "EX owner manual (2026-11), p. 70"
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+      "torque_reference": "ex-manual p. 70"
     }
   ],
+  "status": "draft",
+  "source_sha256": "90e6e5a50ae18822569bcb8de501231a55a5a9eaff40fb02442a5731bc8da5e6",
   "preparation": [
-    "EX only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
-    "Blocked visual review only. Confirm exact tools, isolation and component specifications with Stark. Do not use these observations as service instructions."
+    "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Match the EX market equipment on pp. 32-35 before disassembly. Photograph and label every plug and guide. Stop if the hardware or harness differs.",
+    "Only the two rear-end EX holder bolts are identified by the kit listing. Verify any additional mounts separately."
   ],
   "critical_checks": [
-    "Confirm the plate is visible and secure, and that the plate light and reflectors are present. Test the tail lamp, brake lamp and both indicators.",
-    "Stark flags integrated rear indicators as unsuitable for DOT or EU requirements. Confirm the market-specific rear lighting arrangement before road use.",
-    "Confirm all disturbed wiring is fully retained and free from pinch points throughout steering and suspension travel."
-  ],
-  "publication_blocked": true,
-  "block_reason": "The EX owner manual pp. 33-35 distinguishes racing lights from market-specific rear equipment. No holder fixing specification or plug identification on pp. 68-70. Verify the correct kit for the vehicle and region. Caption access disabled. No model-specific procedure for the target component in the document index. Verify the exact variant, fasteners and electrical checks before release."
+    "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."
+  ]
 }

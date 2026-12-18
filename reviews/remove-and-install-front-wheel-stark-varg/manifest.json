@@ -123,7 +123,7 @@
     {
       "name": "step_11_torque-the-axle-lock-bolt",
       "title": "Torque the axle lock bolt",
-      "body": "Use a torque wrench to tighten the front axle lock bolt to **35 Nm**.",
+      "body": "The front wheel procedure lists **35 Nm**. The shared nut listing conflicts. Verify the fitted axle and specification before tightening.",
       "timestamp": 68.0,
       "reviewed": true,
       "torque_source": "manual",
@@ -136,7 +136,14 @@
         "label": "Lock bolt"
       },
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-FW-S-03",
+          "url": "https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut"
+        }
+      ]
     },
     {
       "name": "step_12_release-both-right-clamp-bolts",
@@ -186,6 +193,7 @@
   "source_sha256": "7d528e7d24322e47ce61cd767a3e6aeb47b92b3c50c39ed167a101f8fda2e7b6",
   "preparation": [
     "Original MX. Use Stark 09.001.01 (June 2023), pp. 2-5 and MX Owners Manual Rev. 9, p. 73. The manual calls the fastener an axle lock bolt. The video calls it a nut.",
+    "Front axle only. The parts page lists a shared front/rear nut at 80 Nm. The front wheel sheet, film and MX table agree on 35 Nm. Never transfer a rear setting to the front.",
     "Switch the bike off and disconnect the charger. Keep it secure on the stand. Watch for forward tipping as the wheel goes back in. Use protective equipment.",
     "Have TRX 45 and HEX 10 tools, a torque wrench covering 5-35 Nm, lithium grease and a clean cloth. Identify left and right from the rider position."
   ],

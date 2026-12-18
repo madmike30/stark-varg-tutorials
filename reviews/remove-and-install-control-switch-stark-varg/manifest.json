@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-control-switch-stark-varg",
+  "title": "DRAFT - Control switch - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=2n49aoU9KEk",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,216 +15,161 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-control-switch-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Control switch evidence - blocked - Original MX",
-  "source_sha256": "32f271d969d8e4eb2d9596e69b3fe93676279579cbed2cfde04bfe63c565a95f",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
-    "Do not service the bike from this recording. Manual 06.010.01 pp. 2-3 lists TRX 30 and TRX 20, protective gear, power off and charger disconnected. Resolve the disputed clamp specification with Stark first."
-  ],
-  "critical_checks": [
-    "Manual 06.010.01 p. 6 requires cable strap retention, a battery status check and an operational check with the Stark phone after reconnecting electronics. The film ends without documenting those checks."
   ],
   "frames": [
     {
-      "name": "step_01_starting-condition",
-      "timestamp": 6.0,
-      "title": "Starting condition",
-      "body": "The motorcycle is supported. Power and charger status are not visible.",
+      "name": "step_01_release-the-number-plate",
+      "timestamp": 15.0,
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Remove",
       "reviewed": true,
-      "reference_view": true,
       "related": [
         {
-          "title": "MX owners manual",
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
+        }
+      ]
+    },
+    {
+      "name": "step_02_open-the-connector-box",
+      "timestamp": 21.0,
+      "title": "Open the connector box",
+      "body": "Undo both lid bolts, release the clips and free the plug from its slot.",
+      "section": "Remove",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_unplug-the-switch",
+      "timestamp": 27.0,
+      "title": "Unplug the switch",
+      "body": "Depress the latch and separate the housings. Record the routing before freeing the cable.",
+      "section": "Remove",
+      "reviewed": true
+    },
+    {
+      "name": "step_04_release-the-lead",
+      "timestamp": 30.0,
+      "title": "Release the lead",
+      "body": "Open the rubber strap and ease the cable out of the triple clamp channel.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_remove-the-switch",
+      "timestamp": 33.0,
+      "title": "Remove the switch",
+      "body": "Support the housing, undo the clamp bolt and lift the switch clear.",
+      "section": "Remove",
+      "reviewed": true
+    },
+    {
+      "name": "step_06_orient-the-switch",
+      "timestamp": 42.0,
+      "title": "Orient the switch",
+      "body": "Fit the switch next to the left grip, buttons toward the rider and power button inboard. Start the clamp bolt.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark part SMX1-HB-SW",
+          "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-0-control-switch"
+        }
+      ]
+    },
+    {
+      "name": "step_07_check-the-clamp-revision",
+      "timestamp": 48.0,
+      "title": "Check the clamp revision",
+      "body": "The service sheet specifies **3 Nm**. The film and owner table conflict with that value. Do not tighten until the applicable revision is known.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "MX switch clamp bolt",
+      "torque_nm": 3,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf#page=5",
+      "torque_reference": "06.010.01 p. 5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 72",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
         }
       ]
     },
     {
-      "name": "step_02_plate-fastener",
-      "timestamp": 9.0,
-      "title": "Plate fastener",
-      "body": "The technician loosens the front number plate fastener.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_number-plate-release",
-      "timestamp": 12.0,
-      "title": "Number plate release",
-      "body": "The upper fastener is visible as the plate is freed.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_plate-lifted-away",
-      "timestamp": 15.0,
-      "title": "Plate lifted away",
-      "body": "The technician moves the plate up and out.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_connector-box-access",
-      "timestamp": 18.0,
-      "title": "Connector box access",
-      "body": "The upper triple clamp area is exposed for access to the cover.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_lid-fastener",
-      "timestamp": 21.0,
-      "title": "Lid fastener",
-      "body": "The tool is on a connectors box lid screw. The next shot omits the lid removal.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_plug-release",
-      "timestamp": 24.0,
-      "title": "Plug release",
-      "body": "The technician unclips the harness connector from its holder.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_electrical-disconnection",
-      "timestamp": 27.0,
-      "title": "Electrical disconnection",
-      "body": "The disconnected plug is visible in the operator's hand.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_harness-restraint",
-      "timestamp": 30.0,
-      "title": "Harness restraint",
-      "body": "The caption calls for rubber strap removal. The strap is out of clear view. The cable must also clear the routing channel according to 06.010.01 p. 3.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_10_switch-clamp-removal",
-      "timestamp": 33.0,
-      "title": "Switch clamp removal",
-      "body": "The operator supports the switch while releasing the clamp fastener.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_switch-removed",
-      "timestamp": 36.0,
-      "title": "Switch removed",
-      "body": "The harness end is loose and the switch has come away.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_switch-positioning",
-      "timestamp": 42.0,
-      "title": "Switch positioning",
-      "body": "The assembly is held against the left handlebar. Manual 06.010.01 p. 5 specifies rear-facing buttons and the power button inboard.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_clamp-alignment",
-      "timestamp": 45.0,
-      "title": "Clamp alignment",
-      "body": "The switch and clamp are held in position before tightening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_disputed-clamp-specification",
-      "timestamp": 48.0,
-      "title": "Disputed clamp specification",
-      "body": "The video and MX owner table p. 72 disagree with the clamp specification on p. 5 of technical manual 06.010.01. No value is approved here.",
-      "reviewed": true,
-      "torque_source": "unresolved"
-    },
-    {
-      "name": "step_15_harness-routing",
-      "timestamp": 51.0,
-      "title": "Harness routing",
-      "body": "The cable passes through the triple clamp area.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_connector-alignment",
+      "name": "step_08_reconnect-the-lead",
       "timestamp": 54.0,
-      "title": "Connector alignment",
-      "body": "The plug halves are aligned at the front box.",
+      "title": "Reconnect the lead",
+      "body": "Route the lead through the channel. Align the plug, latch it and seat it in its slot.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_17_connector-retention",
-      "timestamp": 57.0,
-      "title": "Connector retention",
-      "body": "The technician seats the connectors in the box slots.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_cover-reassembly",
-      "timestamp": 60.0,
-      "title": "Cover reassembly",
-      "body": "The lid returns to the front box.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_lid-fastening",
+      "name": "step_09_close-the-connector-lid",
       "timestamp": 63.0,
-      "title": "Lid fastening",
-      "body": "The video shows fastening the cover. The front lid is addressed separately in 06.030.07 p. 4.",
+      "title": "Close the connector lid",
+      "body": "Seat the plugs in their slots and clip on the lid. For the two lid bolts the service sheet gives **5 Nm**. The owner table conflicts if it means these bolts. Verify lid hardware first.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "annotation": {
+        "x": 0.45,
+        "y": 0.43,
+        "label": "Lid bolt"
+      },
+      "component": "Connector box lid bolts",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf#page=4",
+      "torque_reference": "06.030.07 p. 4",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 72",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+        }
+      ]
     },
     {
-      "name": "step_20_brake-line-position",
+      "name": "step_10_check-cable-retention",
       "timestamp": 66.0,
-      "title": "Brake line position",
-      "body": "The hose is brought toward the back of the number plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_brake-line-retainers",
-      "timestamp": 69.0,
-      "title": "Brake line retainers",
-      "body": "The hose is fed into the plate retainers.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_plate-positioning",
-      "timestamp": 72.0,
-      "title": "Plate positioning",
-      "body": "The operator aligns the plate above the front fender.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_plate-seating",
-      "timestamp": 75.0,
-      "title": "Plate seating",
-      "body": "The plate slides into the fender slots.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_plate-fastener-installation",
-      "timestamp": 78.0,
-      "title": "Plate fastener installation",
-      "body": "The top bolt is positioned with the driver.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_plate-fastening",
-      "timestamp": 81.0,
-      "title": "Plate fastening",
-      "body": "The number plate bolt is distinct from the switch clamp bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_end-of-recording",
-      "timestamp": 84.0,
-      "title": "End of recording",
-      "body": "There is no clear shot of the harness strap being refitted or the Stark phone check.",
+      "title": "Check cable retention",
+      "body": "Refit the rubber restraint and check steering slack. The film skips the strap refit.",
+      "section": "Install",
       "reviewed": true,
       "reference_view": true
+    },
+    {
+      "name": "step_11_refit-the-number-plate",
+      "timestamp": 75.0,
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Control switch clamp torque conflict at 00:48 and MX manual p. 72 vs technical manual 06.010.01 p. 5. Front connector box scope also requires confirmation."
+  "status": "draft",
+  "source_sha256": "32f271d969d8e4eb2d9596e69b3fe93676279579cbed2cfde04bfe63c565a95f",
+  "preparation": [
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Two-bolt MX lid only. The box entry on owner p. 72 lists 10 Nm. The service sequence immediately after clipping the lid supports 5 Nm here. Do not apply this to box mounts.",
+    "Original MX controls only. Confirm the part number. The switch film and owner table give 5 Nm, the switch procedure gives 3 Nm. Verify the applicable revision before loosening the clamp."
+  ],
+  "critical_checks": [
+    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
+    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding."
+  ]
 }

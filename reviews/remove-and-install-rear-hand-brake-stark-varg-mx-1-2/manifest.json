@@ -24,7 +24,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-for-hand-master-cylinder-and-front-caliper"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
@@ -446,5 +447,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Front plate and carbon assembly conflicts remain. The rear hydraulic fitting and bleeder specifications need independent confirmation."
+  "block_reason": "Front plate and carbon assembly conflicts remain. The rear hydraulic fitting and bleeder specifications need independent confirmation. The Brembo hand end is covered at 25 Nm. The separate rear bleeder page gives no setting."
 }

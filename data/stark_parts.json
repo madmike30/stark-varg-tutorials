@@ -1,0 +1,264 @@
+{
+  "rear-brake-caliper-bleeder": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-brake-caliper-bleeder",
+    "sku": "SMX1-BR-RWF-05"
+  },
+  "rear-brake-caliper": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-brake-caliper",
+    "sku": "SMX1-BR-RW-01"
+  },
+  "front-brake-caliper": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-brake-caliper",
+    "sku": "SMX1-BR-FW-01"
+  },
+  "rear-hand-brake-master-cylinder": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-hand-brake-master-cylinder",
+    "sku": "SMX1-BR-RWHB-02"
+  },
+  "rear-hand-brake-switch": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-hand-brake-switch",
+    "sku": "SEX1-BR-RWH-80"
+  },
+  "rear-foot-brake-switch": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-foot-brake-switch",
+    "sku": "SEX1-BR-RWF-80"
+  },
+  "side-stand-kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/side-stand-kit",
+    "sku": "SMX1-F-SS-KT"
+  },
+  "side-stand-leg": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/side-stand-leg",
+    "sku": "SMX1-F-SS-01"
+  },
+  "side-stand-inner-spring": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/side-stand-inner-spring",
+    "sku": "SMX1-F-SS-12"
+  },
+  "side-stand-outer-spring": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/side-stand-outer-spring",
+    "sku": "SMX1-F-SS-05"
+  },
+  "bottom-shock-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/bottom-shock-shaft",
+    "sku": "SMX1-SR-RA-10",
+    "torque_nm": 40
+  },
+  "radiator-bleeding-nozzle": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/radiator-bleeding-nozzle",
+    "sku": "STD-FI-0002"
+  },
+  "rear-footbrake-master-cylinder-bracket": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-footbrake-master-cylinder-bracket",
+    "sku": "SMX1-BR-LS-02"
+  },
+  "rear-footbrake-master-cylinder": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-footbrake-master-cylinder",
+    "sku": "SMX1-BR-RWF-02"
+  },
+  "handbrake-master-cylinder-clamp": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp",
+    "sku": "SMX1-BR-FW-07",
+    "torque_nm": 7
+  },
+  "front-brake-master-cylinder-assembly": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-brake-master-cylinder-assembly",
+    "sku": "SMX1-BR-FW-02"
+  },
+  "rear-disc-guard": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-disc-guard",
+    "sku": "SEX1-SR-DG-01"
+  },
+  "steering-lock-barrel": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/steering-lock-barrel",
+    "sku": "SEX1-F-SL-01"
+  },
+  "homologation-license-plate-holder-ex": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/homologation-license-plate-holder-ex",
+    "sku": "SEX1-P-RF-05"
+  },
+  "6x18-t30-delta-screw-for-homologation-license-plate-holder": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/6x18-t30-delta-screw-for-homologation-license-plate-holder",
+    "sku": "STD-SC-0040",
+    "torque_nm": 5
+  },
+  "wheel-shaft-lock-nut": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut",
+    "sku": "SMX1-FW-S-03",
+    "torque_nm": 80
+  },
+  "pull-rod-nut": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/pull-rod-nut",
+    "sku": "STD-NU-0002",
+    "torque_nm": 60
+  },
+  "m10x1-5-sw-13-nut": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m10x1-5-sw-13-nut",
+    "sku": "STD-NU-0001"
+  },
+  "top-steering-head-shaft-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/top-steering-head-shaft-bolt",
+    "sku": "SMX1-SF-TC-08",
+    "torque_nm": 12
+  },
+  "rear-chain-guide": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-chain-guide",
+    "sku": "SEX1-SR-S-09"
+  },
+  "rear-chain-guide-2": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-chain-guide-2",
+    "sku": "SMX1-SR-S-09"
+  },
+  "m8x35-front-wheel-shaft-clamp-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m8x35-front-wheel-shaft-clamp-bolt",
+    "sku": "I14580-080035-08",
+    "torque_nm": 15
+  },
+  "frame-motor-side-plate-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/frame-motor-side-plate-bolt",
+    "sku": "SMX1-F-A-06",
+    "torque_nm": 45
+  },
+  "m10x30-brake-pedal-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m10x30-brake-pedal-bolt",
+    "sku": "STD-SC-0017",
+    "torque_nm": 20
+  },
+  "4x16-wireless-charging-module-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/4x16-wireless-charging-module-screw",
+    "sku": "STD-SC-0006",
+    "torque_nm": 2
+  },
+  "front-wheel-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-wheel-shaft",
+    "sku": "SMX1-FW-S-01"
+  },
+  "front-wheel-shaft-2": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-wheel-shaft-2",
+    "sku": "SSM1-FW-S-01"
+  },
+  "rear-wheel-shaft": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/rear-wheel-shaft",
+    "sku": "SMX1-RW-S-01"
+  },
+  "horn-kit": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/horn-kit",
+    "sku": "SEX1-HM-HR-80",
+    "torque_nm": 5
+  },
+  "horn-cable": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/horn-cable",
+    "sku": "SEX1-WH-HB-03"
+  },
+  "gear-oil-drain-plug": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/gear-oil-drain-plug",
+    "sku": "SMX1-PT-CS-15",
+    "torque_nm": 15
+  },
+  "m5x8-gear-oil-level-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m5x8-gear-oil-level-bolt",
+    "sku": "I14580-050008-08",
+    "torque_nm": 5
+  },
+  "handguard-top-mounting-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt",
+    "sku": "STD-SC-0038",
+    "torque_nm": 9
+  },
+  "skid-plate-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/skid-plate-screw",
+    "sku": "STD-SC-0008",
+    "torque_nm": 15
+  },
+  "front-brake-switch-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-brake-switch-screw",
+    "sku": "SSM1-BR-FW-13",
+    "torque_nm": 0.5
+  },
+  "front-brake-switch": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-brake-switch",
+    "sku": "SEX1-BR-FW-80"
+  },
+  "m6x32-t30-collar-bolt-for-seat-base": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m6x32-t30-collar-bolt-for-seat-base",
+    "sku": "STD-SC-0007",
+    "torque_nm": 10
+  },
+  "fork-cover-brake-line-holder-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/fork-cover-brake-line-holder-screw",
+    "sku": "STD-SC-0014",
+    "torque_nm": 3
+  },
+  "front-sprocket-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-bolt",
+    "sku": "SMX1-PT-GB-09",
+    "torque_nm": 80
+  },
+  "front-sprocket-washer": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-washer",
+    "sku": "SMX1-PT-GB-10"
+  },
+  "front-sprocket-guard": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-guard",
+    "sku": "SMX1-PT-SG-01"
+  },
+  "m5x16-left-motor-cover-and-sprocket-guard-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m5x16-left-motor-cover-and-sprocket-guard-bolt",
+    "sku": "I14580-050016-08",
+    "torque_nm": 5
+  },
+  "banjo-bolt-for-hand-master-cylinder-and-front-caliper": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-for-hand-master-cylinder-and-front-caliper",
+    "sku": "SMX1-BR-FW-06",
+    "torque_nm": 25
+  },
+  "banjo-bolt-and-brake-line-copper-washer": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/banjo-bolt-and-brake-line-copper-washer",
+    "sku": "SMX1-BR-FW-05"
+  },
+  "6x14-t30-front-and-rear-lights-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/6x14-t30-front-and-rear-lights-bolt",
+    "sku": "STD-SC-0041",
+    "torque_nm": 2
+  },
+  "m4x6-rear-indicator-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m4x6-rear-indicator-bolt",
+    "sku": "BN20146-040006-28",
+    "torque_nm": 2
+  },
+  "varg-mx-1-0-throttle": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-0-throttle",
+    "sku": "SMX1-HB-05"
+  },
+  "varg-mx-1-2-ex-sm-throttle": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-2-ex-sm-throttle",
+    "sku": "SEX1-HB-05"
+  },
+  "varg-mx-1-0-control-switch": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-0-control-switch",
+    "sku": "SMX1-HB-SW"
+  },
+  "varg-mx-1-2-control-switch": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-2-control-switch",
+    "sku": "SMX1-HB-SW-80"
+  },
+  "6x12-t30-delta-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/6x12-t30-delta-screw",
+    "sku": "STD-SC-0019"
+  },
+  "m6x16-master-cylinder-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m6x16-master-cylinder-bolt",
+    "sku": "STD-SC-0016",
+    "torque_nm": 10
+  },
+  "m10x35-side-plate-to-bottom-beam-bolt": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m10x35-side-plate-to-bottom-beam-bolt",
+    "sku": "I14580-100035-08",
+    "torque_nm": 45
+  },
+  "m5x6-v1-vcu-side-screw": {
+    "url": "https://starkfuture.com/parts-and-accessories/product/m5x6-v1-vcu-side-screw",
+    "sku": "I14580-050006-08",
+    "torque_nm": 2
+  }
+}

@@ -22,7 +22,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=30",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+    "https://starkfuture.com/parts-and-accessories/product/front-brake-switch-screw"
   ],
   "preparation": [
     "Stark VARG EX visual review. Video-only draft. Not approved for service.",
@@ -175,5 +176,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "Sensor routing and retention specifications not established."
+  "block_reason": "Sensor routing and retention specifications not established. The 0.5 Nm listing does not establish EX screw fit, cable retention or the lower guard hardware."
 }

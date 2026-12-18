@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Expand the private Workshop review to 55 drafts. Rebuild 20 additional procedures and revise six earlier drafts from footage and Stark parts evidence.
+- Distinguish catalog specifications from video and service references. Exclude disputed settings from lookup and prevent publication of disputed steps.
 - Add five model-specific Workshop drafts, separate strap replacement from stand service and reassess linked suspension and bodywork holds.
 - Compare film captions with model-specific manual pages and separate confirmed differences from scope questions.
 - Correct MX control cues and MX 1.2 axle preparation, link manual torque pages and flag video-only settings.

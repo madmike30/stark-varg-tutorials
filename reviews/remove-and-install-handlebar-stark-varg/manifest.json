@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-handlebar-stark-varg",
+  "title": "DRAFT - Handlebar with external switch lead - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=hMoE3P0_q7E",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,270 +15,194 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-handlebar-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Handlebar evidence - blocked - Original MX",
-  "source_sha256": "4b55ef1be4e21596d200509e02b018c2d64321681d7e6f33788f4d8cd1bb7afe",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.014.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=51",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival evidence. Not approved for service.",
-    "Do not service from this recording. The control switch clamp specification is disputed. The bike must be off with the charger disconnected. See 06.010.01 and 06.024.01."
-  ],
-  "critical_checks": [
-    "The brake lever must move freely, the throttle must operate freely, and the control wiring must be secure. See MX manual p. 51 and 06.024.01 pp. 5-6."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_phone-removal",
+      "name": "step_01_remove-the-phone",
       "timestamp": 9.0,
-      "title": "Phone removal",
-      "body": "The operator removes the phone from the handlebar dock.",
+      "title": "Remove the phone",
+      "body": "Press the release and lift out the phone.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.010.01_EN.pdf"
+          "title": "Remove and Install Stark Phone",
+          "slug": "remove-and-install-stark-phone-stark-varg",
+          "url": "https://www.youtube.com/watch?v=k9ScGrnVjWM"
         }
       ]
     },
     {
-      "name": "step_02_number-plate-bolt",
-      "timestamp": 13.0,
-      "title": "Number plate bolt",
-      "body": "The driver releases the upper front plate fastener.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_plate-removal",
+      "name": "step_02_release-the-number-plate",
       "timestamp": 17.0,
-      "title": "Plate removal",
-      "body": "The plate lifts away from the front end.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_brake-lever-support",
-      "timestamp": 21.0,
-      "title": "Brake lever support",
-      "body": "The operator supports the lever assembly while undoing the clamp.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_brake-clamp-hardware",
-      "timestamp": 25.0,
-      "title": "Brake clamp hardware",
-      "body": "The camera shows a clamp fastener coming loose.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_clamp-removal",
-      "timestamp": 29.0,
-      "title": "Clamp removal",
-      "body": "The brake lever clamp separates from the handlebar.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_switch-restraint",
-      "timestamp": 33.0,
-      "title": "Switch restraint",
-      "body": "The operator removes the wiring restraint near the left grip.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_control-switch-removal",
-      "timestamp": 37.0,
-      "title": "Control switch removal",
-      "body": "The switch is supported as its clamp fastener is removed.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_throttle-restraint",
-      "timestamp": 41.0,
-      "title": "Throttle restraint",
-      "body": "The operator releases the wiring strap on the right.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_throttle-clamp",
-      "timestamp": 45.0,
-      "title": "Throttle clamp",
-      "body": "The tool loosens the throttle clamp before removal.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_handlebar-angle",
-      "timestamp": 49.0,
-      "title": "Handlebar angle",
-      "body": "The overlay calls for recording the existing angle before releasing the dock.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_dock-fasteners",
-      "timestamp": 53.0,
-      "title": "Dock fasteners",
-      "body": "The technician loosens the docking station mounting bolts. The owner manual p. 49 identifies four.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_handlebar-removal",
-      "timestamp": 57.0,
-      "title": "Handlebar removal",
-      "body": "The bar comes away from the clamps.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_replacement-handlebar",
-      "timestamp": 65.0,
-      "title": "Replacement handlebar",
-      "body": "The operator places the bar onto the mounting points.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_dock-placement",
-      "timestamp": 69.0,
-      "title": "Dock placement",
-      "body": "The dock returns above the handlebar.",
-      "reviewed": true
-    },
-    {
-      "name": "step_16_dock-bolt-installation",
-      "timestamp": 73.0,
-      "title": "Dock bolt installation",
-      "body": "A socket engages the first pair of docking station mounts.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_opposite-mounting-pair",
-      "timestamp": 77.0,
-      "title": "Opposite mounting pair",
-      "body": "The other dock fasteners are visible inside the housing.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_dock-bolt-tightening",
-      "timestamp": 81.0,
-      "title": "Dock bolt tightening",
-      "body": "The wrench engages the docking station bolts. MX owner manual pp. 50 and 72 address this group.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_dock-tightening-completed",
-      "timestamp": 93.0,
-      "title": "Dock tightening completed",
-      "body": "The operator completes the tightening sequence at the other end.",
-      "reviewed": true
-    },
-    {
-      "name": "step_20_throttle-installation",
-      "timestamp": 97.0,
-      "title": "Throttle installation",
-      "body": "The throttle slides onto the right end of the bar.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_throttle-clamp-fastening",
-      "timestamp": 101.0,
-      "title": "Throttle clamp fastening",
-      "body": "The clamp is secured. Technical manual 06.024.01 p. 5 specifies housing orientation and free operation.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_throttle-strap",
-      "timestamp": 105.0,
-      "title": "Throttle strap",
-      "body": "The cable restraint is refitted beside the throttle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_switch-placement",
-      "timestamp": 109.0,
-      "title": "Switch placement",
-      "body": "The operator holds the switch housing beside the left grip.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_disputed-switch-clamp",
-      "timestamp": 113.0,
-      "title": "Disputed switch clamp",
-      "body": "The video caption and owner manual p. 72 disagree with 06.010.01 p. 5. No switch torque is approved.",
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Remove",
       "reviewed": true,
-      "torque_source": "unresolved"
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
+        }
+      ]
     },
     {
-      "name": "step_25_brake-lever-positioning",
-      "timestamp": 117.0,
-      "title": "Brake lever positioning",
-      "body": "The lever body is held against the bar.",
+      "name": "step_03_free-the-brake-controls",
+      "timestamp": 29.0,
+      "title": "Free the brake controls",
+      "body": "Support each fitted hand master cylinder and remove its two clamp bolts and clamp. Keep the reservoir upright.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_release-the-switch",
+      "timestamp": 37.0,
+      "title": "Release the switch",
+      "body": "Open the cable restraint and remove the switch clamp. Support the switch without loading its cable.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Control Switch",
+          "slug": "remove-and-install-control-switch-stark-varg",
+          "url": "https://www.youtube.com/watch?v=2n49aoU9KEk"
+        }
+      ]
+    },
+    {
+      "name": "step_05_release-the-throttle",
+      "timestamp": 45.0,
+      "title": "Release the throttle",
+      "body": "Free the rubber strap, loosen the housing and guide the throttle off the right grip end.",
+      "section": "Remove",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Throttle",
+          "slug": "remove-and-install-throttle-stark-varg",
+          "url": "https://www.youtube.com/watch?v=zP623x53H-I"
+        }
+      ]
+    },
+    {
+      "name": "step_06_lift-out-the-handlebar",
+      "timestamp": 57.0,
+      "title": "Lift out the handlebar",
+      "body": "Support the bar while releasing the four dock bolts. Move the mechanism clear without straining the leads and lift out the bar.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_26_brake-clamp-installation",
-      "timestamp": 121.0,
-      "title": "Brake clamp installation",
-      "body": "The clamp half is placed against the lever body.",
+      "name": "step_07_center-the-new-bar",
+      "timestamp": 69.0,
+      "title": "Center the new bar",
+      "body": "Set the bar on the lower clamps. Restore the angle, clear all wiring and start the four docking bolts by hand.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_27_brake-clamp-tightening",
+      "name": "step_08_tighten-in-sequence",
+      "timestamp": 81.0,
+      "title": "Tighten in sequence",
+      "body": "Follow the numbered order on the dock. Tighten the four bolts to **30 Nm** each. Stop if the sequence cannot be identified.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Docking station bolts",
+      "torque_nm": 30,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.014.01_EN.pdf#page=5",
+      "torque_reference": "06.014.01 p. 5"
+    },
+    {
+      "name": "step_09_restore-the-throttle",
+      "timestamp": 101.0,
+      "title": "Restore the throttle",
+      "body": "Slide the housing on with the bulky side up. Tighten the clamp to **3 Nm**, restore the strap and check free return.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Throttle clamp bolt",
+      "torque_nm": 3,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf#page=5",
+      "torque_reference": "06.024.01 p. 5"
+    },
+    {
+      "name": "step_10_restore-the-switch",
+      "timestamp": 109.0,
+      "title": "Restore the switch",
+      "body": "Face the buttons toward the rider, power button inboard. Use the linked switch guide for the disputed clamp setting and routing.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Control Switch",
+          "slug": "remove-and-install-control-switch-stark-varg",
+          "url": "https://www.youtube.com/watch?v=2n49aoU9KEk"
+        }
+      ]
+    },
+    {
+      "name": "step_11_fit-the-lever-clamp",
       "timestamp": 125.0,
-      "title": "Brake clamp tightening",
-      "body": "The driver tightens the separate lever clamp hardware.",
-      "reviewed": true
+      "title": "Fit the lever clamp",
+      "body": "Set the lever angle and check travel. The manual specifies **6 Nm** for the pair. The parts listing conflicts. Stop before tightening until the exact clamp is identified.",
+      "section": "Install",
+      "reviewed": true,
+      "component": "Hand brake master cylinder clamp bolts",
+      "torque_nm": 6,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5",
+      "torque_reference": "02.009.01 p. 5",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part SMX1-BR-FW-07",
+          "url": "https://starkfuture.com/parts-and-accessories/product/handbrake-master-cylinder-clamp"
+        }
+      ]
     },
     {
-      "name": "step_28_brake-line-routing",
-      "timestamp": 129.0,
-      "title": "Brake line routing",
-      "body": "The operator guides the hose into the plate retainers.",
-      "reviewed": true
-    },
-    {
-      "name": "step_29_plate-alignment",
-      "timestamp": 133.0,
-      "title": "Plate alignment",
-      "body": "The operator aligns the plate and the lower mounting slots.",
-      "reviewed": true
-    },
-    {
-      "name": "step_30_number-plate-seating",
+      "name": "step_12_refit-the-number-plate",
       "timestamp": 137.0,
-      "title": "Number plate seating",
-      "body": "The front plate slides onto the fender.",
-      "reviewed": true
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
+        }
+      ]
     },
     {
-      "name": "step_31_plate-bolt-installation",
-      "timestamp": 141.0,
-      "title": "Plate bolt installation",
-      "body": "The driver engages the upper fastener.",
-      "reviewed": true
-    },
-    {
-      "name": "step_32_plate-tightening",
-      "timestamp": 145.0,
-      "title": "Plate tightening",
-      "body": "The technician finishes fastening the plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_33_phone-insertion",
-      "timestamp": 149.0,
-      "title": "Phone insertion",
-      "body": "The video shows the left side of the phone entering the dock first.",
-      "reviewed": true
-    },
-    {
-      "name": "step_34_phone-retention",
+      "name": "step_13_lock-the-phone",
       "timestamp": 153.0,
-      "title": "Phone retention",
-      "body": "The caption describes gently pressing the phone down to lock it.",
+      "title": "Lock the phone",
+      "body": "Seat the phone in the cradle and check retention.",
+      "section": "Install",
       "reviewed": true
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Switch bolt conflict between 06.010.01 p. 5 and MX owner manual p. 72 plus the film."
+  "status": "draft",
+  "source_sha256": "4b55ef1be4e21596d200509e02b018c2d64321681d7e6f33788f4d8cd1bb7afe",
+  "preparation": [
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Hand brake clamp. The parts catalog lists 7 Nm, while the service sheet and owner table give 6 Nm. Identify the clamp revision before work.",
+    "Record bar angle and control positions. Support the bar and both hydraulic lines as fitted. Never open the brake circuit.",
+    "Confirm the switch clamp revision in the linked guide before work."
+  ],
+  "critical_checks": [
+    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
+    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding.",
+    "Test both brakes as fitted and verify throttle return at both steering stops before enabling drive."
+  ]
 }

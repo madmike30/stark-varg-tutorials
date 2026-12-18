@@ -1,4 +1,8 @@
 {
+  "legacy_blocked": true,
+  "slug": "remove-and-install-front-sprocket-stark-varg-mx-1-2",
+  "title": "DRAFT - Front sprocket - Stark VARG MX 1.2",
+  "video_url": "https://www.youtube.com/watch?v=m_4MPSopNKg",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
@@ -9,188 +13,126 @@
   "source_video": "source/video.mp4",
   "screenshots_dir": "assets/screenshots",
   "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "slug": "remove-and-install-front-sprocket-stark-varg-mx-1-2",
-  "title": "DRAFT - Remove and Install Front Sprocket - Stark VARG MX 1.2",
-  "source_sha256": "d66decddb276f379cf7f7e51ed9e8faaa2db8f8c77f812977503a4bed3e9f44a",
-  "video_url": "https://www.youtube.com/watch?v=m_4MPSopNKg",
   "pdf_output": "output/pdf/remove-and-install-front-sprocket-stark-varg-mx-1-2.pdf",
-  "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
-  ],
+  "pdf_render_dir": "tmp/pdfs",
+  "references": [],
   "frames": [
     {
-      "timestamp": 8,
-      "name": "step_01_undo-the-first-guard-bolt",
-      "title": "Undo the first guard bolt",
-      "body": "The driver is positioned at the guard.",
-      "section": "Guard and sprocket removal",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.42,
-        "y": 0.42,
-        "label": "Guard bolt"
-      },
-      "caption_start": 5.0
-    },
-    {
-      "timestamp": 12,
-      "name": "step_02_undo-the-other-guard-bolt",
-      "title": "Undo the other guard bolt",
-      "body": "The second fastener is partly hidden.",
-      "section": "Guard and sprocket removal",
-      "reviewed": true,
-      "reference_view": true,
-      "caption_start": 5.0
-    },
-    {
+      "name": "step_01_remove-the-guard",
       "timestamp": 16,
-      "name": "step_03_remove-the-guard",
       "title": "Remove the guard",
-      "body": "The guard comes off above the chain.",
-      "section": "Guard and sprocket removal",
+      "body": "Remove the two guard bolts and lift off the guard. Record which holes and bolt lengths were used.",
+      "section": "Remove",
       "reviewed": true,
-      "caption_start": 5.0
+      "related": [
+        {
+          "title": "Stark part SMX1-PT-SG-01",
+          "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-guard"
+        }
+      ]
     },
     {
-      "timestamp": 32,
-      "name": "step_04_secure-the-wheel",
-      "title": "Secure the wheel",
-      "body": "The caption calls for rear brake restraint and assistance if needed. Brake operation is outside the frame.",
-      "section": "Guard and sprocket removal",
-      "reviewed": true,
-      "reference_view": true,
-      "caption_start": 30.0
-    },
-    {
+      "name": "step_02_hold-the-rear-brake",
       "timestamp": 40,
-      "name": "step_05_break-the-sprocket-bolt-loose",
-      "title": "Break the sprocket bolt loose",
-      "body": "The tool bears on the front sprocket fastener.",
-      "section": "Guard and sprocket removal",
-      "reviewed": true,
-      "caption_start": 30.0
+      "title": "Hold the rear brake",
+      "body": "Have an assistant maintain brake pressure while you loosen the countershaft bolt.",
+      "section": "Remove",
+      "reviewed": true
     },
     {
+      "name": "step_03_keep-the-hardware-in-order",
       "timestamp": 64,
-      "name": "step_06_withdraw-the-fastener",
-      "title": "Withdraw the fastener",
-      "body": "The bolt and washer are handled at the shaft.",
-      "section": "Guard and sprocket removal",
+      "title": "Keep the hardware in order",
+      "body": "Remove the bolt and washer. Record which face sits against the bushing.",
+      "section": "Remove",
       "reviewed": true,
-      "caption_start": 30.0
+      "related": [
+        {
+          "title": "Stark part SMX1-PT-GB-10",
+          "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-washer"
+        }
+      ]
     },
     {
+      "name": "step_04_remove-the-sprocket",
       "timestamp": 72,
-      "name": "step_07_remove-the-front-sprocket",
-      "title": "Remove the front sprocket",
-      "body": "The rider lifts the chain clear as the sprocket comes away.",
-      "section": "Guard and sprocket removal",
-      "reviewed": true,
-      "caption_start": 69.0
+      "title": "Remove the sprocket",
+      "body": "Lift the chain clear as the sprocket comes off the shaft. Preserve the original offset.",
+      "section": "Remove",
+      "reviewed": true
     },
     {
+      "name": "step_05_engage-the-chain",
       "timestamp": 96,
-      "name": "step_08_position-the-sprocket",
-      "title": "Position the sprocket",
-      "body": "The sprocket engages the chain. Confirm its orientation separately.",
-      "section": "Front sprocket installation",
+      "title": "Engage the chain",
+      "body": "Match the original orientation, engage the teeth with the chain and seat the sprocket on the splines.",
+      "section": "Install",
       "reviewed": true,
-      "annotation": {
-        "x": 0.45,
-        "y": 0.6,
-        "label": "Front sprocket"
-      },
-      "caption_start": 89.0
+      "reference_view": true
     },
     {
+      "name": "step_06_prepare-the-bolt",
       "timestamp": 110,
-      "name": "step_09_apply-thread-locker",
-      "title": "Apply thread locker",
-      "body": "The film shows compound on the bolt. Its grade is not confirmed.",
-      "section": "Front sprocket installation",
-      "reviewed": true,
-      "caption_start": 106.0
+      "title": "Prepare the bolt",
+      "body": "Apply the specified threadlocker to the bolt. The film does not identify the grade. Verify it before proceeding.",
+      "section": "Install",
+      "reviewed": true
     },
     {
+      "name": "step_07_seat-the-washer",
       "timestamp": 120,
-      "name": "step_10_position-the-washer",
-      "title": "Position the washer",
-      "body": "The washer belongs on the bushing. The view does not establish which face goes outward.",
-      "section": "Front sprocket installation",
+      "title": "Seat the washer",
+      "body": "Position the washer on the bushing between the bolt and sprocket as recorded. Check that it sits flat and hand-start the bolt.",
+      "section": "Install",
       "reviewed": true,
       "reference_view": true,
-      "caption_start": 106.0
+      "related": [
+        {
+          "title": "Stark part SMX1-PT-GB-10",
+          "url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-washer"
+        }
+      ]
     },
     {
-      "timestamp": 128,
-      "name": "step_11_start-the-sprocket-bolt",
-      "title": "Start the sprocket bolt",
-      "body": "The bolt enters the center of the sprocket.",
-      "section": "Front sprocket installation",
-      "reviewed": true,
-      "caption_start": 106.0
-    },
-    {
-      "timestamp": 144,
-      "name": "step_12_apply-the-rear-brake",
-      "title": "Apply the rear brake",
-      "body": "The brake is not visible in this close view.",
-      "section": "Front sprocket installation",
-      "reviewed": true,
-      "reference_view": true,
-      "caption_start": 106.0
-    },
-    {
+      "name": "step_08_secure-the-front-sprocket",
       "timestamp": 152,
-      "name": "step_13_review-the-sprocket-torque",
-      "title": "Review the sprocket torque",
-      "body": "The caption gives **80 Nm**. Manual verification is pending.",
-      "section": "Front sprocket installation",
+      "title": "Secure the front sprocket",
+      "body": "With the rear brake held, tighten the countershaft bolt to **80 Nm**. The film and Stark part listing agree.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "video",
-      "component": "Front sprocket bolt",
+      "torque_source": "part",
       "torque_nm": 80,
-      "torque_reference": "Stark video caption 106 s",
-      "caption_start": 106.0
+      "component": "Countershaft bolt",
+      "torque_reference": "SMX1-PT-GB-09",
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/front-sprocket-bolt"
     },
     {
-      "timestamp": 176,
-      "name": "step_14_position-the-guard",
-      "title": "Position the guard",
-      "body": "The guard covers the upper chain run.",
-      "section": "Front sprocket installation",
-      "reviewed": true
-    },
-    {
-      "timestamp": 192,
-      "name": "step_15_start-the-guard-bolts",
-      "title": "Start the guard bolts",
-      "body": "The fasteners enter the two mounting holes.",
-      "section": "Front sprocket installation",
-      "reviewed": true
-    },
-    {
+      "name": "step_09_refit-the-guard",
       "timestamp": 208,
-      "name": "step_16_review-guard-bolt-torque",
-      "title": "Review guard bolt torque",
-      "body": "The film specifies **5 Nm** for both fasteners.",
-      "section": "Front sprocket installation",
+      "title": "Refit the guard",
+      "body": "Restore both bolts to their original holes. The film specifies **5 Nm**. The linked M5 x 16 listing covers lower holes only. Check each bolt length before use.",
+      "section": "Install",
       "reviewed": true,
       "torque_source": "video",
-      "component": "Front sprocket guard bolts",
       "torque_nm": 5,
-      "torque_reference": "Stark video caption 167 s"
+      "component": "Front sprocket guard bolts",
+      "torque_reference": "Video 02:47",
+      "related": [
+        {
+          "title": "Stark part I14580-050016-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m5x16-left-motor-cover-and-sprocket-guard-bolt"
+        }
+      ]
     }
   ],
+  "status": "draft",
+  "source_sha256": "d66decddb276f379cf7f7e51ed9e8faaa2db8f8c77f812977503a4bed3e9f44a",
   "preparation": [
-    "MX 1.2 only. For evidence review. Confirm power off and charger disconnected. Work on a stable bike in a safe area with protective gear.",
-    "The film requires rear brake restraint, a torque wrench and thread locker. Confirm the correct sockets, supplies and support with Stark."
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "For a like-for-like replacement only. Record the sprocket offset, washer face and bushing position before removal. Stop for unknown orientation or threadlocker specification.",
+    "Secure the rear wheel with the rear brake and assistance as needed. Keep fingers clear of the chain. No rear sprocket settings apply."
   ],
   "critical_checks": [
-    "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
-  ],
-  "publication_blocked": true,
-  "block_reason": "No direct MX 1.2 front sprocket procedure in the index. Fastener specifications, thread locker grade and washer orientation need confirmation. Rear wheel sprocket values are unrelated."
+    "Check washer seating, guard clearance, chain line and tension before use. Stop if the assembly binds or the chain rubs."
+  ]
 }

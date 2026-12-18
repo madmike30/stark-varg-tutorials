@@ -1,6 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-docking-station-stark-varg-mx-1-2",
-  "title": "DRAFT - Replace the wireless charging module - Stark VARG MX 1.2",
+  "title": "DRAFT - Wireless charging module - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=p3jrXkU519k",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -16,286 +17,176 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_remove-the-side-plate-fasteners",
-      "title": "Remove the side plate fasteners",
-      "body": "Remove the upper fasteners on both sides of the spoiler assembly.",
-      "timestamp": 13.3,
-      "reviewed": true
-    },
-    {
-      "name": "step_02_remove-the-rear-center-bolt",
-      "title": "Remove the rear center bolt",
-      "body": "Reach under the rear fender to release the seat base.",
-      "timestamp": 33.0,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.804,
-        "y": 0.368,
-        "label": "Rear bolt"
-      }
-    },
-    {
-      "name": "step_03_remove-the-four-front-bolts",
-      "title": "Remove the four front bolts",
-      "body": "Undo both front spoiler bolts on each side.",
-      "timestamp": 45.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_04_remove-the-spoiler-assembly",
-      "title": "Remove the spoiler assembly",
-      "body": "Slide the assembly backward and lift it clear.",
-      "timestamp": 76.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_05_release-the-carbon-spoiler",
-      "title": "Release the carbon spoiler",
-      "body": "Undo the frame fasteners and retain the shorter upper pair separately.",
-      "timestamp": 105.6,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.421,
-        "y": 0.509,
-        "label": "Frame bolt"
-      }
-    },
-    {
-      "name": "step_06_lift-off-the-carbon-spoiler",
-      "title": "Lift off the carbon spoiler",
-      "body": "Clear the wiring without pulling on it.",
+      "name": "step_01_expose-the-side-connector",
       "timestamp": 118.4,
-      "reviewed": true
+      "title": "Expose the side connector",
+      "body": "Remove the outer assembly and carbon panel using the linked guide. Keep spacers with their bolts.",
+      "section": "Access",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Carbon Fiber Spoiler",
+          "slug": "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=BPgD2QsgliA"
+        }
+      ]
     },
     {
-      "name": "step_07_remove-the-phone-and-foam",
-      "title": "Remove the phone and foam",
-      "body": "Undock the Arkenstone and lift out the insert.",
+      "name": "step_02_empty-the-dock",
       "timestamp": 127.0,
+      "title": "Empty the dock",
+      "body": "Release the phone and lift out the foam.",
+      "section": "Access",
       "reviewed": true
     },
     {
-      "name": "step_08_undo-the-number-plate-bolt",
-      "title": "Undo the number plate bolt",
-      "body": "Release the top mounting point and lift the plate clear of the fender.",
-      "timestamp": 135.8,
-      "reviewed": true
-    },
-    {
-      "name": "step_09_free-the-brake-hose",
-      "title": "Free the brake hose",
-      "body": "Guide the hose out of the plate retainers.",
+      "name": "step_03_release-the-number-plate",
       "timestamp": 143.6,
-      "reviewed": true
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Access",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     },
     {
-      "name": "step_10_lift-off-the-connector-cover",
-      "title": "Lift off the connector cover",
-      "body": "Note the control connector positions before removal.",
-      "timestamp": 154.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_11_disconnect-the-controls",
-      "title": "Disconnect the controls",
-      "body": "Release the plugs under the wireless module.",
+      "name": "step_04_disconnect-the-module",
       "timestamp": 161.7,
+      "title": "Disconnect the module",
+      "body": "Unclip the connector cover. Record plug positions, release the latches and disconnect the controls.",
+      "section": "Access",
       "reviewed": true
     },
     {
-      "name": "step_12_remove-the-bracket-bolt",
-      "title": "Remove the bracket bolt",
-      "body": "Free the connector bracket at the side of the frame.",
-      "timestamp": 170.1,
+      "name": "step_05_release-the-side-connector",
+      "timestamp": 180.4,
+      "title": "Release the side connector",
+      "body": "Remove the small frame bracket bolt, lift the plug out of the bracket and unplug the harness.",
+      "section": "Access",
       "reviewed": true,
       "annotation": {
-        "x": 0.489,
-        "y": 0.51,
-        "label": "Bracket bolt"
+        "x": 0.48,
+        "y": 0.44,
+        "label": "Harness plug"
       }
     },
     {
-      "name": "step_13_release-the-harness-plug",
-      "title": "Release the harness plug",
-      "body": "Free it from the bracket and separate the connector.",
-      "timestamp": 180.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_14_slide-the-charging-module-down",
-      "title": "Slide the charging module down",
-      "body": "Guide its cable clear as the module comes out.",
+      "name": "step_06_slide-the-insert-down",
       "timestamp": 198.1,
+      "title": "Slide the insert down",
+      "body": "Guide the lead clear as you slide the charging module down out of its rails.",
+      "section": "Access",
       "reviewed": true
     },
     {
-      "name": "step_15_route-the-replacement-lead",
-      "title": "Route the replacement lead",
-      "body": "Pass it through the dock mechanism and top triple clamp.",
+      "name": "step_07_feed-the-new-lead",
       "timestamp": 213.0,
+      "title": "Feed the new lead",
+      "body": "Pass the cable through the docking mechanism and upper triple clamp along the original route.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_16_slide-the-module-upward",
-      "title": "Slide the module upward",
-      "body": "Secure the wireless module in the docking mechanism.",
+      "name": "step_08_seat-the-module",
       "timestamp": 224.5,
+      "title": "Seat the module",
+      "body": "Slide the insert upward until retained. Check that its cable moves freely.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_17_connect-the-harness",
-      "title": "Connect the harness",
-      "body": "Join the module lead to the matching harness connector.",
-      "timestamp": 237.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_18_secure-the-connector",
-      "title": "Secure the connector",
-      "body": "Seat the connected plug in the frame bracket.",
+      "name": "step_09_reconnect-the-harness",
       "timestamp": 240.8,
+      "title": "Reconnect the harness",
+      "body": "Latch the module plug to the harness and seat the joined connector in the side bracket.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_19_tighten-the-connector-bracket-bolt",
-      "title": "Tighten the connector bracket bolt",
-      "body": "Torque the small bracket bolt to **3 Nm**. The film identifies this bolt separately from the dock mount.",
+      "name": "step_10_secure-the-side-bracket",
       "timestamp": 253.8,
+      "title": "Secure the side bracket",
+      "body": "The film specifies **3 Nm** for the connector bracket to frame bolt only. Verify before use.",
+      "section": "Install",
       "reviewed": true,
+      "annotation": {
+        "x": 0.62,
+        "y": 0.48,
+        "label": "Bracket bolt"
+      },
       "torque_source": "video",
-      "component": "Connector bracket to frame",
       "torque_nm": 3,
-      "torque_reference": "Video p3jrXkU519k at 04:03"
+      "component": "Connector bracket to frame bolt",
+      "torque_reference": "Video 04:03"
     },
     {
-      "name": "step_20_secure-the-module-lead",
-      "title": "Secure the module lead",
-      "body": "Route it through the upper triple clamp guide.",
-      "timestamp": 260.2,
-      "reviewed": true
-    },
-    {
-      "name": "step_21_reconnect-the-controls",
-      "title": "Reconnect the controls",
-      "body": "Return each plug to its original socket.",
-      "timestamp": 266.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_22_replace-the-connector-cover",
-      "title": "Replace the connector cover",
-      "body": "Fit the plastic cover over the connections.",
+      "name": "step_11_close-the-connector-cover",
       "timestamp": 279.5,
+      "title": "Close the connector cover",
+      "body": "Reconnect each control to its original socket, check retention and clip the cover on.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_23_refit-the-brake-hose",
-      "title": "Refit the brake hose",
-      "body": "Seat the hose in the guides on the back of the plate.",
-      "timestamp": 285.1,
-      "reviewed": true
-    },
-    {
-      "name": "step_24_engage-the-number-plate",
-      "title": "Engage the number plate",
-      "body": "Align the lower tabs and upper mounting hole.",
+      "name": "step_12_refit-the-number-plate",
       "timestamp": 292.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_25_hold-final-number-plate-torque",
-      "title": "Hold final number plate torque",
-      "body": "Resolve the discrepancy with Stark before tightening.",
-      "timestamp": 316.0,
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+        }
+      ]
     },
     {
-      "name": "step_26_seat-the-foam",
-      "title": "Seat the foam",
-      "body": "Fit the insert flat inside the dock.",
-      "timestamp": 324.5,
-      "reviewed": true
-    },
-    {
-      "name": "step_27_dock-the-arkenstone",
-      "title": "Dock the Arkenstone",
-      "body": "Secure the phone in its holder.",
+      "name": "step_13_refit-the-phone",
       "timestamp": 331.0,
+      "title": "Refit the phone",
+      "body": "Seat the foam and lock the phone into its cradle.",
+      "section": "Install",
       "reviewed": true
     },
     {
-      "name": "step_28_position-the-carbon-spoiler",
-      "title": "Position the carbon spoiler",
-      "body": "Fit the cover over the frame without pinching wiring.",
-      "timestamp": 341.6,
-      "reviewed": true
-    },
-    {
-      "name": "step_29_locate-the-shorter-bolts",
-      "title": "Locate the shorter bolts",
-      "body": "Use the two shorter fasteners in the upper positions, one per side. Hold final torque pending clarification.",
+      "name": "step_14_refit-both-body-assemblies",
       "timestamp": 376.1,
+      "title": "Refit both body assemblies",
+      "body": "Follow the linked procedure for the carbon panel and outer bodywork. The shorter carbon bolts go at the top.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_30_fit-the-outer-spoiler-assembly",
-      "title": "Fit the outer spoiler assembly",
-      "body": "Slide it forward and down until seated.",
-      "timestamp": 398.4,
-      "reviewed": true
-    },
-    {
-      "name": "step_31_torque-the-front-bolts",
-      "title": "Torque the front bolts",
-      "body": "Tighten the four front bolts to **5 Nm**.",
-      "timestamp": 416.4,
-      "reviewed": true,
-      "torque_source": "manual",
-      "component": "Spoiler front bolts",
-      "torque_nm": 5,
-      "torque_reference": "01.007.02 p. 4 and MX 1.2 Rev. 2 p. 64"
-    },
-    {
-      "name": "step_32_hold-the-rear-center-bolt-setting",
-      "title": "Hold the rear center bolt setting",
-      "body": "Confirm the rear seat base fastener setting before tightening.",
-      "timestamp": 455.4,
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_33_torque-only-the-upper-side-bolts",
-      "title": "Torque only the upper side bolts",
-      "body": "Tighten the upper side fasteners to **20 Nm** once conflicts are resolved. The wide shot does not distinguish the lower mount.",
-      "timestamp": 468.7,
-      "reviewed": true,
-      "reference_view": true,
-      "torque_source": "manual",
-      "component": "Spoiler upper side bolts",
-      "torque_nm": 20,
-      "torque_reference": "01.007.02 p. 4 and MX 1.2 Rev. 2 p. 64"
+      "related": [
+        {
+          "title": "Remove and Install Carbon Fiber Spoiler",
+          "slug": "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
+          "url": "https://www.youtube.com/watch?v=BPgD2QsgliA"
+        }
+      ]
     }
   ],
-  "status": "blocked",
+  "status": "draft",
   "source_sha256": "f9a2a6dda7afe29eb05b9f1143422fd58f736d3064ad44c3113113c3cbd8aa21",
   "preparation": [
-    "BLOCKED. Resolve three conflicting fastener settings before use. MX 1.2 only. Switch off, disconnect the charger and support the motorcycle. Wear protective equipment.",
-    "Keep different fastener lengths separate. Record cable routing and connector positions. The film covers the charging module, not replacement of the handlebar mounts."
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Check for the two short upper bolts and black spacers. The component sheet separates the assembly from a wiring screw. Owner p. 62 gives 3 Nm for carbon bolts. Verify the layout before work.",
+    "Review only. The MX 1.2 plate specification differs between sources. Identify the fixing before work and stop if its setting cannot be confirmed.",
+    "Sliding wireless insert only. Leave the four handlebar clamp bolts in place. The frame connector bracket setting is film-only."
   ],
   "critical_checks": [
-    "Verify cable slack through steering travel, check the brake hose, and confirm the controls and dock work before riding."
-  ],
-  "publication_blocked": true,
-  "block_reason": "Confirm the carbon assembly setting against 01.021.01 p. 4 and MX 1.2 p. 62. The plate fastener also conflicts between 01.006.01 p. 4 and owner p. 63.",
-  "review_blockers": [
-    "Carbon spoiler: film and 01.021.01 p. 4 give 8 Nm, MX 1.2 Owners Manual Rev. 2 p. 62 gives 3 Nm. Rear center bolt: film and owner p. 64 give 10 Nm, MX 1.2 portal 01.007.02 p. 4 gives 8 Nm. Front number plate bolt: MX 1.2 Owners Manual Rev. 2, p. 63 lists 5 Nm. Stark 01.006.01 p. 4 and the video specify 8 Nm. Obtain model-specific confirmation before use."
+    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
+    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding.",
+    "Confirm phone retention and charging. Check that no lead rubs against the frame."
   ]
 }

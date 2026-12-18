@@ -18,7 +18,8 @@
   "pdf_output": "output/pdf/remove-and-install-front-wheel-stark-varg-mx-1-2.pdf",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut"
   ],
   "frames": [
     {
@@ -231,5 +232,5 @@
     "Blocked evidence review. Confirm the correct revision, all specifications and functional checks with Stark before use."
   ],
   "publication_blocked": true,
-  "block_reason": "Stark 09.001.01 p. 5 gives 5 Nm for preliminary right clamp tightening and calls for wheel rotation and brake application. The film specifies 10 Nm on the outer bolt and shows suspension compression. Confirm version and sequence."
+  "block_reason": "Stark 09.001.01 p. 5 gives 5 Nm for preliminary right clamp tightening and calls for wheel rotation and brake application. The film specifies 10 Nm on the outer bolt and shows suspension compression. Confirm version and sequence. The shared nut page also differs from the dedicated front-wheel procedure. Do not transfer the rear setting."
 }

@@ -18,7 +18,8 @@
   "pdf_output": "output/pdf/how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex.pdf",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/rear-hand-brake-switch"
   ],
   "frames": [
     {
@@ -269,5 +270,5 @@
     "Confirm all disturbed wiring is fully retained and free from pinch points throughout steering and suspension travel."
   ],
   "publication_blocked": true,
-  "block_reason": "EX manual pp. 68-70 has no sensor, handguard or lamp mount setting. The 6 Nm hand brake master cylinder clamp value must not be applied to sensor retaining hardware. Caption access disabled. No model-specific procedure for the target component in the document index. Verify the exact variant, fasteners and electrical checks before release."
+  "block_reason": "EX manual pp. 68-70 has no sensor, handguard or lamp mount setting. The 6 Nm hand brake master cylinder clamp value must not be applied to sensor retaining hardware. Caption access disabled. No model-specific procedure for the target component in the document index. Verify the exact variant, fasteners and electrical checks before release. The EX Brembo switch is incompatible with the MX hand master. No matched sensor retention specification."
 }

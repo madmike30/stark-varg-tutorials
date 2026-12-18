@@ -1,5 +1,7 @@
 {
+  "legacy_blocked": true,
   "slug": "remove-and-install-throttle-stark-varg",
+  "title": "DRAFT - Throttle - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=zP623x53H-I",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -13,249 +15,152 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-throttle-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "blocked",
-  "title": "DRAFT - Throttle evidence - blocked pending fastener identification - Original MX",
-  "source_sha256": "edaf51a926dfa54eb4c45a20e462bb07311e216b57397ed1e814967e1245cb4d",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
-  ],
-  "preparation": [
-    "Original Stark VARG MX archival evidence. Not approved for service.",
-    "Manual 06.024.01 pp. 2-3 lists TRX 30 and TRX 20. The bike must be switched off and the charger disconnected. Confirm the exact front connector lid hardware before service."
-  ],
-  "critical_checks": [
-    "Technical manual 06.024.01 pp. 5-6 requires free throttle operation, harness retention and a check of battery status and normal operation using the Stark phone. The final recording does not demonstrate these checks."
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf"
   ],
   "frames": [
     {
-      "name": "step_01_number-plate-bolt-access",
-      "timestamp": 8.0,
-      "title": "Number plate bolt access",
-      "body": "The driver engages the upper number plate fastener.",
+      "name": "step_01_release-the-number-plate",
+      "timestamp": 12.0,
+      "title": "Release the number plate",
+      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
+      "section": "Remove",
       "reviewed": true,
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf"
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
         }
       ]
     },
     {
-      "name": "step_02_bolt-release",
-      "timestamp": 9.0,
-      "title": "Bolt release",
-      "body": "The upper bolt is unscrewed in close view.",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_plate-removal",
-      "timestamp": 12.0,
-      "title": "Plate removal",
-      "body": "The plate is drawn upward and outward.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_brake-line-release",
-      "timestamp": 15.0,
-      "title": "Brake line release",
-      "body": "The technician frees the hose from the plate clips.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_front-connector-lid",
+      "name": "step_02_open-the-connector-box",
       "timestamp": 18.0,
-      "title": "Front connector lid",
-      "body": "The operator releases the lid screws. The lid removal is not shown separately.",
+      "title": "Open the connector box",
+      "body": "Undo both lid bolts, release the clips and free the plug from its slot.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_06_plug-release",
-      "timestamp": 20.0,
-      "title": "Plug release",
-      "body": "The plugs are drawn clear of the connector box.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_electrical-disconnection",
+      "name": "step_03_unplug-the-throttle",
       "timestamp": 21.0,
-      "title": "Electrical disconnection",
-      "body": "The operator separates the plug halves. Manual 06.030.07 p. 3 addresses the handlebar sockets.",
+      "title": "Unplug the throttle",
+      "body": "Depress the latch and separate the housings. Record the routing before freeing the cable.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_08_rubber-restraint",
+      "name": "step_04_release-the-lead",
       "timestamp": 24.0,
-      "title": "Rubber restraint",
-      "body": "The cable restraint is freed beside the throttle.",
+      "title": "Release the lead",
+      "body": "Open the rubber strap and ease the cable out of the triple clamp channel.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_09_wiring-release",
-      "timestamp": 26.0,
-      "title": "Wiring release",
-      "body": "The cable moves away from the bar. Manual 06.024.01 p. 3 also calls for releasing it from the triple clamp channel. The full path is not shown.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_10_clamp-loosening",
-      "timestamp": 29.0,
-      "title": "Clamp loosening",
-      "body": "The driver releases the throttle clamp bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_throttle-withdrawal",
+      "name": "step_05_slide-off-the-throttle",
       "timestamp": 32.0,
-      "title": "Throttle withdrawal",
-      "body": "The operator slides the assembly toward the end of the bar.",
+      "title": "Slide off the throttle",
+      "body": "Loosen the clamp bolt and slide the housing off the end of the bar. Keep the lead slack.",
+      "section": "Remove",
       "reviewed": true
     },
     {
-      "name": "step_12_throttle-removal",
-      "timestamp": 33.0,
-      "title": "Throttle removal",
-      "body": "The exposed handlebar is visible as the housing comes clear.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_throttle-installation",
-      "timestamp": 38.0,
-      "title": "Throttle installation",
-      "body": "The housing is slid onto the right handlebar.",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_throttle-orientation",
+      "name": "step_06_orient-the-housing",
       "timestamp": 39.0,
-      "title": "Throttle orientation",
-      "body": "The larger side of the housing faces up, as described in 06.024.01 p. 5.",
-      "reviewed": true
+      "title": "Orient the housing",
+      "body": "Slide the replacement on with the bulky section up for knee clearance.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Stark part SMX1-HB-05",
+          "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-0-throttle"
+        }
+      ]
     },
     {
-      "name": "step_15_throttle-clamp-tightening",
+      "name": "step_07_secure-the-throttle",
       "timestamp": 42.0,
-      "title": "Throttle clamp tightening",
-      "body": "The video and 06.024.01 p. 5 identify **3 Nm** for the throttle clamp only.",
+      "title": "Secure the throttle",
+      "body": "Tighten the clamp bolt to **3 Nm**. Twist and release the grip. Stop if it drags or fails to return.",
+      "section": "Install",
       "reviewed": true,
-      "torque_source": "manual",
-      "torque_reference": "06.024.01 p. 5",
+      "component": "MX throttle clamp bolt",
       "torque_nm": 3,
-      "component": "Throttle clamp bolt"
-    },
-    {
-      "name": "step_16_throttle-housing-check",
-      "timestamp": 45.0,
-      "title": "Throttle housing check",
-      "body": "The technical manual requires free throttle movement. The still does not establish that this check passed.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_17_cable-routing",
-      "timestamp": 48.0,
-      "title": "Cable routing",
-      "body": "The cable passes through the triple clamp channel.",
-      "reviewed": true
-    },
-    {
-      "name": "step_18_plug-alignment",
-      "timestamp": 51.0,
-      "title": "Plug alignment",
-      "body": "The operator aligns the matching sockets.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_connector-seating",
-      "timestamp": 53.0,
-      "title": "Connector seating",
-      "body": "The plugs are clipped back into the front box.",
-      "reviewed": true
-    },
-    {
-      "name": "step_20_lid-refitting",
-      "timestamp": 56.0,
-      "title": "Lid refitting",
-      "body": "The front cover is back in place. The clip does not isolate the clip engagement.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_21_lid-fastener-scope",
-      "timestamp": 59.0,
-      "title": "Lid fastener scope",
-      "body": "Manual 06.030.07 p. 4 specifically names front connectors box bolts. The generic box entry on p. 72 of the MX manual differs. The clip provides no numeric value. Confirm which hardware applies.",
-      "reviewed": true,
-      "torque_source": "unresolved"
-    },
-    {
-      "name": "step_22_harness-strap-positioning",
-      "timestamp": 60.0,
-      "title": "Harness strap positioning",
-      "body": "The strap is positioned around the wiring at the right grip.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_harness-strap-closure",
-      "timestamp": 63.0,
-      "title": "Harness strap closure",
-      "body": "The operator secures the wiring to the bar.",
-      "reviewed": true
-    },
-    {
-      "name": "step_24_brake-hose-fitting",
-      "timestamp": 65.0,
-      "title": "Brake hose fitting",
-      "body": "The technician feeds the hose into the upper plate retainer.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_brake-line-retention",
-      "timestamp": 68.0,
-      "title": "Brake line retention",
-      "body": "The hose is positioned behind the plate in its retainers.",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_number-plate-seating",
-      "timestamp": 71.0,
-      "title": "Number plate seating",
-      "body": "The plate slides into the front fender slots.",
-      "reviewed": true
-    },
-    {
-      "name": "step_27_upper-bolt-installation",
-      "timestamp": 74.0,
-      "title": "Upper bolt installation",
-      "body": "The operator aligns the upper hole and starts the bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_plate-bolt-tightening",
-      "timestamp": 78.0,
-      "title": "Plate bolt tightening",
-      "body": "The video and 01.006.01 p. 4 identify **8 Nm** for the front number plate bolt.",
-      "reviewed": true,
       "torque_source": "manual",
-      "torque_reference": "01.006.01 p. 4",
-      "torque_nm": 8,
-      "component": "Front number plate bolt"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.024.01_EN.pdf#page=5",
+      "torque_reference": "06.024.01 p. 5"
     },
     {
-      "name": "step_29_end-of-recording",
-      "timestamp": 83.0,
-      "title": "End of recording",
-      "body": "The camera cuts to a full view. The required electronic checks are not shown.",
+      "name": "step_08_reconnect-the-lead",
+      "timestamp": 51.0,
+      "title": "Reconnect the lead",
+      "body": "Route the lead through the channel. Align the plug, latch it and seat it in its slot.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_09_close-the-connector-lid",
+      "timestamp": 59.0,
+      "title": "Close the connector lid",
+      "body": "Seat the plugs in their slots and clip on the lid. For the two lid bolts the service sheet gives **5 Nm**. The owner table conflicts if it means these bolts. Verify lid hardware first.",
+      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "annotation": {
+        "x": 0.45,
+        "y": 0.43,
+        "label": "Lid bolt"
+      },
+      "component": "Connector box lid bolts",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/06.030.07_EN.pdf#page=4",
+      "torque_reference": "06.030.07 p. 4",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting specification, p. 72",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=72"
+        }
+      ]
+    },
+    {
+      "name": "step_10_check-cable-retention",
+      "timestamp": 63.0,
+      "title": "Check cable retention",
+      "body": "Refit the rubber restraint and check steering slack. Keep the strap clear of the moving grip.",
+      "section": "Install",
+      "reviewed": true
+    },
+    {
+      "name": "step_11_refit-the-number-plate",
+      "timestamp": 71.0,
+      "title": "Refit the number plate",
+      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
+      "section": "Install",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Remove and Install Front Number Plate",
+          "slug": "remove-and-install-front-number-plate-stark-varg",
+          "url": "https://www.youtube.com/watch?v=SFK_6b-PAXE"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "The recording labels the cover bolts without a value. The lid procedure 06.030.07 p. 4 gives 5 Nm, while the generic box entry on MX p. 72 gives 10 Nm. Verify hardware identity."
+  "status": "draft",
+  "source_sha256": "edaf51a926dfa54eb4c45a20e462bb07311e216b57397ed1e814967e1245cb4d",
+  "preparation": [
+    "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Two-bolt MX lid only. The box entry on owner p. 72 lists 10 Nm. The service sequence immediately after clipping the lid supports 5 Nm here. Do not apply this to box mounts.",
+    "Original MX controls only. Confirm the part number. Check free return with power off before enabling the bike."
+  ],
+  "critical_checks": [
+    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
+    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding."
+  ]
 }

@@ -23,7 +23,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/04.025.01_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/m5x6-v1-vcu-side-screw"
   ],
   "preparation": [
     "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
@@ -224,5 +225,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "The VCU side bolts in the film and MX 1.2 p. 64 differ from 04.025.01 p. 6. The carbon mounting hardware also requires confirmation against 01.021.01 p. 4."
+  "block_reason": "The VCU side bolts in the film and MX 1.2 p. 64 differ from 04.025.01 p. 6. The carbon mounting hardware also requires confirmation against 01.021.01 p. 4. The 2 Nm side screw listing is limited to V1 without silent blocks. Confirm the mount revision before resolving the service sheet discrepancy."
 }

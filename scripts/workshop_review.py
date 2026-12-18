@@ -48,7 +48,10 @@ def report():
             key = match[0] if match else {"MX":"mx-manual","MX 1.2":"mx-1-2-manual","EX":"ex-manual"}.get(model)
             time = int(f["timestamp"])
             url = item["video_url"].split("&")[0] + f"&t={time}s"
-            if f["torque_source"] == "video":
+            if f["torque_source"] == "part":
+                ref = f'[Stark {clean(ref)}]({f["part_url"]})'
+                tally["part"] += 1
+            elif f["torque_source"] == "video":
                 ref = "Video only. Confirm with Stark"
                 tally["video"] += 1
             else:
@@ -58,12 +61,14 @@ def report():
                 pdf = next(iter(doc.get("pdfs", {})), "")
                 if pdf:
                     ref = f"[{clean(ref)}]({pdf}" + (f"#page={page[1]}" if page else "") + ")"
+            if f.get("disputed"):
+                ref += " (conflicting sources, excluded from lookup)"
             fasteners.append(f'| {model} | {clean(item["title"])} | [{i}]({url}) | {clean(f["component"])} | {f["torque_nm"]} | {ref} |')
     lines = [
         "# Workshop editorial audit", "",
         "Review evidence only. Do not use these tables as service instructions. Blocked entries have no approved procedure. Sampled observations in a blocked timeline are not a complete list of actions.", "",
         f'{len(table)} videos. {tally["draft"]} drafts, {tally["blocked"]} blocked, {tally["pending"]} pending, {tally["approved"]} approved.', "",
-        f'{tally["steps"]} draft and approved steps, {tally["annotations"]} annotations and {tally["reference"]} partial or reference views. Torque entries by source include {tally["manual"]} manual references and {tally["video"]} video-only references.', "",
+        f'{tally["steps"]} draft and approved steps, {tally["annotations"]} annotations and {tally["reference"]} partial or reference views. Torque entries by source include {tally["manual"]} manual references, {tally["part"]} parts catalog references and {tally["video"]} video-only references.', "",
         "The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.", "",
         "See the [conflict comparison](STARK_CONFLICTS.md) and [draft verification](DRAFT_VERIFICATION.md) for model-specific findings.", "",
         "## Holds", "", "| Model | Video | Reason for review | References |", "|---|---|---|---|", *holds, "",

@@ -31,6 +31,19 @@ class WorkshopTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             workshop(self.folder, self.manifest)
 
+    def test_disputed_values_are_preview_only(self):
+        self.frame.update(disputed=True, torque_source="manual", component="Bolt",
+                          torque_reference="Table", torque_nm=5)
+        self.assertTrue(workshop(self.folder, self.manifest, True)["draft"])
+        with self.assertRaisesRegex(ValueError, "conflicting"):
+            workshop(self.folder, self.manifest)
+
+    def test_catalog_value_requires_a_stark_product(self):
+        self.frame.update(torque_source="part", component="Bolt",
+                          torque_reference="SKU", torque_nm=5, part_url="https://example.org")
+        with self.assertRaisesRegex(ValueError, "part link"):
+            workshop(self.folder, self.manifest, True)
+
     def test_image_change_invalidates_resume(self):
         initial = workshop(self.folder, self.manifest)["revision"]
         self.image.write_bytes(b"new example")

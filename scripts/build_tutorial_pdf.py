@@ -159,8 +159,10 @@ def frame_notes(frame: dict, video_url: str) -> str:
         description = {
             "manual": "Manual-matched",
             "video": "Video-sourced",
+            "part": "Stark parts catalog",
         }[source]
-        citation = pdf_link(frame["torque_url"], reference) if frame.get("torque_url") else html.escape(reference)
+        link = frame["part_url"] if source == "part" else frame.get("torque_url")
+        citation = pdf_link(link, reference) if link else html.escape(reference)
         notes.append(f"<b>Torque source</b> - {description}" + (" - " + citation if citation else ""))
     if video_url:
         seconds = int(frame["timestamp"])
@@ -170,7 +172,7 @@ def frame_notes(frame: dict, video_url: str) -> str:
         separator = "&" if "?" in url else "?"
         notes.append(pdf_link(f"{url}{separator}t={seconds}s", f"Watch at {seconds // 60:02}:{seconds % 60:02}"))
     for item in frame.get("related", []):
-        notes.append(pdf_link(item["url"], "Related guide - " + item["title"]))
+        notes.append(pdf_link(item["url"], item["title"]))
     return "  |  ".join(notes)
 
 
@@ -211,6 +213,8 @@ def parse_markdown(markdown_path: Path, manifest: dict):
     text = markdown_path.read_text(encoding="utf-8-sig")
     frames = {}
     for frame in manifest.get("frames", []):
+        if frame.get("disputed") and manifest.get("status") != "draft":
+            raise ValueError("Conflicting specification in a non-draft PDF")
         if frame.get("torque_source") == "unresolved":
             # Summary tables and original images can also expose disputed values.
             raise ValueError("Unresolved torque - resolve conflicting evidence before PDF export")

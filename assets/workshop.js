@@ -129,7 +129,7 @@ function library() {
           (mode.value === "Offline" && !saved)) continue;
       if (mode.value === "Torque Finder") {
         g?.steps.forEach((s, n) => {
-          if (s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
+          if (s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
           const photo = el("img");
           photo.src = imagePath(i, n);
           photo.alt = s.component;
@@ -171,6 +171,7 @@ function imagePath(item, n) {
   return versionedPath(item, "videos/"+item.slug+"/assets/screenshots/"+item.guide.images[n]);
 }
 function sourceText(s) {
+  if (s.torque_source==="part") return "Stark parts · "+s.torque_reference;
   return (s.torque_source==="manual"?"Manual-matched · ":"Video-sourced · ")+s.torque_reference;
 }
 function photoFor(item, n, large=false) {
@@ -287,6 +288,7 @@ function reader() {
     const doc = s.torque_url || g.references?.find(url=>url.includes(s.torque_reference.split(" ")[0]+"_EN.pdf"));
     if (doc) references.append(link("Manual",doc));
   }
+  if (s.part_url) references.append(link("Stark part",s.part_url));
   for (const r of s.related || []) {
     if (r.slug && catalog.some(i=>i.slug===r.slug && i.guide)) {
       references.append(button(r.title,()=>openGuide(catalog.find(i=>i.slug===r.slug),0)));

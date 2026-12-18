@@ -1,300 +1,163 @@
 {
+  "legacy_blocked": true,
   "slug": "how-to-gear-oil-change-stark-varg-mx-1-2",
+  "title": "DRAFT - Gear oil change with level port - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=MzsXAV4Ee1E",
-  "tutorial_markdown": "tutorial.md",
-  "source_video": "source/video.mp4",
-  "screenshots_dir": "assets/screenshots",
-  "contact_sheet": "assets/contact-sheet.jpg",
-  "pdf_output": "output/pdf/how-to-gear-oil-change-stark-varg-mx-1-2.pdf",
-  "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
   "applicable_models": [
     "MX 1.2"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
-  "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
-  "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "blocked",
-  "title": "DRAFT - Gear oil change - MX 1.2",
-  "source_sha256": "a3d3b19122daedd2a7537e5b9a6d8da6cbac898d18e2a471bfe724cfb27113d4",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-gear-oil-change-stark-varg-mx-1-2.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
-  ],
-  "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure.",
-    "The 2023 manual 07.019.06 p. 4 uses a level port instead of the measured fill shown on this MX 1.2. Confirm the exact hardware before use. The two shared fastener settings agree, but the filling procedures are not interchangeable.",
-    "Power off, charger disconnected. Allow the bike to cool before service.",
-    "Use SAE 75W-90 gear oil (MX 1.2 owner manual p. 33), a new copper drain washer, a suitable oil container, syringe and torque wrench. The video uses a rear paddock stand."
-  ],
-  "critical_checks": [
-    "Account for all four skid plate fasteners. The oil quantity and two motor fastener settings are from this specific MX 1.2 video."
   ],
   "frames": [
     {
-      "name": "step_01_rear-support",
-      "timestamp": 5.0,
-      "title": "Rear support",
-      "body": "The technician moves the motorcycle onto a rear paddock stand.",
+      "name": "step_01_remove-the-skid-plate",
+      "timestamp": 47.0,
+      "title": "Remove the skid plate",
+      "body": "Support the plate, remove its two side and two underside fasteners and lower it clear.",
+      "section": "Drain",
+      "reviewed": true
+    },
+    {
+      "name": "step_02_drain-the-transmission",
+      "timestamp": 68.0,
+      "title": "Drain the transmission",
+      "body": "Place the pan beneath the motor. Remove the drain plug and let the used oil flow into the pan.",
+      "section": "Drain",
+      "reviewed": true
+    },
+    {
+      "name": "step_03_open-the-fill-port",
+      "timestamp": 82.0,
+      "title": "Open the fill port",
+      "body": "Remove the right cover cap. With the bike safely supported, follow the service sheet for draining and flushing with a little fresh oil. Return the bike to level.",
+      "section": "Drain",
       "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_04_replace-the-drain-seal",
+      "timestamp": 103.0,
+      "title": "Replace the drain seal",
+      "body": "Discard the old washer, clean the seating surfaces and fit a fresh copper washer to the plug.",
+      "section": "Drain",
+      "reviewed": true,
+      "reference_view": true
+    },
+    {
+      "name": "step_05_close-the-drain",
+      "timestamp": 117.0,
+      "title": "Close the drain",
+      "body": "Start the drain plug by hand, then tighten to **15 Nm**.",
+      "section": "Drain",
+      "reviewed": true,
+      "component": "Gear oil drain plug",
+      "torque_nm": 15,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4",
+      "torque_reference": "07.019.06 p. 4",
       "related": [
         {
-          "title": "Stark reference",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=33"
+          "title": "Stark part SMX1-PT-CS-15",
+          "url": "https://starkfuture.com/parts-and-accessories/product/gear-oil-drain-plug"
         }
       ]
     },
     {
-      "name": "step_02_left-plate-mounting-point",
-      "timestamp": 12.0,
-      "title": "Left plate mounting point",
-      "body": "Release the left side bolt. The frame shows the mounting area behind the footpeg.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_03_first-underside-bolt",
-      "timestamp": 19.0,
-      "title": "First underside bolt",
-      "body": "A driver releases a fastener underneath the plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_04_opposite-side-access",
-      "timestamp": 26.0,
-      "title": "Opposite side access",
-      "body": "The operator moves to the opposite side of the bike.",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_right-side-bolt",
-      "timestamp": 33.0,
-      "title": "Right side bolt",
-      "body": "The tool engages the right front side of the skid plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_06_other-underside-bolt",
-      "timestamp": 40.0,
-      "title": "Other underside bolt",
-      "body": "The technician backs out another bottom fastener.",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_skid-plate-release",
-      "timestamp": 47.0,
-      "title": "Skid plate release",
-      "body": "The plate is supported from below and separated from the motorcycle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_plate-removed",
-      "timestamp": 54.0,
-      "title": "Plate removed",
-      "body": "The underside of the motor is clear.",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_drain-container",
-      "timestamp": 61.0,
-      "title": "Drain container",
-      "body": "The operator positions a container below the drain.",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_drain-plug-removal",
-      "timestamp": 68.0,
-      "title": "Drain plug removal",
-      "body": "Unscrew the plug with the container under the opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_11_oil-draining",
-      "timestamp": 75.0,
-      "title": "Oil draining",
-      "body": "The oil stream is visible at the drain opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_fill-cap-release",
-      "timestamp": 82.0,
-      "title": "Fill cap release",
-      "body": "The driver turns the cap on the motor cover.",
-      "reviewed": true
-    },
-    {
-      "name": "step_13_used-washer-removal",
-      "timestamp": 89.0,
-      "title": "Used washer removal",
-      "body": "Remove and discard the used copper drain washer. The small parts are indistinct in this shot.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_14_drain-opening-cleaning",
-      "timestamp": 96.0,
-      "title": "Drain opening cleaning",
-      "body": "The operator wipes the drain area with a cloth.",
-      "reviewed": true
-    },
-    {
-      "name": "step_15_replacement-washer",
-      "timestamp": 103.0,
-      "title": "Replacement washer",
-      "body": "Fit the new copper washer onto the drain plug. This angle shows the plug but the washer is obscured.",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_16_plug-installation",
-      "timestamp": 110.0,
-      "title": "Plug installation",
-      "body": "The plug is turned by hand.",
-      "reviewed": true
-    },
-    {
-      "name": "step_17_plug-tightening",
-      "timestamp": 117.0,
-      "title": "Plug tightening",
-      "body": "Tighten the drain plug to **15 Nm**.",
-      "reviewed": true,
-      "torque_source": "video",
-      "torque_reference": "07.019.06 p. 4 (2023), matches MX 1.2 video (2023 PDF model scope uncertain)",
-      "torque_nm": 15,
-      "component": "Oil drain plug"
-    },
-    {
-      "name": "step_18_fill-preparation",
-      "timestamp": 124.0,
-      "title": "Fill preparation",
-      "body": "The motorcycle remains on its stand while the operator prepares the oil syringe.",
-      "reviewed": true
-    },
-    {
-      "name": "step_19_oil-injection",
+      "name": "step_06_fill-to-the-level-opening",
       "timestamp": 131.0,
-      "title": "Oil injection",
-      "body": "Position the oil syringe in the open motor case port.",
-      "reviewed": true
+      "title": "Fill to the level opening",
+      "body": "Manual step missing in the clip. Remove the separate level bolt with the bike level. Fill through the large side port until fresh oil just begins to exit the level opening. Photo shows filling only.",
+      "section": "Fill and verify",
+      "reviewed": true,
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark part I14580-050008-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m5x8-gear-oil-level-bolt"
+        }
+      ]
     },
     {
-      "name": "step_20_syringe-emptying",
+      "name": "step_07_seal-the-level-port",
       "timestamp": 138.0,
-      "title": "Syringe emptying",
-      "body": "Inject **80 ml of SAE 75W-90**. The video caption specifies the quantity.",
-      "reviewed": true
-    },
-    {
-      "name": "step_21_cap-positioning",
-      "timestamp": 145.0,
-      "title": "Cap positioning",
-      "body": "The removed cap is on the driver.",
-      "reviewed": true
-    },
-    {
-      "name": "step_22_cap-installation",
-      "timestamp": 152.0,
-      "title": "Cap installation",
-      "body": "The operator returns the cap to the opening.",
-      "reviewed": true
-    },
-    {
-      "name": "step_23_cap-tightening",
-      "timestamp": 159.0,
-      "title": "Cap tightening",
-      "body": "Tighten the motor case side cap to **5 Nm**.",
+      "title": "Seal the level port",
+      "body": "Manual only. Fit a new washer to the small level bolt and tighten to **5 Nm**. The syringe in this photo shows the fill port, not the level bolt.",
+      "section": "Fill and verify",
       "reviewed": true,
-      "torque_source": "video",
-      "torque_reference": "07.019.06 p. 4 (2023), matches MX 1.2 video (2023 PDF model scope uncertain)",
+      "reference_view": true,
+      "component": "Oil level bolt",
       "torque_nm": 5,
-      "component": "Motor case side cap"
-    },
-    {
-      "name": "step_24_container-removal",
-      "timestamp": 166.0,
-      "title": "Container removal",
-      "body": "The operator reaches under the motor for the catch container.",
-      "reviewed": true
-    },
-    {
-      "name": "step_25_plate-return",
-      "timestamp": 173.0,
-      "title": "Plate return",
-      "body": "The skid plate is brought back to the motorcycle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_26_plate-positioning",
-      "timestamp": 180.0,
-      "title": "Plate positioning",
-      "body": "The operator raises the plate at the front of the motor.",
-      "reviewed": true
-    },
-    {
-      "name": "step_27_side-mounting-bolt",
-      "timestamp": 187.0,
-      "title": "Side mounting bolt",
-      "body": "The operator starts a bolt at the side of the plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_28_underside-alignment",
-      "timestamp": 201.0,
-      "title": "Underside alignment",
-      "body": "The plate is held against the underside of the motorcycle.",
-      "reviewed": true
-    },
-    {
-      "name": "step_29_side-bolt-engagement",
-      "timestamp": 208.0,
-      "title": "Side bolt engagement",
-      "body": "The driver engages the recessed side bolt.",
-      "reviewed": true
-    },
-    {
-      "name": "step_30_bottom-fastener-installation",
-      "timestamp": 222.0,
-      "title": "Bottom fastener installation",
-      "body": "A driver starts the bolt beneath the motor.",
-      "reviewed": true
-    },
-    {
-      "name": "step_31_tool-change",
-      "timestamp": 229.0,
-      "title": "Tool change",
-      "body": "The operator prepares the socket wrench.",
-      "reviewed": true
-    },
-    {
-      "name": "step_32_left-side-fastening",
-      "timestamp": 236.0,
-      "title": "Left side fastening",
-      "body": "The wrench is withdrawn near the left side of the plate.",
-      "reviewed": true
-    },
-    {
-      "name": "step_33_right-side-fastening",
-      "timestamp": 250.0,
-      "title": "Right side fastening",
-      "body": "Tighten each of the four skid plate bolts to **15 Nm**. The video does not isolate every final wrench movement.",
-      "reviewed": true,
       "torque_source": "manual",
-      "torque_reference": "MX 1.2 owner manual p. 64",
-      "torque_nm": 15,
-      "component": "Skid plate bolts"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4",
+      "torque_reference": "07.019.06 p. 4",
+      "related": [
+        {
+          "title": "Stark part I14580-050008-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m5x8-gear-oil-level-bolt"
+        }
+      ]
     },
     {
-      "name": "step_34_assembled-view",
-      "timestamp": 257.0,
-      "title": "Assembled view",
-      "body": "The plate is back in position. A leak or level check is not visible.",
+      "name": "step_08_close-the-fill-port",
+      "timestamp": 159.0,
+      "title": "Close the fill port",
+      "body": "Fit the right motor cover cap and tighten to **5 Nm**. Clean off any oil and check for seepage.",
+      "section": "Fill and verify",
       "reviewed": true,
-      "reference_view": true
+      "component": "Right motor cover fill cap",
+      "torque_nm": 5,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4",
+      "torque_reference": "07.019.06 p. 4"
+    },
+    {
+      "name": "step_09_locate-the-skid-plate",
+      "timestamp": 180.0,
+      "title": "Locate the skid plate",
+      "body": "Seat the plate under the motor and start all four fasteners before tightening.",
+      "section": "Fill and verify",
+      "reviewed": true
+    },
+    {
+      "name": "step_10_secure-the-plate",
+      "timestamp": 250.0,
+      "title": "Secure the plate",
+      "body": "Tighten all four skid plate bolts to **15 Nm**. Check each position, including both underside bolts.",
+      "section": "Fill and verify",
+      "reviewed": true,
+      "reference_view": true,
+      "component": "Skid plate bolts",
+      "torque_nm": 15,
+      "torque_source": "manual",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64",
+      "related": [
+        {
+          "title": "Stark part STD-SC-0008",
+          "url": "https://starkfuture.com/parts-and-accessories/product/skid-plate-screw"
+        }
+      ]
     }
   ],
-  "publication_blocked": true,
-  "block_reason": "Volume fill in the MX 1.2 clip versus level port fill in 07.019.06. Variant applicability is not established. Check the fitted hardware against the model tags and drawings. Matching numbers alone cannot establish the same procedure."
+  "status": "draft",
+  "source_sha256": "a3d3b19122daedd2a7537e5b9a6d8da6cbac898d18e2a471bfe724cfb27113d4",
+  "preparation": [
+    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Cold, level bike with a separate oil level bolt only. Locate the level opening using 07.019.06 p. 4 before draining. Stop if the housing differs.",
+    "Use SAE 75W-90, a drain pan, new sealing washers and a torque wrench. The film meters 80 ml and omits the level check. Do not rely on volume alone."
+  ],
+  "critical_checks": [
+    "Clean the case, check all three closures for leaks and verify skid plate retention. Dispose of waste oil appropriately."
+  ]
 }

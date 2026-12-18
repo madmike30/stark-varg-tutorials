@@ -105,14 +105,21 @@
       "name": "step_09_secure-the-seat-base",
       "timestamp": 54,
       "title": "Secure the seat base",
-      "body": "Tighten the rear center bolt to **8 Nm**.",
+      "body": "The MX sheet and table give **8 Nm** for the rear center bolt. The replacement part listing conflicts. Verify which hardware is fitted first.",
       "section": "Refit the assembly",
       "reviewed": true,
       "component": "Rear center bolt",
       "torque_nm": 8,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf#page=4",
-      "torque_reference": "01.007.01 p. 4"
+      "torque_reference": "01.007.01 p. 4",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Conflicting Stark part STD-SC-0007",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m6x32-t30-collar-bolt-for-seat-base"
+        }
+      ]
     },
     {
       "name": "step_10_secure-both-red-panels",
@@ -152,6 +159,7 @@
   "source_sha256": "0f4aa2a8f2a49c1715d6e2166b6554af0be1d63e37c13155e5c6c5d9bca1ef53",
   "preparation": [
     "MX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Original MX seat base only. The replacement M6 x 32 listing gives 10 Nm. Verify the revision before removing the seat fastener.",
     "Use TRX 30, TRX 45 and a torque wrench. Keep the four front, two side and single rear center fasteners separate.",
     "Use the MX service sheet and owner table for the red side panels. The older film caption conflicts with both. Structural side plate bolts are separate hardware."
   ],

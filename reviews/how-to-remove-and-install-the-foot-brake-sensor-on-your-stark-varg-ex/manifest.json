@@ -22,7 +22,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=30",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70",
+    "https://starkfuture.com/parts-and-accessories/product/rear-foot-brake-switch"
   ],
   "preparation": [
     "Stark VARG EX visual review. Video-only draft. Not approved for service.",
@@ -203,5 +204,5 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "EX sensor fitting, hydraulic and test specifications unresolved."
+  "block_reason": "EX sensor fitting, hydraulic and test specifications unresolved. The switch is integrated in the banjo. Do not transfer a hand-operated master cylinder value."
 }
