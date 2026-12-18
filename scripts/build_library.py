@@ -12,42 +12,11 @@ from youtube_transcript_api import YouTubeTranscriptApi
 from youtube_transcript_api._errors import YouTubeTranscriptApiException
 from yt_dlp import YoutubeDL
 
+from sources import PLAYLISTS, available, existing_guide
+
 
 ROOT = Path(__file__).resolve().parent.parent
 VIDEOS_DIR = ROOT / "videos"
-
-PLAYLISTS = [
-    {
-        "url": "https://www.youtube.com/playlist?list=PLkap5aPwLLRBoeCpkpNh-ayt6BO0oiq2y",
-        "label": "mx-original",
-        "title": "Stark VARG MX Tutorials",
-        "manual_name": "Stark-VARG-MX-Tutorials-And-Technical",
-        "manual_url": "https://starkfuture.com/en-IL/tutorials-and-technical",
-        "source_family": "MX",
-        "applicability_label": "MX",
-        "applicable_models": ["MX"],
-    },
-    {
-        "url": "https://www.youtube.com/playlist?list=PLkap5aPwLLRBqClumfq428p7DvfueeWdW",
-        "label": "mx-1-2-shared",
-        "title": "Stark VARG MX 1.2 / EX Shared Tutorials",
-        "manual_name": "Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf",
-        "manual_url": "https://assets.starkfuture.com/technical-documents/Stark-VARG-MX-1.2-Owners-Manual-ENG-2025-07.pdf",
-        "source_family": "MX 1.2",
-        "applicability_label": "MX 1.2 / EX",
-        "applicable_models": ["MX 1.2", "EX"],
-    },
-    {
-        "url": "https://www.youtube.com/playlist?list=PLkap5aPwLLRCEirHu95EHvDsCDujl3ia_",
-        "label": "ex",
-        "title": "Stark VARG EX Tutorials",
-        "manual_name": "Stark-VARG-EX-Owners-Manual-ENG-2025-02.pdf",
-        "manual_url": "https://assets.starkfuture.com/technical-documents/Stark%2BVARG%2BEX%2BOwners%2BManual%2BENG%2B2025-02.pdf",
-        "source_family": "EX",
-        "applicability_label": "EX",
-        "applicable_models": ["EX"],
-    },
-]
 
 GENERIC_PREPARATION = [
     "Place the bike on a stable stand or work area before starting the procedure.",
@@ -481,7 +450,7 @@ class Step:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build Stark tutorial library content from playlist videos.")
     parser.add_argument("--limit-per-playlist", type=int, default=0, help="Optional limit for testing.")
-    parser.add_argument("--skip-existing", action="store_true", help="Skip videos that already have a tutorial and PDF.")
+    parser.add_argument("--skip-existing", action="store_true", help="Compatibility flag. Existing guides are always skipped.")
     parser.add_argument("--playlist-label", action="append", dest="playlist_labels", help="Only process the matching playlist label(s).")
     return parser.parse_args()
 
@@ -1406,25 +1375,20 @@ def run_root_script(script_name: str) -> None:
     )
 
 
-def process_video(entry: dict, playlist: dict, skip_existing: bool) -> dict:
-    if not entry.get("id") or not entry.get("title") or entry.get("title") == "[Private video]":
-        return {"slug": slugify(entry.get("title", "unavailable-video")), "status": "unavailable"}
+def process_video(entry: dict, playlist: dict) -> dict:
+    if not available(entry):
+        return {"slug": "unavailable-video", "status": "unavailable"}
 
     title = entry["title"]
     video_id = entry["id"]
     video_url = f"https://www.youtube.com/watch?v={video_id}"
     slug = slugify(title)
-    video_dir = VIDEOS_DIR / slug
-    manifest_path = video_dir / "manifest.json"
-    if skip_existing and manifest_path.exists() and (video_dir / "tutorial.md").exists():
-        try:
-            existing_manifest = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
-            existing_pdf = video_dir / existing_manifest["pdf_output"]
-            if existing_pdf.exists():
-                return {"slug": slug, "status": "skipped"}
-        except Exception:
-            pass
+    existing = existing_guide(VIDEOS_DIR, slug, video_id)
+    if existing or not slug:
+        return {"slug": existing or slug, "status": "skipped"}
 
+    video_dir = VIDEOS_DIR / slug
+    video_dir.mkdir(parents=True, exist_ok=False)
     (video_dir / "assets" / "screenshots").mkdir(parents=True, exist_ok=True)
     (video_dir / "output" / "pdf").mkdir(parents=True, exist_ok=True)
     (video_dir / "tmp" / "pdfs").mkdir(parents=True, exist_ok=True)
@@ -1548,11 +1512,11 @@ def main() -> None:
         if args.limit_per_playlist:
             entries = entries[: args.limit_per_playlist]
         for entry in entries:
-            result = process_video(entry, playlist, args.skip_existing)
+            result = process_video(entry, playlist)
             result["playlist"] = playlist["title"]
             results.append(result)
-    write_library_index(results)
-    run_root_script("build_site_data.py")
+    for result in results:
+        print(json.dumps(result))
 
 
 if __name__ == "__main__":

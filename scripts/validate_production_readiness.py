@@ -202,6 +202,7 @@ def classify_findings(slug: str, text: str, steps: list[Step]) -> list[Finding]:
                     )
                     break
 
+        if step.section == "procedure" or "installation procedure" in step.section:
             if is_fastener_install_step(step) and not has_torque(step):
                 findings.append(
                     Finding(
@@ -336,6 +337,8 @@ def main() -> None:
         report_lines.extend(["- No findings.", ""])
 
     REPORT_PATH.write_text("\n".join(report_lines), encoding="utf-8")
+    if guides_with_findings:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

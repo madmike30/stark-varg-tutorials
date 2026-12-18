@@ -41,6 +41,8 @@ def main() -> None:
     lines.append("")
     lines.append(f"Overall status: {'OK' if overall_ok else 'FAIL'}")
     (ROOT / "VALIDATION_REPORT.md").write_text("\n".join(lines), encoding="utf-8")
+    if not overall_ok:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
