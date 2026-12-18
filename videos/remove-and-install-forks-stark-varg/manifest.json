@@ -23,8 +23,20 @@
       "name": "step_01_remove-brake-line-bracket-screws"
     },
     {
+      "timestamp": 10,
+      "name": "step_02_remove-brake-line-bracket"
+    },
+    {
+      "timestamp": 14,
+      "name": "step_03_remove-front-brake-caliper-bolts"
+    },
+    {
       "timestamp": 23,
       "name": "step_02_loosen-fork-clamp-bolts-on-the-left-fork"
+    },
+    {
+      "timestamp": 32,
+      "name": "step_05_loosen-fork-clamp-bolts-on-the-right-fork"
     },
     {
       "timestamp": 38,
@@ -75,6 +87,10 @@
       "name": "step_14_tighten-nght-fork-clamp-bolts"
     },
     {
+      "timestamp": 137,
+      "name": "step_18_slide-the-brake-caliper-onto-the-brake-disc"
+    },
+    {
       "timestamp": 152,
       "name": "step_15_tighten-bolts-to-25"
     },
@@ -91,10 +107,6 @@
       "name": "step_18_install-the-bracket-with-the-brake-line-inside"
     },
     {
-      "timestamp": 189,
-      "name": "step_19_ensure-correct-alignment-to-avoid-crush-ng-the-brase"
-    },
-    {
       "timestamp": 191,
       "name": "step_20_ensure-correct-alignment-to-avoid-crush-ng-the-brake"
     },
@@ -106,5 +118,7 @@
       "timestamp": 199,
       "name": "step_22_check-brake-operation-before-operating-the-bike"
     }
-  ]
+  ],
+  "frame_mapping": "legacy_match",
+  "source_sha256": "2026e2d27571182b15f756957e484d43927f9e5e38d80632ad61421b20491898"
 }
