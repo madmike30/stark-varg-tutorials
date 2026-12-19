@@ -4,7 +4,7 @@ Review evidence only. Do not use these tables as service instructions. Blocked e
 
 98 videos. 40 drafts, 23 blocked, 0 pending, 35 approved.
 
-752 draft and approved steps, 69 annotations and 224 partial or reference views. Torque entries by source include 108 manual references, 11 parts catalog references and 10 video-only references.
+752 draft and approved steps, 69 annotations and 225 partial or reference views. Torque entries by source include 108 manual references, 11 parts catalog references and 10 video-only references.
 
 The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.
 

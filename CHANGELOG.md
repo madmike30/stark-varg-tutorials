@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19 - Source decisions and dock foam
+- Correct the unsupported guard bolt hole assignment in the withheld MX 1.2 front sprocket draft.
 - Record 54 evidence decisions across 64 recordings with confidence, rationale and remaining holds. Keep unresolved service values out of guides and Torque Finder.
 - Publish one-piece dock foam replacement for matching MX 1.2 and EX hardware. Exclude charger module, harness, connector bracket and bodywork. Restore the preceding catalog and guides together for rollback.
 

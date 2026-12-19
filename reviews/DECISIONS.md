@@ -462,13 +462,13 @@ Linked intake records — [MX 1.2 Remove and Install Docking Station](https://gi
 
 ## 39. Front sprocket · washer and locking
 
-**Low confidence.** Leave the sprocket washer and threadlocker specification open. A visible liquid does not identify its grade. The washer listing gives no reliable face reference. The outer guard is separate from the countershaft joint.
+**Low confidence.** Leave the sprocket washer and threadlocker specification open. The film cannot establish compound grade or washer orientation. The cover listings identify two bolt lengths without mapping each guard hole. Seal integrity after loosening shared cover bolts is also unverified.
 
 **Decision** — Hold this procedure
 
-What source establishes the washer face and locking grade? Guard screws are a separate operation.
+Which drawing identifies the washer face, locking grade and length for each guard hole?
 
-[MX 1.2 video at 01:50](https://www.youtube.com/watch?v=m_4MPSopNKg&t=110s) · [SMX1-PT-GB-09](https://starkfuture.com/parts-and-accessories/product/front-sprocket-bolt) · [SMX1-PT-GB-10](https://starkfuture.com/parts-and-accessories/product/front-sprocket-washer)
+[MX 1.2 video at 01:50](https://www.youtube.com/watch?v=m_4MPSopNKg&t=110s) · [SMX1-PT-GB-09](https://starkfuture.com/parts-and-accessories/product/front-sprocket-bolt) · [SMX1-PT-GB-10](https://starkfuture.com/parts-and-accessories/product/front-sprocket-washer) · [I14580-050016-08](https://starkfuture.com/parts-and-accessories/product/m5x16-left-motor-cover-and-sprocket-guard-bolt) · [I14580-050012-08](https://starkfuture.com/parts-and-accessories/product/m5x12-bolt) · [SMX1-PT-SG-01](https://starkfuture.com/parts-and-accessories/product/front-sprocket-guard)
 
 Linked intake records — [MX 1.2 Remove and Install Front Sprocket](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-front-sprocket-stark-varg-mx-1-2/manifest.json)
 
