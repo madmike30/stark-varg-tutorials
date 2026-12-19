@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 - Lower fender and hardware verification
+- Add the seven-step stock MX 1.2 lower rear fender refit with access already open. Keep the complete seat, spoiler and mud flap jobs withheld. Only the four fender bolts are covered.
+- Separate structural side plate settings from red panel fixings. Clarify the two EX carrier screw groups in the unpublished review.
+- For rollback, restore the preceding guide tree and catalogs together.
+
 ## 2026-12-19 - Source decisions and dock foam
 - Correct the unsupported guard bolt hole assignment in the withheld MX 1.2 front sprocket draft.
 - Record 54 evidence decisions across 64 recordings with confidence, rationale and remaining holds. Keep unresolved service values out of guides and Torque Finder.

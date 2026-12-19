@@ -1,6 +1,6 @@
 # Workshop source decisions
 
-2026-12-19. Evidence review only. These are interpretations of source material, not service specifications. No physical tests or manufacturer approval. The only newly approved work here is the bounded task explicitly linked below. All 64 complete parent procedures remain withheld.
+2026-12-19. Evidence review only. These are interpretations of source material, not service specifications. No physical tests or manufacturer approval. Only the bounded tasks explicitly linked below are approved. All 64 complete parent procedures remain withheld.
 
 High means several matching sources support the interpretation or fitment is explicitly excluded. Medium means the evidence favors one reading with an unresolved alternative. Low means the hardware or procedure cannot be reliably identified. No score overrides a conflicting service document.
 
@@ -8,7 +8,7 @@ High means several matching sources support the interpretation or fitment is exp
 
 **High confidence.** 10 Nm is better supported for the MX 1.2 center bolt. The model-specific table, filmed setting and replacement SKU agree. The linked 8 Nm sheet carries the earlier document ID. The portal still assigns it to 1.2, so its applicability needs correction.
 
-**Decision** — Hold this procedure
+**Decision** — Hold the outer assembly. [Lower fender only](../guides/remove-and-install-rear-fender-stark-varg-mx-1-2/tutorial.md) starts after outer bodywork removal. [Film 01:19](https://www.youtube.com/watch?v=tFFOnzXoS5U&t=79s) and [02:20](https://www.youtube.com/watch?v=tFFOnzXoS5U&t=140s) distinguish four fender mounts from the center seat bolt. The [MX 1.2 table p. 63](https://assets.starkfuture.com/technical-documents/Stark_VARG_MX_1_2_Owners_Manual_ENG_2025-08_Rev_2.pdf#page=63) matches those mounts.
 
 Does the earlier sheet apply to this center bolt on MX 1.2? Compare the original MX in case 6.
 
@@ -30,7 +30,7 @@ Linked intake records — [MX 1.2 Remove and Install Rear Shock](https://github.
 
 ## 3. Spoiler side bolts · red panels
 
-**Medium confidence.** 20 Nm fits the spoiler fixing better than 40. Two sources name the spoiler joint, while the overlay does not distinguish a nearby structural fixing. The threaded destination must match before that distinction is usable.
+**Medium confidence.** 20 Nm fits the spoiler fixing better than 40. Two sources name the spoiler joint, while the overlay does not distinguish a nearby structural fixing. The threaded destination must match before that distinction is usable. The 30 Nm entry on [MX 1.2 p. 64](https://assets.starkfuture.com/technical-documents/Stark_VARG_MX_1_2_Owners_Manual_ENG_2025-08_Rev_2.pdf#page=64) is the lower structural side plate bolt. It cannot resolve the original MX spoiler conflict.
 
 **Decision** — Hold this procedure
 

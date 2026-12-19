@@ -102,7 +102,7 @@
       "name": "step_10_retain-the-wiring",
       "timestamp": 387,
       "title": "Check carrier hardware",
-      "body": "Seat the harness clear of the tire. Identify the four longer screws in the EX homologation kit before securing the carrier. Do not apply the standard fender setting to these mounts.",
+      "body": "The kit identifies four longer I14580-060020-08 screws at the middle and rear under-fender positions. The image does not verify their length or routing clearance. Leave the procedure on hold.",
       "section": "Install",
       "reviewed": true,
       "reference_view": true,
@@ -170,7 +170,7 @@
     "Scope: EX component identification only. Distinguish four M6 x 20 carrier mounts from the two rear-end screws and standard lower fender hardware.",
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Match the EX market equipment on pp. 32-35 before disassembly. Photograph and label every plug and guide. Stop if the hardware or harness differs.",
-    "Only the two rear-end EX holder bolts are identified by the kit listing. Verify any additional mounts separately."
+    "The kit lists a middle and a rear pair under the fender. The two screws at the carrier tip are separate. Verify the market variant, front hardware, lamp transfer and wiring retention before any work."
   ],
   "critical_checks": [
     "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."

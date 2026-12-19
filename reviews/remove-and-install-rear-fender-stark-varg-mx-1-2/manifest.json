@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-rear-fender-stark-varg-mx-1-2",
-  "title": "DRAFT - Remove and install the lower rear fender - Stark VARG MX 1.2",
+  "title": "Remove and refit the assembled lower rear fender - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=tFFOnzXoS5U",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -15,170 +15,117 @@
   "pdf_output": "output/pdf/remove-and-install-rear-fender-stark-varg-mx-1-2.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://starkfuture.com/parts-and-accessories/spare-parts/varg-1.2/bodywork-varg-mx-1-2/6-lower-rear-fender-varg-mx-1-2",
+    "https://starkfuture.com/parts-and-accessories/product/m6x12-5-t30-collar-bolt"
   ],
   "frames": [
     {
-      "name": "step_01_release-the-side-panels",
-      "timestamp": 17.24,
-      "title": "Release the side panels",
-      "body": "Support the red panels and remove a bolt from each lower corner.",
-      "section": "Remove the spoiler",
       "reviewed": true,
-      "reference_view": true,
+      "timestamp": 82,
+      "title": "Release the first side tab",
+      "body": "Support the lower fender. Remove the side tab bolt on the chain side. Keep the hardware with its mount.",
+      "name": "step_01_release-the-first-side-tab",
+      "annotation": {
+        "x": 0.581,
+        "y": 0.33,
+        "label": "Side tab"
+      },
       "related": [
         {
-          "title": "Remove and Install Spoiler",
-          "slug": "remove-and-install-spoiler-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=PepXYSDov4Y"
+          "title": "MX 1.2 lower fender parts",
+          "url": "https://starkfuture.com/parts-and-accessories/spare-parts/varg-1.2/bodywork-varg-mx-1-2/6-lower-rear-fender-varg-mx-1-2"
         }
       ]
     },
     {
-      "name": "step_02_free-the-seat-base",
-      "timestamp": 31.52,
-      "title": "Free the seat base",
-      "body": "Remove the center bolt under the rear fender.",
-      "section": "Remove the spoiler",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_remove-four-front-bolts",
-      "timestamp": 54.48,
-      "title": "Remove four front bolts",
-      "body": "Release two front bolts per side. Support the assembly as the last bolt comes out.",
-      "section": "Remove the spoiler",
       "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_04_slide-the-assembly-off",
-      "timestamp": 73.2,
-      "title": "Slide the assembly off",
-      "body": "Draw the seat and spoiler backward together until clear of their mounts.",
-      "section": "Remove the spoiler",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_release-the-underside-bolts",
       "timestamp": 96.88,
-      "title": "Release the underside bolts",
-      "body": "Support the fender and remove the two fasteners inside it.",
-      "section": "Replace the lower fender",
-      "reviewed": true
+      "title": "Remove the two underside bolts",
+      "body": "Remove one bolt on each outer edge underneath the fender. Leave the small central fitting untouched.",
+      "name": "step_02_remove-the-two-underside-bolts",
+      "annotation": {
+        "x": 0.449,
+        "y": 0.49,
+        "label": "Outer bolt"
+      }
     },
     {
-      "name": "step_06_release-the-side-mounts",
-      "timestamp": 112,
-      "title": "Release the side mounts",
-      "body": "Remove the remaining pair of fasteners at the subframe.",
-      "section": "Replace the lower fender",
       "reviewed": true,
+      "timestamp": 112,
+      "title": "Free the opposite tab",
+      "body": "Keep the fender supported while removing the remaining side tab bolt on the brake side.",
+      "name": "step_03_free-the-opposite-tab",
+      "annotation": {
+        "x": 0.538,
+        "y": 0.46,
+        "label": "Side tab"
+      }
+    },
+    {
+      "reviewed": true,
+      "timestamp": 118.5,
+      "title": "Withdraw the fender",
+      "body": "Guide the complete fender out between the rear tire and the subframe. Stop if the flap or wiring catches.",
+      "name": "step_04_withdraw-the-fender"
+    },
+    {
+      "reviewed": true,
+      "timestamp": 134.24,
+      "title": "Align the complete fender",
+      "body": "Guide the fender and attached flap back over the tire. Align both tabs and underside holes without trapping any wiring.",
+      "name": "step_05_align-the-complete-fender",
       "reference_view": true
     },
     {
-      "name": "step_07_withdraw-the-fender",
-      "timestamp": 123.6,
-      "title": "Withdraw the fender",
-      "body": "Guide it out between the tire and subframe without pulling on adjacent parts.",
-      "section": "Replace the lower fender",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_position-the-replacement",
-      "timestamp": 134.24,
-      "title": "Position the replacement",
-      "body": "Slide the fender into place and align the four mounting holes.",
-      "section": "Replace the lower fender",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_start-all-four-bolts",
+      "reviewed": true,
       "timestamp": 151,
       "title": "Start all four bolts",
-      "body": "Start the bolts by hand while supporting the fender. Check alignment at both sides.",
-      "section": "Replace the lower fender",
-      "reviewed": true,
+      "body": "Support the fender and start both side bolts and the two outer underside bolts by hand. Check that the tabs sit flat before tightening.",
+      "name": "step_06_start-all-four-bolts",
       "reference_view": true
     },
     {
-      "name": "step_10_secure-the-lower-fender",
-      "timestamp": 166,
-      "title": "Secure the lower fender",
-      "body": "Tighten all four lower rear fender bolts to **5 Nm** each.",
-      "section": "Replace the lower fender",
+      "name": "step_07_secure-the-four-fender-mounts",
+      "timestamp": 178,
+      "title": "Secure the four fender mounts",
+      "body": "Tighten the two underside bolts and the two side tab bolts to **5 Nm** each. This setting covers only these four lower fender mounts.",
       "reviewed": true,
-      "reference_view": true,
       "component": "Lower rear fender bolts",
       "torque_nm": 5,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63"
-    },
-    {
-      "name": "step_11_seat-the-assembly",
-      "timestamp": 217.16,
-      "title": "Seat the assembly",
-      "body": "Slide the assembly forward and down. Check for trapped wires and align the seat and side panels.",
-      "section": "Refit the spoiler",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_secure-the-front",
-      "timestamp": 247.16,
-      "title": "Secure the front",
-      "body": "Tighten all four front fasteners to **5 Nm** each.",
-      "section": "Refit the spoiler",
-      "reviewed": true,
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 63",
       "reference_view": true,
-      "component": "Front spoiler bolts",
-      "torque_nm": 5,
-      "torque_source": "manual",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64"
-    },
-    {
-      "name": "step_13_secure-the-seat-base",
-      "timestamp": 276.04,
-      "title": "Secure the seat base",
-      "body": "Tighten the single rear center bolt under the fender to **10 Nm**.",
-      "section": "Refit the spoiler",
-      "reviewed": true,
-      "component": "Rear center bolt",
-      "torque_nm": 10,
-      "torque_source": "manual",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64"
-    },
-    {
-      "name": "step_14_secure-the-side-panels",
-      "timestamp": 299.04,
-      "title": "Secure the side panels",
-      "body": "Tighten both red panel bolts to **20 Nm** each.",
-      "section": "Refit the spoiler",
-      "reviewed": true,
-      "reference_view": true,
-      "component": "Spoiler side bolts",
-      "torque_nm": 20,
-      "torque_source": "manual",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64"
+      "annotation": {
+        "x": 0.53,
+        "y": 0.46,
+        "label": "Tab bolt"
+      },
+      "related": [
+        {
+          "title": "STD-SC-0004 rear fender mount",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m6x12-5-t30-collar-bolt"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "7dedabd4040327281c61933863e8836bb6f74febc7d4a9ce500655fcfc47a0ee",
   "preparation": [
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "For the matching MX 1.2 outer assembly only, with four front screws, two side panel fasteners and a single seat base bolt. Excludes the carbon panel. Use owner Rev. 2 pp. 63-64. Do not substitute the older MX sheet.",
-    "Keep the two red panel fasteners separate from the structural side plate hardware. Use a calibrated torque wrench.",
-    "This guide covers the four-bolt lower fender shown. Check the fastener layout before removal."
+    "Stock MX 1.2 only. Start with the seat and outer spoiler assembly already off. Leave the mud flap attached. Use only a complete lower fender with two side tabs and two outboard underside mounts. No EX plate carrier.",
+    "Switch off, disconnect the charger and support the bike securely. Wear protective equipment. Have the correct driver and a calibrated low-range torque wrench ready.",
+    "Confirm all four STD-SC-0004 locations. Stop if the wiring, a bracket or a strap needs releasing, if any mount differs or if you lack verified instructions to restore the outer assembly."
   ],
   "critical_checks": [
-    "Check that the seat and side panels are seated, all seven fasteners are secure and no wiring is trapped.",
-    "Check fender clearance and all four lower fender fasteners.",
-    "Check that the seat cannot lift, the side tabs are fully engaged and the rear tire path and wiring are clear."
+    "Check both tabs, the two underside mounts and the attached flap. Confirm tire clearance and check for trapped wiring or a loose fender.",
+    "Keep the bike out of service until all removed bodywork and the seat have been correctly restored and checked under a separate verified procedure."
   ],
-  "legacy_blocked": true,
-  "publication_blocked": true,
-  "block_reason": "MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly."
+  "excluded_parent": {
+    "publication_blocked": true,
+    "block_reason": "MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly.",
+    "record": "https://github.com/madmike30/stark-varg-tutorials/blob/c6b5ceb/reviews/remove-and-install-rear-fender-stark-varg-mx-1-2/manifest.json"
+  },
+  "excluded_procedure": "Outer spoiler and seat base removal and refit, mud flap transfer, cable brackets, side stand strap and EX carriers remain excluded.",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }
