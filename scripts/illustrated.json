@@ -1,0 +1,2936 @@
+{
+  "bleeding-the-cooling-system-stark-varg": [
+    [
+      2,
+      "Catch the coolant",
+      "The catch pan sits below the pump, with a cloth around the housing.",
+      "Original MX only. Spoiler access is disputed."
+    ],
+    [
+      3,
+      "Filler neck",
+      "The filler cap sits at the top of the radiator.",
+      "Never open a hot or pressurized system."
+    ],
+    [
+      4,
+      "Pump area",
+      "The pump housing sits below the hoses. This close-up does not show the full flange or the fastener positions.",
+      "The required gap and powered purge conditions need a matching procedure."
+    ],
+    [
+      7,
+      "Flange seating",
+      "The flange returns flush against the housing.",
+      "The image cannot establish that the air has cleared."
+    ],
+    [
+      9,
+      "Circulation check",
+      "The opening gives a view into the radiator.",
+      "A still does not demonstrate flow or a completed purge."
+    ],
+    [
+      12,
+      "Leak inspection",
+      "The pump area is checked for escaping coolant before the panels return.",
+      "The film does not establish a safe powered test."
+    ],
+    [
+      13,
+      "Panel return",
+      "The seat and spoiler sit over the cooling system.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "how-to-bleed-the-cooling-system-stark-varg-mx-1-2": [
+    [
+      1,
+      "Locate the filler",
+      "The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.",
+      "Outer panel and seat fastener specifications conflict. Do not open a hot or pressurized cooling system."
+    ],
+    [
+      2,
+      "Locate the lower cover",
+      "The skid plate has side and underside mounts. The film supports it as the last fasteners come out.",
+      ""
+    ],
+    [
+      3,
+      "Collect the coolant",
+      "A catch pan sits below the drain bolt. The copper sealing washer comes off with the bolt.",
+      ""
+    ],
+    [
+      4,
+      "Vent the cold radiator",
+      "The cap opening lets air into the cold system as the coolant drains. The drain pan stays in place.",
+      "Never loosen the cap while hot or pressurized."
+    ],
+    [
+      5,
+      "Inspect the drain seal",
+      "The old washer is replaced before the drain plug goes back in. The seat must be clean and free from damage.",
+      ""
+    ],
+    [
+      7,
+      "Follow the fill path",
+      "Coolant enters at the radiator opening. Slow filling gives trapped air a path out.",
+      "The film and written procedure differ on when the skid plate returns."
+    ],
+    [
+      8,
+      "Recognize the circulation stage",
+      "The film moves from filling to powered circulation. Fluid movement alone cannot prove that the circuit is free of air.",
+      "Powered pump activation is unverified. Stop before energizing the bike."
+    ],
+    [
+      9,
+      "Review the cold level",
+      "The final level check is made with the system cold. A falling level or trapped air calls for further investigation.",
+      "The correct purge must be completed before this check can establish anything."
+    ],
+    [
+      10,
+      "Identify the cap and closeout",
+      "The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork.",
+      "The cap setting and outer bodywork settings are unresolved. A verified leak and circulation check is still required."
+    ]
+  ],
+  "how-to-rear-brake-calliper-maintenance-stark-varg-mx-1-2": [
+    [
+      3,
+      "Wheel clearance",
+      "With the axle out, the rear wheel clears the swingarm and exposes the pads.",
+      ""
+    ],
+    [
+      4,
+      "Pad retention",
+      "The two pads sit behind retaining hardware and safety clips.",
+      "The complete retention procedure is unverified."
+    ],
+    [
+      5,
+      "Sliding bracket",
+      "The caliper separates from the swingarm and its bracket slides out of the guides.",
+      ""
+    ],
+    [
+      6,
+      "Sliding surfaces",
+      "The film distinguishes the bracket pins from the guide bores and rubber seals.",
+      ""
+    ],
+    [
+      7,
+      "Guide lubrication",
+      "The treated parts are the sliding surfaces. The disc and pads must stay clean.",
+      "Compatibility with both the pins and rubber parts is unconfirmed."
+    ],
+    [
+      8,
+      "Bracket movement",
+      "The bracket slides along the guides. Binding here affects caliper movement.",
+      ""
+    ],
+    [
+      10,
+      "Pad installation",
+      "The caliper returns to the swingarm and the pads sit beneath their retainers.",
+      "Clip engagement needs independent verification."
+    ],
+    [
+      13,
+      "Wheel alignment",
+      "The axle passes through the aligned wheel and swingarm, with the chain seated on the sprocket.",
+      "Axle preparation is off camera. Wheel security, chain adjustment and brake function still need checks."
+    ]
+  ],
+  "how-to-remove-and-install-the-foot-brake-sensor-on-your-stark-varg-ex": [
+    [
+      6,
+      "Upper frame access",
+      "The side and underside mounts are clear and the upper frame is exposed.",
+      "The panel fastener specifications are unresolved."
+    ],
+    [
+      7,
+      "Switch wiring",
+      "The switch lead runs along the upper frame toward the foot brake assembly.",
+      ""
+    ],
+    [
+      9,
+      "Hydraulic switch",
+      "The wired fitting sits on the foot brake cylinder beside the shock.",
+      "The switch forms part of the hydraulic connection. Opening it affects the brake circuit."
+    ],
+    [
+      12,
+      "Replacement fitting",
+      "The new wired fitting aligns with the master cylinder.",
+      "The sealing stack is unverified."
+    ],
+    [
+      13,
+      "Union fastening",
+      "The wrench engages the wired fitting on the cylinder.",
+      "The setting is hidden. Hand brake specifications cannot establish this joint."
+    ],
+    [
+      15,
+      "Upper connector",
+      "The lead returns along the frame to the plug beneath the upper rail.",
+      ""
+    ],
+    [
+      18,
+      "Panel return",
+      "The bodywork covers the wiring route again.",
+      "The film does not establish hydraulic bleeding, brake operation or brake light response."
+    ]
+  ],
+  "how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex": [
+    [
+      2,
+      "Headlamp access",
+      "The white shell moves forward to reveal wiring beneath the handlebar.",
+      ""
+    ],
+    [
+      4,
+      "Handguard clearance",
+      "The guard moves clear of the brake lever and exposes the control area.",
+      ""
+    ],
+    [
+      5,
+      "Switch connector",
+      "A plug separates from the connector group below the bar.",
+      "The socket identity and pin assignment are unclear."
+    ],
+    [
+      8,
+      "Lever mounting point",
+      "The camera looks toward the switch beside the lever housing.",
+      "The fixing is partly hidden. The SM screw listing does not verify EX hardware."
+    ],
+    [
+      12,
+      "Lead retention",
+      "The lead returns through the upper clamp area and is retained beside the lever.",
+      ""
+    ],
+    [
+      14,
+      "Handguard mount",
+      "The tool engages the fastener underneath the guard.",
+      "The lower mount setting is not visible."
+    ],
+    [
+      17,
+      "Headlamp alignment",
+      "The shell returns to the front bracket with its upper fixing behind the light.",
+      "Mask retention and brake light response remain unverified."
+    ]
+  ],
+  "how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex": [
+    [
+      6,
+      "Light mask access",
+      "With the handguard and dock surround clear, the mask stays tethered by its wiring.",
+      "The number plate specification does not establish the mask fixing."
+    ],
+    [
+      8,
+      "Switch location",
+      "The tool reaches beneath the rear hand lever housing.",
+      "The retaining screw identity is unconfirmed."
+    ],
+    [
+      10,
+      "Lead withdrawal",
+      "The sensor lead exits near the grip flange beside the released clamp.",
+      ""
+    ],
+    [
+      14,
+      "Internal routing",
+      "The replacement lead emerges near the central connector bank.",
+      ""
+    ],
+    [
+      15,
+      "Plug position",
+      "The lead meets the socket group under the bar.",
+      "The selected socket is obscured. Pin assignment remains unverified."
+    ],
+    [
+      17,
+      "Clamp alignment",
+      "The wire sits outside the clamp faces as the control returns to the grip.",
+      "The master cylinder clamp setting is disputed."
+    ],
+    [
+      18,
+      "Sensor retention",
+      "The lead lies beneath the lever pivot at the switch mount.",
+      "The small switch fixing needs its own specification."
+    ],
+    [
+      23,
+      "Guard clearance",
+      "The guard returns around the lever after the mask is seated.",
+      "Guard retention, full lever travel and brake light response require separate checks."
+    ]
+  ],
+  "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex": [
+    [
+      1,
+      "Rear access",
+      "The seat and outer spoiler slide rearward together.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      2,
+      "Harness access",
+      "The supported rear fender moves away from its mounts with the harness still attached.",
+      "Regional wiring layouts vary."
+    ],
+    [
+      3,
+      "Carrier support",
+      "The carrier rests against the underside of the fender while its mounting screws come out.",
+      ""
+    ],
+    [
+      4,
+      "Lead identification",
+      "Each rear lead runs to a latched connector. The housings separate at the latches.",
+      "Trace each wire. Color alone does not identify its function."
+    ],
+    [
+      5,
+      "Carrier removal",
+      "The plugs pass through the opening as the carrier lowers away from the fender.",
+      ""
+    ],
+    [
+      6,
+      "Lead routing",
+      "Each lead passes through the fender opening, clear of the carrier mounting faces.",
+      "Check the regional equipment and harness route."
+    ],
+    [
+      7,
+      "Holder alignment",
+      "The holder sits flush against the fender as the fasteners engage, with wiring clear on both sides.",
+      ""
+    ],
+    [
+      8,
+      "Rear pair",
+      "The rear end uses a separate pair of screws.",
+      "Do not confuse these with the longer under-fender kit bolts."
+    ],
+    [
+      10,
+      "Kit hardware",
+      "The longer kit bolts occupy middle and rear positions beneath the fender.",
+      "The retained front pair still needs identification."
+    ],
+    [
+      13,
+      "Panel closure",
+      "The outer spoiler mounts sit above the carrier.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "how-to-remove-and-install-the-rear-brake-disc-protector-on-your-stark-varg-ex": [
+    [
+      2,
+      "Rear wheel clearance",
+      "The wheel is clear of the swingarm, exposing the rear brake assembly.",
+      "Wheel removal and support are only sampled in this footage."
+    ],
+    [
+      3,
+      "Caliper location",
+      "The rear caliper sits at the carrier where the protector will fit.",
+      ""
+    ],
+    [
+      5,
+      "Carrier separation",
+      "The original carrier separates from the brake assembly. The protector replaces that carrier.",
+      "The transfer sequence is incomplete."
+    ],
+    [
+      7,
+      "Transferred hardware",
+      "The film shows hardware moving to the replacement carrier and compound at the assembly.",
+      "Pin retention and compound selection are unverified. Disc bolt specifications do not apply."
+    ],
+    [
+      9,
+      "Caliper position",
+      "The caliper returns to the swingarm with the replacement carrier.",
+      "Position alone cannot confirm retention or free sliding travel."
+    ],
+    [
+      11,
+      "Wheel alignment",
+      "The wheel is back in place and the axle adjuster is visible.",
+      "Axle security, chain alignment, disc clearance and brake operation are unverified."
+    ]
+  ],
+  "how-to-remove-and-install-the-rear-indicators-on-your-stark-varg-ex": [
+    [
+      1,
+      "Rear harness",
+      "The rear connectors and carrier are exposed before the indicator is separated.",
+      "Carrier hardware and regional wiring need verification."
+    ],
+    [
+      2,
+      "Lead layout",
+      "The carrier rests on a padded surface with the left and right wire paths exposed.",
+      ""
+    ],
+    [
+      3,
+      "Indicator removal",
+      "The technician holds the indicator stalk while releasing its screw.",
+      ""
+    ],
+    [
+      4,
+      "New lead",
+      "The matching lead passes through the carrier without twisting the stalk.",
+      ""
+    ],
+    [
+      5,
+      "Stalk alignment",
+      "The base sits flat against the carrier as the screw engages, leaving room for the lead.",
+      ""
+    ],
+    [
+      6,
+      "Bushing",
+      "The bushing belongs with the indicator assembly.",
+      "The screw listing applies to SM and does not confirm EX settings."
+    ],
+    [
+      7,
+      "Cable guides",
+      "The wires return to their guides with slack at each stalk.",
+      ""
+    ],
+    [
+      8,
+      "Carrier return",
+      "The carrier supports both indicators after the leads are routed.",
+      "Carrier fasteners and independent left and right function checks remain unverified."
+    ]
+  ],
+  "how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex": [
+    [
+      1,
+      "Steering head",
+      "The lock assembly sits under the steering head.",
+      "The manual identifies location only."
+    ],
+    [
+      3,
+      "Cover access",
+      "The cover moves clear of the area below the clamp.",
+      "This view does not establish a safe access sequence."
+    ],
+    [
+      5,
+      "Barrel housing",
+      "The housing sits beneath the lower clamp.",
+      "Retention and anti-rotation details are missing."
+    ],
+    [
+      6,
+      "Housing alignment",
+      "The housing lines up under the steering head.",
+      "The film cannot confirm full engagement or clearance."
+    ],
+    [
+      7,
+      "Housing fastener",
+      "The barrel housing has a separate fixing from the cover.",
+      "Security hardware and installation settings are unverified."
+    ],
+    [
+      9,
+      "Cover refit",
+      "The fitted cover conceals the barrel mounting.",
+      "The film does not establish full lock release or unrestricted steering."
+    ]
+  ],
+  "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2": [
+    [
+      4,
+      "Bodywork access",
+      "The red panel sides, seat base and front fasteners retain the outer assembly.",
+      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      8,
+      "Front fender",
+      "The fender comes away after the carbon panel, exposing the VCU area.",
+      "Safe electrical handling is not established."
+    ],
+    [
+      12,
+      "VCU removal",
+      "The film shows the module clear of its center and side mounts.",
+      "The harness connection requires qualified isolation."
+    ],
+    [
+      14,
+      "Side screws",
+      "The two side screws differ from the center fastener.",
+      "The VCU side screw settings conflict between documents."
+    ],
+    [
+      17,
+      "Fender bushings",
+      "The fender positions depend on the bushings sitting correctly at the mounts.",
+      "Confirm the installed hardware."
+    ],
+    [
+      21,
+      "Carbon assembly",
+      "The upper bolts and lower mounts are distinct.",
+      "The frame and wiring fasteners have different roles. The frame setting remains disputed."
+    ],
+    [
+      25,
+      "Outer panel closure",
+      "The film ends with the outer bodywork around the VCU.",
+      "Red panel settings conflict. The structural lower beam is a different joint. Electrical commissioning is unverified."
+    ]
+  ],
+  "how-to-update-the-stark-varg-software": [
+    [
+      1,
+      "Update indication",
+      "The film shows the status indicator near the controls.",
+      "Yellow can also indicate a fault. Confirm the message in the app."
+    ],
+    [
+      2,
+      "Switch location",
+      "The switch location is visible during the update request.",
+      "The manual, overlay and description give different hold times. Do not rely on the overlay."
+    ],
+    [
+      3,
+      "Status changes",
+      "The indicator changes color during the recorded update.",
+      "One image cannot confirm the sequence or success."
+    ],
+    [
+      4,
+      "End state",
+      "The closing view shows the controls after the update attempt.",
+      "Confirm the installed version separately. The final frame is inconclusive."
+    ]
+  ],
+  "remove-and-install-battery-stark-varg": [
+    [
+      7,
+      "Outer panels",
+      "The front, rear center and side fixings hold the assembly over the battery.",
+      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      14,
+      "Carbon panel",
+      "The panel comes away above the battery mounts.",
+      "Required VCU work is missing from the film."
+    ],
+    [
+      22,
+      "Battery shafts",
+      "The lower and upper shafts are separate from the front mounting bolts.",
+      "The source does not establish support points or the correct load during tightening."
+    ],
+    [
+      28,
+      "Battery support",
+      "The chassis lifts away while the battery remains on the stand.",
+      "The lift setup and skid plate transfer are incomplete."
+    ],
+    [
+      31,
+      "Mount alignment",
+      "The returning chassis has to line up with the battery mounting holes.",
+      "The film obscures shaft insertion."
+    ],
+    [
+      34,
+      "Upper and front mounts",
+      "The upper shaft appears before the front bolts in the filmed tightening sequence.",
+      "The service document specifies a different order."
+    ],
+    [
+      40,
+      "Carbon panel refit",
+      "The panel returns over the mounts.",
+      "The frame and wiring fasteners have different roles. The frame setting remains disputed."
+    ],
+    [
+      47,
+      "Panel closure",
+      "The lower corners of the outer bodywork are secured separately from the seat base.",
+      "Red panel settings conflict. The structural lower beam is a different joint. Electrical handover is missing."
+    ]
+  ],
+  "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2": [
+    [
+      1,
+      "Outer assembly",
+      "The seat and red panels lift away together.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      2,
+      "Upper bolts",
+      "The shorter bolts sit at the upper mounts, each with its own spacer.",
+      ""
+    ],
+    [
+      3,
+      "Lower spacers",
+      "The lower spacers come away from the supported panel near the wiring.",
+      ""
+    ],
+    [
+      4,
+      "Panel withdrawal",
+      "The carbon panel moves clear of the frame and nearby wire holders.",
+      ""
+    ],
+    [
+      5,
+      "Panel alignment",
+      "The panel slides forward and down over the frame, clear of the wiring.",
+      ""
+    ],
+    [
+      6,
+      "Spacer placement",
+      "The black spacers accompany the bolts, with shorter bolts at the top.",
+      "Confirm the installed bolt lengths."
+    ],
+    [
+      7,
+      "Frame fixing",
+      "The carbon panel attaches to the frame beneath the outer unit.",
+      "The frame and wiring fasteners have different roles. The frame setting remains disputed."
+    ],
+    [
+      8,
+      "Outer panel return",
+      "The seat and spoiler share the outer mounting points.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "remove-and-install-charging-port-stark-varg": [
+    [
+      8,
+      "Port access",
+      "The outer assembly lifts off to expose a separate charging port.",
+      "An integrated port uses a different assembly. The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      10,
+      "Protected connections",
+      "The video distinguishes the power connection from the CAN connection.",
+      "The filmed disconnection order conflicts with the battery service sheet."
+    ],
+    [
+      18,
+      "Port mounting",
+      "The port comes away from the bracket after the upper and lower connections and mounting hardware are released.",
+      "The shot cannot establish that the connections are safe to handle."
+    ],
+    [
+      21,
+      "Mount alignment",
+      "The port sits against its bracket with both mounting holes aligned.",
+      "Confirm separate-port hardware before using this view."
+    ],
+    [
+      25,
+      "Connector handover",
+      "The covers and connectors appear again during reassembly.",
+      "Reconnection order conflicts with the service document."
+    ],
+    [
+      31,
+      "Outer assembly",
+      "The side fixings sit below the rear center fixing.",
+      "Red panel settings conflict. The structural lower beam is a different joint. Final electrical checks are absent."
+    ]
+  ],
+  "remove-and-install-control-switch-stark-varg": [
+    [
+      1,
+      "Plate and hose access",
+      "The number plate lifts out of the fender slots. Its guides retain the brake hose.",
+      ""
+    ],
+    [
+      2,
+      "Connector box",
+      "The lid uses clips and two bolts. The switch plug sits in a slot.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      4,
+      "Cable route",
+      "The switch cable follows the triple clamp channel under a rubber strap.",
+      ""
+    ],
+    [
+      5,
+      "Switch removal",
+      "The technician supports the housing as the clamp bolt comes out and the switch lifts clear.",
+      ""
+    ],
+    [
+      6,
+      "Switch position",
+      "The buttons face the rider beside the left grip, with the power button inboard.",
+      ""
+    ],
+    [
+      7,
+      "Clamp revision",
+      "The switch has a separate clamp bolt.",
+      "The owner table and film conflict with the service sheet."
+    ],
+    [
+      8,
+      "Lead connection",
+      "The lead follows the channel to the plug, which latches into its slot.",
+      ""
+    ],
+    [
+      9,
+      "Lid closure",
+      "The connectors sit in slots under the clipped lid.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      10,
+      "Steering clearance",
+      "The lead needs slack throughout steering travel.",
+      "The strap refit is missing. Plate and hose retention still need checking."
+    ]
+  ],
+  "remove-and-install-countershaft-replacement-stark-varg-mx-1-2": [
+    [
+      4,
+      "Identify the oil drain",
+      "The skid plate is clear and a collection vessel sits below the motor drain. The cover is still fitted.",
+      "Internal motor work needs qualified service and verified isolation before access."
+    ],
+    [
+      7,
+      "Inspect the case joint",
+      "The right motor cover and gasket separate from the case. Note the different fastener positions and sealing surfaces.",
+      ""
+    ],
+    [
+      11,
+      "Identify the drive end",
+      "The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.",
+      "The holding fixture and safe release sequence require a matching procedure."
+    ],
+    [
+      16,
+      "Distinguish the shafts",
+      "The film withdraws the main shaft before showing the countershaft retention hardware. Keep the two sets of hardware distinct.",
+      ""
+    ],
+    [
+      20,
+      "Trace the bearing stack",
+      "The shaft and bearing come out of the housing. The spacer, seal and roller bearing occupy different seats.",
+      "The replacement kit may differ from the original assembly. Verify the parts drawing."
+    ],
+    [
+      24,
+      "Check bearing orientation",
+      "The housing is clean and the bearing faces are visible. The film then shows the ball bearings and spacer.",
+      "Bearing orientation, support and installation depth are not sufficiently documented."
+    ],
+    [
+      28,
+      "Stop at the housing preparation",
+      "The film shows thermal preparation before the shaft assembly returns to the housing.",
+      "No verified temperature limit or heating method is available here. Do not infer one from the footage."
+    ],
+    [
+      33,
+      "Compare shaft retention",
+      "The retainer and gear are visible after the shaft is seated. The nut seen during removal is not clearly accounted for on refit.",
+      "A welded replacement is possible but unconfirmed. Do not omit a fixing on that assumption."
+    ],
+    [
+      37,
+      "Inspect the seal and drive end",
+      "The shaft seal, O-ring and spacer precede the sprocket and washer in the film.",
+      "Seal orientation, washer direction and locking requirements must match the exact kit."
+    ],
+    [
+      44,
+      "Review closure and oil service",
+      "A fresh gasket appears before the right cover returns. The drain, oil refill and skid plate follow.",
+      "Oil service documentation does not verify the internal assembly. A qualified inspection is still required."
+    ]
+  ],
+  "remove-and-install-docking-station-stark-varg": [
+    [
+      1,
+      "Phone release",
+      "The release lever frees the phone from the cradle.",
+      ""
+    ],
+    [
+      3,
+      "Connector lid",
+      "The lid has two fasteners and clips. The plugs sit in slots underneath.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      4,
+      "Three leads",
+      "The throttle, charger and switch leads have separate latches on their connector housings.",
+      ""
+    ],
+    [
+      5,
+      "Handlebar angle",
+      "The clamp provides a reference for the bar angle. The supported bar stays off the lines.",
+      ""
+    ],
+    [
+      6,
+      "Dock removal",
+      "The technician holds the bar as the four bolts come out and the dock lifts clear with its cable.",
+      ""
+    ],
+    [
+      7,
+      "Clamp faces",
+      "The wires sit clear of the clamp faces as the dock rests over the bar and all four bolts engage.",
+      ""
+    ],
+    [
+      8,
+      "Bar alignment",
+      "The original angle and engraved tightening sequence identify the clamp position.",
+      "Check the matching handlebar procedure before tightening."
+    ],
+    [
+      9,
+      "Connector routing",
+      "The cable passes through the triple clamp channel to the three labeled connections.",
+      ""
+    ],
+    [
+      10,
+      "Lid closure",
+      "The plugs sit in their slots beneath the lid.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      12,
+      "Phone retention",
+      "The phone locks into the cradle after plate and hose refitting.",
+      "Check retention and steering clearance before use."
+    ]
+  ],
+  "remove-and-install-forks-stark-varg": [
+    [
+      1,
+      "Lower clamp release",
+      "The lower pair of bolts belongs to the fork leg being removed. The opposite leg remains in its clamps.",
+      "Wheel, caliper and hose guide refitting order remains unresolved."
+    ],
+    [
+      2,
+      "Upper clamp release",
+      "The upper pair retains the tube after the lower clamp is loose. The leg needs support before the last bolt is released.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      3,
+      "Clear the lower clamp",
+      "The leg slides straight down until the tube clears the lower clamp. Watch the tube surface as it passes the clamp edge.",
+      ""
+    ],
+    [
+      4,
+      "Return the fork leg",
+      "The tube enters the lower clamp and continues into the upper clamp. The leg stays supported while its height is set.",
+      ""
+    ],
+    [
+      5,
+      "Match height and direction",
+      "The tube reference line locates the leg vertically. The bleeder faces forward.",
+      "The required height depends on the fitted fork and setup."
+    ],
+    [
+      6,
+      "First clamp pair",
+      "This recording shows the lower pair secured first, alternating between the two bolts.",
+      "Clamp markings belong to the fitted part. The other model film shows a different order."
+    ],
+    [
+      7,
+      "Second clamp pair",
+      "The upper pair has its own marking. Compare the heights of both legs before the wheel and brake return.",
+      "Wheel, caliper and hose guide refitting order remains unresolved."
+    ]
+  ],
+  "remove-and-install-front-brake-assembly-stark-varg": [
+    [
+      2,
+      "Number plate access",
+      "The plate tips forward as its lower tabs leave the fender slots, exposing the brake line.",
+      ""
+    ],
+    [
+      6,
+      "Caliper removal",
+      "With both fork bolts out, the caliper slides clear of the disc. Its weight stays off the hose.",
+      ""
+    ],
+    [
+      8,
+      "Complete brake assembly",
+      "The lever clamp comes away, leaving cylinder, hose and caliper connected as one assembly.",
+      ""
+    ],
+    [
+      11,
+      "Lever clamp",
+      "Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.",
+      "The service sheet and clamp listing disagree on tightening."
+    ],
+    [
+      13,
+      "Disc alignment",
+      "The disc runs between the pads as the caliper meets both fork mounting holes.",
+      "Thread preparation is only partly visible."
+    ],
+    [
+      16,
+      "Hose guide",
+      "The hose sits inside the fork bracket channel, clear of the bracket edges.",
+      ""
+    ],
+    [
+      19,
+      "Plate alignment",
+      "The line passes behind the plate and the lower tabs locate the top hole.",
+      "The final caption does not demonstrate braking or release."
+    ]
+  ],
+  "remove-and-install-front-brake-caliper-stark-varg-mx-1-2": [
+    [
+      2,
+      "Fluid collection",
+      "The collection hose runs from the caliper bleed point to a container, with the reservoir open.",
+      "The film does not establish the correct fluid and drain method for every circuit."
+    ],
+    [
+      4,
+      "Hose union",
+      "The hose eye separates from the caliper at the banjo fitting.",
+      "Seal arrangement depends on the fitted union. EX sensor fittings are excluded."
+    ],
+    [
+      5,
+      "Caliper removal",
+      "The supported caliper moves off the disc once both fork mounts are free.",
+      ""
+    ],
+    [
+      7,
+      "Replacement alignment",
+      "The caliper sits over the disc with both mounting holes aligned.",
+      "Thread treatment is unclear in the preparation shot."
+    ],
+    [
+      9,
+      "Hose reconnection",
+      "The film shows washers beside the hose eye where the line returns to the caliper.",
+      "A matching bolt alone cannot verify the sealing stack."
+    ],
+    [
+      14,
+      "Air removal",
+      "The film alternates between the hand lever, caliper bleed point and reservoir.",
+      "A complete circuit-specific bleed procedure is unverified."
+    ],
+    [
+      15,
+      "Bleeder closure",
+      "The collection hose leaves the bleed screw before the dust cap returns.",
+      "Final bleeder tightening is unconfirmed."
+    ],
+    [
+      18,
+      "Pressure check",
+      "Lever resistance and leaks at the union are the key checks after closing the reservoir.",
+      "The footage cannot establish a safe, air-free circuit."
+    ]
+  ],
+  "remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2": [
+    [
+      2,
+      "Drain setup",
+      "The collection line attaches at the caliper while the master cylinder reservoir is open.",
+      "The hydraulic procedure must match the fitted circuit."
+    ],
+    [
+      4,
+      "Master cylinder union",
+      "The hose eye separates from the cylinder at the handlebar.",
+      "Seal requirements must match this union."
+    ],
+    [
+      5,
+      "Cylinder removal",
+      "The lever assembly lifts clear once both clamp bolts and the bridge are free.",
+      ""
+    ],
+    [
+      7,
+      "Lever clearance",
+      "The adjustment screw passes close to the throttle housing during lever travel.",
+      ""
+    ],
+    [
+      8,
+      "Bridge fastening",
+      "The two bridge bolts secure the cylinder to the bar.",
+      "The service sheet and component listing disagree on the clamp setting."
+    ],
+    [
+      9,
+      "Hose eye",
+      "The hose returns to the master cylinder with sealing washers at the joint.",
+      "The bolt listing does not establish the full sealing procedure."
+    ],
+    [
+      14,
+      "Bleed point",
+      "The front lever and caliper bleed screw appear in the fluid replacement sequence.",
+      "Bleeding and closure requirements need circuit-specific confirmation."
+    ],
+    [
+      17,
+      "Reservoir lid",
+      "The diaphragm sits under the lid after the level check.",
+      "The film cannot verify pressure retention, leak prevention or full lever clearance."
+    ]
+  ],
+  "remove-and-install-front-brake-stark-varg-mx-1-2": [
+    [
+      1,
+      "Plate and hose",
+      "The front plate moves away from the fender, freeing the hose from its guides.",
+      "The upper plate fixing has conflicting specifications."
+    ],
+    [
+      3,
+      "Caliper support",
+      "With both bolts removed, the caliper clears the disc and stays supported independently of the hose.",
+      ""
+    ],
+    [
+      4,
+      "Closed brake circuit",
+      "The lever clamp comes off the bar with the master cylinder upright and the hose still connected.",
+      ""
+    ],
+    [
+      6,
+      "Lever clamp",
+      "The replacement position leaves room for full lever movement.",
+      "The clamp setting differs between the parts listing and service sheet."
+    ],
+    [
+      8,
+      "Caliper alignment",
+      "The disc fits between the pads as both mounting holes line up with the fork.",
+      ""
+    ],
+    [
+      10,
+      "Hose bracket",
+      "The metal end of the guide captures the hose without crushing it.",
+      "The bracket screw settings conflict."
+    ],
+    [
+      11,
+      "Plate refit",
+      "The hose returns to the guides as the lower tabs meet the fender slots.",
+      "The upper fixing remains disputed. Brake application and release require separate checks."
+    ]
+  ],
+  "remove-and-install-front-number-plate-stark-varg-mx-1-2": [
+    [
+      1,
+      "Upper fixing",
+      "The technician supports the plate as the single bolt comes out of the upper triple clamp.",
+      "The film and service sheet disagree with the owner manual on the upper plate fixing."
+    ],
+    [
+      2,
+      "Hose release",
+      "The plate lifts out of its lower slots and the hose comes free of the rear guides.",
+      ""
+    ],
+    [
+      3,
+      "Hose guides",
+      "The hose follows the molded guides without a twist.",
+      ""
+    ],
+    [
+      4,
+      "Lower tabs",
+      "The lower tabs slide into the fender slots as the upper hole aligns.",
+      ""
+    ],
+    [
+      5,
+      "Top mount",
+      "The top hole aligns with the upper triple clamp.",
+      "The film and service sheet disagree with the owner manual on the upper plate fixing."
+    ]
+  ],
+  "remove-and-install-front-sprocket-stark-varg-mx-1-2": [
+    [
+      1,
+      "Identify the guard mounts",
+      "The guard lifts away after the two fasteners are released. Record each bolt’s original hole and length separately.",
+      "The parts listing does not confirm which hole takes each bolt or the sealing requirements."
+    ],
+    [
+      3,
+      "Track the washer and bolt",
+      "The center bolt and washer come away from the shaft. The washer has two faces and sits against the bushing.",
+      "Do not assume the filmed orientation applies to a replacement washer."
+    ],
+    [
+      4,
+      "Follow the sprocket off the shaft",
+      "The chain lifts clear as the sprocket slides off the splines. Note the side facing outward and the offset.",
+      ""
+    ],
+    [
+      5,
+      "Check the replacement fit",
+      "The chain rollers engage the replacement teeth and the sprocket seats on the splines. Compare its offset with the original.",
+      "This recording does not establish EX gearing or chain adjustment."
+    ],
+    [
+      6,
+      "Inspect the fixing thread",
+      "The filmed bolt receives locking compound before reassembly.",
+      "The grade and thread preparation are not identified. Stop until the exact requirements are known."
+    ],
+    [
+      7,
+      "Review the washer seat",
+      "The washer sits between the bolt head and the sprocket assembly. The center fastener secures the stack.",
+      "The orientation and locking method need confirmation before tightening."
+    ],
+    [
+      9,
+      "Check guard clearance",
+      "The guard covers the sprocket again. Check the chain path against the inside of the cover.",
+      "Verify both fasteners, sealing and the chain setup before use."
+    ]
+  ],
+  "remove-and-install-front-wheel-stark-varg": [
+    [
+      1,
+      "Axle retention",
+      "The left clamp pair and axle lock fastener are released before the right clamp pair. The wheel remains supported.",
+      ""
+    ],
+    [
+      5,
+      "Withdraw the axle",
+      "The wheel is supported as the axle slides free. The disc has to clear the brake pads as the wheel comes out.",
+      "Partial view. The frame does not show the entire action."
+    ],
+    [
+      8,
+      "Return the wheel",
+      "With the hub lined up between the fork legs, the axle enters from the right. The lock fastener starts at the other end.",
+      ""
+    ],
+    [
+      10,
+      "Temporary restraint",
+      "The right fork clamp holds the axle during lock fastener installation. This is a temporary stage.",
+      "Do not substitute the final clamp setting for preliminary restraint."
+    ],
+    [
+      11,
+      "Axle lock fastener",
+      "The center fastener retains the axle independently of the fork clamp bolts.",
+      "The nut listing conflicts with the original MX wheel procedure and owner table."
+    ],
+    [
+      13,
+      "Settle the wheel",
+      "After the temporary restraint is released, the film shows wheel rotation and brake application before final clamping.",
+      "Alignment methods vary across sources. Confirm the fitted axle procedure."
+    ],
+    [
+      14,
+      "Final clamp pairs",
+      "Both bolts on each fork end appear in the final clamping stage.",
+      "Final clamping depends on verified axle retention and alignment."
+    ],
+    [
+      15,
+      "Brake check",
+      "The film ends with a brake check. Any drag, loss of pressure or abnormal wheel movement must be resolved before riding.",
+      "Partial view. The frame does not show the entire action."
+    ]
+  ],
+  "remove-and-install-front-wheel-stark-varg-mx-1-2": [
+    [
+      2,
+      "Axle lock fastener",
+      "The lock fastener sits between the left and right clamp release stages. It is separate from both pairs of pinch bolts.",
+      ""
+    ],
+    [
+      6,
+      "Axle withdrawal",
+      "The supported wheel stays between the fork legs while the axle is withdrawn. The wheel then rolls clear.",
+      ""
+    ],
+    [
+      10,
+      "Disc alignment",
+      "The disc enters the gap between the pads as the hub lines up with the axle holes.",
+      "Partial view. The frame does not show the entire action."
+    ],
+    [
+      12,
+      "Start the axle lock",
+      "The axle passes through the hub before the lock bolt is started. This stage precedes final retention.",
+      ""
+    ],
+    [
+      13,
+      "Temporary clamp conflict",
+      "The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts.",
+      "The bolt count and temporary setting conflict. Do not choose between them from the image."
+    ],
+    [
+      14,
+      "Axle retention",
+      "The lock fastener holds the axle while the temporary clamp is released.",
+      "The preceding restraint method remains unresolved."
+    ],
+    [
+      16,
+      "Alignment conflict",
+      "The film uses suspension compression. The written procedure describes wheel rotation and brake application.",
+      "The sources do not establish interchangeable alignment methods."
+    ],
+    [
+      18,
+      "Final clamping",
+      "The right and left pairs are treated separately before the front brake check.",
+      "Final retention requires verified alignment. A brake check cannot resolve the earlier conflict."
+    ]
+  ],
+  "remove-and-install-hand-brake-master-cylinder-stark-varg": [
+    [
+      2,
+      "Cylinder support",
+      "The clamp separates from the handlebar. The lever and cylinder stay together with the hose attached.",
+      ""
+    ],
+    [
+      3,
+      "Clamp alignment",
+      "The clamp halves meet around the bar as both bolts enter by hand.",
+      ""
+    ],
+    [
+      5,
+      "Lever position",
+      "The lever angle sets the clearance to adjacent controls.",
+      "The clamp setting differs between the service sheet and the parts listing."
+    ],
+    [
+      6,
+      "Brake check",
+      "The closing message calls for a brake function check.",
+      "The film does not demonstrate lever pressure or release."
+    ]
+  ],
+  "remove-and-install-handlebar-stark-varg": [
+    [
+      2,
+      "Front access",
+      "With the phone out, the plate lifts clear of the fender and the hose leaves its guides.",
+      ""
+    ],
+    [
+      3,
+      "Brake controls",
+      "The cylinders stay supported as the lever clamps come away.",
+      "The shot shows only part of the hardware. Clamp settings conflict."
+    ],
+    [
+      5,
+      "Throttle and switch",
+      "The switch wiring stays clear as the loosened throttle housing slides off the right end.",
+      ""
+    ],
+    [
+      6,
+      "Dock and bar",
+      "The dock lifts clear of the supported handlebar, exposing the lower clamps.",
+      ""
+    ],
+    [
+      7,
+      "Bar alignment",
+      "The replacement bar sits centrally in the lower clamps with the wiring outside the mating faces.",
+      ""
+    ],
+    [
+      8,
+      "Dock sequence",
+      "The markings on the dock identify the order for its four bolts.",
+      "A different dock needs its own sequence."
+    ],
+    [
+      10,
+      "Switch orientation",
+      "The switch buttons face the rider, with the power button inboard of the grip.",
+      "Switch mounting specifications conflict."
+    ],
+    [
+      11,
+      "Lever clearance",
+      "The lever position leaves room for travel past the controls.",
+      "The clamp specification remains unresolved. Reassembly alone cannot confirm brake function."
+    ],
+    [
+      13,
+      "Phone retention",
+      "The phone returns to its cradle after the front plate is back in place.",
+      "Phone retention does not confirm steering clearance or throttle return."
+    ]
+  ],
+  "remove-and-install-handlebar-stark-varg-mx-1-2": [
+    [
+      2,
+      "Connector access",
+      "The phone, foam and protective cover lift away to expose the connectors.",
+      "The front plate access fixing remains disputed."
+    ],
+    [
+      3,
+      "Internal switch lead",
+      "The switch lead runs through the handlebar to the center guide.",
+      ""
+    ],
+    [
+      4,
+      "Throttle splitter",
+      "The lead runs below the bar clamp. The splitter is released before the throttle assembly comes off the bar.",
+      "The hand obscures the release point. The clip and holder specifications cannot be interchanged."
+    ],
+    [
+      7,
+      "Brake controls",
+      "The two master cylinders remain upright with their hoses attached as the clamps separate.",
+      "The clamp specifications conflict."
+    ],
+    [
+      9,
+      "Replacement bar",
+      "The bar sits centrally on the lower clamps with wiring clear of the four dock bolts.",
+      ""
+    ],
+    [
+      12,
+      "Lever mounting",
+      "The clamp arrows face forward on the filmed controls.",
+      "Both hand brake clamps require verified fastener settings."
+    ],
+    [
+      14,
+      "Throttle lead",
+      "The lead follows the silicone guide back to the splitter and retaining strap.",
+      "The holder and clip may use different fasteners."
+    ],
+    [
+      16,
+      "Switch connection",
+      "The rubber guide seats in the center opening where the internal lead meets the connector bank.",
+      ""
+    ],
+    [
+      18,
+      "Front assembly",
+      "The lower tabs return to the fender with the hose in its guides.",
+      "The upper plate setting remains disputed. Steering, throttle return and brake function still require checks."
+    ]
+  ],
+  "remove-and-install-left-side-plate-stark-varg": [
+    [
+      1,
+      "Swingarm pivot clamp",
+      "The clamp grips the swingarm axle at the left plate. The axle needs support independent of the plate.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      3,
+      "Separate the plate",
+      "The plate comes away after its mounting bolts are released. Resistance may indicate a retained fixing or a loaded mount.",
+      ""
+    ],
+    [
+      4,
+      "Locate the replacement",
+      "The replacement sits against the mounting faces with its pivot opening aligned to the supported axle.",
+      "Thread treatment must be verified for each mounting point."
+    ],
+    [
+      5,
+      "Upper mounting point",
+      "The upper bolt seats the plate at the top of the assembly. Its position distinguishes it from the beam bolt.",
+      ""
+    ],
+    [
+      6,
+      "Lower beam fixing",
+      "The lower fastener joins the plate to the bottom beam.",
+      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+    ],
+    [
+      7,
+      "Pivot clamp closure",
+      "The final clamp bolt grips the pivot axle separately from the plate mounts.",
+      "The original pivot clamp setting conflicts with the current replacement screw listing."
+    ]
+  ],
+  "remove-and-install-left-side-plate-stark-varg-mx-1-2": [
+    [
+      4,
+      "Clear the outer panels",
+      "The side, center and front fixings hold the outer assembly above the rear fender.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ],
+    [
+      10,
+      "Shock and peg access",
+      "With the fender clear, the film removes the shock before the foot peg is released.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      13,
+      "Bottom beam location",
+      "The beam joint is visible below the peg area with the outer bodywork already removed.",
+      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+    ],
+    [
+      16,
+      "Plate separation",
+      "The shaft clamp and inner fastener are released before the left plate separates.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      19,
+      "Locate the replacement",
+      "The chain slider is positioned before the left plate returns to its mounts.",
+      "Grease and threadlocker locations require separate confirmation."
+    ],
+    [
+      20,
+      "Inner motor fixing",
+      "The inner case bolt is distinct from the lower beam joint.",
+      "The top and bottom plate settings do not identify the inner case fastener."
+    ],
+    [
+      22,
+      "Beam attachment",
+      "The lower bolt joins the plate to the beam below the motor mounting point.",
+      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+    ],
+    [
+      23,
+      "Pivot clamp",
+      "The clamp grips the swingarm axle separately from the beam bolt.",
+      "Confirm the exact fastener and thread preparation before any tightening."
+    ],
+    [
+      30,
+      "Shock mount retention",
+      "The foot peg and rear shock return before the fender. The shock has separate upper and lower shafts.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      36,
+      "Outer side fasteners",
+      "The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ]
+  ],
+  "remove-and-install-mud-flap-stark-varg-mx-1-2": [
+    [
+      1,
+      "Fender access",
+      "The outer spoiler and lower fender are removed in the film.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      2,
+      "Flap screws",
+      "The technician supports the flap while releasing one screw on each side.",
+      ""
+    ],
+    [
+      3,
+      "Flap removal",
+      "The flap moves forward to disengage its edges from the fender grooves.",
+      ""
+    ],
+    [
+      4,
+      "Track alignment",
+      "Both edges slide rearward in their tracks until the screw holes align.",
+      ""
+    ],
+    [
+      5,
+      "Retaining hardware",
+      "The flap has a screw at each side.",
+      "Earlier instructions conflict with the film and owner table. Check screw revision."
+    ],
+    [
+      6,
+      "Fender return",
+      "The assembled fender sits underneath the outer panels.",
+      "Outer bodywork settings remain disputed."
+    ]
+  ],
+  "remove-and-install-pull-rod-stark-varg": [
+    [
+      1,
+      "Brake pedal access",
+      "The pedal link is disconnected before the pedal comes away. The spring and link must remain accounted for.",
+      ""
+    ],
+    [
+      4,
+      "Chain clearance",
+      "The joining link is separated so the chain can clear the linkage.",
+      "Link type and chain replacement criteria require independent identification."
+    ],
+    [
+      8,
+      "Pull rod support",
+      "With the protector loosened, the two retaining nuts come off the supported rod before the pivot bolts are withdrawn.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      10,
+      "Match the rod orientation",
+      "The rod returns between its mounting points with the pivot holes aligned for both bolts.",
+      ""
+    ],
+    [
+      12,
+      "Pivot retention",
+      "Both pivot bolts are installed before the film returns to the two pull rod nuts.",
+      "Support and final loading conditions remain unverified."
+    ],
+    [
+      13,
+      "Chain protector",
+      "The protector fixing is separate from the pull rod nuts.",
+      "Only the film identifies its setting. The fitted protector must match."
+    ],
+    [
+      17,
+      "Joining link inspection",
+      "After the chain is routed and the plate pressed on, the recording shows pin forming.",
+      "The film does not establish the joining link specification or demonstrate the final pin measurements."
+    ],
+    [
+      20,
+      "Pedal linkage",
+      "The pedal and pivot return before the link is assembled. The closing check concerns normal brake application and release.",
+      "The pedal pivot and link are separate fasteners. Confirm both before brake testing."
+    ]
+  ],
+  "remove-and-install-pull-rod-stark-varg-mx-1-2": [
+    [
+      2,
+      "Identify the linkage",
+      "The pull rod connects the forward pivot to the rocker beneath the swingarm.",
+      "Access and suspension support must be confirmed before any release."
+    ],
+    [
+      5,
+      "Forward pivot",
+      "With the shock clear, the shaft leaves the motor case end of the supported rod.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      6,
+      "Rod removal",
+      "The rod lifts clear of its mounts. The orientation of the rod and spacers matters on return.",
+      ""
+    ],
+    [
+      7,
+      "Pivot preparation",
+      "The shafts and threaded ends are separate preparation areas.",
+      "The image cannot establish which surfaces receive grease or threadlocker."
+    ],
+    [
+      8,
+      "Rocker connection",
+      "The rocker and pull rod meet around the connecting shaft and spacers. The forward end is aligned next.",
+      ""
+    ],
+    [
+      10,
+      "Forward retention",
+      "The forward nut belongs to the motor case end. The rocker end remains a separate joint.",
+      "Verify the retaining hardware and its thread treatment."
+    ],
+    [
+      12,
+      "Rocker end check",
+      "The film returns to the nut beneath the swingarm after the shock shafts are installed.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ]
+  ],
+  "remove-and-install-radiator-stark-varg-mx-1-2": [
+    [
+      4,
+      "Identify the access route",
+      "The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe.",
+      "The written procedure removes the subframe. The film shows a different route. Never open a hot or pressurized system."
+    ],
+    [
+      8,
+      "Locate the drain",
+      "The pan sits under the lower drain. The film removes the plug and copper washer before venting the cold radiator.",
+      ""
+    ],
+    [
+      14,
+      "Trace the return line",
+      "The small bleed hose follows a different route from the main coolant hoses. Note its retainers and the adjacent fan wiring.",
+      ""
+    ],
+    [
+      15,
+      "Identify the fan connector",
+      "The fan connector separates near the radiator. The lead must remain clear of the mounts and fan blades.",
+      "Electrical isolation must be established independently."
+    ],
+    [
+      18,
+      "Track the hose connections",
+      "The film moves the hose clamps back and frees the pump strap before the main hoses separate.",
+      ""
+    ],
+    [
+      20,
+      "Review radiator clearance",
+      "The mounting bolts release the radiator. Its path passes close to the harness and the frame.",
+      "Do not force the unit past the harness. The safe clearance and support method remain unresolved."
+    ],
+    [
+      21,
+      "Check the mounting points",
+      "The radiator returns between the mounts. Watch the hose ends and fan lead for trapped or stretched sections.",
+      "Mounting and access sequence require the matching service procedure."
+    ],
+    [
+      28,
+      "Review hose and fan routing",
+      "The bleed hose, main clamps and pump strap return to position before the fan connector is retained.",
+      ""
+    ],
+    [
+      31,
+      "Check the drain and refill",
+      "A fresh seal appears at the drain before coolant is added at the radiator.",
+      "Confirm the drain closure and correct coolant for the exact system."
+    ],
+    [
+      34,
+      "Stop at the purge stage",
+      "The remaining work includes circulation, a cold level check, sealing and refitting the covers.",
+      "The pump activation sequence, cap setting and bodywork fixings are not resolved. Do not energize or ride based on the film."
+    ]
+  ],
+  "remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2": [
+    [
+      1,
+      "Foot brake layout",
+      "The pedal links to the rear master cylinder beside the frame. The caliper bleed point appears later.",
+      "The rear circuit requires its own drain and bleed procedure."
+    ],
+    [
+      4,
+      "Foot brake union",
+      "The hose eye comes away from the cylinder with its sealing washers.",
+      "The union specification is supported only by the film."
+    ],
+    [
+      5,
+      "Pedal linkage",
+      "The spring and housing stay together as the link bolt comes out.",
+      ""
+    ],
+    [
+      6,
+      "Cylinder mounting",
+      "The two bracket bolts release the supported cylinder from its mounting face.",
+      ""
+    ],
+    [
+      7,
+      "Mount preparation",
+      "The film shows compound on the mounting threads before the cylinder returns to the bracket.",
+      "The compound grade is unreadable."
+    ],
+    [
+      9,
+      "Pushrod alignment",
+      "The spring and housing sit around the pushrod at the lower end of the cylinder.",
+      ""
+    ],
+    [
+      11,
+      "Hose clearance",
+      "The hose eye sits beside the right plate at the foot brake cylinder.",
+      "The seal arrangement and final union setting require confirmation."
+    ],
+    [
+      12,
+      "Rear circuit identity",
+      "The caliper in view belongs to the rear wheel.",
+      "A front brake caption appears here. It cannot establish the rear bleed method."
+    ],
+    [
+      14,
+      "Rear closure",
+      "The bleeder and its protective cap are separate parts.",
+      "Closure, fluid level and pedal response remain unverified."
+    ]
+  ],
+  "remove-and-install-rear-hand-brake-stark-varg-mx-1-2": [
+    [
+      1,
+      "Frame access",
+      "The outer panels and carbon cover conceal the rear hose route.",
+      "Bodywork fasteners and front plate access have conflicting specifications."
+    ],
+    [
+      4,
+      "Rear drain point",
+      "The collection hose connects at the rear caliper with the rear wheel out.",
+      "The filmed circuit uses a hand lever. Foot brake variants differ."
+    ],
+    [
+      6,
+      "Handlebar union",
+      "The hose eye separates from the rear hand master cylinder.",
+      "The sealing arrangement must match the fitted cylinder."
+    ],
+    [
+      9,
+      "Control mounting",
+      "The replacement lever sits on the bar with clearance for its full stroke.",
+      "The clamp version and tightening specification remain unresolved."
+    ],
+    [
+      10,
+      "Frame routing",
+      "The rear line follows the frame toward the bar, clear of the steering stops.",
+      ""
+    ],
+    [
+      12,
+      "Hose retention",
+      "The hose runs between the swingarm and handlebar. This wide view establishes the route only.",
+      "The individual clips and lower strap are not visible here. Verify their placement before assembly."
+    ],
+    [
+      13,
+      "Union seals",
+      "The film shows a washer on either side of the hose eye.",
+      "The fitting must be identified independently of the handlebar clamp."
+    ],
+    [
+      17,
+      "Rear bleed point",
+      "The rear hand lever operates the circuit shown at the rear caliper.",
+      "The film alone does not verify air removal or bleeder closure."
+    ],
+    [
+      22,
+      "Panel clearance",
+      "The rear hose runs beneath the carbon panel as the outer bodywork returns.",
+      "Panel retention, pressure, leaks and brake release require separate checks."
+    ]
+  ],
+  "remove-and-install-rear-mud-flap-stark-varg": [
+    [
+      1,
+      "Flap screws",
+      "The technician supports the flap while releasing one screw on each side.",
+      ""
+    ],
+    [
+      2,
+      "Flap removal",
+      "The flap moves forward to disengage its edges from the fender grooves.",
+      ""
+    ],
+    [
+      3,
+      "Track alignment",
+      "Both edges slide rearward in their tracks until the screw holes align.",
+      ""
+    ],
+    [
+      4,
+      "Retaining hardware",
+      "Each side has a screw aligning the flap with the fender.",
+      "Earlier instructions conflict with the film and owner table. Check screw revision."
+    ]
+  ],
+  "remove-and-install-rear-shock-stark-varg": [
+    [
+      2,
+      "Rear fender access",
+      "The lower fender and its wiring occupy the access path beneath the rear bodywork.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ],
+    [
+      3,
+      "Unload the mounts",
+      "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      6,
+      "Lift the shock clear",
+      "With both mounts released, the shock comes out past the subframe. The subframe must remain supported.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      8,
+      "Locate the upper eye",
+      "The top bolt locates the shock while the lower eye remains free to align with the rocker.",
+      ""
+    ],
+    [
+      9,
+      "Align the lower eye",
+      "Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both.",
+      "A bolt in place does not establish the final tightening condition."
+    ],
+    [
+      11,
+      "Final mount retention",
+      "The sheet distinguishes loaded final tightening from initial shaft installation. Both shock ends are involved.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      13,
+      "Bodywork closure",
+      "The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ]
+  ],
+  "remove-and-install-rear-shock-stark-varg-mx-1-2": [
+    [
+      2,
+      "Lower mount access",
+      "The film opens on the lower linkage. The fender removal described in the service sheet is not shown.",
+      "The service sheet calls for fender removal. This film skips that access step."
+    ],
+    [
+      3,
+      "Unload the mounts",
+      "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      6,
+      "Lift the shock clear",
+      "With both mounts released, the shock comes out past the subframe. The subframe must remain supported.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      8,
+      "Locate the upper eye",
+      "The top bolt locates the shock while the lower eye remains free to align with the rocker.",
+      ""
+    ],
+    [
+      9,
+      "Align the lower eye",
+      "Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both.",
+      "A bolt in place does not establish the final tightening condition."
+    ],
+    [
+      11,
+      "Final mount retention",
+      "The sheet distinguishes loaded final tightening from initial shaft installation. Both shock ends are involved.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      13,
+      "Bodywork closure",
+      "The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ]
+  ],
+  "remove-and-install-right-side-plate-stark-varg": [
+    [
+      2,
+      "Clear the foot brake",
+      "After the pedal tip is moved clear, the master cylinder needs support so its hose carries no weight.",
+      "This view does not establish hydraulic disconnection or bleeding."
+    ],
+    [
+      3,
+      "Identify the lower mount",
+      "The lower bolt sits apart from the two higher fasteners. The plate carries structural loads.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      5,
+      "Separate the plate",
+      "The plate comes free after the upper pair is released. Keep track of each mounting position.",
+      ""
+    ],
+    [
+      6,
+      "Return the plate",
+      "The replacement aligns against the mounting faces before the top bolt is secured.",
+      "Verify bolt identity and thread treatment at each location."
+    ],
+    [
+      8,
+      "Middle fixing",
+      "The film shows a distinct middle fixing between the upper mount and beam.",
+      "The owner table names only upper and lower positions. Neither identifies this bolt."
+    ],
+    [
+      9,
+      "Bottom beam bolt",
+      "The bottom fixing joins the plate to the beam below the middle mount.",
+      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+    ],
+    [
+      11,
+      "Restore pedal linkage",
+      "The cylinder returns before the pedal link and tip. The hose must remain free of strain.",
+      "Brake operation and full pedal return require verification after complete assembly."
+    ]
+  ],
+  "remove-and-install-rocker-arm-stark-varg": [
+    [
+      6,
+      "Chain clearance",
+      "The chain is drawn away from the rear sprocket after the joining link is separated.",
+      "The film does not establish the joining link specification or demonstrate the final pin measurements."
+    ],
+    [
+      13,
+      "Rear wheel clearance",
+      "The rear wheel comes clear after the axle and adjuster are removed. The protector is accessible behind it.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      17,
+      "Lower linkage",
+      "The pull rod joint opens and the linkage moves down before the remaining bolts are removed.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      25,
+      "Rocker shaft",
+      "The shaft ends are exposed beneath the lids. The main shaft passes through the rocker.",
+      "The main shaft and reverse-thread retainer require separate identification."
+    ],
+    [
+      28,
+      "Position the rocker",
+      "The rocker returns to its mounting position before the shaft is reinserted.",
+      ""
+    ],
+    [
+      30,
+      "Reverse-thread retainer",
+      "The recording distinguishes the reverse lock nut from the main shaft.",
+      "The replacement insert listing and original lock nut specification differ."
+    ],
+    [
+      35,
+      "Reconnect the linkage",
+      "The two linkage mounts align with their pivot bolts before nut retention and shaft lid refit.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      42,
+      "Rear wheel return",
+      "The disc aligns with the pads as the wheel returns between the swingarm ends. Axle and adjuster installation follow.",
+      ""
+    ],
+    [
+      51,
+      "Chain closure",
+      "The chain passes around both sprockets. The link plate and pin forming appear before final axle retention.",
+      "The film does not establish the joining link specification or demonstrate the final pin measurements."
+    ]
+  ],
+  "remove-and-install-rockerarm-stark-varg-mx-1-2": [
+    [
+      3,
+      "Shock clearance",
+      "The shock clears the linkage area before the rocker covers come off.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      5,
+      "Reverse-thread insert",
+      "The right insert uses a reverse thread. It is separate from the upper spindle.",
+      "Confirm the exact insert before applying force."
+    ],
+    [
+      7,
+      "Rocker removal",
+      "The upper spindle is withdrawn before the rocker moves free of the frame.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      9,
+      "Rocker and pull rod",
+      "The linkage comes together around the connecting shaft and spacers.",
+      "Grease and threadlocker placement cannot be inferred from appearance."
+    ],
+    [
+      11,
+      "Right insert seating",
+      "The upper spindle is located before the reverse-thread insert returns on the right.",
+      "The insert and spindle have different retention requirements."
+    ],
+    [
+      13,
+      "Cover installation",
+      "The covers close the spindle ends before both shock shafts return.",
+      "Partial view. The frame does not show the entire action."
+    ],
+    [
+      15,
+      "Linkage check",
+      "The rocker joint and shock mounts need separate checks. The final load condition affects shock retention.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ]
+  ],
+  "remove-and-install-side-stand-stark-varg": [
+    [
+      1,
+      "Folded stand retention",
+      "The rubber strap holds the folded leg while the bike rests on independent support.",
+      "Partial view. The frame does not show the entire action."
+    ],
+    [
+      2,
+      "Spring attachment points",
+      "The hook engages the springs at the leg plate before the upper attachment is cleared.",
+      "Stored spring force requires a verified release method and suitable tool."
+    ],
+    [
+      4,
+      "Leg and pivot",
+      "The leg separates from the bracket once the pivot bolt is out. The bracket remains on its two bolts.",
+      "Partial view. The frame does not show the entire action."
+    ],
+    [
+      6,
+      "Bracket removal",
+      "The bracket comes away from the side plate separately from the leg.",
+      ""
+    ],
+    [
+      9,
+      "Bracket installation",
+      "The bracket returns against the side plate. Its two mounting bolts differ from the leg pivot.",
+      "The filmed bracket setting conflicts with the service sheets."
+    ],
+    [
+      11,
+      "Leg pivot assembly",
+      "The pivot passes through the leg and bracket. The bushing and seals belong to the pivot assembly.",
+      "Film and service sheets disagree on pivot tightening. Lubrication is not fully visible."
+    ],
+    [
+      15,
+      "Return spring anchors",
+      "The springs span the upper attachment and the leg plate. The strap retains the folded leg.",
+      "The view alone cannot confirm spring seating or reliable return."
+    ]
+  ],
+  "remove-and-install-spoiler-assembly-stark-varg": [
+    [
+      1,
+      "Front fixings",
+      "The front underside of the spoiler has two bolts per side.",
+      ""
+    ],
+    [
+      2,
+      "Seat base",
+      "A single bolt under the rear fender secures the seat base.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+    ],
+    [
+      3,
+      "Panel corners",
+      "Each red panel has a bolt at its lower corner.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      5,
+      "Release the assembly",
+      "Both panels move outward at the clips. The seat and spoiler slide rearward and lift clear together.",
+      ""
+    ],
+    [
+      6,
+      "Seat the assembly",
+      "The assembly slides forward and down onto the mounts, clear of the wiring.",
+      ""
+    ],
+    [
+      8,
+      "Align the holes",
+      "The center, side and front bolts engage by hand while the assembly is aligned.",
+      ""
+    ],
+    [
+      9,
+      "Rear fixing",
+      "The seat bolt enters from underneath the rear fender.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+    ],
+    [
+      10,
+      "Red panel mounts",
+      "Each panel has its own lower corner fixing.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      11,
+      "Front mounts",
+      "The front fasteners form a pair on each side.",
+      "The full reassembly remains unverified."
+    ]
+  ],
+  "remove-and-install-spoiler-stark-varg-mx-1-2": [
+    [
+      1,
+      "Red panel corners",
+      "The supported red panels have one bolt at each lower corner.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ],
+    [
+      2,
+      "Seat attachment",
+      "The rear center fixing sits under the fender.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+    ],
+    [
+      3,
+      "Front fixings",
+      "The technician supports the assembly as the two front bolts per side come out.",
+      ""
+    ],
+    [
+      4,
+      "Assembly removal",
+      "The seat and spoiler move rearward together until clear of their mounts.",
+      ""
+    ],
+    [
+      5,
+      "Alignment",
+      "The assembly slides forward and down as the seat and panels align above the wiring.",
+      ""
+    ],
+    [
+      6,
+      "Front mounts",
+      "The four front fasteners sit in pairs on opposite sides.",
+      ""
+    ],
+    [
+      7,
+      "Seat base fixing",
+      "The rear center bolt passes through the underside of the fender.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+    ],
+    [
+      8,
+      "Panel fixings",
+      "The lower corners return to their mounts.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "remove-and-install-subframe-stark-varg-mx-1-2": [
+    [
+      6,
+      "Rear access",
+      "The rear fender slides out after the outer assembly comes away.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+    ],
+    [
+      10,
+      "Radiator supports",
+      "The radiator bushings come out separately from the fan bracket and cable holder.",
+      "The service procedure and film differ on radiator access."
+    ],
+    [
+      15,
+      "Shock shafts",
+      "The upper and lower shock mounts connect the suspension to the assembly.",
+      "The source does not establish support points or the correct load during tightening."
+    ],
+    [
+      18,
+      "Rubber mounts",
+      "The removed subframe contains bushings and rubber isolators.",
+      "The film hides how the rubber inserts separate."
+    ],
+    [
+      21,
+      "Subframe alignment",
+      "The rubber inserts and bushings are back in place before the subframe is aligned.",
+      "The film does not show every seating surface."
+    ],
+    [
+      25,
+      "Shock refit",
+      "The film shows the upper and lower mount positions.",
+      "The source does not establish support points or the correct load during tightening."
+    ],
+    [
+      31,
+      "Hose and harness",
+      "The breather hose, fan bracket and cable holder share the area beside the radiator.",
+      "Retention and bracket settings need verification."
+    ],
+    [
+      33,
+      "Rear fender mounts",
+      "The refit footage returns to the assembled rear fender.",
+      "Individual mounting points are not visible. The upper hardware is not confirmed."
+    ],
+    [
+      37,
+      "Outer assembly",
+      "The rear seat bolt and side fixings secure different parts.",
+      "Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "remove-and-install-swingarm-stark-future": [
+    [
+      2,
+      "Guard clearance",
+      "The mud flap and chain protector are cleared separately to expose the linkage area.",
+      "The exact protector and flap hardware require identification."
+    ],
+    [
+      4,
+      "Separate the pivots",
+      "The supported swingarm separates from the pull rod at the linkage pivots. Each shaft has a matching nut.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      6,
+      "Withdraw the arm",
+      "The pivot clamp and main shaft retain the arm at the frame. The arm comes away once the shaft is clear.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      7,
+      "Pivot axle alignment",
+      "The spacers and seals remain in their original positions as the pivot axle passes through the aligned arm.",
+      ""
+    ],
+    [
+      9,
+      "Separate the clamp setting",
+      "The main axle is secured before the separate clamp bolt is addressed.",
+      "The original pivot clamp setting conflicts with the current replacement screw listing."
+    ],
+    [
+      11,
+      "Pull rod retention",
+      "The pull rod rejoins the linkage before the protector and flap return.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      14,
+      "Brake and wheel return",
+      "The rear brake is restored before the wheel is shown back in place.",
+      "Brake attachment and wheel retention require their own model procedures."
+    ],
+    [
+      16,
+      "Chain connection",
+      "The final chain check concerns the joining link after wheel installation.",
+      "The film does not establish the joining link specification or demonstrate the final pin measurements."
+    ]
+  ],
+  "remove-and-install-swingarm-stark-varg-mx-1-2": [
+    [
+      6,
+      "Chain and panel clearance",
+      "The film clears the outer bodywork and separates the chain before fender and wheel removal.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ],
+    [
+      16,
+      "Rear suspension clearance",
+      "The rear wheel and shock come out before the spindle covers and rear caliper are removed.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      21,
+      "Rocker spindle",
+      "The right insert and rocker spindle are removed separately from the forward swingarm shaft.",
+      "The reverse-thread insert must be identified independently."
+    ],
+    [
+      25,
+      "Swingarm removal",
+      "The shaft clamp and cap are released before the main shaft is withdrawn and the arm comes clear.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      29,
+      "Forward pivot conflict",
+      "The shaft passes through the aligned swingarm. This forward pivot is distinct from the rocker spindle.",
+      "The caption conflicts with the manual and part listing. Do not transfer a rocker setting to this shaft."
+    ],
+    [
+      35,
+      "Rocker retention",
+      "The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.",
+      "The exact insert and thread treatment remain unverified."
+    ],
+    [
+      40,
+      "Brake hose route",
+      "The caliper returns before the hose is secured along the arm.",
+      "Hose routing, retention and brake function need separate verification."
+    ],
+    [
+      45,
+      "Shock return",
+      "The shock mounts are aligned with their shafts before final retention. The fender follows.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      55,
+      "Chain closure",
+      "After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.",
+      "The film does not establish the joining link specification or demonstrate the final pin measurements."
+    ],
+    [
+      62,
+      "Brake lever check",
+      "The lever is operated after chain adjustment.",
+      "This view cannot establish brake function or identify the brake circuit on another variant."
+    ]
+  ],
+  "remove-and-install-the-forks-stark-varg-mx-1-2": [
+    [
+      1,
+      "Lower clamp release",
+      "The lower pair of bolts belongs to the fork leg being removed. The opposite leg remains in its clamps.",
+      "Wheel, caliper and hose guide refitting order remains unresolved."
+    ],
+    [
+      2,
+      "Upper clamp release",
+      "The upper pair retains the tube after the lower clamp is loose. The leg needs support before the last bolt is released.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      3,
+      "Clear the lower clamp",
+      "The leg slides straight down until the tube clears the lower clamp. Watch the tube surface as it passes the clamp edge.",
+      ""
+    ],
+    [
+      4,
+      "Return the fork leg",
+      "The tube enters the lower clamp and continues into the upper clamp. The leg stays supported while its height is set.",
+      ""
+    ],
+    [
+      5,
+      "Match height and direction",
+      "The tube reference line locates the leg vertically. The bleeder faces forward.",
+      "The required height depends on the fitted fork and setup."
+    ],
+    [
+      6,
+      "First clamp pair",
+      "This recording shows the upper pair secured first, alternating between the two bolts.",
+      "Clamp markings belong to the fitted part. The other model film shows a different order."
+    ],
+    [
+      7,
+      "Second clamp pair",
+      "The lower pair has its own marking. Compare the heights of both legs before the wheel and brake return.",
+      "Wheel, caliper and hose guide refitting order remains unresolved."
+    ]
+  ],
+  "remove-and-install-the-power-train-unit-stark-varg": [
+    [
+      3,
+      "Chassis overview",
+      "The exposed chassis shows how much equipment surrounds the power unit.",
+      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      9,
+      "Harness and VCU",
+      "The film identifies the VCU near the connector box and wiring.",
+      "The connections depend on the port and harness version."
+    ],
+    [
+      14,
+      "Support arrangement",
+      "The battery mounts and support arrangement appear before the rear assembly is separated.",
+      "The source does not establish support points or the correct load during tightening."
+    ],
+    [
+      23,
+      "Rear suspension",
+      "The pivot belongs to the rear suspension assembly, separate from the frame side plate.",
+      "The footage cannot establish the safe unloading sequence."
+    ],
+    [
+      26,
+      "Frame separation",
+      "The frame is visible after the side plate hardware is removed.",
+      "It is unclear whether this is a frame transfer or a power unit replacement."
+    ],
+    [
+      33,
+      "Shock and hoses",
+      "The refit footage shows the shock beside the coolant hose route.",
+      "The source does not establish support points or the correct load during tightening."
+    ],
+    [
+      41,
+      "Connector box",
+      "The cover appears after the harness and its retaining brackets.",
+      "The cover fixing and electrical handover require separate verification."
+    ],
+    [
+      45,
+      "Cooling circuit",
+      "Coolant work follows the pump housing and flange views.",
+      "The applicable purge procedure is unresolved."
+    ],
+    [
+      49,
+      "Panel refit",
+      "The body panel fixing is separate from the frame mounting hardware.",
+      "Red panel settings conflict. The structural lower beam is a different joint."
+    ]
+  ],
+  "remove-and-install-the-right-side-plate-stark-varg-mx-1-2": [
+    [
+      4,
+      "Clear the outer panels",
+      "The side, center and front fixings hold the outer assembly above the rear fender.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ],
+    [
+      10,
+      "Shock and peg access",
+      "With the fender clear, the film removes the shock before the foot peg is released.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      13,
+      "Bottom beam location",
+      "The beam joint is visible below the peg area with the outer bodywork already removed.",
+      "The caption names the opposite side. Confirm the joint from the fitted hardware."
+    ],
+    [
+      16,
+      "Plate separation",
+      "The right plate separates after the outer and inner case fasteners are released.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      18,
+      "Locate the replacement",
+      "The right plate aligns against the case after the insert is prepared.",
+      "Grease and threadlocker locations require separate confirmation."
+    ],
+    [
+      19,
+      "Inner motor fixing",
+      "The inner case bolt is distinct from the lower beam joint.",
+      "The top and bottom plate settings do not identify the inner case fastener."
+    ],
+    [
+      20,
+      "Beam attachment",
+      "The lower bolt joins the plate to the beam below the motor mounting point.",
+      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+    ],
+    [
+      21,
+      "Outer case fixing",
+      "The outer case fastener sits apart from the inner bolt and lower beam.",
+      "Confirm the exact fastener and thread preparation before any tightening."
+    ],
+    [
+      29,
+      "Shock mount retention",
+      "The foot peg and rear shock return before the fender. The shock has separate upper and lower shafts.",
+      "The film does not demonstrate the loaded tightening sequence required by the service sheet."
+    ],
+    [
+      35,
+      "Outer side fasteners",
+      "The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.",
+      "The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint."
+    ]
+  ],
+  "remove-and-install-throttle-stark-varg": [
+    [
+      1,
+      "Number plate",
+      "The plate lifts clear of the fender after the hose is free of the guides.",
+      ""
+    ],
+    [
+      2,
+      "Connector box",
+      "Two lid bolts and clips hold the cover above the plug slot.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      3,
+      "Throttle plug",
+      "The latch releases the connector housings before the cable comes free.",
+      ""
+    ],
+    [
+      4,
+      "Lead route",
+      "The rubber strap opens to free the lead from the triple clamp channel.",
+      ""
+    ],
+    [
+      5,
+      "Housing removal",
+      "The housing slides off the bar after the clamp loosens, with slack in the lead.",
+      ""
+    ],
+    [
+      6,
+      "Housing orientation",
+      "The replacement sits with its bulky section facing up for knee clearance.",
+      ""
+    ],
+    [
+      7,
+      "Free return",
+      "The grip must turn freely and return without dragging.",
+      "A static view cannot establish free return."
+    ],
+    [
+      8,
+      "Lead connection",
+      "The lead follows the channel to the plug, which latches into its slot.",
+      ""
+    ],
+    [
+      9,
+      "Connector lid",
+      "The lid clips over the seated plugs.",
+      "The lid and box mounting bolts may differ. Their settings remain unresolved."
+    ],
+    [
+      10,
+      "Cable retention",
+      "The rubber restraint sits clear of the moving grip, leaving slack for steering.",
+      "Plate and hose retention must be verified independently."
+    ]
+  ],
+  "remove-and-install-throttle-stark-varg-mx-1-2": [
+    [
+      1,
+      "Plate access",
+      "The plate retains the hose in guides behind its face.",
+      "The film and service sheet disagree with the owner manual on the upper plate fixing."
+    ],
+    [
+      2,
+      "Connector access",
+      "The phone, foam and protective cover come away to expose the wiring layout.",
+      ""
+    ],
+    [
+      3,
+      "Splitter holder",
+      "A single screw retains the splitter holder on the upper triple clamp.",
+      ""
+    ],
+    [
+      4,
+      "Throttle lead",
+      "The technician releases the strap and connector before easing the throttle lead out of its silicone guide.",
+      ""
+    ],
+    [
+      5,
+      "Throttle housing",
+      "The housing slides off the bar after the bolt loosens, with slack in the lead.",
+      ""
+    ],
+    [
+      6,
+      "Throttle fit",
+      "The replacement housing slides onto the bar. The grip must return freely.",
+      "The still cannot demonstrate free return."
+    ],
+    [
+      7,
+      "Splitter routing",
+      "The splitter runs through the silicone guide near the upper clamp. The rubber strap retains the lead.",
+      ""
+    ],
+    [
+      9,
+      "Holder screw",
+      "The holder fastens to the upper clamp above the routed wiring.",
+      "The manual clip entry may refer to a different joint."
+    ],
+    [
+      10,
+      "Connector protection",
+      "The protective cover clips over the connectors beneath the foam and phone.",
+      ""
+    ],
+    [
+      11,
+      "Plate return",
+      "The hose sits in its guides and both tabs enter the lower slots.",
+      "The film and service sheet disagree with the owner manual on the upper plate fixing."
+    ]
+  ],
+  "remove-and-install-top-steering-bearing-stark-varg": [
+    [
+      6,
+      "Clear the controls",
+      "The recording moves the hose bracket, caliper and dock out of the way before the handlebar and fender are cleared.",
+      "The film does not establish the complete brake and control restoration sequence."
+    ],
+    [
+      15,
+      "Fork clearance",
+      "The front wheel comes out before the fork legs move down through the clamps.",
+      "The recording does not establish safe support points or the load on this joint."
+    ],
+    [
+      18,
+      "Steering head access",
+      "The upper lock nut, lower clamp and top cap appear in the access sequence.",
+      "The steering stem requires independent support. The film does not establish the load path."
+    ],
+    [
+      19,
+      "Bearing and seal",
+      "The bearing and seal are shown separately. The lower bearing seat appears in the next view.",
+      "The images do not establish bearing condition or seal orientation."
+    ],
+    [
+      24,
+      "Steering adjustment",
+      "Both clamps return around the steering head. The lock nut is distinct from the fork clamp fasteners.",
+      "No verified preload or adjustment check is shown. A cap setting cannot establish bearing preload."
+    ],
+    [
+      32,
+      "Control placement",
+      "The recording returns the fork legs and dock before showing the bar position and reconnection.",
+      "Clamp markings do not establish the steering bearing adjustment."
+    ],
+    [
+      41,
+      "Wheel and caliper",
+      "The wheel appears installed before the caliper returns. The hose bracket follows later.",
+      "Wheel, caliper and hose guide refitting order remains unresolved."
+    ],
+    [
+      49,
+      "Hose path",
+      "The final views show hose routing near the fork, number plate and brake checks.",
+      "A lever check alone cannot validate bearing preload, steering clearance or wheel alignment."
+    ]
+  ],
+  "remove-and-install-vcu-stark-varg": [
+    [
+      6,
+      "Outer assembly",
+      "The seat and spoiler lift away together.",
+      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      14,
+      "Fender clearance",
+      "The front fender moves clear of the fork legs after the carbon panel comes away.",
+      "The isolation sequence is missing."
+    ],
+    [
+      19,
+      "VCU mounting",
+      "The module is supported as it comes away from its side and upper mounts.",
+      "The upper fastening operation is partly hidden."
+    ],
+    [
+      22,
+      "Module position",
+      "The side fixing is distinct from the upper bolt.",
+      "The film does not show complete electrical handover."
+    ],
+    [
+      29,
+      "Fender refit",
+      "The four mounting positions are underneath the fender.",
+      "Confirm correct hardware before restoring access."
+    ],
+    [
+      33,
+      "Carbon assembly",
+      "The carbon panel fits separately beneath the outer assembly.",
+      "The frame and wiring fasteners have different roles. The frame setting remains disputed."
+    ],
+    [
+      39,
+      "Outer panel fastening",
+      "The panel sides and rear center mount are separate.",
+      "Red panel settings conflict. The structural lower beam is a different joint. The controls check is inconsistent."
+    ]
+  ],
+  "remove-and-install-water-pump-stark-varg-mx-1-2": [
+    [
+      8,
+      "Identify the drain point",
+      "The outer bodywork and skid plate are already clear. The pan catches coolant below the pump circuit.",
+      "Only a cold, depressurized system is safe to open. Bodywork settings are unresolved."
+    ],
+    [
+      12,
+      "Compare access routes",
+      "The film moves the rear fender away and exposes the pump area with the subframe still in place.",
+      "The written procedure calls for subframe removal. Safe access has not been established."
+    ],
+    [
+      13,
+      "Trace the bleed hose",
+      "The small return line and its retainer distinguish this pump layout. Note where the line passes the main hoses.",
+      ""
+    ],
+    [
+      14,
+      "Identify the pump plug",
+      "The harness connector is separate from the hose attachments. Its latch and cable routing matter during refit.",
+      "This view does not establish electrical isolation."
+    ],
+    [
+      17,
+      "Track the strap and clamps",
+      "The rubber strap releases the pump body. The main hoses separate after the clamps move back.",
+      ""
+    ],
+    [
+      19,
+      "Compare the replacement pump",
+      "The ports face the original hose routes and the body sits in the strap location. Compare the inlet, outlet and return connection.",
+      "A different pump generation can have a different hose arrangement."
+    ],
+    [
+      23,
+      "Check the main connections",
+      "The film seats the hoses, secures the pump and restores the connector. The clamps return to the hose ends.",
+      ""
+    ],
+    [
+      25,
+      "Follow the return hose",
+      "The small hose is connected and retained away from moving parts. Check for pinches or tight bends along its route.",
+      ""
+    ],
+    [
+      30,
+      "Review the cold refill",
+      "A replacement drain seal precedes the refill through the radiator. The next stage is air removal.",
+      "Confirm the sealing and refill specifications before proceeding."
+    ],
+    [
+      31,
+      "Stop before powered circulation",
+      "The film continues to pump operation, rechecking the level and restoring the cap and covers.",
+      "Powered purging, cap closure and outer fasteners remain unresolved. Do not energize the bike from these images."
+    ]
+  ],
+  "remove-and-install-wiring-harness-stark-varg-mx-1-2": [
+    [
+      5,
+      "Isolation boundary",
+      "The outer spoiler covers the battery and wiring access area.",
+      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+    ],
+    [
+      9,
+      "Rear branches",
+      "The fan and pump branches run near the subframe retainer.",
+      "Harness version and electrical isolation remain unverified."
+    ],
+    [
+      13,
+      "CAN connections",
+      "The inverter CAN branch is distinct from the battery branch.",
+      "The film and service sheet disagree on the isolation order."
+    ],
+    [
+      18,
+      "Frame route",
+      "The loom runs forward through the frame and front holders.",
+      "A brake hose may share the route on some configurations."
+    ],
+    [
+      22,
+      "Replacement loom",
+      "The replacement runs rearward from the front connector area.",
+      "Confirm the exact loom and charging module variants."
+    ],
+    [
+      28,
+      "Cable channels",
+      "The loom sits in channels beneath the holder, clear of the mounting faces.",
+      "The film does not establish all clip positions."
+    ],
+    [
+      33,
+      "Battery interface",
+      "The battery CAN latch is a separate check from frame retention.",
+      "The reconnection sequence is not verified."
+    ],
+    [
+      39,
+      "Bodywork refit",
+      "The outer panels cover the loom after the holders are restored.",
+      "Red panel settings conflict. The structural lower beam is a different joint. Commissioning is outside this evidence."
+    ]
+  ],
+  "remove-and-installing-chain": [
+    [
+      1,
+      "Locate the joining link",
+      "The connector plate distinguishes the joining link from the surrounding links. The chain wraps around the rear sprocket here.",
+      "Confirm the exact chain and link type. Clip and rivet connectors require different tools and closure checks."
+    ],
+    [
+      2,
+      "Separate the link",
+      "The tool bears on the joining pin while the outer plate is supported. The separated link releases the chain ends.",
+      "The film does not identify the link or confirm the tool setup for yours."
+    ],
+    [
+      3,
+      "Trace the old chain",
+      "The old chain comes off the rear sprocket and out of the guide. Note which side of the guide and slider it follows.",
+      ""
+    ],
+    [
+      4,
+      "Route the replacement",
+      "The lower run passes through the rear guide. The upper run follows the swingarm slider without crossing it.",
+      ""
+    ],
+    [
+      5,
+      "Engage the front sprocket",
+      "The rollers sit between the front sprocket teeth. The two free ends meet at the rear sprocket.",
+      ""
+    ],
+    [
+      6,
+      "Identify the new connector",
+      "The video shows the joining pins passing through both chain ends before the outer plate is fitted.",
+      "The exact replacement link, seal stack and plate width must match the chain maker’s specification."
+    ],
+    [
+      7,
+      "Check both pin heads",
+      "A riveting tool forms the two heads. Each finished pin needs a separate measurement and the link must articulate freely.",
+      "The film omits the measurements. A visual match cannot establish safe closure."
+    ],
+    [
+      8,
+      "Check the finished drive",
+      "The final view shows the chain run at the rear wheel. Alignment, slack and free movement all matter.",
+      "Do not ride until the joining link and chain adjustment have been verified for the fitted hardware."
+    ]
+  ]
+}

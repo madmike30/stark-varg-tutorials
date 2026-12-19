@@ -26,7 +26,7 @@ const reader = (item, model) => "workshop.html?" + new URLSearchParams({
   guide: item.slug, step: 0, model: model && model !== "all" ? model : item.applicable_models[0]
 });
 const label = item => item.title.replace(/^remove and install (the |both )?/i,"");
-const steps = item => item.guide.steps.length + " steps";
+const steps = item => (item.illustrated ? "Unverified · " : "") + item.guide.steps.length + " steps";
 const covers = new Map([["front brake caliper", 2], ["foot pegs", 1], ["skid plate", 4],
   ["rear wheel", 6], ["Stark Phone", 2]]);
 const priority = item => {
@@ -56,7 +56,7 @@ function library(items) {
       const images = item.guide.images;
       const image = images[(covers.get(title) || 1) - 1] || images[0];
       const suffix = "?revision=" + item.guide.revision;
-      row.querySelector(".thumb").src = "guides/" + item.slug + "/assets/screenshots/" + image + suffix;
+      row.querySelector(".thumb").src = (item.illustrated ? "illustrated/" : "guides/") + item.slug + "/assets/screenshots/" + image + suffix;
       row.querySelector("h3").textContent = title;
       row.querySelector("small").textContent = item.applicability_label + "  ·  " + steps(item);
       row.querySelector(".reader-link").href = reader(item, model);
@@ -86,8 +86,10 @@ function library(items) {
 }
 
 fetch("data/library.json").then(response => response.json()).then(data => {
-  library(data.tutorials.filter(item => item.pdf_url && item.guide?.draft === false &&
-    !item.guide.limited && !item.blocked));
+  const reviewed = data.tutorials.filter(item => item.pdf_url && item.guide?.draft === false &&
+    !item.guide.limited && !item.blocked);
+  library(reviewed.concat((data.illustrated || []).filter(item =>
+    item.illustrated && item.guide?.limited && item.guide.draft && item.pdf_url)));
 }).catch(() => {
   count.textContent = "";
   list.textContent = "Guides unavailable. Check your connection and refresh.";

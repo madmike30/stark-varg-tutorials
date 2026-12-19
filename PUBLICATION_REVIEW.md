@@ -1,5 +1,7 @@
 # Publication decisions for the remaining 82 recordings
 
+The 60 withheld service procedures now have separately authored visual guides in Workshop. Their appearance in the library does not resolve the holds below.
+
 Status on 2026-12-19. This is a source review, not service instructions. No physical testing. The previous library had 16 entries. Of the next 59 drafts and 23 holds, 21 drafts now have a publishable task. One previously held recording now supports the lower fender task only. The other 22 remain held. The 38 other drafts are also excluded. A limited task never clears the entire source video.
 
 Official portal recheck: 61 records, no added, removed, changed or unavailable documents. The three playlists exposed 46 MX entries (three unavailable), 40 MX 1.2 and 13 EX. No new accessible titles. Two additional assembly recordings are already indexed from the document portal.

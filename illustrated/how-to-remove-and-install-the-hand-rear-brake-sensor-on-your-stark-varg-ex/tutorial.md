@@ -1,0 +1,87 @@
+# EX How to remove and install the Hand Rear Brake Sensor
+
+Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+
+Rear switch requires EX/SM Brembo equipment. Retaining screw identification, clamp discrepancy and stop-light validation prevent a complete procedure.
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
+
+## 1. Light mask access
+
+![Light mask access](assets/screenshots/step_01.jpg)
+
+With the handguard and dock surround clear, the mask stays tethered by its wiring.
+
+**Unverified** — The number plate specification does not establish the mask fixing.
+
+[Stark video  01:10](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=70s)
+
+## 2. Switch location
+
+![Switch location](assets/screenshots/step_02.jpg)
+
+The tool reaches beneath the rear hand lever housing.
+
+**Unverified** — The retaining screw identity is unconfirmed.
+
+[Stark video  01:38](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=98s)
+
+## 3. Lead withdrawal
+
+![Lead withdrawal](assets/screenshots/step_03.jpg)
+
+The sensor lead exits near the grip flange beside the released clamp.
+
+[Stark video  01:59](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=119s)
+
+## 4. Internal routing
+
+![Internal routing](assets/screenshots/step_04.jpg)
+
+The replacement lead emerges near the central connector bank.
+
+[Stark video  02:46](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=166s)
+
+## 5. Plug position
+
+![Plug position](assets/screenshots/step_05.jpg)
+
+The lead meets the socket group under the bar.
+
+Partial view. The full action is not visible.
+
+**Unverified** — The selected socket is obscured. Pin assignment remains unverified.
+
+[Stark video  02:57](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=177s)
+
+## 6. Clamp alignment
+
+![Clamp alignment](assets/screenshots/step_06.jpg)
+
+The wire sits outside the clamp faces as the control returns to the grip.
+
+**Unverified** — The master cylinder clamp setting is disputed.
+
+[Stark video  03:14](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=194s)
+
+## 7. Sensor retention
+
+![Sensor retention](assets/screenshots/step_07.jpg)
+
+The lead lies beneath the lever pivot at the switch mount.
+
+**Unverified** — The small switch fixing needs its own specification.
+
+[Stark video  03:18](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=198s)
+
+## 8. Guard clearance
+
+![Guard clearance](assets/screenshots/step_08.jpg)
+
+The guard returns around the lever after the mask is seated.
+
+**Unverified** — Guard retention, full lever travel and brake light response require separate checks.
+
+[Stark video  05:02](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=302s)
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

@@ -88,11 +88,12 @@ def catalog():
                     raise ValueError(f"Unpublished dependency: {other['slug']}")
     if not items:
         raise ValueError("No public guides")
-    return {"tutorials": items}
+    from build_illustrated import illustrated_catalog
+    return {"tutorials": items, "illustrated": illustrated_catalog()}
 
 
 if __name__ == "__main__":
     payload = catalog()
     (ROOT / "data/library.json").write_text(
         json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf8")
-    print(len(payload["tutorials"]), "public guides")
+    print(len(payload["tutorials"]), "reviewed guides,", len(payload["illustrated"]), "unverified visual guides")

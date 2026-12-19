@@ -146,7 +146,7 @@ function library() {
           (mode === "Offline" && !saved)) continue;
       if (mode === "Torque Finder") {
         g?.steps.forEach((s, n) => {
-          if (g.limited || s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
+          if (i.illustrated || g.limited || s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
           let preview;
           if (s.reference_view) {
             preview = el("p","Partial view. Open the step to identify the correct fastener.","notice");
@@ -156,7 +156,7 @@ function library() {
             preview.alt = s.component;
             preview.width = 140;
           }
-          results.append(box("card",el("small",i.applicability_label+" · "+i.title+(g.draft?" · Draft":"")),
+          results.append(box("card",el("small",i.applicability_label+" · "+i.title+(i.illustrated?" · Unverified":g.draft?" · Draft":"")),
             preview,el("h2",s.component+" · "+s.torque_nm+" Nm"),el("p",sourceText(s)),
             button("View step "+(n+1),()=>openGuide(i,n+1))));
         });
@@ -176,7 +176,7 @@ function library() {
         cover.alt = "";
         const open = button("",()=>openGuide(i,index),"primary");
         const name = i.title.replace(/^remove and install (the |both )?/i,"");
-        open.append(cover,box("summary",el("strong",name),el("small",i.applicability_label+" · "+g.steps.length+" steps"+(g.draft?" · Draft":"")),
+        open.append(cover,box("summary",el("strong",name),el("small",i.applicability_label+" · "+g.steps.length+" steps"+(i.illustrated?" · Unverified":g.draft?" · Draft":"")),
           el("span",index?"Resume "+index:"Prepare","action")));
         const actions = box("row-actions",star);
         if (!portable) actions.append(button(saved?"Refresh offline":"Save offline",async e=>{
@@ -199,7 +199,7 @@ function library() {
   render();
 }
 function imagePath(item, n) {
-  return versionedPath(item, (portable ? "videos/" : "guides/")+item.slug+"/assets/screenshots/"+item.guide.images[n]);
+  return versionedPath(item, (portable ? "videos/" : item.illustrated ? "illustrated/" : "guides/")+item.slug+"/assets/screenshots/"+item.guide.images[n]);
 }
 function sourceText(s) {
   if (s.torque_source==="part") return "Stark parts · "+s.torque_reference;
@@ -213,7 +213,12 @@ function photoFor(item, n, large=false) {
   img.onerror = () => notify("Image unavailable. Check your connection before continuing.");
   const frame = button("", () => {
     if (large) frame.classList.toggle("magnify");
-    else {show(s.reference_view ? "Reference view only" : s.title,box("zoom-wrap",photoFor(item,n,true)));panel.className="large";}
+    else {
+      const title = item.illustrated ? "Unverified · "+s.title : s.reference_view ? "Reference view only" : s.title;
+      const warning = s.uncertainty || "Visual reference only. Verify the complete procedure before service.";
+      show(title, ...(item.illustrated ? [el("p",warning,"notice")] : []), box("zoom-wrap",photoFor(item,n,true)));
+      panel.className="large";
+    }
   }, "photo", "Zoom image");
   frame.append(img);
   const a = s.annotation;
@@ -283,7 +288,7 @@ function reader() {
   const n = g.steps.length;
   const header = el("header");
   const name = el("strong");
-  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":" · Independent reference")),step ? active.title.replace(/^remove and install (the |both )?/i,"") : active.title);
+  name.append(el("small","VARG "+active.applicability_label+(active.illustrated?" · Unverified":g.draft?" · Draft":" · Independent reference")),step ? active.title.replace(/^remove and install (the |both )?/i,"") : active.title);
   header.append(button("‹",closeGuide,"plain","Close guide"), name);
   const view=box("reader",header);
   app.replaceChildren(masthead(menu,"Guide contents"),view);
@@ -293,8 +298,8 @@ function reader() {
   if (!step) {
     app.className="prep";
     view.className="";
-    view.append(box("detail",el("h1","Before you start"),el("p",g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Check your model and hardware against current Stark instructions.","notice"),...g.preparation.map(t=>el("p",t)),
-      button("Start · "+n+" steps",()=>jump(1),"primary"),link("Stark video",active.video_url,"plain")));
+    view.append(box("detail",el("h1","Before you start"),el("p",active.illustrated?"Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.":g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Check your model and hardware against current Stark instructions.","notice"),...g.preparation.map(t=>el("p",t)),
+      button("Start · "+n+" steps",()=>jump(1),"primary"),link("Stark video",active.video_url,"plain"),...(portable ? [] : [link("PDF",versionedPath(active,active.pdf_url),"plain")])));
     return;
   }
   storage.set(progressKey(active),step);
@@ -302,11 +307,14 @@ function reader() {
   const progress=el("div");
   progress.style.width=(100*step/n)+"%";
   const doneKey=progressKey(active)+":"+(step-1);
-  const tick=button(storage.get(doneKey)?"✓ Done":"Mark done",()=>{
-    storage.set(doneKey,!storage.get(doneKey));tick.textContent=storage.get(doneKey)?"✓ Done":"Mark done";
+  const doneLabel = active.illustrated ? "✓ Viewed" : "✓ Done";
+  const markLabel = active.illustrated ? "Mark viewed" : "Mark done";
+  const tick=button(storage.get(doneKey)?doneLabel:markLabel,()=>{
+    storage.set(doneKey,!storage.get(doneKey));tick.textContent=storage.get(doneKey)?doneLabel:markLabel;
   },"plain");
   const status=box("progress",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress));
   const detail=box("detail",el("h1",s.title));
+  if (s.uncertainty) detail.append(el("p","Unverified · "+s.uncertainty,"notice"));
   if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
   if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
   if (s.torque_nm) detail.append(box("spec",el("span",s.component),el("strong",s.torque_nm+" Nm")),el("p",sourceText(s),"source"));
@@ -327,7 +335,7 @@ function reader() {
     } else if (r.url?.startsWith("https://")) references.append(link(r.title,r.url));
   }
   references.classList.add("under-photo");
-  if (step === n && g.checks.length) detail.append(el("h2","Final checks"),...g.checks.map(t=>el("p",t)));
+  if (step === n && g.checks.length) detail.append(el("h2",active.illustrated?"Verification needed":"Final checks"),...g.checks.map(t=>el("p",t)));
   const foot=el("footer");
   foot.append(button("‹",()=>jump(step-1),"","Previous step"),button(step<n?"Next step   →":"Return to guides",()=>step<n?jump(step+1):closeGuide(),"primary"));
   view.append(status,photoFor(active,step-1),detail,references,foot);
@@ -358,6 +366,8 @@ const registration = !portable && "serviceWorker" in navigator && location.proto
 const dataset = portable ? Promise.resolve(window.preview) : fetch("data/library.json").then(r=>r.json());
 dataset.then(data=>{
   catalog=portable ? data.tutorials : data.tutorials.filter(i=>i.guide?.draft===false && !i.guide.limited && !i.blocked);
+  if (!portable) catalog.push(...(data.illustrated || []).filter(i =>
+    i.illustrated && i.guide?.limited && i.guide.draft && i.pdf_url));
   window.addEventListener("popstate",route);
   route();
 }).catch(()=>app.textContent="Workshop data unavailable. Reconnect to load the library.");

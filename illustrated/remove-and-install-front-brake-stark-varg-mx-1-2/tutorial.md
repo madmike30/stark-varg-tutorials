@@ -1,0 +1,73 @@
+# MX 1.2 Remove and Install Front Brake
+
+Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+
+Clamp and hose guide specifications differ. Routing depends on the model.
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
+
+## 1. Plate and hose
+
+![Plate and hose](assets/screenshots/step_01.jpg)
+
+The front plate moves away from the fender, freeing the hose from its guides.
+
+**Unverified** — The upper plate fixing has conflicting specifications.
+
+[Stark video  00:19](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=19s)
+
+## 2. Caliper support
+
+![Caliper support](assets/screenshots/step_02.jpg)
+
+With both bolts removed, the caliper clears the disc and stays supported independently of the hose.
+
+[Stark video  01:05](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=65s)
+
+## 3. Closed brake circuit
+
+![Closed brake circuit](assets/screenshots/step_03.jpg)
+
+The lever clamp comes off the bar with the master cylinder upright and the hose still connected.
+
+[Stark video  01:44](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=104s)
+
+## 4. Lever clamp
+
+![Lever clamp](assets/screenshots/step_04.jpg)
+
+The replacement position leaves room for full lever movement.
+
+**Unverified** — The clamp setting differs between the parts listing and service sheet.
+
+[Stark video  02:35](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=155s)
+
+## 5. Caliper alignment
+
+![Caliper alignment](assets/screenshots/step_05.jpg)
+
+The disc fits between the pads as both mounting holes line up with the fork.
+
+[Stark video  02:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=168s)
+
+## 6. Hose bracket
+
+![Hose bracket](assets/screenshots/step_06.jpg)
+
+The metal end of the guide captures the hose without crushing it.
+
+**Unverified** — The bracket screw settings conflict.
+
+[Stark video  04:08](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=248s)
+
+## 7. Plate refit
+
+![Plate refit](assets/screenshots/step_07.jpg)
+
+The hose returns to the guides as the lower tabs meet the fender slots.
+
+**Unverified** — The upper fixing remains disputed. Brake application and release require separate checks.
+
+[Stark video  04:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=288s)
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

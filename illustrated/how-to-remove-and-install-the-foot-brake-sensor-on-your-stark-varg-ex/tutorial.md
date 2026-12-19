@@ -1,0 +1,75 @@
+# EX How to remove and install the Foot Brake Sensor
+
+Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+
+Foot brake switch is integrated in the hydraulic fitting. Seal stack, specific union setting, bleeding and validation are missing. Hand brake bolt values cannot be reused.
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
+
+## 1. Upper frame access
+
+![Upper frame access](assets/screenshots/step_01.jpg)
+
+The side and underside mounts are clear and the upper frame is exposed.
+
+**Unverified** — The panel fastener specifications are unresolved.
+
+[Stark video  02:04](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=124s)
+
+## 2. Switch wiring
+
+![Switch wiring](assets/screenshots/step_02.jpg)
+
+The switch lead runs along the upper frame toward the foot brake assembly.
+
+[Stark video  02:14](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=134s)
+
+## 3. Hydraulic switch
+
+![Hydraulic switch](assets/screenshots/step_03.jpg)
+
+The wired fitting sits on the foot brake cylinder beside the shock.
+
+**Unverified** — The switch forms part of the hydraulic connection. Opening it affects the brake circuit.
+
+[Stark video  02:46](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=166s)
+
+## 4. Replacement fitting
+
+![Replacement fitting](assets/screenshots/step_04.jpg)
+
+The new wired fitting aligns with the master cylinder.
+
+**Unverified** — The sealing stack is unverified.
+
+[Stark video  04:00](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=240s)
+
+## 5. Union fastening
+
+![Union fastening](assets/screenshots/step_05.jpg)
+
+The wrench engages the wired fitting on the cylinder.
+
+**Unverified** — The setting is hidden. Hand brake specifications cannot establish this joint.
+
+[Stark video  04:28](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=268s)
+
+## 6. Upper connector
+
+![Upper connector](assets/screenshots/step_06.jpg)
+
+The lead returns along the frame to the plug beneath the upper rail.
+
+[Stark video  04:52](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=292s)
+
+## 7. Panel return
+
+![Panel return](assets/screenshots/step_07.jpg)
+
+The bodywork covers the wiring route again.
+
+**Unverified** — The film does not establish hydraulic bleeding, brake operation or brake light response.
+
+[Stark video  05:43](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=343s)
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

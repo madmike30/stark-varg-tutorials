@@ -1,0 +1,136 @@
+"""Build limited illustrated guides from selected, source-bound observations."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import shutil
+
+ROOT = Path(__file__).resolve().parents[1]
+WARNING = "Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings."
+STOP = "Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work."
+
+
+def load(path):
+    return json.loads((ROOT / path).read_text(encoding="utf8"))
+
+
+def records():
+    from build_films import held_films
+    from build_workshop import category
+
+    titles = held_films()
+    content = load("scripts/illustrated.json")
+    if set(content) != set(titles):
+        raise ValueError("Illustrated guides and held procedures differ")
+    for slug, stages in content.items():
+        model, title, note = titles[slug]
+        m = load(f"reviews/{slug}/manifest.json")
+        if m["status"] not in ("draft", "blocked") or model != m["source_family"]:
+            raise ValueError(slug)
+        steps = []
+        for index, heading, body, uncertainty in stages:
+            if not 1 <= index <= len(m["frames"]) or not heading or not body:
+                raise ValueError((slug, index))
+            f = m["frames"][index-1]
+            if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", body + " " + uncertainty, re.I):
+                raise ValueError(f"Unsupported setting at {slug} {index}")
+            if f.get("disputed") and not uncertainty:
+                raise ValueError(f"Missing local warning at {slug} {index}")
+            steps.append(dict(timestamp=f["timestamp"], title=heading, body=body,
+                              uncertainty=uncertainty, section="Reference",
+                              reference_view=bool(f.get("reference_view") or not f.get("body")
+                                                  or model == "MX" or "not visible" in uncertainty)))
+        if not any(s["uncertainty"] for s in steps):
+            raise ValueError(f"Missing uncertainty at {slug}")
+        guide = dict(draft=True, limited=True, preparation=[note, STOP], checks=[STOP],
+                     steps=steps, images=[f"step_{n+1:02}.jpg" for n in range(len(steps))])
+        item = dict(slug=slug, title=title, full_title=f"{model} {title}", source_family=model,
+                    applicable_models=[model], applicability_label=model, category=category(title),
+                    video_url=m["video_url"], pdf_url=f"illustrated/{slug}/output/pdf/{slug}.pdf",
+                    keywords=" ".join(s["title"] for s in steps), guide=guide, illustrated=True)
+        yield item, m["source_sha256"]
+
+
+def illustrated_catalog():
+    items = []
+    for item, source_hash in records():
+        g = item["guide"]
+        folder = ROOT / "illustrated" / item["slug"]
+        files = [ROOT / item["pdf_url"], folder / "tutorial.md",
+                 *(folder / "assets/screenshots" / name for name in g["images"])]
+        if set(files) != {p for p in folder.rglob("*") if p.is_file()}:
+            raise ValueError(f"Incomplete illustrated guide {folder}")
+        digest = hashlib.sha256((source_hash + json.dumps(item, sort_keys=True)).encode())
+        for path in files:
+            digest.update(path.read_bytes())
+        g["revision"] = digest.hexdigest()[:16]
+        items.append(item)
+    return items
+
+
+def publish(item, source_hash):
+    from reportlab.pdfgen.canvas import Canvas
+    from reportlab.lib.utils import simpleSplit
+    from reportlab.lib.pagesizes import A4
+
+    g = item["guide"]
+    pdf = ROOT / item["pdf_url"]
+    folder = pdf.parents[2]
+    images = folder / "assets/screenshots"
+    images.mkdir(parents=True, exist_ok=True)
+    pdf.parent.mkdir(parents=True, exist_ok=True)
+    canvas = Canvas(str(pdf), pagesize=A4, invariant=True)
+    canvas.setTitle(item["full_title"] + " | Unverified visual guide")
+    md = ["# " + item["full_title"], WARNING, *g["preparation"]]
+
+    def text(y, words, size, color="#17191D", font="Helvetica", width=515):
+        canvas.setFillColor(color)
+        canvas.setFont(font, size)
+        for line in simpleSplit(words, font, size, width):
+            canvas.drawString(40, y, line)
+            y -= size * 1.25
+        return y
+
+    for n, (step, name) in enumerate(zip(g["steps"], g["images"]), 1):
+        source = ROOT / "tmp/verified-frames" / item["slug"] / source_hash / (str(step["timestamp"]) + ".jpg")
+        shutil.copyfile(source, images / name)
+        t = int(step["timestamp"])
+        url = item["video_url"] + f"&t={t}s"
+        stamp = f"Stark video  {t//60:02}:{t%60:02}"
+        title = f"{n}. {step['title']}"
+        md += ["## " + title, f"![{step['title']}](assets/screenshots/{name})", step["body"]]
+        canvas.setFillColor("#14171A")
+        canvas.rect(0, 787, A4[0], 55, stroke=0, fill=1)
+        text(808, f"VARG   /   {item['source_family']}     •     UNVERIFIED VISUAL GUIDE", 12, "#FFDB18", "Helvetica-Bold")
+        canvas.setFillColorRGB(1, 1, 1)
+        canvas.drawRightString(555, 808, f"{n}  /  {len(g['steps'])}")
+        y = text(755, item["title"], 17, font="Helvetica-Bold")
+        if y < 703:
+            raise ValueError(item["title"])
+        text(697, title, 20, font="Helvetica-Bold")
+        canvas.drawImage(str(images / name), 40, 378, width=515, height=290, preserveAspectRatio=True)
+        y = text(350, step["body"], 14)
+        if step["reference_view"]:
+            md.append("Partial view. The full action is not visible.")
+            y = text(y-5, md[-1], 11, "#795311", "Helvetica-Bold")
+        if step["uncertainty"]:
+            md.append("**Unverified** — " + step["uncertainty"])
+            y = text(y-13, "UNVERIFIED", 11, "#9D370E", "Helvetica-Bold")
+            y = text(y-4, step["uncertainty"], 13, "#762B0D")
+        if y < 143:
+            raise ValueError((item["slug"], n, y))
+        md.append(f"[{stamp}]({url})")
+        text(122, stamp, 12, "#145C88", "Helvetica-Bold")
+        canvas.linkURL(url, (38, 116, 200, 139))
+        text(91, WARNING, 11, font="Helvetica-Bold")
+        text(53, g["preparation"][0], 10, "#474E56")
+        canvas.showPage()
+    canvas.save()
+    (folder / "tutorial.md").write_text("\n\n".join(md + [STOP]) + "\n", encoding="utf8")
+
+
+if __name__ == "__main__":
+    for item, source_hash in records():
+        publish(item, source_hash)
+    items = illustrated_catalog()
+    print(len(items), "illustrated guides", sum(len(i["guide"]["steps"]) for i in items), "pages")

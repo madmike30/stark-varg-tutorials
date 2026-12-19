@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 - Illustrated Workshop coverage for every film
+- Add 60 unverified visual guides with source images, timed video links and PDFs. Identify unresolved details in individual stages, including when zooming or returning offline. Keep the 38 independently reviewed references separate and preserve the existing torque index.
+- Re-extract original MX action regions to exclude disputed caption settings. Preserve the underlying conflict records and raw footage.
+
 ## 2026-12-19 - Complete film directory
 - Link all 98 source recordings by model, with timestamped topic notes for 60 unreleased jobs. Keep unverified procedures separate from Workshop, downloads and torque search. Describe conflicting joints without settings in the film directory and add chapter links for guide-backed recordings. Refresh the internal audit and catalog.
 

@@ -1,0 +1,93 @@
+# MX 1.2 Remove and Install Handlebar
+
+Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+
+Controls inherit unresolved clamp and holder specifications. EX cable and switch fitment differ.
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
+
+## 1. Connector access
+
+![Connector access](assets/screenshots/step_01.jpg)
+
+The phone, foam and protective cover lift away to expose the connectors.
+
+**Unverified** — The front plate access fixing remains disputed.
+
+[Stark video  00:40](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=40s)
+
+## 2. Internal switch lead
+
+![Internal switch lead](assets/screenshots/step_02.jpg)
+
+The switch lead runs through the handlebar to the center guide.
+
+[Stark video  01:05](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=65s)
+
+## 3. Throttle splitter
+
+![Throttle splitter](assets/screenshots/step_03.jpg)
+
+The lead runs below the bar clamp. The splitter is released before the throttle assembly comes off the bar.
+
+**Unverified** — The hand obscures the release point. The clip and holder specifications cannot be interchanged.
+
+[Stark video  01:32](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=92s)
+
+## 4. Brake controls
+
+![Brake controls](assets/screenshots/step_04.jpg)
+
+The two master cylinders remain upright with their hoses attached as the clamps separate.
+
+**Unverified** — The clamp specifications conflict.
+
+[Stark video  03:05](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=185s)
+
+## 5. Replacement bar
+
+![Replacement bar](assets/screenshots/step_05.jpg)
+
+The bar sits centrally on the lower clamps with wiring clear of the four dock bolts.
+
+[Stark video  04:20](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=260s)
+
+## 6. Lever mounting
+
+![Lever mounting](assets/screenshots/step_06.jpg)
+
+The clamp arrows face forward on the filmed controls.
+
+**Unverified** — Both hand brake clamps require verified fastener settings.
+
+[Stark video  06:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=394s)
+
+## 7. Throttle lead
+
+![Throttle lead](assets/screenshots/step_07.jpg)
+
+The lead follows the silicone guide back to the splitter and retaining strap.
+
+**Unverified** — The holder and clip may use different fasteners.
+
+[Stark video  07:24](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=444s)
+
+## 8. Switch connection
+
+![Switch connection](assets/screenshots/step_08.jpg)
+
+The rubber guide seats in the center opening where the internal lead meets the connector bank.
+
+[Stark video  08:55](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=535s)
+
+## 9. Front assembly
+
+![Front assembly](assets/screenshots/step_09.jpg)
+
+The lower tabs return to the fender with the hose in its guides.
+
+**Unverified** — The upper plate setting remains disputed. Steering, throttle return and brake function still require checks.
+
+[Stark video  09:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=574s)
+
+Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

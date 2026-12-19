@@ -29,5 +29,5 @@ class FilmDirectoryTests(unittest.TestCase):
             if slug in slugs:
                 self.assertIn("workshop.html?guide=" + slug, article)
             else:
-                self.assertIn("Unverified video", article)
-                self.assertNotIn("workshop.html", article)
+                self.assertIn("Unverified guide", article)
+                self.assertIn("workshop.html?guide=" + slug, article)

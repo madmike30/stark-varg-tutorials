@@ -39,7 +39,7 @@ def chapters(record):
     return marks
 
 
-def build():
+def held_films():
     notes = json.loads(read("scripts/film_notes.json"))
     held = {}
     for row in read("PUBLICATION_REVIEW.md").split("## Withheld tasks")[1].splitlines():
@@ -47,6 +47,11 @@ def build():
             _, model, film, reason, link, _ = [s.strip() for s in row.split("|")]
             slug = link.split("reviews/")[1].split("/")[0]
             held[slug] = (model, film[1:film.index("]")], notes.get(slug, reason))
+    return held
+
+
+def build():
+    held = held_films()
     guides = {i["slug"]: i for i in json.loads(read("data/library.json"))["tutorials"]}
     records = [json.loads(p.read_text(encoding="utf8")) for p in (ROOT / "reviews").glob("*/manifest.json")]
     if set(held) & set(guides) or set(held) | set(guides) != {m["slug"] for m in records}:
@@ -57,7 +62,7 @@ def build():
     lines = [html, '<body><main class="wrap" id="library">',
              '<a class="brand" href="./"><b>VARG</b> <em>/</em> Workshop</a>',
              f'<h2>All {len(records)} videos</h2>',
-             '<p class="note">Browse Stark footage by model. Video notes are for reference only. '
+             '<p class="note">Browse Stark footage by model. Unverified guides are for visual reference only. '
              'Sequences may be incomplete. Do not use disputed values or video chapters as service instructions.</p>',
              '<ul class="link-list">']
     models = sorted({m["source_family"] for m in records})
@@ -86,13 +91,15 @@ def build():
                 family, title, note = held[slug]
                 if family != model:
                     raise ValueError(slug)
-                status = "Unverified video"
+                status = "Unverified guide"
             lines.extend([f'<article class="info-block" id="{escape(slug)}">',
                           f'<small>{escape(model)} · {status}</small>',
                           f'<h2>{escape(title)}</h2>', f'<p class="note">{escape(note)}</p>',
                           '<ul class="link-list">', f'<li><a href="{url}">Watch full video</a></li>'])
             if guide:
                 lines.append(f'<li><a href="workshop.html?guide={slug}&amp;step=0">Open guide</a></li>')
+            else:
+                lines.append(f'<li><a href="workshop.html?guide={slug}&amp;step=0">Open unverified guide</a></li>')
             for seconds, topic in chapters(m):
                 lines.append(f'<li><a href="{url}&amp;t={seconds}s">{seconds//60:02}:{seconds%60:02} · {topic}</a></li>')
             lines.append('</ul></article>')
