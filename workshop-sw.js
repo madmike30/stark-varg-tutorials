@@ -1,5 +1,5 @@
-const shell = "workshop-shell-v2";
-const assets = ["workshop.html","workshop.webmanifest","assets/workshop.css","assets/workshop.js","assets/workshop.svg","data/library.json"];
+const shell = "workshop-shell-v3";
+const assets = ["workshop.html","assets/garage/tomorrow.ttf","assets/garage/search.svg","assets/garage/menu.svg","assets/garage/file-text.svg","workshop.webmanifest","assets/workshop.css","assets/workshop.js","assets/workshop.svg","data/library.json"];
 const urls = new Set(assets.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener("install",event=>event.waitUntil(caches.open(shell).then(cache=>cache.addAll(assets))));
 self.addEventListener("activate",event=>event.waitUntil(self.clients.claim()));
@@ -15,7 +15,8 @@ self.addEventListener("fetch", event=>{
       if (response.ok && shellRequest) await (await caches.open(shell)).put(url.href,response.clone());
       return response;
     } catch {
-      return (await caches.match(url.href)) || Response.error();
+      const cached = shellRequest ? await (await caches.open(shell)).match(url.href) : await caches.match(url.href);
+      return cached || Response.error();
     }
   })());
 });

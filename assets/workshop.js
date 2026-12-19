@@ -84,11 +84,23 @@ function versionedPath(item, path) {
   }
   return path + "?revision=" + item.guide.revision;
 }
+function masthead(action, label) {
+  const title = el("div", "", "brand");
+  title.append(el("b","VARG"),el("em","/"),"Workshop");
+  return box("masthead", title, button("",action,"menu",label));
+}
 function library() {
   const q = params();
   const model = select("Bike model", ["All models", ...new Set(catalog.flatMap(i=>i.applicable_models))], q.get("model") || storage.get("model"));
   const category = select("System", ["All systems", ...new Set(catalog.map(i => i.category))], q.get("system"));
-  const mode = select("View", ["All guides", "Workshop", "Torque Finder", "Favorites", "Offline"], q.get("view"));
+  const modes = {"Workshop":"Workshop","Torque Finder":"Torque Finder",Favorites:"Saved",Offline:"Offline"};
+  let mode = Object.keys(modes).includes(q.get("view")) ? q.get("view") : "Workshop";
+  const tabs = box("views");
+  for (const [value,label] of Object.entries(modes)) {
+    const tab = button(label, () => {mode=value;render();});
+    tab.value = value;
+    tabs.append(tab);
+  }
   const search = el("input");
   search.type = "search";
   search.placeholder = "Search parts, actions or tools";
@@ -107,27 +119,32 @@ function library() {
     } catch (e) { notify(e.message); }
     finally { save.disabled = false; render(); }
   });
+  const mainMenu = () => show("Workshop", ...(portable ? [] : [link("Guide library","index.html#library")]),
+    ...Array.from(tabs.children,tab=>button(tab.textContent,()=>{panel.close();tab.click();})));
+  const notice = el("p","","notice");
   const page = box("library",box("flex",el("h1","Workshop"),portable ? el("small","Review copy") : link("Library","index.html#library","plain")),
-    search, box("flex wrap", model, category, mode, save),
-    el("p",portable ? "Drafts for review only. Do not use for service." : "Independent reference. Match your model and hardware before work. Torque Finder lists manual settings only.","notice"), count, results);
-  app.replaceChildren(page);
+    search, box("filters", model, category), tabs, box("flex wrap status",count,save), notice, results);
+  app.replaceChildren(masthead(mainMenu,"Workshop menu"), page);
   function render() {
+    for (const tab of tabs.children) tab.setAttribute("aria-pressed", String(mode===tab.value));
+    notice.hidden = !portable && mode !== "Torque Finder";
+    notice.textContent = portable ? "Drafts for review only. Do not use for service." : "Manual settings only. Confirm the model and hardware before work.";
     storage.set("model", model.value);
-    const state = new URLSearchParams({model:model.value, system:category.value, view:mode.value, q:search.value});
+    const state = new URLSearchParams({model:model.value, system:category.value, view:mode, q:search.value});
     history.replaceState(null, "", prefix + state);
     results.replaceChildren();
     const words = normalize(search.value).split(" ");
     const match = text => words.every(w => normalize(text).includes(w));
     const filtered = catalog.filter(i => (!model.selectedIndex || i.applicable_models.includes(model.value)) &&
       (!category.selectedIndex || category.value === i.category));
-    save.hidden = portable || !model.selectedIndex || !filtered.some(i => i.guide);
+    save.hidden = mode!=="Workshop" || portable || !model.selectedIndex || !filtered.some(i => i.guide);
     for (const i of filtered) {
       const g = i.guide;
       const favorite = storage.get("fav:" + i.slug);
       const saved = portable || g && storage.get("offline:" + progressKey(i));
-      if ((mode.value === "Workshop" && !g) || (mode.value === "Favorites" && !favorite) ||
-          (mode.value === "Offline" && !saved)) continue;
-      if (mode.value === "Torque Finder") {
+      if ((mode === "Workshop" && !g) || (mode === "Favorites" && !favorite) ||
+          (mode === "Offline" && !saved)) continue;
+      if (mode === "Torque Finder") {
         g?.steps.forEach((s, n) => {
           if (g.limited || s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
           const photo = el("img");
@@ -143,28 +160,37 @@ function library() {
       if (!match([i.full_title,i.category,i.keywords,g?.preparation.join(" ")].join(" "))) continue;
       const star = button(favorite ? "★" : "☆", () => {storage.set("fav:"+i.slug,!favorite);render();},"plain","Favorite "+i.title);
       star.setAttribute("aria-pressed", Boolean(favorite));
-      const actions = box("flex wrap");
-      const card = box("card",box("flex",el("small",i.applicability_label+" · "+i.category),star),el("h2",i.title));
+      const card = box("card guide");
       if (g) {
         const index = storage.get(progressKey(i)) || 0;
-        if (index) actions.append(button("Prepare",()=>openGuide(i,0)));
-        card.append(el("p",(g.draft?"Draft · ":"")+g.steps.length+" steps · "+g.revision.slice(0,6)+(saved?" · Saved offline":""),"source"));
-        actions.append(button(index ? "Resume " + index : "Prepare",()=>openGuide(i,index),"primary"),
-          portable ? "" : button(saved?"Refresh offline":"Save offline",async e=>{
-            e.currentTarget.disabled = true;
-            try {await download(i);notify("Saved on this device.");}
-            catch (err) {notify(err.message);}
-            render();
-          }),link("PDF",versionedPath(i,i.pdf_url)));
+        const cover = el("img");
+        cover.loading = "lazy";
+        cover.onerror = () => {cover.hidden = true;};
+        if (navigator.onLine || saved) cover.src = imagePath(i, Math.max(0,index-1));
+        else cover.hidden = true;
+        cover.alt = "";
+        const open = button("",()=>openGuide(i,index),"primary");
+        const name = i.title.replace(/^remove and install (the |both )?/i,"");
+        open.append(cover,box("summary",el("strong",name),el("small",i.applicability_label+" · "+g.steps.length+" steps"+(g.draft?" · Draft":"")),
+          el("span",index?"Resume "+index:"Prepare","action")));
+        const actions = box("row-actions",star);
+        if (!portable) actions.append(button(saved?"Refresh offline":"Save offline",async e=>{
+          e.currentTarget.disabled = true;
+          try {await download(i);notify("Saved on this device.");}
+          catch (err) {notify(err.message);}
+          render();
+        },"save"));
+        actions.append(link("PDF",versionedPath(i,i.pdf_url),"pdf"));
+        card.append(open, actions);
+        if (index) card.append(button("Prepare",()=>openGuide(i,0),"plain prepare"));
       } else card.append(el("small",i.blocked?"Conflicting instructions · blocked":i.video_only?"New · video only":"Legacy · review pending"));
-      if (!i.blocked) actions.append(link("Stark video",i.video_url));
-      card.append(actions);
+      if (!i.blocked && !g) card.append(link("Stark video",i.video_url,"plain film"));
       results.append(card);
     }
-    count.textContent = results.childElementCount + (mode.value==="Torque Finder"?" torque entries":" guides");
+    count.textContent = results.childElementCount + (mode==="Torque Finder"?" torque entries":" guides");
     if (!results.childElementCount) results.append(el("p","No matches. Try another model, system or search term."));
   }
-  search.oninput = model.onchange = category.onchange = mode.onchange = render;
+  search.oninput = model.onchange = category.onchange = render;
   render();
 }
 function imagePath(item, n) {
@@ -252,10 +278,10 @@ function reader() {
   const n = g.steps.length;
   const header = el("header");
   const name = el("strong");
-  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":" · Independent reference")),active.title);
-  header.append(button("×",closeGuide,"plain","Close guide"), name, button("☰",menu,"plain","Guide contents"));
+  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":" · Independent reference")),step ? active.title.replace(/^remove and install (the |both )?/i,"") : active.title);
+  header.append(button("‹",closeGuide,"plain","Close guide"), name);
   const view=box("reader",header);
-  app.replaceChildren(view);
+  app.replaceChildren(masthead(menu,"Guide contents"),view);
   if (g.draft) {
     header.title = "Draft for visual review only";
   }
@@ -263,7 +289,7 @@ function reader() {
     app.className="prep";
     view.className="";
     view.append(box("detail",el("h1","Before you start"),el("p",g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Check your model and hardware against current Stark instructions.","notice"),...g.preparation.map(t=>el("p",t)),
-      button("Start · "+n+" steps",()=>jump(1),"primary")));
+      button("Start · "+n+" steps",()=>jump(1),"primary"),link("Stark video",active.video_url,"plain")));
     return;
   }
   storage.set(progressKey(active),step);
@@ -274,7 +300,8 @@ function reader() {
   const tick=button(storage.get(doneKey)?"✓ Done":"Mark done",()=>{
     storage.set(doneKey,!storage.get(doneKey));tick.textContent=storage.get(doneKey)?"✓ Done":"Mark done";
   },"plain");
-  const detail=box("detail",box("",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress)),el("h1",s.title));
+  const status=box("progress",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress));
+  const detail=box("detail",el("h1",s.title));
   if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
   if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
   if (s.torque_nm) detail.append(box("spec",el("span",s.component),el("strong",s.torque_nm+" Nm")),el("p",sourceText(s),"source"));
@@ -298,7 +325,7 @@ function reader() {
   if (step === n && g.checks.length) detail.append(el("h2","Final checks"),...g.checks.map(t=>el("p",t)));
   const foot=el("footer");
   foot.append(button("‹",()=>jump(step-1),"","Previous step"),button(step<n?"Next step   →":"Return to guides",()=>step<n?jump(step+1):closeGuide(),"primary"));
-  view.append(photoFor(active,step-1),detail,references,foot);
+  view.append(status,photoFor(active,step-1),detail,references,foot);
 }
 function route() {
   panel.close();

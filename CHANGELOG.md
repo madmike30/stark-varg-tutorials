@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Carry the dark garage design through Workshop, Saved, offline guides, torque lookup and reader dialogs. Include the local typeface and controls in offline storage.
 - Keep manual links and the safety disclaimer in normal reading order at narrow widths.
 - Rebuild the guide library with the approved dark garage layout, direct Workshop entry, real step previews and local fonts. The generated cover is illustrative only. Release wake lock on transitions to related guides.
 - Publish Workshop Mode and printable independent references from one reviewed collection. Keep source-only entries and superseded exports off Pages. Model selection, step progress, offline copies and optional screen wake lock are available in the reader.

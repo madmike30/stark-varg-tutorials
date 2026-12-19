@@ -3,8 +3,8 @@
   "short_name": "Workshop",
   "start_url": "./workshop.html",
   "display": "standalone",
-  "background_color": "#f8f6f0",
-  "theme_color": "#f8f6f0",
+  "background_color": "#0d0e10",
+  "theme_color": "#0d0e10",
   "icons": [
     {
       "src": "assets/workshop.svg",

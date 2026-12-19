@@ -10,6 +10,18 @@ from build_workshop import build, workshop
 
 
 class WorkshopTests(unittest.TestCase):
+    def test_workshop_theme_is_available_offline(self):
+        import re
+        css = (ROOT / "assets/workshop.css").read_text(encoding="utf8")
+        worker = (ROOT / "workshop-sw.js").read_text(encoding="utf8")
+        manifest = json.loads((ROOT / "workshop.webmanifest").read_text(encoding="utf8"))
+        self.assertEqual(manifest["theme_color"], "#0d0e10")
+        resources = re.findall(r"url\((garage/[^)]+)\)", css)
+        self.assertIn("garage/tomorrow.ttf", resources)
+        for resource in resources:
+            self.assertTrue((ROOT / "assets" / resource).is_file())
+            self.assertIn('"assets/' + resource + '"', worker)
+
     def setUp(self):
         target = TemporaryDirectory()
         self.addCleanup(target.cleanup)

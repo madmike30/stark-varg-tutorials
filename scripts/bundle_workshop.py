@@ -22,6 +22,10 @@ def bundle(directory, output):
         files[item["pdf_url"]] = base64.b64encode(pdf.read_bytes()).decode()
     data = json.dumps(dict(tutorials=items, files=files), separators=(",", ":")).replace("<", "\\u003c")
     css = (ROOT / "assets/workshop.css").read_text(encoding="utf8")
+    for name, mime in (("tomorrow.ttf", "font/ttf"), ("search.svg", "image/svg+xml"),
+                       ("file-text.svg", "image/svg+xml"), ("menu.svg", "image/svg+xml")):
+        encoded = base64.b64encode((ROOT / "assets/garage" / name).read_bytes()).decode()
+        css = css.replace(f"url(garage/{name})", f"url(data:{mime};base64,{encoded})")
     js = (ROOT / "assets/workshop.js").read_text(encoding="utf8")
     html = (ROOT / "workshop.html").read_text(encoding="utf8")
     html = html.replace('<link rel="manifest" href="workshop.webmanifest">', "")
