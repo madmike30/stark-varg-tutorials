@@ -303,6 +303,7 @@ function reader() {
 function route() {
   panel.close();
   const q=params();
+  if (active && active.slug !== q.get("guide")) release();
   active=catalog.find(i=>i.slug===q.get("guide") && i.guide);
   step=Number(q.get("step"));
   app.className="";

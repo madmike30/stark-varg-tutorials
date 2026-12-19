@@ -1,70 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Stark Varg Tutorial Library</title>
-    <meta name="theme-color" content="#f1eee8" />
-    <meta
-      name="description"
-      content="Garage-friendly Stark VARG PDF tutorials organized from the official Stark Future playlists."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/site.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="topbar">
-        <a class="brandmark" href="#top">Stark Varg Tutorials</a>
-        <nav class="topnav" aria-label="Primary">
-          <a href="#library">Library</a>
-          <a href="workshop.html">Workshop</a>
-          <a href="#source">Sources</a>
-          <a href="#disclaimer">Disclaimer</a>
-        </nav>
-      </header>
-
-      <main id="top">
-        <section class="hero">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">Tutorials & Technical</p>
-            <h1>Stark VARG guides for the garage.</h1>
-            <p class="hero-text">
-              Independent guides based on Stark Future videos and service documents,
-              rewritten into fast-scanning PDFs with screenshots, torque callouts, and direct links.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#library">Browse Tutorials</a>
-              <a class="button button-secondary" href="#source">View Source Links</a>
-            </div>
-          </div>
-
-          <div class="hero-panel reveal">
-            <div class="hero-stat">
-              <span class="stat-label">Applies to MX</span>
-              <strong id="mx-original-count">0</strong>
-            </div>
-            <div class="hero-stat">
-              <span class="stat-label">Applies to MX 1.2</span>
-              <strong id="mx12-count">0</strong>
-            </div>
-            <div class="hero-stat">
-              <span class="stat-label">Applies to EX</span>
-              <strong id="ex-count">0</strong>
-            </div>
-            <div class="hero-stat">
-              <span class="stat-label">Ready PDFs</span>
-              <strong id="total-count">0</strong>
-            </div>
-          </div>
-        </section>
-
-        <section class="info-grid reveal" id="source">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d0f">
+  <meta name="description" content="Independent Stark VARG workshop guides, step photos, torque references and printable PDFs for MX, MX 1.2 and EX.">
+  <title>Stark VARG Workshop | Illustrated guides</title>
+  <link rel="preload" href="assets/garage/tomorrow.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=garage">
+  <script defer src="assets/site.js?v=garage"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Stark VARG Workshop home"><b>VARG</b> <em>/</em> Workshop</a>
+      <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><img src="assets/garage/menu.svg" alt=""></button>
+      <nav id="nav">
+        <a href="#library">Guides</a>
+        <a href="workshop.html?view=Torque+Finder&amp;model=All+models">Torque Finder</a>
+        <a href="workshop.html?view=Favorites&amp;model=All+models">Saved</a>
+        <a href="workshop.html">Workshop Mode</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" hidden>
+      <img src="assets/garage/rear-wheel.png" alt="" fetchpriority="high" width="1924" height="818">
+      <div class="wrap">
+        <p id="featured-info"></p>
+        <h1>Rear wheel</h1>
+        <a id="open">Open guide <img src="assets/garage/arrow-up-right.svg" alt=""></a>
+      </div>
+    </section>
+    <section class="wrap" id="library">
+      <h2>Find a guide</h2>
+      <input id="search-input" type="search" placeholder="Search guides, parts or tools" aria-label="Search guides, parts or tools">
+      <div class="filters" role="group" aria-label="Bike model">
+        <button data-filter="all" aria-pressed="true">All models</button>
+        <button data-filter="MX" aria-pressed="false">MX</button>
+        <button data-filter="MX 1.2" aria-pressed="false">MX 1.2</button>
+        <button data-filter="EX" aria-pressed="false">EX</button>
+        <span id="results-count" role="status">Loading…</span>
+      </div>
+      <div id="tutorial-list"></div>
+      <noscript>Please enable JavaScript to browse the guides.</noscript>
+      <p class="note">Independent guides without physical testing. Match your bike and hardware to current Stark instructions before service. Replace older downloads.</p>
+    </section>
+  </main>
+  <footer class="wrap">
+    <section class="info-grid" id="source">
           <article class="info-block">
             <p class="block-kicker">Source Material</p>
             <h2>Built from Stark Future's official channels.</h2>
@@ -139,65 +123,16 @@
             </p>
           </article>
         </section>
-
-        <section class="library-section reveal" id="library">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow">PDF Library</p>
-              <h2>Find the right guide and get back to the bike.</h2>
-            </div>
-            <p class="section-copy">
-              Filter by model or search by part, system, or procedure. Open the PDF for the
-              workshop version, or jump back to the original Stark video when you want the full
-              visual reference.
-            </p>
-          </div>
-
-          <p class="section-copy">Independent guides based on Stark videos and manuals. No physical testing. Match the exact model and hardware and follow current manufacturer instructions. Unverified procedures are withheld. Replace older downloads with the current copies.</p>
-          <div class="toolbar">
-            <div class="filter-group" role="tablist" aria-label="Filter tutorials by model">
-              <button class="filter-chip is-active" data-filter="all" type="button" aria-pressed="true">All</button>
-              <button class="filter-chip" data-filter="MX" type="button" aria-pressed="false">MX</button>
-              <button class="filter-chip" data-filter="MX 1.2" type="button" aria-pressed="false">MX 1.2</button>
-              <button class="filter-chip" data-filter="EX" type="button" aria-pressed="false">EX</button>
-            </div>
-            <label class="search-wrap">
-              <span class="sr-only">Search tutorials</span>
-              <input
-                id="search-input"
-                type="search"
-                placeholder="Search part, system, or procedure"
-                autocomplete="off"
-              />
-            </label>
-          </div>
-
-          <div class="results-meta">
-            <p id="results-count">Loading tutorials...</p>
-          </div>
-
-          <div class="tutorial-list" id="tutorial-list" aria-live="polite"></div>
-        </section>
-      </main>
-
-      <footer class="footer">
-        <p>Static GitHub Pages library for Stark VARG PDF tutorials.</p>
-      </footer>
-    </div>
-
-    <template id="tutorial-row-template">
-      <article class="tutorial-row">
-        <div class="row-main">
-          <span class="model-pill"></span>
-          <h3></h3>
-        </div>
-        <div class="row-actions">
-          <a class="row-link row-link-primary" target="_blank" rel="noreferrer">Open PDF</a>
-          <a class="row-link" target="_blank" rel="noreferrer">Original Video</a>
-        </div>
-      </article>
-    </template>
-
-    <script src="assets/site.js?v=workshop1" defer></script>
-  </body>
+  </footer>
+  <template id="row">
+    <article>
+      <a class="reader-link">
+        <img class="thumb" alt="" loading="lazy">
+        <div><h3></h3><small></small></div>
+      </a>
+      <a class="row-link-primary" target="_blank" rel="noreferrer"><img src="assets/garage/file-text.svg" alt="">PDF</a>
+      <a class="video" target="_blank" rel="noreferrer"><img src="assets/garage/youtube.svg" alt="">Video</a>
+    </article>
+  </template>
+</body>
 </html>

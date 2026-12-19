@@ -35,3 +35,15 @@ class PublicLibraryTests(unittest.TestCase):
                     text = page.extract_text()
                     self.assertIn("Independent reference", text)
                     self.assertNotIn("DRAFT", text)
+
+    def test_homepage_assets(self):
+        import re
+        html = (ROOT / "index.html").read_text(encoding="utf8")
+        self.assertIn('id="library"', html)
+        self.assertIn('id="tutorial-list"', html)
+        self.assertNotIn('videos/', html)
+        for asset in re.findall(r'(?:src|href)="(assets/[^"?]+)', html):
+            self.assertTrue((ROOT / asset).is_file(), asset)
+        script = (ROOT / "assets/site.js").read_text(encoding="utf8")
+        self.assertIn('fetch("data/library.json")', script)
+        self.assertNotIn("data/tutorials.json", script)
