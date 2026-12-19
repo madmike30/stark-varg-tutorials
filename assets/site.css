@@ -10,7 +10,7 @@ a:hover,button:hover{color:var(--gold)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 header,.hero{background:#08090a;border-bottom:1px solid var(--line)}
 header{position:relative;z-index:2}
-.bar,nav,.brand,#open,.filters,article,.reader-link,.row-link-primary,.video,h2{display:flex;align-items:center}
+.bar,nav,.brand,#open,.filters,#tutorial-list>article,.reader-link,.row-link-primary,.video,h2{display:flex;align-items:center}
 .bar,.filters{justify-content:space-between}
 .bar{height:78px}
 .brand,nav,.hero .wrap,h2,.filters button,h3,small,#tutorial-list>button{font:var(--display);text-transform:uppercase}
@@ -35,14 +35,14 @@ input::placeholder{color:#c6c6c4}
 .filters button{height:58px;font-size:16px;border-bottom:3px solid transparent}
 .filters button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
 #results-count{margin-left:auto;color:#bbb}
-article{border-bottom:1px solid var(--line);padding:18px 0;gap:12px}
+#tutorial-list>article{border-bottom:1px solid var(--line);padding:18px 0;gap:12px}
 .reader-link{flex:1;gap:clamp(16px,2.5vw,44px)}
 .thumb{object-fit:cover;width:clamp(140px,16vw,232px);aspect-ratio:1.9;border-radius:5px}
 .reader-link div{display:flex;flex:1;align-items:center;justify-content:space-between;gap:14px}
 h3{font-size:clamp(19px,2vw,32px);line-height:1.12;margin:0;letter-spacing:0}
 small{white-space:pre;color:#c7c7c7;font-size:14px;min-width:210px}
 .row-link-primary,.video{border-left:1px solid var(--line);padding:0 16px;min-height:48px;gap:10px;font-size:14px}
-article img:not(.thumb),#menu img{filter:invert(1)}
+#tutorial-list>article img:not(.thumb),#menu img{filter:invert(1)}
 #tutorial-list>button{color:var(--gold);margin:24px 0}
 .note,footer p{color:#b7b7b7;max-width:78ch}
 .note{margin:40px 0 24px}
@@ -80,12 +80,12 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line)}
  .filters{margin-top:6px;gap:0;justify-content:space-between}
  .filters button{font-size:clamp(12px,3.6vw,16px);min-width:42px;height:50px}
  #results-count{position:absolute;clip-path:inset(50%)}
- article{gap:4px;padding:14px 0}
+ #tutorial-list>article{gap:4px;padding:14px 0}
  .thumb{width:24vw;aspect-ratio:1.15}
  .reader-link{gap:12px}
  h3{font-size:clamp(14px,4vw,19px)}
  small{font:italic 600 12px/1.45 Arial,sans-serif;white-space:normal;min-width:0}
  .video,.row-link-primary{flex-direction:column;justify-content:center;font-size:10px;gap:3px;padding:0;min-width:44px}
- article img:not(.thumb){width:18px}
+ #tutorial-list>article img:not(.thumb){width:18px}
  .note,footer{font-size:14px}
 }

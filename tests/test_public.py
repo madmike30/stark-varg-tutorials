@@ -42,6 +42,8 @@ class PublicLibraryTests(unittest.TestCase):
         self.assertIn('id="library"', html)
         self.assertIn('id="tutorial-list"', html)
         self.assertNotIn('videos/', html)
+        css = (ROOT / "assets/site.css").read_text(encoding="utf8")
+        self.assertNotRegex(css, r"(?m)(?:^|,)article[,{]")
         for asset in re.findall(r'(?:src|href)="(assets/[^"?]+)', html):
             self.assertTrue((ROOT / asset).is_file(), asset)
         script = (ROOT / "assets/site.js").read_text(encoding="utf8")
