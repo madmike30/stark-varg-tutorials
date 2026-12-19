@@ -401,5 +401,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Bottom beam caption and owner bottom setting give 30 versus the replacement listing at 45. Match length and location and resolve grease versus threadlocker placement. Shock loading still differs.",
-  "review_moment": "https://www.youtube.com/watch?v=n6UB5h2uEY4&t=345s"
+  "review_moment": "https://www.youtube.com/watch?v=n6UB5h2uEY4&t=345s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      765
+    ]
+  }
 }

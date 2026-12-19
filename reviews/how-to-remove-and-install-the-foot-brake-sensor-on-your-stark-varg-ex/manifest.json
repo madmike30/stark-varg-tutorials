@@ -205,5 +205,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Foot brake switch is integrated in the hydraulic fitting. Seal stack, specific union setting, bleeding and validation are missing. Hand brake bolt values cannot be reused.",
-  "review_moment": "https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=155s"
+  "review_moment": "https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=155s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      355.04
+    ]
+  }
 }

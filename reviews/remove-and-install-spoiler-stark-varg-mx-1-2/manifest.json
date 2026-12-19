@@ -120,5 +120,13 @@
   ],
   "legacy_blocked": true,
   "publication_blocked": true,
-  "block_reason": "MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly."
+  "block_reason": "MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly.",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      160
+    ]
+  }
 }

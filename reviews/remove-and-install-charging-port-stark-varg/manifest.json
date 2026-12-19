@@ -340,5 +340,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Separate charge port only. Conversion kit integrates the port. The pictured battery connector order differs from the sheet on removal and installation. SMX1-CB-CP-KT is for original MX Gen 1 with black inverter lid only.",
-  "review_moment": "https://www.youtube.com/watch?v=2auwe312ncs&t=118s"
+  "review_moment": "https://www.youtube.com/watch?v=2auwe312ncs&t=118s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      136
+    ]
+  }
 }

@@ -227,5 +227,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Film and MX 1.2 p. 64 give 2 for side screws. Sheet gives 5. The 2 listing applies only to V1 without silent blocks. Verify the carrier and electrical isolation. The product fitment is original MX only and cannot validate MX 1.2.",
-  "review_moment": "https://www.youtube.com/watch?v=QmTcjvOdRrY&t=212s"
+  "review_moment": "https://www.youtube.com/watch?v=QmTcjvOdRrY&t=212s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      477.6
+    ]
+  }
 }

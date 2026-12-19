@@ -401,5 +401,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "The subframe is moved after releasing radiator mounts in the film. The sheet requires coolant draining and electrical disconnections. Variant, isolation and load path are unsettled.",
-  "review_moment": "https://www.youtube.com/watch?v=BqxuHpaQHlE&t=280s"
+  "review_moment": "https://www.youtube.com/watch?v=BqxuHpaQHlE&t=280s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      804
+    ]
+  }
 }

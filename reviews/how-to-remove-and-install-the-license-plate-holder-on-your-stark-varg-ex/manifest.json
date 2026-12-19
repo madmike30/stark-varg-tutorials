@@ -176,5 +176,13 @@
     "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."
   ],
   "scope_limit": "EX component identification only.",
-  "remaining_hold": "Match the four long kit bolts to the actual variant before installation. The two rear-end screws are a different joint. Do not transfer a standard lower fender setting."
+  "remaining_hold": "Match the four long kit bolts to the actual variant before installation. The two rear-end screws are a different joint. Do not transfer a standard lower fender setting.",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      529
+    ]
+  }
 }

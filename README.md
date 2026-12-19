@@ -40,7 +40,7 @@ By using this repository, you accept full responsibility for any maintenance, in
 
 ## Workshop review
 
-[Publication decisions for the 82 previously withheld recordings](PUBLICATION_REVIEW.md) identify the exact task boundaries and outstanding blockers. The public library now has 36 independent references. Four cover inventory only. Three cover work on detached assemblies. These do not establish assembly, road readiness or safe vehicle access. Previously downloaded legacy bundles remain superseded.
+[Publication decisions for the 82 previously withheld recordings](PUBLICATION_REVIEW.md) identify the exact task boundaries and outstanding blockers. The public library now has 38 independent references. Four cover inventory only. Three cover work on detached assemblies. These do not establish assembly, road readiness or safe vehicle access. Previously downloaded legacy bundles remain superseded.
 
 Only manufacturer manual settings with an applicable model tag are eligible for Torque Finder. The four EX tasks with catalog-only settings must match the reviewed joint, OEM listing, SKU, model and value in the publication check. They show the source directly on the relevant step and are excluded from Torque Finder. Public assets live under guides/. Standalone previews under tmp/ are for editorial use only.
 

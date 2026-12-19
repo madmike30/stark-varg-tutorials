@@ -417,5 +417,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "The reassembly text says disconnect the controls immediately before the powered check. The film does not establish the missing control and isolation sequence.",
-  "review_moment": "https://www.youtube.com/watch?v=gTeNcdEYqp4&t=140s"
+  "review_moment": "https://www.youtube.com/watch?v=gTeNcdEYqp4&t=140s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      232
+    ]
+  }
 }

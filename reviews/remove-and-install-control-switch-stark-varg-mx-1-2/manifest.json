@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "remove-and-install-control-switch-stark-varg-mx-1-2",
-  "title": "DRAFT - Control switch - Stark VARG MX 1.2",
+  "title": "Replace the control switch with connectors exposed - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=eYEhCEVRSfY",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -20,42 +19,26 @@
   ],
   "frames": [
     {
-      "name": "step_01_release-the-number-plate",
-      "timestamp": 21.0,
-      "title": "Release the number plate",
-      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
-      "section": "Remove",
-      "reviewed": true,
-      "related": [
-        {
-          "title": "Remove and Install Front Number Plate",
-          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
-        }
-      ]
-    },
-    {
-      "name": "step_02_expose-the-connectors",
-      "timestamp": 41.0,
-      "title": "Expose the connectors",
-      "body": "Release the phone, remove the foam and unclip the protective cover. Record the wiring layout.",
-      "section": "Remove",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_disconnect-the-switch",
+      "name": "step_01_disconnect-the-switch",
       "timestamp": 47.2,
       "title": "Disconnect the switch",
       "body": "Release the switch connector by its housing. Lift the rubber guide out of the center opening.",
-      "section": "Remove",
-      "reviewed": true
+      "section": "Removal",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX 1.2 switch SMX1-HB-SW-80",
+          "url": "https://starkfuture.com/parts-and-accessories/product/varg-mx-1-2-control-switch"
+        }
+      ],
+      "reference_view": true
     },
     {
-      "name": "step_04_free-the-switch",
+      "name": "step_02_free-the-switch",
       "timestamp": 65.0,
       "title": "Free the switch",
       "body": "Support the switch beside the grip, undo the clamp bolt and lift the housing clear.",
-      "section": "Remove",
+      "section": "Removal",
       "reviewed": true,
       "related": [
         {
@@ -65,76 +48,76 @@
       ]
     },
     {
-      "name": "step_05_withdraw-the-lead",
+      "name": "step_03_withdraw-the-lead",
       "timestamp": 68.0,
       "title": "Withdraw the lead",
       "body": "Guide the plug through the bar without dragging the pins against the opening.",
-      "section": "Remove",
-      "reviewed": true
+      "section": "Removal",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.43,
+        "y": 0.52,
+        "label": "Lead exit"
+      }
     },
     {
-      "name": "step_06_thread-the-new-lead",
+      "name": "step_04_thread-the-new-lead",
       "timestamp": 81.0,
       "title": "Thread the new lead",
       "body": "Feed the connector into the opening beside the grip. Guide it out at the center without twisting the wire.",
-      "section": "Install",
-      "reviewed": true
+      "section": "Installation",
+      "reviewed": true,
+      "annotation": {
+        "x": 0.51,
+        "y": 0.47,
+        "label": "Lead entry"
+      }
     },
     {
-      "name": "step_07_mount-the-switch",
+      "name": "step_05_mount-the-switch",
       "timestamp": 108.0,
       "title": "Mount the switch",
       "body": "Seat the switch beside the grip with the wire clear. Tighten its bolt to **2.5 Nm**.",
-      "section": "Install",
+      "section": "Installation",
       "reviewed": true,
       "component": "Control switch bolt",
       "torque_nm": 2.5,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 62"
+      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 62",
+      "annotation": {
+        "x": 0.6,
+        "y": 0.57,
+        "label": "Switch clamp"
+      }
     },
     {
-      "name": "step_08_protect-the-lead",
+      "name": "step_06_protect-the-lead",
       "timestamp": 125.8,
       "title": "Protect the lead",
-      "body": "Seat the rubber guide fully in the center aperture. Reconnect the switch and check the latch.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_protect-the-connectors",
-      "timestamp": 130.0,
-      "title": "Protect the connectors",
-      "body": "Check every latch. Clip the cover back in place, seat the foam and lock the phone in the dock.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_refit-the-number-plate",
-      "timestamp": 163.0,
-      "title": "Refit the number plate",
-      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
-      "section": "Install",
+      "body": "Seat the rubber guide fully in the center opening. Reconnect the switch by its housing and check that the latch holds.",
+      "section": "Installation",
       "reviewed": true,
-      "related": [
-        {
-          "title": "Remove and Install Front Number Plate",
-          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
-        }
-      ]
+      "reference_view": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "1a22ac235a2f4ef01fa41073aa4c12c5b7617646e4ffe4f4cd7233371c026846",
   "preparation": [
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Review only. The MX 1.2 plate specification differs between sources. Identify the fixing before work and stop if its setting cannot be confirmed.",
-    "Use MX 1.2 switch SMX1-HB-SW-80 only. This lead passes through the handlebar."
+    "MX 1.2 only. Support the bike securely, switch it off and disconnect the charger. Use protective equipment and a low-range torque wrench.",
+    "Start with the number plate, phone, foam and connector cover already removed. Keep the brake hose supported. Record the lead routing before unplugging.",
+    "Match switch SMX1-HB-SW-80 and the internal handlebar route. Stop if either differs. This task ends before access parts are refitted."
   ],
   "critical_checks": [
-    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
-    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding.",
-    "Verify each switch input while stationary."
-  ]
+    "Check the lead for damage, pinching or tension through full steering travel. Confirm the switch is secure and all connectors are latched.",
+    "Keep power off until the cover, foam, phone, hose guides and plate are correctly restored under a verified procedure. Do not ride with access parts missing.",
+    "After full assembly, check phone connection and each switch input while stationary. Do not ride if any control fails."
+  ],
+  "editorial_review": "Independent evidence and image review for this task only. No physical testing or manufacturer endorsement.",
+  "excluded_parent": {
+    "publication_blocked": true,
+    "block_reason": "Front number plate bolt conflicts between the MX 1.2 manual and the film and service sheet. Plate removal and refitting remain withheld.",
+    "record": "https://github.com/madmike30/stark-varg-tutorials/blob/2bbc64a/reviews/remove-and-install-control-switch-stark-varg-mx-1-2/manifest.json"
+  },
+  "excluded_procedure": "Front number plate bolt conflicts between the MX 1.2 manual and the film and service sheet. Plate removal and refitting remain withheld."
 }

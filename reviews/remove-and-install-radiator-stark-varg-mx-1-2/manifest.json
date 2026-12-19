@@ -443,5 +443,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Return hose supports Gen 2. Film moves the radiator in place. Sheet removes the subframe. Confirm safe access, harness clearance and powered bleed.",
-  "review_moment": "https://www.youtube.com/watch?v=NoN5L__G2m8&t=454s"
+  "review_moment": "https://www.youtube.com/watch?v=NoN5L__G2m8&t=454s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      939
+    ]
+  }
 }

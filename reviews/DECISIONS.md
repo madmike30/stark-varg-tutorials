@@ -30,6 +30,10 @@ Linked intake records — [MX 1.2 Remove and Install Rear Shock](https://github.
 
 ## 3. Spoiler side bolts · red panels
 
+**Owner correction, 2026-12-19.** The proposed 30 Nm applies to recurring references to the red-panel joint variously shown as 40 or 20. This is a single cross-recording correction for review, pending corroboration. It does not identify the lower beam, VCU, skid plate or fender tab fasteners. Keep this joint out of published torque search.
+
+Compare the MX 1.2 right side [lower mount at 05:45](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=345s) with the [red panel at 12:34](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=754s), and the left [lower mount at 06:28](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=388s) with the [red panel at 12:45](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=765s). The lower joint is exposed with the panel removed. Its [M10x35 listing](https://starkfuture.com/parts-and-accessories/product/m10x35-side-plate-to-bottom-beam-bolt) has a separate conflict with the table.
+
 **Medium confidence.** 20 Nm fits the spoiler fixing better than 40. Two sources name the spoiler joint, while the overlay does not distinguish a nearby structural fixing. The threaded destination must match before that distinction is usable. The 30 Nm entry on [MX 1.2 p. 64](https://assets.starkfuture.com/technical-documents/Stark_VARG_MX_1_2_Owners_Manual_ENG_2025-08_Rev_2.pdf#page=64) is the lower structural side plate bolt. It cannot resolve the original MX spoiler conflict.
 
 **Decision** — Hold this procedure
@@ -53,6 +57,8 @@ Which clamp and bolt revision is fitted? Distinguish this handlebar joint from t
 Linked intake records — [MX 1.2 Remove and Install Front Brake](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-front-brake-stark-varg-mx-1-2/manifest.json) · [MX Remove and Install Front Brake Assembly](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-front-brake-assembly-stark-varg/manifest.json) · [MX Remove and Install Hand Brake Master Cylinder](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-hand-brake-master-cylinder-stark-varg/manifest.json) · [MX Remove and Install Handlebar](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-handlebar-stark-varg/manifest.json) · [MX 1.2 Remove and Install Front Brake Master Cylinder](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2/manifest.json) · [MX 1.2 Remove and Install Handlebar](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-handlebar-stark-varg-mx-1-2/manifest.json) · [MX 1.2 Remove and Install Rear Hand Brake](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-rear-hand-brake-stark-varg-mx-1-2/manifest.json) · [EX How to remove and install the Hand Rear Brake Sensor](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex/manifest.json)
 
 ## 5. Front number plate bolt
+
+The [MX 1.2 switch](../guides/remove-and-install-control-switch-stark-varg-mx-1-2/tutorial.md) starts with connectors exposed and stops before access restoration. The [stock switch](https://starkfuture.com/parts-and-accessories/product/varg-mx-1-2-control-switch) excludes EX, SM and original MX.
 
 **High confidence.** 8 Nm is more likely for the filmed plate mounting. The procedure and footage identify the same upper fixing. The owner table still assigns 5 to a front plate bolt on this model. The EX mask provides no cross-check.
 
@@ -533,6 +539,8 @@ What is the foot circuit union SKU, seal arrangement and verified closure proced
 Linked intake records — [MX 1.2 Remove and Install Rear Brake Master Cylinder](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2/manifest.json) · [MX 1.2 Remove and Install Footbrake](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/remove-and-install-footbrake-stark-varg-mx-1-2/manifest.json) · [EX How to remove and install the Foot Brake Sensor](https://github.com/madmike30/stark-varg-tutorials/blob/f0f5a72/reviews/how-to-remove-and-install-the-foot-brake-sensor-on-your-stark-varg-ex/manifest.json)
 
 ## 45. Foot brake bracket and stop
+
+The [closed-circuit MX 1.2 task](../guides/remove-and-install-footbrake-stark-varg-mx-1-2/tutorial.md) covers the master cylinder mounts and pedal link only. [02.027.01 pp. 3–4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=3) separates these from the frame bracket and stop. The full conversion remains withheld.
 
 **Low confidence.** Do not extend the cylinder mount setting to the stop or bracket. Matching numbers can occur on different fasteners. The caption and tool location identify different operations, and the sheet only covers the named mounts.
 

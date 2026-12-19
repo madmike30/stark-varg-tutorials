@@ -476,5 +476,13 @@
   ],
   "publication_blocked": true,
   "block_reason": "Film tightens the upper battery shaft before the front mounting bolts. Sheet puts front bolts first. Equal torque does not validate the order. Isolation proof is also missing.",
-  "review_moment": "https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s"
+  "review_moment": "https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s",
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      238
+    ]
+  }
 }

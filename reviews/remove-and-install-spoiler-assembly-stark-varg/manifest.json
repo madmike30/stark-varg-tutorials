@@ -166,5 +166,13 @@
   "critical_checks": [
     "Check that the seat and side panels are seated, all seven fasteners are secure and no wiring is trapped."
   ],
-  "legacy_blocked": true
+  "legacy_blocked": true,
+  "side_bolt_review": {
+    "decision": "../DECISIONS.md#3-spoiler-side-bolts--red-panels",
+    "owner_proposal_nm": 30,
+    "status": "Unverified. Hold the red panel joint. Confirm joint identity before applying the correction. Preserve original source values as evidence.",
+    "candidate_timestamps": [
+      45
+    ]
+  }
 }

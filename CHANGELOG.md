@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 - MX 1.2 switch and closed brake circuit
+- Add two six-step tasks with source images, torque references and final checks. The switch requires exposed connectors. The foot brake cylinder stays connected to its hose and the wheel must already be off. Neither task covers restoring access.
+- Distinguish red spoiler panel bolts from structural beam mounts in the source decisions. Keep the conflicting settings out of Workshop.
+
 ## 2026-12-19 - Lower fender and hardware verification
 - Add the seven-step stock MX 1.2 lower rear fender refit with access already open. Keep the complete seat, spoiler and mud flap jobs withheld. Only the four fender bolts are covered.
 - Separate structural side plate settings from red panel fixings. Clarify the two EX carrier screw groups in the unpublished review.
