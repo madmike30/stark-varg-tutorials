@@ -6,6 +6,8 @@ The loaded shock tightening order and support points are not demonstrated consis
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Rear fender access
 
 ![Rear fender access](assets/screenshots/step_01.jpg)
@@ -14,9 +16,7 @@ The lower fender and its wiring occupy the access path beneath the rear bodywork
 
 Partial view. The full action is not visible.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
-
-[Stark video  00:48](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=48s)
+[Stark video  00:48  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=48s)
 
 ## 2. Unload the mounts
 
@@ -26,9 +26,9 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not show how to support the wheel and subframe independently while unloading the shock.
 
-[Stark video  01:00](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=60s)
+[Stark video  01:00  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=60s)
 
 ## 3. Lift the shock clear
 
@@ -38,9 +38,7 @@ With both mounts released, the shock comes out past the subframe. The subframe m
 
 Partial view. The full action is not visible.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
-
-[Stark video  01:17](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=77s)
+[Stark video  01:17  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=77s)
 
 ## 4. Locate the upper eye
 
@@ -48,21 +46,15 @@ Partial view. The full action is not visible.
 
 The top bolt locates the shock while the lower eye remains free to align with the rocker.
 
-Partial view. The full action is not visible.
-
-[Stark video  01:38](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=98s)
+[Stark video  01:38  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=98s)
 
 ## 5. Align the lower eye
 
 ![Align the lower eye](assets/screenshots/step_05.jpg)
 
-Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both.
+Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both. Shaft insertion is separate from final tightening under load.
 
-Partial view. The full action is not visible.
-
-**Unverified** — A bolt in place does not establish the final tightening condition.
-
-[Stark video  01:48](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=108s)
+[Stark video  01:48  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=108s)
 
 ## 6. Final mount retention
 
@@ -74,7 +66,7 @@ Partial view. The full action is not visible.
 
 **Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
 
-[Stark video  01:55](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=115s)
+[Stark video  01:55  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=115s)
 
 ## 7. Bodywork closure
 
@@ -84,8 +76,8 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
+**Unverified** — The red panel and rear center fixing specifications conflict across sources.
 
-[Stark video  02:15](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=135s)
+[Stark video  02:15  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=135s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

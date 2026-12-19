@@ -38,9 +38,7 @@ The small bleed hose follows a different route from the main coolant hoses. Note
 
 ![Identify the fan connector](assets/screenshots/step_04.jpg)
 
-The fan connector separates near the radiator. The lead must remain clear of the mounts and fan blades.
-
-**Unverified** — Electrical isolation must be established independently.
+The fan connector separates near the radiator. The lead must remain clear of the mounts and fan blades. Verified electrical isolation is required before handling connectors.
 
 [Stark video  04:24](https://www.youtube.com/watch?v=NoN5L__G2m8&t=264s)
 
@@ -70,8 +68,6 @@ Partial view. The full action is not visible.
 
 The radiator returns between the mounts. Watch the hose ends and fan lead for trapped or stretched sections.
 
-**Unverified** — Mounting and access sequence require the matching service procedure.
-
 [Stark video  06:25](https://www.youtube.com/watch?v=NoN5L__G2m8&t=385s)
 
 ## 8. Review hose and fan routing
@@ -86,11 +82,9 @@ The bleed hose, main clamps and pump strap return to position before the fan con
 
 ![Check the drain and refill](assets/screenshots/step_09.jpg)
 
-A fresh seal appears at the drain before coolant is added at the radiator.
+A fresh seal appears at the drain before coolant is added at the radiator. Verify the drain seal and the specified coolant before filling.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Confirm the drain closure and correct coolant for the exact system.
 
 [Stark video  11:14](https://www.youtube.com/watch?v=NoN5L__G2m8&t=674s)
 

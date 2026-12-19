@@ -6,17 +6,17 @@ The pivot hardware and loaded shock sequence remain unresolved.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Swingarm pivot clamp
 
 ![Swingarm pivot clamp](assets/screenshots/step_01.jpg)
 
 The clamp grips the swingarm axle at the left plate. The axle needs support independent of the plate.
 
-Partial view. The full action is not visible.
+**Unverified** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
-
-[Stark video  01:25](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=85s)
+[Stark video  01:25  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=85s)
 
 ## 2. Separate the plate
 
@@ -24,9 +24,7 @@ Partial view. The full action is not visible.
 
 The plate comes away after its mounting bolts are released. Resistance may indicate a retained fixing or a loaded mount.
 
-Partial view. The full action is not visible.
-
-[Stark video  01:43](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=103s)
+[Stark video  01:43  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=103s)
 
 ## 3. Locate the replacement
 
@@ -34,11 +32,9 @@ Partial view. The full action is not visible.
 
 The replacement sits against the mounting faces with its pivot opening aligned to the supported axle.
 
-Partial view. The full action is not visible.
+**Unverified** — Thread preparation for the replacement plate bolts is not established.
 
-**Unverified** — Thread treatment must be verified for each mounting point.
-
-[Stark video  01:53](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=113s)
+[Stark video  01:53  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=113s)
 
 ## 4. Upper mounting point
 
@@ -46,9 +42,7 @@ Partial view. The full action is not visible.
 
 The upper bolt seats the plate at the top of the assembly. Its position distinguishes it from the beam bolt.
 
-Partial view. The full action is not visible.
-
-[Stark video  02:01](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=121s)
+[Stark video  02:01  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=121s)
 
 ## 5. Lower beam fixing
 
@@ -56,11 +50,9 @@ Partial view. The full action is not visible.
 
 The lower fastener joins the plate to the bottom beam.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
 
-[Stark video  02:08](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=128s)
+[Stark video  02:08  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=128s)
 
 ## 6. Pivot clamp closure
 
@@ -68,10 +60,8 @@ Partial view. The full action is not visible.
 
 The final clamp bolt grips the pivot axle separately from the plate mounts.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The original pivot clamp setting conflicts with the current replacement screw listing.
 
-[Stark video  02:13](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=133s)
+[Stark video  02:13  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=133s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

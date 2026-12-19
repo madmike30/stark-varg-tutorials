@@ -76,9 +76,7 @@ The wires return to their guides with slack at each stalk.
 
 ![Carrier return](assets/screenshots/step_08.jpg)
 
-The carrier supports both indicators after the leads are routed.
-
-**Unverified** — Carrier fasteners and independent left and right function checks remain unverified.
+The carrier supports both indicators after the leads are routed. Carrier retention and independent left and right indicator operation require separate checks.
 
 [Stark video  11:41](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=701s)
 

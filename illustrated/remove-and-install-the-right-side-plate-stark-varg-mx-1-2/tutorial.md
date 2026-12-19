@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The side, center and front fixings hold the outer assembly above the rear fender.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
-
 [Stark video  01:16](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=76s)
 
 ## 2. Shock and peg access
@@ -22,7 +20,7 @@ The side, center and front fixings hold the outer assembly above the rear fender
 
 With the fender clear, the film removes the shock before the foot peg is released.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not establish how to unload the shock before removing its shafts.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=169s)
 
@@ -44,7 +42,7 @@ Partial view. The full action is not visible.
 
 The right plate separates after the outer and inner case fasteners are released.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The load path through the frame and swingarm while the plate is off remains unverified.
 
 [Stark video  04:50](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=290s)
 
@@ -54,7 +52,7 @@ The right plate separates after the outer and inner case fasteners are released.
 
 The right plate aligns against the case after the insert is prepared.
 
-**Unverified** — Grease and threadlocker locations require separate confirmation.
+**Unverified** — The film does not clearly separate the greased surfaces from the threads receiving locking compound.
 
 [Stark video  05:08](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=308s)
 
@@ -84,7 +82,7 @@ The lower bolt joins the plate to the beam below the motor mounting point.
 
 The outer case fastener sits apart from the inner bolt and lower beam.
 
-**Unverified** — Confirm the exact fastener and thread preparation before any tightening.
+**Unverified** — The plate table does not identify the outer motor case bolt setting.
 
 [Stark video  07:04](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=424s)
 
@@ -106,7 +104,7 @@ Partial view. The full action is not visible.
 
 The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
+**Unverified** — The panel and rear center fixing settings conflict across sources. The lower beam is a separate joint.
 
 [Stark video  12:34](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=754s)
 

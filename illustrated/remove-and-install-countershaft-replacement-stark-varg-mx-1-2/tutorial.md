@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the oil drain](assets/screenshots/step_01.jpg)
 
-The skid plate is clear and a collection vessel sits below the motor drain. The cover is still fitted.
-
-**Unverified** — Internal motor work needs qualified service and verified isolation before access.
+The skid plate is clear and a collection vessel sits below the motor drain. The cover is still fitted. Motor work requires qualified service and verified electrical isolation.
 
 [Stark video  01:15](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=75s)
 
@@ -30,7 +28,7 @@ The right motor cover and gasket separate from the case. Note the different fast
 
 The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.
 
-**Unverified** — The holding fixture and safe release sequence require a matching procedure.
+**Unverified** — The fixture engagement and release order are not established for the fitted shaft.
 
 [Stark video  03:24](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=204s)
 
@@ -46,11 +44,9 @@ The film withdraws the main shaft before showing the countershaft retention hard
 
 ![Trace the bearing stack](assets/screenshots/step_05.jpg)
 
-The shaft and bearing come out of the housing. The spacer, seal and roller bearing occupy different seats.
+The shaft and bearing come out of the housing. The spacer, seal and roller bearing occupy different seats. Identify the kit and compare the bearing stack with its parts drawing.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The replacement kit may differ from the original assembly. Verify the parts drawing.
 
 [Stark video  05:54](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=354s)
 
@@ -86,7 +82,7 @@ The retainer and gear are visible after the shaft is seated. The nut seen during
 
 Partial view. The full action is not visible.
 
-**Unverified** — A welded replacement is possible but unconfirmed. Do not omit a fixing on that assumption.
+**Unverified** — The film does not identify the shaft revision. Do not assume the replacement omits the nut.
 
 [Stark video  11:30](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=690s)
 
@@ -98,7 +94,7 @@ The shaft seal, O-ring and spacer precede the sprocket and washer in the film.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Seal orientation, washer direction and locking requirements must match the exact kit.
+**Unverified** — Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit.
 
 [Stark video  13:03](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=783s)
 
@@ -106,9 +102,7 @@ Partial view. The full action is not visible.
 
 ![Review closure and oil service](assets/screenshots/step_10.jpg)
 
-A fresh gasket appears before the right cover returns. The drain, oil refill and skid plate follow.
-
-**Unverified** — Oil service documentation does not verify the internal assembly. A qualified inspection is still required.
+A fresh gasket appears before the right cover returns. The drain, oil refill and skid plate follow. Oil service alone cannot verify the internal assembly. A qualified inspection is required.
 
 [Stark video  15:18](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=918s)
 

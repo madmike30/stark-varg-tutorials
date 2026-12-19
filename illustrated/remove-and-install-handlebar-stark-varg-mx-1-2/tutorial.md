@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Connector access](assets/screenshots/step_01.jpg)
 
-The phone, foam and protective cover lift away to expose the connectors.
-
-**Unverified** — The front plate access fixing remains disputed.
+The phone, foam and protective cover lift away to expose the connectors. Access requires the front plate to be clear.
 
 [Stark video  00:40](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=40s)
 
@@ -28,9 +26,9 @@ The switch lead runs through the handlebar to the center guide.
 
 ![Throttle splitter](assets/screenshots/step_03.jpg)
 
-The lead runs below the bar clamp. The splitter is released before the throttle assembly comes off the bar.
+The lead runs below the bar clamp. The splitter is released before the throttle assembly comes off the bar. The hand obscures the release point.
 
-**Unverified** — The hand obscures the release point. The clip and holder specifications cannot be interchanged.
+Partial view. The full action is not visible.
 
 [Stark video  01:32](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=92s)
 
@@ -39,8 +37,6 @@ The lead runs below the bar clamp. The splitter is released before the throttle 
 ![Brake controls](assets/screenshots/step_04.jpg)
 
 The two master cylinders remain upright with their hoses attached as the clamps separate.
-
-**Unverified** — The clamp specifications conflict.
 
 [Stark video  03:05](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=185s)
 
@@ -58,7 +54,7 @@ The bar sits centrally on the lower clamps with wiring clear of the four dock bo
 
 The clamp arrows face forward on the filmed controls.
 
-**Unverified** — Both hand brake clamps require verified fastener settings.
+**Unverified** — The clamp specifications conflict for both hand brakes.
 
 [Stark video  06:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=394s)
 
@@ -68,7 +64,7 @@ The clamp arrows face forward on the filmed controls.
 
 The lead follows the silicone guide back to the splitter and retaining strap.
 
-**Unverified** — The holder and clip may use different fasteners.
+**Unverified** — The splitter holder has not been matched to the clip listed in the manual.
 
 [Stark video  07:24](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=444s)
 
@@ -86,7 +82,7 @@ The rubber guide seats in the center opening where the internal lead meets the c
 
 The lower tabs return to the fender with the hose in its guides.
 
-**Unverified** — The upper plate setting remains disputed. Steering, throttle return and brake function still require checks.
+**Unverified** — The service sheet and model table disagree on the upper plate fastener. Check steering, throttle return and both brakes before use.
 
 [Stark video  09:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=574s)
 

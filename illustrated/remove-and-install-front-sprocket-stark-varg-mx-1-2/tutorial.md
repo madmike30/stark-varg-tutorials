@@ -22,8 +22,6 @@ The guard lifts away after the two fasteners are released. Record each bolt’s 
 
 The center bolt and washer come away from the shaft. The washer has two faces and sits against the bushing.
 
-**Unverified** — Do not assume the filmed orientation applies to a replacement washer.
-
 [Stark video  01:04](https://www.youtube.com/watch?v=m_4MPSopNKg&t=64s)
 
 ## 3. Follow the sprocket off the shaft
@@ -41,8 +39,6 @@ The chain lifts clear as the sprocket slides off the splines. Note the side faci
 The chain rollers engage the replacement teeth and the sprocket seats on the splines. Compare its offset with the original.
 
 Partial view. The full action is not visible.
-
-**Unverified** — This recording does not establish EX gearing or chain adjustment.
 
 [Stark video  01:36](https://www.youtube.com/watch?v=m_4MPSopNKg&t=96s)
 
@@ -64,7 +60,7 @@ The washer sits between the bolt head and the sprocket assembly. The center fast
 
 Partial view. The full action is not visible.
 
-**Unverified** — The orientation and locking method need confirmation before tightening.
+**Unverified** — The footage does not identify which washer face belongs against the bushing.
 
 [Stark video  02:00](https://www.youtube.com/watch?v=m_4MPSopNKg&t=120s)
 
@@ -72,11 +68,9 @@ Partial view. The full action is not visible.
 
 ![Check guard clearance](assets/screenshots/step_07.jpg)
 
-The guard covers the sprocket again. Check the chain path against the inside of the cover.
+The guard covers the sprocket again. Check the chain path against the inside of the cover. Check both guard fixings, sealing and chain adjustment before use.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Verify both fasteners, sealing and the chain setup before use.
 
 [Stark video  03:28](https://www.youtube.com/watch?v=m_4MPSopNKg&t=208s)
 

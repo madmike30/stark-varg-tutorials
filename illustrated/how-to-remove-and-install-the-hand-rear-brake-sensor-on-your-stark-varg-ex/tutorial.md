@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 With the handguard and dock surround clear, the mask stays tethered by its wiring.
 
-**Unverified** — The number plate specification does not establish the mask fixing.
+**Unverified** — The headlamp mask fixing has no confirmed specification here.
 
 [Stark video  01:10](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=70s)
 
@@ -21,8 +21,6 @@ With the handguard and dock surround clear, the mask stays tethered by its wirin
 ![Switch location](assets/screenshots/step_02.jpg)
 
 The tool reaches beneath the rear hand lever housing.
-
-**Unverified** — The retaining screw identity is unconfirmed.
 
 [Stark video  01:38](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=98s)
 
@@ -50,7 +48,7 @@ The lead meets the socket group under the bar.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The selected socket is obscured. Pin assignment remains unverified.
+**Unverified** — The socket and pin assignment are unverified.
 
 [Stark video  02:57](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=177s)
 
@@ -70,7 +68,7 @@ The wire sits outside the clamp faces as the control returns to the grip.
 
 The lead lies beneath the lever pivot at the switch mount.
 
-**Unverified** — The small switch fixing needs its own specification.
+**Unverified** — The switch retaining screw and its setting are unconfirmed.
 
 [Stark video  03:18](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=198s)
 
@@ -78,9 +76,7 @@ The lead lies beneath the lever pivot at the switch mount.
 
 ![Guard clearance](assets/screenshots/step_08.jpg)
 
-The guard returns around the lever after the mask is seated.
-
-**Unverified** — Guard retention, full lever travel and brake light response require separate checks.
+The guard returns around the lever after the mask is seated. Verify guard retention, full lever travel and brake light response before use.
 
 [Stark video  05:02](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=302s)
 

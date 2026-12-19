@@ -6,17 +6,17 @@ Film tightens the upper battery shaft before the front mounting bolts. Sheet put
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Outer panels
 
 ![Outer panels](assets/screenshots/step_01.jpg)
 
 The front, rear center and side fixings hold the assembly over the battery.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
-[Stark video  00:30](https://www.youtube.com/watch?v=WtnSutMhIqE&t=30s)
+[Stark video  00:30  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=30s)
 
 ## 2. Carbon panel
 
@@ -28,7 +28,7 @@ Partial view. The full action is not visible.
 
 **Unverified** — Required VCU work is missing from the film.
 
-[Stark video  01:10](https://www.youtube.com/watch?v=WtnSutMhIqE&t=70s)
+[Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=70s)
 
 ## 3. Battery shafts
 
@@ -38,9 +38,9 @@ The lower and upper shafts are separate from the front mounting bolts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The source does not establish support points or the correct load during tightening.
+**Unverified** — The load support points for shaft removal are not established.
 
-[Stark video  02:06](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
+[Stark video  02:06  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
 
 ## 4. Battery support
 
@@ -50,9 +50,9 @@ The chassis lifts away while the battery remains on the stand.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The lift setup and skid plate transfer are incomplete.
+**Unverified** — The film omits skid plate transfer and the complete lift setup.
 
-[Stark video  02:30](https://www.youtube.com/watch?v=WtnSutMhIqE&t=150s)
+[Stark video  02:30  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=150s)
 
 ## 5. Mount alignment
 
@@ -62,9 +62,7 @@ The returning chassis has to line up with the battery mounting holes.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film obscures shaft insertion.
-
-[Stark video  02:46](https://www.youtube.com/watch?v=WtnSutMhIqE&t=166s)
+[Stark video  02:46  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=166s)
 
 ## 6. Upper and front mounts
 
@@ -74,9 +72,9 @@ The upper shaft appears before the front bolts in the filmed tightening sequence
 
 Partial view. The full action is not visible.
 
-**Unverified** — The service document specifies a different order.
+**Unverified** — The service sheet places the front mount before the upper shaft. The film reverses that order.
 
-[Stark video  03:10](https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s)
+[Stark video  03:10  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s)
 
 ## 7. Carbon panel refit
 
@@ -84,11 +82,9 @@ Partial view. The full action is not visible.
 
 The panel returns over the mounts.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
 
-[Stark video  03:34](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
+[Stark video  03:34  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
 
 ## 8. Panel closure
 
@@ -96,10 +92,8 @@ Partial view. The full action is not visible.
 
 The lower corners of the outer bodywork are secured separately from the seat base.
 
-Partial view. The full action is not visible.
-
 **Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Electrical handover is missing.
 
-[Stark video  03:58](https://www.youtube.com/watch?v=WtnSutMhIqE&t=238s)
+[Stark video  03:58  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=238s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

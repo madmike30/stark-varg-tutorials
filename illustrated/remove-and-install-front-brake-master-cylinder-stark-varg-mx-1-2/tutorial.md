@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Drain setup](assets/screenshots/step_01.jpg)
 
-The collection line attaches at the caliper while the master cylinder reservoir is open.
-
-**Unverified** — The hydraulic procedure must match the fitted circuit.
+The collection line attaches at the caliper while the master cylinder reservoir is open. The drain method must match the fitted brake circuit.
 
 [Stark video  00:34](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=34s)
 
@@ -21,8 +19,6 @@ The collection line attaches at the caliper while the master cylinder reservoir 
 ![Master cylinder union](assets/screenshots/step_02.jpg)
 
 The hose eye separates from the cylinder at the handlebar.
-
-**Unverified** — Seal requirements must match this union.
 
 [Stark video  01:59](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=119s)
 
@@ -68,7 +64,7 @@ The hose returns to the master cylinder with sealing washers at the joint.
 
 The front lever and caliper bleed screw appear in the fluid replacement sequence.
 
-**Unverified** — Bleeding and closure requirements need circuit-specific confirmation.
+**Unverified** — The exact bleed procedure and bleeder closure specification remain unverified.
 
 [Stark video  05:00](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=300s)
 
@@ -76,9 +72,7 @@ The front lever and caliper bleed screw appear in the fluid replacement sequence
 
 ![Reservoir lid](assets/screenshots/step_08.jpg)
 
-The diaphragm sits under the lid after the level check.
-
-**Unverified** — The film cannot verify pressure retention, leak prevention or full lever clearance.
+The diaphragm sits under the lid after the level check. Check lever clearance, firm pressure and leak-free connections before riding.
 
 [Stark video  07:13](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=433s)
 

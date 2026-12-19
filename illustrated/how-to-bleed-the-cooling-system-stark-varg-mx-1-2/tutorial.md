@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.
 
-**Unverified** — Outer panel and seat fastener specifications conflict. Do not open a hot or pressurized cooling system.
+**Unverified** — The seat and panel fixing specifications conflict. Never open a hot or pressurized system.
 
 [Stark video  01:12](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=72s)
 
@@ -38,9 +38,7 @@ Partial view. The full action is not visible.
 
 ![Vent the cold radiator](assets/screenshots/step_04.jpg)
 
-The cap opening lets air into the cold system as the coolant drains. The drain pan stays in place.
-
-**Unverified** — Never loosen the cap while hot or pressurized.
+The cap opening lets air into the cold system as the coolant drains. The drain pan stays in place. Never loosen the cap while hot or pressurized.
 
 [Stark video  02:50](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=170s)
 
@@ -78,9 +76,7 @@ Partial view. The full action is not visible.
 
 ![Review the cold level](assets/screenshots/step_08.jpg)
 
-The final level check is made with the system cold. A falling level or trapped air calls for further investigation.
-
-**Unverified** — The correct purge must be completed before this check can establish anything.
+The final level check is made with the system cold. A falling level or trapped air calls for further investigation. A cold level check cannot replace a verified purge.
 
 [Stark video  05:13](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=313s)
 
@@ -92,7 +88,7 @@ The cap closes the radiator opening. The remaining footage returns the skid plat
 
 Partial view. The full action is not visible.
 
-**Unverified** — The cap setting and outer bodywork settings are unresolved. A verified leak and circulation check is still required.
+**Unverified** — The cap setting for this pump generation remains unconfirmed. Verify sealing and circulation before use.
 
 [Stark video  05:24](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=324s)
 

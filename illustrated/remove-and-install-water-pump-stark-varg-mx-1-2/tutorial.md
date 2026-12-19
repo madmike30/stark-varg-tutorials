@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer bodywork and skid plate are already clear. The pan catches coolant below the pump circuit.
 
-**Unverified** — Only a cold, depressurized system is safe to open. Bodywork settings are unresolved.
+**Unverified** — The panel settings remain disputed. Only a cold, depressurized system is safe to open.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=aTduBP2kUcI&t=157s)
 
@@ -38,9 +38,7 @@ The small return line and its retainer distinguish this pump layout. Note where 
 
 ![Identify the pump plug](assets/screenshots/step_04.jpg)
 
-The harness connector is separate from the hose attachments. Its latch and cable routing matter during refit.
-
-**Unverified** — This view does not establish electrical isolation.
+The harness connector is separate from the hose attachments. Its latch and cable routing matter during refit. Verified electrical isolation is required before handling the pump plug.
 
 [Stark video  04:24](https://www.youtube.com/watch?v=aTduBP2kUcI&t=264s)
 
@@ -56,9 +54,7 @@ The rubber strap releases the pump body. The main hoses separate after the clamp
 
 ![Compare the replacement pump](assets/screenshots/step_06.jpg)
 
-The ports face the original hose routes and the body sits in the strap location. Compare the inlet, outlet and return connection.
-
-**Unverified** — A different pump generation can have a different hose arrangement.
+The ports face the original hose routes and the body sits in the strap location. Compare the inlet, outlet and return connection. Match the pump generation and hose arrangement.
 
 [Stark video  05:26](https://www.youtube.com/watch?v=aTduBP2kUcI&t=326s)
 
@@ -82,9 +78,7 @@ The small hose is connected and retained away from moving parts. Check for pinch
 
 ![Review the cold refill](assets/screenshots/step_09.jpg)
 
-A replacement drain seal precedes the refill through the radiator. The next stage is air removal.
-
-**Unverified** — Confirm the sealing and refill specifications before proceeding.
+A replacement drain seal precedes the refill through the radiator. The next stage is air removal. Confirm the drain seal and coolant requirements before filling.
 
 [Stark video  09:47](https://www.youtube.com/watch?v=aTduBP2kUcI&t=587s)
 

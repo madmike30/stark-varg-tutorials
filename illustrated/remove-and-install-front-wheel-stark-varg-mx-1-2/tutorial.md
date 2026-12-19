@@ -30,8 +30,6 @@ The disc enters the gap between the pads as the hub lines up with the axle holes
 
 Partial view. The full action is not visible.
 
-**Unverified** — Partial view. The frame does not show the entire action.
-
 [Stark video  01:20](https://www.youtube.com/watch?v=GLvPtIIWlus&t=80s)
 
 ## 4. Start the axle lock
@@ -60,8 +58,6 @@ Partial view. The full action is not visible.
 
 The lock fastener holds the axle while the temporary clamp is released.
 
-**Unverified** — The preceding restraint method remains unresolved.
-
 [Stark video  01:50](https://www.youtube.com/watch?v=GLvPtIIWlus&t=110s)
 
 ## 7. Alignment conflict
@@ -70,7 +66,7 @@ The lock fastener holds the axle while the temporary clamp is released.
 
 The film uses suspension compression. The written procedure describes wheel rotation and brake application.
 
-**Unverified** — The sources do not establish interchangeable alignment methods.
+**Unverified** — The film and written procedure specify different alignment methods.
 
 [Stark video  02:10](https://www.youtube.com/watch?v=GLvPtIIWlus&t=130s)
 
@@ -78,9 +74,7 @@ The film uses suspension compression. The written procedure describes wheel rota
 
 ![Final clamping](assets/screenshots/step_08.jpg)
 
-The right and left pairs are treated separately before the front brake check.
-
-**Unverified** — Final retention requires verified alignment. A brake check cannot resolve the earlier conflict.
+The right and left pairs are treated separately before the front brake check. Verify wheel alignment before final clamping, independently of the brake check.
 
 [Stark video  02:40](https://www.youtube.com/watch?v=GLvPtIIWlus&t=160s)
 

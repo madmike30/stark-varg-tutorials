@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The lower pair of bolts belongs to the fork leg being removed. The opposite leg remains in its clamps.
 
-**Unverified** — Wheel, caliper and hose guide refitting order remains unresolved.
-
 [Stark video  02:46](https://www.youtube.com/watch?v=FoGSZn_VOdI&t=166s)
 
 ## 2. Upper clamp release
@@ -21,8 +19,6 @@ The lower pair of bolts belongs to the fork leg being removed. The opposite leg 
 ![Upper clamp release](assets/screenshots/step_02.jpg)
 
 The upper pair retains the tube after the lower clamp is loose. The leg needs support before the last bolt is released.
-
-**Unverified** — The recording does not establish safe support points or the load on this joint.
 
 [Stark video  02:52](https://www.youtube.com/watch?v=FoGSZn_VOdI&t=172s)
 
@@ -46,9 +42,7 @@ The tube enters the lower clamp and continues into the upper clamp. The leg stay
 
 ![Match height and direction](assets/screenshots/step_05.jpg)
 
-The tube reference line locates the leg vertically. The bleeder faces forward.
-
-**Unverified** — The required height depends on the fitted fork and setup.
+The tube reference line locates the leg vertically. The bleeder faces forward. Use the height reference for the fitted fork and setup.
 
 [Stark video  03:45](https://www.youtube.com/watch?v=FoGSZn_VOdI&t=225s)
 
@@ -56,11 +50,9 @@ The tube reference line locates the leg vertically. The bleeder faces forward.
 
 ![First clamp pair](assets/screenshots/step_06.jpg)
 
-This recording shows the upper pair secured first, alternating between the two bolts.
+This recording shows the upper pair secured first, alternating between the two bolts. Check the engraving on each fitted clamp. Clamp order differs between the model videos.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Clamp markings belong to the fitted part. The other model film shows a different order.
 
 [Stark video  03:49](https://www.youtube.com/watch?v=FoGSZn_VOdI&t=229s)
 

@@ -6,6 +6,8 @@ Chain model alone cannot establish clip versus rivet link or final rivet dimensi
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Locate the joining link
 
 ![Locate the joining link](assets/screenshots/step_01.jpg)
@@ -14,21 +16,17 @@ The connector plate distinguishes the joining link from the surrounding links. T
 
 Partial view. The full action is not visible.
 
-**Unverified** — Confirm the exact chain and link type. Clip and rivet connectors require different tools and closure checks.
+**Unverified** — The film does not identify the exact chain and joining link. A clip and a rivet link need different closure methods.
 
-[Stark video  00:12](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=12s)
+[Stark video  00:12  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=12s)
 
 ## 2. Separate the link
 
 ![Separate the link](assets/screenshots/step_02.jpg)
 
-The tool bears on the joining pin while the outer plate is supported. The separated link releases the chain ends.
+The tool bears on the joining pin while the outer plate is supported. The separated link releases the chain ends. Tool selection depends on the identified joining link.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The film does not identify the link or confirm the tool setup for yours.
-
-[Stark video  00:28](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=28s)
+[Stark video  00:28  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=28s)
 
 ## 3. Trace the old chain
 
@@ -36,9 +34,7 @@ Partial view. The full action is not visible.
 
 The old chain comes off the rear sprocket and out of the guide. Note which side of the guide and slider it follows.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:39](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=39s)
+[Stark video  00:39  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=39s)
 
 ## 4. Route the replacement
 
@@ -46,9 +42,7 @@ Partial view. The full action is not visible.
 
 The lower run passes through the rear guide. The upper run follows the swingarm slider without crossing it.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:47](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=47s)
+[Stark video  00:47  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=47s)
 
 ## 5. Engage the front sprocket
 
@@ -56,21 +50,17 @@ Partial view. The full action is not visible.
 
 The rollers sit between the front sprocket teeth. The two free ends meet at the rear sprocket.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:51](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=51s)
+[Stark video  00:51  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=51s)
 
 ## 6. Identify the new connector
 
 ![Identify the new connector](assets/screenshots/step_06.jpg)
 
-The video shows the joining pins passing through both chain ends before the outer plate is fitted.
+The video shows the joining pins passing through both chain ends before the outer plate is fitted. The seal stack and plate width must match the exact link specification.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The exact replacement link, seal stack and plate width must match the chain maker’s specification.
-
-[Stark video  00:56](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=56s)
+[Stark video  00:56  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=56s)
 
 ## 7. Check both pin heads
 
@@ -82,18 +72,16 @@ Partial view. The full action is not visible.
 
 **Unverified** — The film omits the measurements. A visual match cannot establish safe closure.
 
-[Stark video  01:02](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=62s)
+[Stark video  01:02  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=62s)
 
 ## 8. Check the finished drive
 
 ![Check the finished drive](assets/screenshots/step_08.jpg)
 
-The final view shows the chain run at the rear wheel. Alignment, slack and free movement all matter.
+The final view shows the chain run at the rear wheel. Alignment, slack and free movement all matter. Do not ride until link closure and chain adjustment have been verified.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Do not ride until the joining link and chain adjustment have been verified for the fitted hardware.
-
-[Stark video  01:10](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=70s)
+[Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=70s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

@@ -6,6 +6,8 @@ Requires disputed MX spoiler access. The original four-screw pump and powered pu
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Catch the coolant
 
 ![Catch the coolant](assets/screenshots/step_01.jpg)
@@ -14,21 +16,15 @@ The catch pan sits below the pump, with a cloth around the housing.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Original MX only. Spoiler access is disputed.
-
-[Stark video  00:37](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=37s)
+[Stark video  00:37  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=37s)
 
 ## 2. Filler neck
 
 ![Filler neck](assets/screenshots/step_02.jpg)
 
-The filler cap sits at the top of the radiator.
+The filler cap sits at the top of the radiator. Never open a hot or pressurized cooling system.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Never open a hot or pressurized system.
-
-[Stark video  00:40](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=40s)
+[Stark video  00:40  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=40s)
 
 ## 3. Pump area
 
@@ -38,9 +34,9 @@ The pump housing sits below the hoses. This close-up does not show the full flan
 
 Partial view. The full action is not visible.
 
-**Unverified** — The required gap and powered purge conditions need a matching procedure.
+**Unverified** — The flange gap and safe powered purge conditions need a matching procedure.
 
-[Stark video  00:50](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=50s)
+[Stark video  00:50  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=50s)
 
 ## 4. Flange seating
 
@@ -48,23 +44,17 @@ Partial view. The full action is not visible.
 
 The flange returns flush against the housing.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The image cannot establish that the air has cleared.
-
-[Stark video  01:04](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=64s)
+[Stark video  01:04  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=64s)
 
 ## 5. Circulation check
 
 ![Circulation check](assets/screenshots/step_05.jpg)
 
-The opening gives a view into the radiator.
+The opening gives a view into the radiator. The filler opening alone cannot establish circulation or a completed purge.
 
 Partial view. The full action is not visible.
 
-**Unverified** — A still does not demonstrate flow or a completed purge.
-
-[Stark video  01:15](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=75s)
+[Stark video  01:15  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=75s)
 
 ## 6. Leak inspection
 
@@ -74,9 +64,9 @@ The pump area is checked for escaping coolant before the panels return.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish a safe powered test.
+**Unverified** — The film does not establish a safe powered leak test. Do not energize the bike based on this footage.
 
-[Stark video  01:37](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=97s)
+[Stark video  01:37  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=97s)
 
 ## 7. Panel return
 
@@ -88,6 +78,6 @@ Partial view. The full action is not visible.
 
 **Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
 
-[Stark video  01:47](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=107s)
+[Stark video  01:47  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=107s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

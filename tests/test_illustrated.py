@@ -28,6 +28,8 @@ class IllustratedTests(unittest.TestCase):
                     self.assertEqual(len(page.images), 1)
                     text = " ".join(page.extract_text().split())
                     self.assertIn("UNVERIFIED VISUAL GUIDE", text)
+                    self.assertEqual("UNVERIFIED " in text.replace("UNVERIFIED VISUAL GUIDE", ""), bool(step["uncertainty"]))
+                    self.assertEqual("Partial view." in text, step["reference_view"])
                     for key in ("title", "body", "uncertainty"):
                         self.assertIn(" ".join(step[key].split()), text)
                     link = page["/Annots"][0].get_object()["/A"]["/URI"]

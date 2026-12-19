@@ -38,6 +38,8 @@ A plug separates from the connector group below the bar.
 
 The camera looks toward the switch beside the lever housing.
 
+Partial view. The full action is not visible.
+
 **Unverified** — The fixing is partly hidden. The SM screw listing does not verify EX hardware.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=108s)
@@ -56,9 +58,7 @@ The lead returns through the upper clamp area and is retained beside the lever.
 
 The tool engages the fastener underneath the guard.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The lower mount setting is not visible.
+**Unverified** — The view does not establish whether this guard uses the standard lower screw or a different mounting kit.
 
 [Stark video  03:32](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=212s)
 
@@ -68,7 +68,7 @@ Partial view. The full action is not visible.
 
 The shell returns to the front bracket with its upper fixing behind the light.
 
-**Unverified** — Mask retention and brake light response remain unverified.
+**Unverified** — The mask fixing is unverified. Check brake light operation after assembly.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=288s)
 

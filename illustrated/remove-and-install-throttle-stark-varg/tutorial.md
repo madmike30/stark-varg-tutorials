@@ -6,15 +6,15 @@ Throttle access depends on the unresolved dock lid fixing.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Number plate
 
 ![Number plate](assets/screenshots/step_01.jpg)
 
 The plate lifts clear of the fender after the hose is free of the guides.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:12](https://www.youtube.com/watch?v=zP623x53H-I&t=12s)
+[Stark video  00:12  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=12s)
 
 ## 2. Connector box
 
@@ -22,11 +22,7 @@ Partial view. The full action is not visible.
 
 Two lid bolts and clips hold the cover above the plug slot.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
-
-[Stark video  00:18](https://www.youtube.com/watch?v=zP623x53H-I&t=18s)
+[Stark video  00:18  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=18s)
 
 ## 3. Throttle plug
 
@@ -34,9 +30,7 @@ Partial view. The full action is not visible.
 
 The latch releases the connector housings before the cable comes free.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:21](https://www.youtube.com/watch?v=zP623x53H-I&t=21s)
+[Stark video  00:21  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=21s)
 
 ## 4. Lead route
 
@@ -44,9 +38,7 @@ Partial view. The full action is not visible.
 
 The rubber strap opens to free the lead from the triple clamp channel.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:24](https://www.youtube.com/watch?v=zP623x53H-I&t=24s)
+[Stark video  00:24  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=24s)
 
 ## 5. Housing removal
 
@@ -54,9 +46,7 @@ Partial view. The full action is not visible.
 
 The housing slides off the bar after the clamp loosens, with slack in the lead.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:32](https://www.youtube.com/watch?v=zP623x53H-I&t=32s)
+[Stark video  00:32  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=32s)
 
 ## 6. Housing orientation
 
@@ -64,21 +54,15 @@ Partial view. The full action is not visible.
 
 The replacement sits with its bulky section facing up for knee clearance.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:39](https://www.youtube.com/watch?v=zP623x53H-I&t=39s)
+[Stark video  00:39  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=39s)
 
 ## 7. Free return
 
 ![Free return](assets/screenshots/step_07.jpg)
 
-The grip must turn freely and return without dragging.
+The grip must turn freely and return without dragging. Free throttle return requires a separate check before use.
 
-Partial view. The full action is not visible.
-
-**Unverified** — A static view cannot establish free return.
-
-[Stark video  00:42](https://www.youtube.com/watch?v=zP623x53H-I&t=42s)
+[Stark video  00:42  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=42s)
 
 ## 8. Lead connection
 
@@ -86,9 +70,7 @@ Partial view. The full action is not visible.
 
 The lead follows the channel to the plug, which latches into its slot.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:51](https://www.youtube.com/watch?v=zP623x53H-I&t=51s)
+[Stark video  00:51  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=51s)
 
 ## 9. Connector lid
 
@@ -96,22 +78,16 @@ Partial view. The full action is not visible.
 
 The lid clips over the seated plugs.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
 
-[Stark video  00:59](https://www.youtube.com/watch?v=zP623x53H-I&t=59s)
+[Stark video  00:59  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=59s)
 
 ## 10. Cable retention
 
 ![Cable retention](assets/screenshots/step_10.jpg)
 
-The rubber restraint sits clear of the moving grip, leaving slack for steering.
+The rubber restraint sits clear of the moving grip, leaving slack for steering. Plate and brake hose retention require separate checks.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Plate and hose retention must be verified independently.
-
-[Stark video  01:03](https://www.youtube.com/watch?v=zP623x53H-I&t=63s)
+[Stark video  01:03  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=63s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

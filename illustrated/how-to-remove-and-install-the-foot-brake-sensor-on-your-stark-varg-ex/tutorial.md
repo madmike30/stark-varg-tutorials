@@ -28,9 +28,7 @@ The switch lead runs along the upper frame toward the foot brake assembly.
 
 ![Hydraulic switch](assets/screenshots/step_03.jpg)
 
-The wired fitting sits on the foot brake cylinder beside the shock.
-
-**Unverified** — The switch forms part of the hydraulic connection. Opening it affects the brake circuit.
+The wired fitting sits on the foot brake cylinder beside the shock. Opening the switch connection opens the hydraulic circuit.
 
 [Stark video  02:46](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=166s)
 
@@ -50,6 +48,8 @@ The new wired fitting aligns with the master cylinder.
 
 The wrench engages the wired fitting on the cylinder.
 
+Partial view. The full action is not visible.
+
 **Unverified** — The setting is hidden. Hand brake specifications cannot establish this joint.
 
 [Stark video  04:28](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=268s)
@@ -68,7 +68,7 @@ The lead returns along the frame to the plug beneath the upper rail.
 
 The bodywork covers the wiring route again.
 
-**Unverified** — The film does not establish hydraulic bleeding, brake operation or brake light response.
+**Unverified** — The bleed procedure is missing. Verify braking and brake light response before use.
 
 [Stark video  05:43](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=343s)
 

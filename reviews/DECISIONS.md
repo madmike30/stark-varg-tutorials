@@ -4,6 +4,15 @@
 
 High means several matching sources support the interpretation or fitment is explicitly excluded. Medium means the evidence favors one reading with an unresolved alternative. Low means the hardware or procedure cannot be reliably identified. No score overrides a conflicting service document.
 
+## Step warning audit
+
+The [review ledger](uncertainty-audit.csv) tracks each of the 343 local warnings in revision 8c0db99. A retained warning identifies a specific conflict, missing specification or unsafe inference. A note records an established precaution or identification detail in the body. Removal covers repetition, visibility already marked at the photo or a concern that does not apply to that action. One row has one primary topic even where more than one issue is involved. Guide-level restrictions and the torque allowlist remain in effect.
+
+- Original MX swingarm, [03:42](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=222s), original frame 11. The source record identifies the pull rod nuts, listed separately in the [MX manual p. 73](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=73). The grounded final tightening sequence in [08.058.01 p. 4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/08.058.01_EN.pdf#page=4), operations 7–9, addresses the two shock nuts. It cannot establish a conflicting load requirement for the pull rod nuts. The swingarm support warning stays at separation.
+- Original MX front wheel. [Owner manual p. 58](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=58), operation 34 confirms the filmed wheel settling method. The axle fixing conflict is separate. The MX 1.2 temporary clamp and alignment discrepancies remain.
+- MX 1.2 [front sprocket catalog](https://starkfuture.com/parts-and-accessories/spare-parts/varg-1.2/chain-sprockets-varg-mx-1-2/32-front-sprocket-varg-mx-1-2) identifies the washer but does not establish its orientation. Keep that warning at installation. The [countershaft kit listing](https://starkfuture.com/parts-and-accessories/product/countershaft-replacement-kit) does not establish retention or heating limits.
+- The [MX 1.2 table p. 64](https://assets.starkfuture.com/technical-documents/Stark_VARG_MX_1_2_Owners_Manual_ENG_2025-08_Rev_2.pdf#page=64) separates spoiler, seat and frame joints. Repeated tightening warnings belong at the actual fixing, not every removal image.
+
 ## 1. Rear fender · seat base collar bolt
 
 **High confidence.** 10 Nm is better supported for the MX 1.2 center bolt. The model-specific table, filmed setting and replacement SKU agree. The linked 8 Nm sheet carries the earlier document ID. The portal still assigns it to 1.2, so its applicability needs correction.

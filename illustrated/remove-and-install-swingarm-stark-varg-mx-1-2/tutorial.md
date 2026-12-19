@@ -22,7 +22,7 @@ The film clears the outer bodywork and separates the chain before fender and whe
 
 The rear wheel and shock come out before the spindle covers and rear caliper are removed.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — Wheel support during shock removal differs between the film and written procedure.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=257s)
 
@@ -30,9 +30,7 @@ The rear wheel and shock come out before the spindle covers and rear caliper are
 
 ![Rocker spindle](assets/screenshots/step_03.jpg)
 
-The right insert and rocker spindle are removed separately from the forward swingarm shaft.
-
-**Unverified** — The reverse-thread insert must be identified independently.
+The right insert and rocker spindle are removed separately from the forward swingarm shaft. Identify the reverse-thread insert separately from the forward shaft.
 
 [Stark video  05:42](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=342s)
 
@@ -44,7 +42,7 @@ The shaft clamp and cap are released before the main shaft is withdrawn and the 
 
 Partial view. The full action is not visible.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not establish how to support the arm once the forward shaft is clear.
 
 [Stark video  06:38](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=398s)
 
@@ -72,11 +70,9 @@ The rocker spindle and reverse-thread fixing return after the main pivot and its
 
 ![Brake hose route](assets/screenshots/step_07.jpg)
 
-The caliper returns before the hose is secured along the arm.
+The caliper returns before the hose is secured along the arm. Verify hose clearance, caliper retention and brake operation after reassembly.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Hose routing, retention and brake function need separate verification.
 
 [Stark video  12:05](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=725s)
 
@@ -106,9 +102,7 @@ After the wheel and adjusters return, the chain runs around the sprockets and th
 
 ![Brake lever check](assets/screenshots/step_10.jpg)
 
-The lever is operated after chain adjustment.
-
-**Unverified** — This view cannot establish brake function or identify the brake circuit on another variant.
+The lever is operated after chain adjustment. Confirm which circuit the lever operates on the fitted bike and verify actual brake function.
 
 [Stark video  19:41](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=1181s)
 

@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The technician supports the plate as the single bolt comes out of the upper triple clamp.
 
-**Unverified** — The film and service sheet disagree with the owner manual on the upper plate fixing.
-
 [Stark video  00:09](https://www.youtube.com/watch?v=5MwxP4-j-fg&t=9s)
 
 ## 2. Hose release

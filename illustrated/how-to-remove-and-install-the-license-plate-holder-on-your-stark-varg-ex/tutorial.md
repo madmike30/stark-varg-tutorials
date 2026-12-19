@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The seat and outer spoiler slide rearward together.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
-
 [Stark video  01:58](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=118s)
 
 ## 2. Harness access
@@ -21,8 +19,6 @@ The seat and outer spoiler slide rearward together.
 ![Harness access](assets/screenshots/step_02.jpg)
 
 The supported rear fender moves away from its mounts with the harness still attached.
-
-**Unverified** — Regional wiring layouts vary.
 
 [Stark video  02:48](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=168s)
 
@@ -38,9 +34,7 @@ The carrier rests against the underside of the fender while its mounting screws 
 
 ![Lead identification](assets/screenshots/step_04.jpg)
 
-Each rear lead runs to a latched connector. The housings separate at the latches.
-
-**Unverified** — Trace each wire. Color alone does not identify its function.
+Each rear lead runs to a latched connector. The housings separate at the latches. Wire color alone does not identify the function of a lead.
 
 [Stark video  03:25](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=205s)
 
@@ -58,7 +52,7 @@ The plugs pass through the opening as the carrier lowers away from the fender.
 
 Each lead passes through the fender opening, clear of the carrier mounting faces.
 
-**Unverified** — Check the regional equipment and harness route.
+**Unverified** — The harness route depends on regional lighting equipment that the film does not identify.
 
 [Stark video  04:10](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=250s)
 
@@ -74,11 +68,9 @@ The holder sits flush against the fender as the fasteners engage, with wiring cl
 
 ![Rear pair](assets/screenshots/step_08.jpg)
 
-The rear end uses a separate pair of screws.
+The rear end uses a separate pair of screws. The rear end screws differ from the longer under-fender kit bolts.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Do not confuse these with the longer under-fender kit bolts.
 
 [Stark video  05:54](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=354s)
 
@@ -90,7 +82,7 @@ The longer kit bolts occupy middle and rear positions beneath the fender.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The retained front pair still needs identification.
+**Unverified** — The regional kit and retained front screw pair still need identification.
 
 [Stark video  06:27](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=387s)
 

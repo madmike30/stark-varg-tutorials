@@ -14,8 +14,6 @@ The supported red panels have one bolt at each lower corner.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
-
 [Stark video  00:12](https://www.youtube.com/watch?v=PepXYSDov4Y&t=12s)
 
 ## 2. Seat attachment
@@ -23,8 +21,6 @@ Partial view. The full action is not visible.
 ![Seat attachment](assets/screenshots/step_02.jpg)
 
 The rear center fixing sits under the fender.
-
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision.
 
 [Stark video  00:33](https://www.youtube.com/watch?v=PepXYSDov4Y&t=33s)
 

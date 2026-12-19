@@ -14,6 +14,24 @@ def load(path):
     return json.loads((ROOT / path).read_text(encoding="utf8"))
 
 
+# Additional occlusions found in the selected exports, by original frame index.
+# A caption crop alone is not evidence of a hidden action.
+PARTIAL_VIEWS = {
+    "how-to-remove-and-install-the-foot-brake-sensor-on-your-stark-varg-ex": {13},
+    "how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex": {8},
+    "remove-and-install-handlebar-stark-varg-mx-1-2": {4},
+    "remove-and-install-rear-hand-brake-stark-varg-mx-1-2": {12},
+    "remove-and-install-subframe-stark-varg-mx-1-2": {18, 21, 33},
+    "remove-and-install-battery-stark-varg": {31, 34},
+    "remove-and-install-charging-port-stark-varg": {8},
+    "remove-and-install-control-switch-stark-varg": {1, 5},
+    "remove-and-install-vcu-stark-varg": {14, 19},
+    "remove-and-install-forks-stark-varg": {2, 3, 4},
+    "remove-and-install-the-power-train-unit-stark-varg": {14, 26},
+    "remove-and-installing-chain": {1},
+}
+
+
 def records():
     from build_films import held_films
     from build_workshop import category
@@ -39,11 +57,13 @@ def records():
             steps.append(dict(timestamp=f["timestamp"], title=heading, body=body,
                               uncertainty=uncertainty, section="Reference",
                               reference_view=bool(f.get("reference_view") or not f.get("body")
-                                                  or model == "MX" or "not visible" in uncertainty)))
+                                                  or index in PARTIAL_VIEWS.get(slug, ()))))
         if not any(s["uncertainty"] for s in steps):
             raise ValueError(f"Missing uncertainty at {slug}")
         guide = dict(draft=True, limited=True, preparation=[note, STOP], checks=[STOP],
                      steps=steps, images=[f"step_{n+1:02}.jpg" for n in range(len(steps))])
+        if model == "MX":
+            guide["preparation"].append("Original MX images are cropped to exclude on-screen instructions.")
         item = dict(slug=slug, title=title, full_title=f"{model} {title}", source_family=model,
                     applicable_models=[model], applicability_label=model, category=category(title),
                     video_url=m["video_url"], pdf_url=f"illustrated/{slug}/output/pdf/{slug}.pdf",
@@ -97,6 +117,8 @@ def publish(item, source_hash):
         t = int(step["timestamp"])
         url = item["video_url"] + f"&t={t}s"
         stamp = f"Stark video  {t//60:02}:{t%60:02}"
+        if item["source_family"] == "MX":
+            stamp += "  /  Cropped frame"
         title = f"{n}. {step['title']}"
         md += ["## " + title, f"![{step['title']}](assets/screenshots/{name})", step["body"]]
         canvas.setFillColor("#14171A")

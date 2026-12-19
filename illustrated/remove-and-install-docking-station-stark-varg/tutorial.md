@@ -6,15 +6,15 @@ The lid and box may use different fasteners. Documents disagree on the joint.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Phone release
 
 ![Phone release](assets/screenshots/step_01.jpg)
 
 The release lever frees the phone from the cradle.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:08](https://www.youtube.com/watch?v=-VddwbLEZko&t=8s)
+[Stark video  00:08  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=8s)
 
 ## 2. Connector lid
 
@@ -22,11 +22,7 @@ Partial view. The full action is not visible.
 
 The lid has two fasteners and clips. The plugs sit in slots underneath.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
-
-[Stark video  00:23](https://www.youtube.com/watch?v=-VddwbLEZko&t=23s)
+[Stark video  00:23  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=23s)
 
 ## 3. Three leads
 
@@ -34,9 +30,7 @@ Partial view. The full action is not visible.
 
 The throttle, charger and switch leads have separate latches on their connector housings.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:27](https://www.youtube.com/watch?v=-VddwbLEZko&t=27s)
+[Stark video  00:27  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=27s)
 
 ## 4. Handlebar angle
 
@@ -44,9 +38,7 @@ Partial view. The full action is not visible.
 
 The clamp provides a reference for the bar angle. The supported bar stays off the lines.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:29](https://www.youtube.com/watch?v=-VddwbLEZko&t=29s)
+[Stark video  00:29  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=29s)
 
 ## 5. Dock removal
 
@@ -54,9 +46,7 @@ Partial view. The full action is not visible.
 
 The technician holds the bar as the four bolts come out and the dock lifts clear with its cable.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:36](https://www.youtube.com/watch?v=-VddwbLEZko&t=36s)
+[Stark video  00:36  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=36s)
 
 ## 6. Clamp faces
 
@@ -64,21 +54,15 @@ Partial view. The full action is not visible.
 
 The wires sit clear of the clamp faces as the dock rests over the bar and all four bolts engage.
 
-Partial view. The full action is not visible.
-
-[Stark video  00:41](https://www.youtube.com/watch?v=-VddwbLEZko&t=41s)
+[Stark video  00:41  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=41s)
 
 ## 7. Bar alignment
 
 ![Bar alignment](assets/screenshots/step_07.jpg)
 
-The original angle and engraved tightening sequence identify the clamp position.
+The original angle and engraved tightening sequence identify the clamp position. The matching handlebar procedure governs clamp tightening.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Check the matching handlebar procedure before tightening.
-
-[Stark video  00:59](https://www.youtube.com/watch?v=-VddwbLEZko&t=59s)
+[Stark video  00:59  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=59s)
 
 ## 8. Connector routing
 
@@ -86,9 +70,7 @@ Partial view. The full action is not visible.
 
 The cable passes through the triple clamp channel to the three labeled connections.
 
-Partial view. The full action is not visible.
-
-[Stark video  01:11](https://www.youtube.com/watch?v=-VddwbLEZko&t=71s)
+[Stark video  01:11  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=71s)
 
 ## 9. Lid closure
 
@@ -96,22 +78,16 @@ Partial view. The full action is not visible.
 
 The plugs sit in their slots beneath the lid.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
 
-[Stark video  01:19](https://www.youtube.com/watch?v=-VddwbLEZko&t=79s)
+[Stark video  01:19  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=79s)
 
 ## 10. Phone retention
 
 ![Phone retention](assets/screenshots/step_10.jpg)
 
-The phone locks into the cradle after plate and hose refitting.
+The phone locks into the cradle after plate and hose refitting. Phone retention and steering clearance require a separate check before use.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Check retention and steering clearance before use.
-
-[Stark video  01:41](https://www.youtube.com/watch?v=-VddwbLEZko&t=101s)
+[Stark video  01:41  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=101s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

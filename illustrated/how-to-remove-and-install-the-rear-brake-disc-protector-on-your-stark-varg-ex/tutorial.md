@@ -14,8 +14,6 @@ The wheel is clear of the swingarm, exposing the rear brake assembly.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Wheel removal and support are only sampled in this footage.
-
 [Stark video  00:44](https://www.youtube.com/watch?v=SSy8KthLilc&t=44s)
 
 ## 2. Caliper location
@@ -36,7 +34,7 @@ The original carrier separates from the brake assembly. The protector replaces t
 
 Partial view. The full action is not visible.
 
-**Unverified** — The transfer sequence is incomplete.
+**Unverified** — The carrier hardware transfer sequence is incomplete.
 
 [Stark video  02:12](https://www.youtube.com/watch?v=SSy8KthLilc&t=132s)
 
@@ -56,11 +54,9 @@ Partial view. The full action is not visible.
 
 ![Caliper position](assets/screenshots/step_05.jpg)
 
-The caliper returns to the swingarm with the replacement carrier.
+The caliper returns to the swingarm with the replacement carrier. Verify carrier retention and free sliding travel.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Position alone cannot confirm retention or free sliding travel.
 
 [Stark video  04:25](https://www.youtube.com/watch?v=SSy8KthLilc&t=265s)
 
@@ -68,11 +64,9 @@ Partial view. The full action is not visible.
 
 ![Wheel alignment](assets/screenshots/step_06.jpg)
 
-The wheel is back in place and the axle adjuster is visible.
+The wheel is back in place and the axle adjuster is visible. Verify axle security, chain alignment, disc clearance and brake operation before use.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Axle security, chain alignment, disc clearance and brake operation are unverified.
 
 [Stark video  05:31](https://www.youtube.com/watch?v=SSy8KthLilc&t=331s)
 

@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The rear fender slides out after the outer assembly comes away.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision.
-
 [Stark video  01:58](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=118s)
 
 ## 2. Radiator supports
@@ -22,7 +20,7 @@ The rear fender slides out after the outer assembly comes away.
 
 The radiator bushings come out separately from the fan bracket and cable holder.
 
-**Unverified** — The service procedure and film differ on radiator access.
+**Unverified** — The sheet calls for coolant draining and electrical disconnection. The film shows a different access route.
 
 [Stark video  03:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=204s)
 
@@ -32,7 +30,7 @@ The radiator bushings come out separately from the fan bracket and cable holder.
 
 The upper and lower shock mounts connect the suspension to the assembly.
 
-**Unverified** — The source does not establish support points or the correct load during tightening.
+**Unverified** — The film does not establish safe support for shock shaft removal.
 
 [Stark video  04:33](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=273s)
 
@@ -44,8 +42,6 @@ The removed subframe contains bushings and rubber isolators.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film hides how the rubber inserts separate.
-
 [Stark video  04:50](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=290s)
 
 ## 5. Subframe alignment
@@ -54,7 +50,7 @@ Partial view. The full action is not visible.
 
 The rubber inserts and bushings are back in place before the subframe is aligned.
 
-**Unverified** — The film does not show every seating surface.
+Partial view. The full action is not visible.
 
 [Stark video  05:47](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=347s)
 
@@ -66,7 +62,7 @@ The film shows the upper and lower mount positions.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The source does not establish support points or the correct load during tightening.
+**Unverified** — The required suspension load during final tightening is unverified.
 
 [Stark video  06:53](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=413s)
 
@@ -76,7 +72,7 @@ Partial view. The full action is not visible.
 
 The breather hose, fan bracket and cable holder share the area beside the radiator.
 
-**Unverified** — Retention and bracket settings need verification.
+**Unverified** — The fan bracket and cable holder settings lack independent confirmation.
 
 [Stark video  10:14](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=614s)
 
@@ -88,7 +84,7 @@ The refit footage returns to the assembled rear fender.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Individual mounting points are not visible. The upper hardware is not confirmed.
+**Unverified** — The upper fender hardware is not confirmed.
 
 [Stark video  11:20](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=680s)
 
@@ -98,7 +94,7 @@ Partial view. The full action is not visible.
 
 The rear seat bolt and side fixings secure different parts.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint.
+**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
 
 [Stark video  13:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=804s)
 

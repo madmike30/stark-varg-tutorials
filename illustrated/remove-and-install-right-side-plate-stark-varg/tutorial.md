@@ -6,17 +6,17 @@ Side plate access requires load support, fastener identification, thread prepara
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Clear the foot brake
 
 ![Clear the foot brake](assets/screenshots/step_01.jpg)
 
-After the pedal tip is moved clear, the master cylinder needs support so its hose carries no weight.
+After the pedal tip is moved clear, the master cylinder needs support so its hose carries no weight. Keep the hydraulic circuit closed. Bleeding is outside this task.
 
 Partial view. The full action is not visible.
 
-**Unverified** — This view does not establish hydraulic disconnection or bleeding.
-
-[Stark video  01:35](https://www.youtube.com/watch?v=30UH5FZOhwA&t=95s)
+[Stark video  01:35  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=95s)
 
 ## 2. Identify the lower mount
 
@@ -24,11 +24,9 @@ Partial view. The full action is not visible.
 
 The lower bolt sits apart from the two higher fasteners. The plate carries structural loads.
 
-Partial view. The full action is not visible.
+**Unverified** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
-
-[Stark video  01:43](https://www.youtube.com/watch?v=30UH5FZOhwA&t=103s)
+[Stark video  01:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=103s)
 
 ## 3. Separate the plate
 
@@ -36,9 +34,7 @@ Partial view. The full action is not visible.
 
 The plate comes free after the upper pair is released. Keep track of each mounting position.
 
-Partial view. The full action is not visible.
-
-[Stark video  02:08](https://www.youtube.com/watch?v=30UH5FZOhwA&t=128s)
+[Stark video  02:08  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=128s)
 
 ## 4. Return the plate
 
@@ -46,11 +42,9 @@ Partial view. The full action is not visible.
 
 The replacement aligns against the mounting faces before the top bolt is secured.
 
-Partial view. The full action is not visible.
+**Unverified** — The replacement plate bolt preparation is not established for every mount.
 
-**Unverified** — Verify bolt identity and thread treatment at each location.
-
-[Stark video  02:16](https://www.youtube.com/watch?v=30UH5FZOhwA&t=136s)
+[Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=136s)
 
 ## 5. Middle fixing
 
@@ -58,11 +52,9 @@ Partial view. The full action is not visible.
 
 The film shows a distinct middle fixing between the upper mount and beam.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The owner table names only upper and lower positions. Neither identifies this bolt.
 
-[Stark video  02:38](https://www.youtube.com/watch?v=30UH5FZOhwA&t=158s)
+[Stark video  02:38  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=158s)
 
 ## 6. Bottom beam bolt
 
@@ -70,22 +62,16 @@ Partial view. The full action is not visible.
 
 The bottom fixing joins the plate to the beam below the middle mount.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
 
-[Stark video  02:43](https://www.youtube.com/watch?v=30UH5FZOhwA&t=163s)
+[Stark video  02:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=163s)
 
 ## 7. Restore pedal linkage
 
 ![Restore pedal linkage](assets/screenshots/step_07.jpg)
 
-The cylinder returns before the pedal link and tip. The hose must remain free of strain.
+The cylinder returns before the pedal link and tip. The hose must remain free of strain. Verify normal brake function and full pedal return after complete assembly.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Brake operation and full pedal return require verification after complete assembly.
-
-[Stark video  03:23](https://www.youtube.com/watch?v=30UH5FZOhwA&t=203s)
+[Stark video  03:23  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=203s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

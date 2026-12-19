@@ -6,6 +6,8 @@ The handling sequence for the separate charging port does not establish safe iso
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Port access
 
 ![Port access](assets/screenshots/step_01.jpg)
@@ -14,9 +16,9 @@ The outer assembly lifts off to expose a separate charging port.
 
 Partial view. The full action is not visible.
 
-**Unverified** — An integrated port uses a different assembly. The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unverified** — Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.
 
-[Stark video  00:31](https://www.youtube.com/watch?v=2auwe312ncs&t=31s)
+[Stark video  00:31  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=31s)
 
 ## 2. Protected connections
 
@@ -28,19 +30,15 @@ Partial view. The full action is not visible.
 
 **Unverified** — The filmed disconnection order conflicts with the battery service sheet.
 
-[Stark video  00:37](https://www.youtube.com/watch?v=2auwe312ncs&t=37s)
+[Stark video  00:37  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=37s)
 
 ## 3. Port mounting
 
 ![Port mounting](assets/screenshots/step_03.jpg)
 
-The port comes away from the bracket after the upper and lower connections and mounting hardware are released.
+The port comes away from the bracket after the upper and lower connections and mounting hardware are released. A seated connector is not proof of safe electrical isolation.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The shot cannot establish that the connections are safe to handle.
-
-[Stark video  01:19](https://www.youtube.com/watch?v=2auwe312ncs&t=79s)
+[Stark video  01:19  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=79s)
 
 ## 4. Mount alignment
 
@@ -48,11 +46,7 @@ Partial view. The full action is not visible.
 
 The port sits against its bracket with both mounting holes aligned.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Confirm separate-port hardware before using this view.
-
-[Stark video  01:40](https://www.youtube.com/watch?v=2auwe312ncs&t=100s)
+[Stark video  01:40  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=100s)
 
 ## 5. Connector handover
 
@@ -64,7 +58,7 @@ Partial view. The full action is not visible.
 
 **Unverified** — Reconnection order conflicts with the service document.
 
-[Stark video  01:58](https://www.youtube.com/watch?v=2auwe312ncs&t=118s)
+[Stark video  01:58  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=118s)
 
 ## 6. Outer assembly
 
@@ -72,10 +66,8 @@ Partial view. The full action is not visible.
 
 The side fixings sit below the rear center fixing.
 
-Partial view. The full action is not visible.
-
 **Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Final electrical checks are absent.
 
-[Stark video  02:16](https://www.youtube.com/watch?v=2auwe312ncs&t=136s)
+[Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=136s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

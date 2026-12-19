@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Foot brake layout](assets/screenshots/step_01.jpg)
 
-The pedal links to the rear master cylinder beside the frame. The caliper bleed point appears later.
-
-**Unverified** — The rear circuit requires its own drain and bleed procedure.
+The pedal links to the rear master cylinder beside the frame. The caliper bleed point appears later. This is the foot-operated rear circuit. Its drain and bleed method is circuit-specific.
 
 [Stark video  00:21](https://www.youtube.com/watch?v=_zuf6jAthuo&t=21s)
 
@@ -22,7 +20,7 @@ The pedal links to the rear master cylinder beside the frame. The caliper bleed 
 
 The hose eye comes away from the cylinder with its sealing washers.
 
-**Unverified** — The union specification is supported only by the film.
+**Unverified** — The union setting comes from the film alone. The exact fitting needs verification.
 
 [Stark video  02:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=128s)
 
@@ -48,7 +46,7 @@ The two bracket bolts release the supported cylinder from its mounting face.
 
 The film shows compound on the mounting threads before the cylinder returns to the bracket.
 
-**Unverified** — The compound grade is unreadable.
+**Unverified** — The mounting bolt threadlocker grade is unidentified.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 
@@ -90,7 +88,7 @@ The bleeder and its protective cap are separate parts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Closure, fluid level and pedal response remain unverified.
+**Unverified** — Rear bleeder closure is unverified. Check fluid level and pedal response before use.
 
 [Stark video  08:44](https://www.youtube.com/watch?v=_zuf6jAthuo&t=524s)
 

@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The pull rod connects the forward pivot to the rocker beneath the swingarm.
 
-**Unverified** — Access and suspension support must be confirmed before any release.
-
 [Stark video  01:34](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=94s)
 
 ## 2. Forward pivot
@@ -24,7 +22,7 @@ With the shock clear, the shaft leaves the motor case end of the supported rod.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not establish how the pull rod is unloaded at the forward pivot.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=169s)
 
@@ -61,8 +59,6 @@ The rocker and pull rod meet around the connecting shaft and spacers. The forwar
 ![Forward retention](assets/screenshots/step_06.jpg)
 
 The forward nut belongs to the motor case end. The rocker end remains a separate joint.
-
-**Unverified** — Verify the retaining hardware and its thread treatment.
 
 [Stark video  04:42](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=282s)
 

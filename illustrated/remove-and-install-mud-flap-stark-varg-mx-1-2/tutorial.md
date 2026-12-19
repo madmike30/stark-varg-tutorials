@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer spoiler and lower fender are removed in the film.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint.
-
 [Stark video  02:00](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=120s)
 
 ## 2. Flap screws
@@ -56,7 +54,7 @@ The flap has a screw at each side.
 
 The assembled fender sits underneath the outer panels.
 
-**Unverified** — Outer bodywork settings remain disputed.
+**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
 
 [Stark video  04:52](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=292s)
 

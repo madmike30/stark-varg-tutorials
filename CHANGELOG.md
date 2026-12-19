@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 - Step uncertainty audit
+- Reassess 343 step warnings in the 60 illustrated guides. Retain 198 unresolved issues at the point of use, place 78 safety or identification details in the text and remove 67 redundant alerts. [Decision log](reviews/uncertainty-audit.csv).
+- Distinguish cropped MX photos from partial actions in Workshop and PDFs. Zoom keeps the actual warning or the step text. Model restrictions, service holds and Torque Finder remain unchanged.
+
 ## 2026-12-19 - Illustrated Workshop coverage for every film
 - Add 60 unverified visual guides with source images, timed video links and PDFs. Identify unresolved details in individual stages, including when zooming or returning offline. Keep the 38 independently reviewed references separate and preserve the existing torque index.
 - Re-extract original MX action regions to exclude disputed caption settings. Preserve the underlying conflict records and raw footage.

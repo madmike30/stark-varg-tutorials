@@ -215,8 +215,15 @@ function photoFor(item, n, large=false) {
     if (large) frame.classList.toggle("magnify");
     else {
       const title = item.illustrated ? "Unverified · "+s.title : s.reference_view ? "Reference view only" : s.title;
-      const warning = s.uncertainty || "Visual reference only. Verify the complete procedure before service.";
-      show(title, ...(item.illustrated ? [el("p",warning,"notice")] : []), box("zoom-wrap",photoFor(item,n,true)));
+      const warning = s.uncertainty || s.body;
+      const notes = [];
+      if (item.illustrated) {
+        notes.push(el("p",warning,s.uncertainty ? "notice" : "source"));
+        const crop = item.source_family === "MX" ? "Cropped frame" : "";
+        const partial = s.reference_view ? "Action not fully visible" : "";
+        if (crop || partial) notes.push(el("small",[crop,partial].filter(Boolean).join(" · ")));
+      }
+      show(title, ...notes, box("zoom-wrap",photoFor(item,n,true)));
       panel.className="large";
     }
   }, "photo", "Zoom image");
@@ -324,6 +331,7 @@ function reader() {
   const video=link("▶  Stark video  "+Math.floor(time/60)+":"+String(time%60).padStart(2,"0"),url,"plain");
   video.target="_blank";video.rel="noopener";
   const references=box("flex wrap source",video);
+  if (active.illustrated && active.source_family==="MX") references.append(el("span","Cropped frame"));
   if (s.torque_source==="manual") {
     const doc = s.torque_url || g.references?.find(url=>url.includes(s.torque_reference.split(" ")[0]+"_EN.pdf"));
     if (doc) references.append(link("Manual",doc));

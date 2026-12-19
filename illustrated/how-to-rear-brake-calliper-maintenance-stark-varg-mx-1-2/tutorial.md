@@ -18,9 +18,7 @@ With the axle out, the rear wheel clears the swingarm and exposes the pads.
 
 ![Pad retention](assets/screenshots/step_02.jpg)
 
-The two pads sit behind retaining hardware and safety clips.
-
-**Unverified** — The complete retention procedure is unverified.
+The two pads sit behind retaining hardware and safety clips. Keep track of both pad clips and their retaining hardware.
 
 [Stark video  01:00](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=60s)
 
@@ -46,7 +44,7 @@ The film distinguishes the bracket pins from the guide bores and rubber seals.
 
 The treated parts are the sliding surfaces. The disc and pads must stay clean.
 
-**Unverified** — Compatibility with both the pins and rubber parts is unconfirmed.
+**Unverified** — The lubricant has not been matched to both the guide pins and rubber seals.
 
 [Stark video  02:54](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=174s)
 
@@ -64,7 +62,7 @@ The bracket slides along the guides. Binding here affects caliper movement.
 
 The caliper returns to the swingarm and the pads sit beneath their retainers.
 
-**Unverified** — Clip engagement needs independent verification.
+**Unverified** — The film does not establish the full pad retention sequence or final clip engagement.
 
 [Stark video  04:35](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=275s)
 
@@ -72,9 +70,7 @@ The caliper returns to the swingarm and the pads sit beneath their retainers.
 
 ![Wheel alignment](assets/screenshots/step_08.jpg)
 
-The axle passes through the aligned wheel and swingarm, with the chain seated on the sprocket.
-
-**Unverified** — Axle preparation is off camera. Wheel security, chain adjustment and brake function still need checks.
+The axle passes through the aligned wheel and swingarm, with the chain seated on the sprocket. Axle preparation is off camera. Verify wheel security, chain adjustment and brake function before use.
 
 [Stark video  05:23](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=323s)
 

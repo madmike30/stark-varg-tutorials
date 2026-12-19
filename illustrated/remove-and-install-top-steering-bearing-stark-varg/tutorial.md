@@ -6,29 +6,23 @@ Wheel precedes caliper and hose bracket. No matching bearing preload or adjustme
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Clear the controls
 
 ![Clear the controls](assets/screenshots/step_01.jpg)
 
 The recording moves the hose bracket, caliper and dock out of the way before the handlebar and fender are cleared.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The film does not establish the complete brake and control restoration sequence.
-
-[Stark video  01:10](https://www.youtube.com/watch?v=uc9hPByhKIA&t=70s)
+[Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=70s)
 
 ## 2. Fork clearance
 
 ![Fork clearance](assets/screenshots/step_02.jpg)
 
-The front wheel comes out before the fork legs move down through the clamps.
+The front wheel comes out before the fork legs move down through the clamps. The fork leg needs support as it clears the clamps.
 
-Partial view. The full action is not visible.
-
-**Unverified** — The recording does not establish safe support points or the load on this joint.
-
-[Stark video  02:22](https://www.youtube.com/watch?v=uc9hPByhKIA&t=142s)
+[Stark video  02:22  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=142s)
 
 ## 3. Steering head access
 
@@ -36,11 +30,9 @@ Partial view. The full action is not visible.
 
 The upper lock nut, lower clamp and top cap appear in the access sequence.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The steering stem requires independent support. The film does not establish the load path.
 
-[Stark video  02:46](https://www.youtube.com/watch?v=uc9hPByhKIA&t=166s)
+[Stark video  02:46  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=166s)
 
 ## 4. Bearing and seal
 
@@ -48,11 +40,9 @@ Partial view. The full action is not visible.
 
 The bearing and seal are shown separately. The lower bearing seat appears in the next view.
 
-Partial view. The full action is not visible.
+**Unverified** — The film does not establish the correct seal orientation.
 
-**Unverified** — The images do not establish bearing condition or seal orientation.
-
-[Stark video  03:02](https://www.youtube.com/watch?v=uc9hPByhKIA&t=182s)
+[Stark video  03:02  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=182s)
 
 ## 5. Steering adjustment
 
@@ -60,11 +50,9 @@ Partial view. The full action is not visible.
 
 Both clamps return around the steering head. The lock nut is distinct from the fork clamp fasteners.
 
-Partial view. The full action is not visible.
-
 **Unverified** — No verified preload or adjustment check is shown. A cap setting cannot establish bearing preload.
 
-[Stark video  03:42](https://www.youtube.com/watch?v=uc9hPByhKIA&t=222s)
+[Stark video  03:42  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=222s)
 
 ## 6. Control placement
 
@@ -72,11 +60,7 @@ Partial view. The full action is not visible.
 
 The recording returns the fork legs and dock before showing the bar position and reconnection.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Clamp markings do not establish the steering bearing adjustment.
-
-[Stark video  05:10](https://www.youtube.com/watch?v=uc9hPByhKIA&t=310s)
+[Stark video  05:10  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=310s)
 
 ## 7. Wheel and caliper
 
@@ -84,22 +68,16 @@ Partial view. The full action is not visible.
 
 The wheel appears installed before the caliper returns. The hose bracket follows later.
 
-Partial view. The full action is not visible.
-
 **Unverified** — Wheel, caliper and hose guide refitting order remains unresolved.
 
-[Stark video  06:38](https://www.youtube.com/watch?v=uc9hPByhKIA&t=398s)
+[Stark video  06:38  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=398s)
 
 ## 8. Hose path
 
 ![Hose path](assets/screenshots/step_08.jpg)
 
-The final views show hose routing near the fork, number plate and brake checks.
+The final views show hose routing near the fork, number plate and brake checks. Verify bearing adjustment, steering clearance and wheel alignment separately from the lever test.
 
-Partial view. The full action is not visible.
-
-**Unverified** — A lever check alone cannot validate bearing preload, steering clearance or wheel alignment.
-
-[Stark video  07:58](https://www.youtube.com/watch?v=uc9hPByhKIA&t=478s)
+[Stark video  07:58  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=478s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

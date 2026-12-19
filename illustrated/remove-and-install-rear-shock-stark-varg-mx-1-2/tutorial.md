@@ -26,7 +26,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not show how to support the wheel and subframe independently while unloading the shock.
 
 [Stark video  02:03](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=123s)
 
@@ -37,8 +37,6 @@ Partial view. The full action is not visible.
 With both mounts released, the shock comes out past the subframe. The subframe must remain supported.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The recording does not establish safe support points or the load on this joint.
 
 [Stark video  02:16](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=136s)
 
@@ -54,9 +52,7 @@ The top bolt locates the shock while the lower eye remains free to align with th
 
 ![Align the lower eye](assets/screenshots/step_05.jpg)
 
-Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both.
-
-**Unverified** — A bolt in place does not establish the final tightening condition.
+Wheel height changes the alignment of the rocker and lower shock eye. The lower bolt passes through both. Shaft insertion is separate from final tightening under load.
 
 [Stark video  03:08](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=188s)
 
@@ -80,7 +76,7 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
+**Unverified** — The red panel and rear center fixing specifications conflict across sources.
 
 [Stark video  04:27](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=267s)
 

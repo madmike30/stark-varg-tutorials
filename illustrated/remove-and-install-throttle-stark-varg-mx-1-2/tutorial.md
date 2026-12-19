@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The plate retains the hose in guides behind its face.
 
-**Unverified** — The film and service sheet disagree with the owner manual on the upper plate fixing.
-
 [Stark video  00:19](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=19s)
 
 ## 2. Connector access
@@ -52,9 +50,7 @@ The housing slides off the bar after the bolt loosens, with slack in the lead.
 
 ![Throttle fit](assets/screenshots/step_06.jpg)
 
-The replacement housing slides onto the bar. The grip must return freely.
-
-**Unverified** — The still cannot demonstrate free return.
+The replacement housing slides onto the bar. The grip must return freely. Free throttle return requires a separate check before use.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=88s)
 

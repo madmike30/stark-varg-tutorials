@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The seat and red panels lift away together.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision. Red panel settings conflict. The structural lower beam is a different joint.
-
 [Stark video  01:17](https://www.youtube.com/watch?v=BPgD2QsgliA&t=77s)
 
 ## 2. Upper bolts
@@ -52,9 +50,7 @@ The panel slides forward and down over the frame, clear of the wiring.
 
 ![Spacer placement](assets/screenshots/step_06.jpg)
 
-The black spacers accompany the bolts, with shorter bolts at the top.
-
-**Unverified** — Confirm the installed bolt lengths.
+The black spacers accompany the bolts, with shorter bolts at the top. Bolt lengths must match the installed hardware.
 
 [Stark video  02:16](https://www.youtube.com/watch?v=BPgD2QsgliA&t=136s)
 
@@ -74,7 +70,7 @@ The carbon panel attaches to the frame beneath the outer unit.
 
 The seat and spoiler share the outer mounting points.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
+**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
 
 [Stark video  03:02](https://www.youtube.com/watch?v=BPgD2QsgliA&t=182s)
 

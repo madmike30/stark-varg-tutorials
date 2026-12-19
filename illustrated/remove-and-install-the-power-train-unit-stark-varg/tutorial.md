@@ -6,17 +6,17 @@ Determine separate or integrated charge port and whether the job is a conversion
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Chassis overview
 
 ![Chassis overview](assets/screenshots/step_01.jpg)
 
 The exposed chassis shows how much equipment surrounds the power unit.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
-[Stark video  01:06](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=66s)
+[Stark video  01:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=66s)
 
 ## 2. Harness and VCU
 
@@ -24,11 +24,9 @@ Partial view. The full action is not visible.
 
 The film identifies the VCU near the connector box and wiring.
 
-Partial view. The full action is not visible.
+**Unverified** — The charging port and harness variants have not been identified.
 
-**Unverified** — The connections depend on the port and harness version.
-
-[Stark video  02:51](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=171s)
+[Stark video  02:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=171s)
 
 ## 3. Support arrangement
 
@@ -38,9 +36,9 @@ The battery mounts and support arrangement appear before the rear assembly is se
 
 Partial view. The full action is not visible.
 
-**Unverified** — The source does not establish support points or the correct load during tightening.
+**Unverified** — The film does not establish safe battery and chassis support points.
 
-[Stark video  04:51](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=291s)
+[Stark video  04:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=291s)
 
 ## 4. Rear suspension
 
@@ -48,11 +46,9 @@ Partial view. The full action is not visible.
 
 The pivot belongs to the rear suspension assembly, separate from the frame side plate.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The footage cannot establish the safe unloading sequence.
 
-[Stark video  08:21](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=501s)
+[Stark video  08:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=501s)
 
 ## 5. Frame separation
 
@@ -64,7 +60,7 @@ Partial view. The full action is not visible.
 
 **Unverified** — It is unclear whether this is a frame transfer or a power unit replacement.
 
-[Stark video  09:36](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=576s)
+[Stark video  09:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=576s)
 
 ## 6. Shock and hoses
 
@@ -72,11 +68,9 @@ Partial view. The full action is not visible.
 
 The refit footage shows the shock beside the coolant hose route.
 
-Partial view. The full action is not visible.
+**Unverified** — The required suspension load during shock tightening is unverified.
 
-**Unverified** — The source does not establish support points or the correct load during tightening.
-
-[Stark video  12:06](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=726s)
+[Stark video  12:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=726s)
 
 ## 7. Connector box
 
@@ -84,11 +78,9 @@ Partial view. The full action is not visible.
 
 The cover appears after the harness and its retaining brackets.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The cover fixing and electrical handover require separate verification.
 
-[Stark video  15:21](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=921s)
+[Stark video  15:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=921s)
 
 ## 8. Cooling circuit
 
@@ -96,11 +88,9 @@ Partial view. The full action is not visible.
 
 Coolant work follows the pump housing and flange views.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The applicable purge procedure is unresolved.
 
-[Stark video  16:36](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=996s)
+[Stark video  16:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=996s)
 
 ## 9. Panel refit
 
@@ -108,10 +98,8 @@ Partial view. The full action is not visible.
 
 The body panel fixing is separate from the frame mounting hardware.
 
-Partial view. The full action is not visible.
-
 **Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
 
-[Stark video  17:36](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=1056s)
+[Stark video  17:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=1056s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

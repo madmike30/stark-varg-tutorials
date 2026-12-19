@@ -12,8 +12,6 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The side, center and front fixings hold the outer assembly above the rear fender.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
-
 [Stark video  01:14](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=74s)
 
 ## 2. Shock and peg access
@@ -22,7 +20,7 @@ The side, center and front fixings hold the outer assembly above the rear fender
 
 With the fender clear, the film removes the shock before the foot peg is released.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not establish how to unload the shock before removing its shafts.
 
 [Stark video  02:46](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=166s)
 
@@ -32,8 +30,6 @@ With the fender clear, the film removes the shock before the foot peg is release
 
 The beam joint is visible below the peg area with the outer bodywork already removed.
 
-**Unverified** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
-
 [Stark video  03:31](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=211s)
 
 ## 4. Plate separation
@@ -42,7 +38,7 @@ The beam joint is visible below the peg area with the outer bodywork already rem
 
 The shaft clamp and inner fastener are released before the left plate separates.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The load path through the frame and swingarm while the plate is off remains unverified.
 
 [Stark video  04:15](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=255s)
 
@@ -52,7 +48,7 @@ The shaft clamp and inner fastener are released before the left plate separates.
 
 The chain slider is positioned before the left plate returns to its mounts.
 
-**Unverified** — Grease and threadlocker locations require separate confirmation.
+**Unverified** — The film does not clearly separate the greased surfaces from the threads receiving locking compound.
 
 [Stark video  05:10](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=310s)
 
@@ -86,8 +82,6 @@ The clamp grips the swingarm axle separately from the beam bolt.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Confirm the exact fastener and thread preparation before any tightening.
-
 [Stark video  08:05](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=485s)
 
 ## 9. Shock mount retention
@@ -108,7 +102,7 @@ Partial view. The full action is not visible.
 
 The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
+**Unverified** — The panel and rear center fixing settings conflict across sources. The lower beam is a separate joint.
 
 [Stark video  12:45](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=765s)
 

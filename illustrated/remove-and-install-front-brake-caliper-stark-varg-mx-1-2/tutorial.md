@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Fluid collection](assets/screenshots/step_01.jpg)
 
-The collection hose runs from the caliper bleed point to a container, with the reservoir open.
-
-**Unverified** — The film does not establish the correct fluid and drain method for every circuit.
+The collection hose runs from the caliper bleed point to a container, with the reservoir open. Fluid and draining requirements depend on the fitted brake circuit.
 
 [Stark video  00:34](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=34s)
 
@@ -20,9 +18,7 @@ The collection hose runs from the caliper bleed point to a container, with the r
 
 ![Hose union](assets/screenshots/step_02.jpg)
 
-The hose eye separates from the caliper at the banjo fitting.
-
-**Unverified** — Seal arrangement depends on the fitted union. EX sensor fittings are excluded.
+The hose eye separates from the caliper at the banjo fitting. This view excludes EX sensor fittings.
 
 [Stark video  01:30](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=90s)
 
@@ -40,7 +36,7 @@ The supported caliper moves off the disc once both fork mounts are free.
 
 The caliper sits over the disc with both mounting holes aligned.
 
-**Unverified** — Thread treatment is unclear in the preparation shot.
+**Unverified** — The shot does not establish the thread treatment for the mounting bolts.
 
 [Stark video  03:08](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=188s)
 
@@ -80,9 +76,7 @@ Partial view. The full action is not visible.
 
 ![Pressure check](assets/screenshots/step_08.jpg)
 
-Lever resistance and leaks at the union are the key checks after closing the reservoir.
-
-**Unverified** — The footage cannot establish a safe, air-free circuit.
+Lever resistance and leaks at the union are the key checks after closing the reservoir. Do not ride with a soft lever, leaks or suspected trapped air.
 
 [Stark video  08:00](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=480s)
 

@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Plate and hose](assets/screenshots/step_01.jpg)
 
-The front plate moves away from the fender, freeing the hose from its guides.
-
-**Unverified** — The upper plate fixing has conflicting specifications.
+The front plate moves away from the fender, freeing the hose from its guides. Check the plate fixing specification before disturbing the plate.
 
 [Stark video  00:19](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=19s)
 
@@ -66,7 +64,7 @@ The metal end of the guide captures the hose without crushing it.
 
 The hose returns to the guides as the lower tabs meet the fender slots.
 
-**Unverified** — The upper fixing remains disputed. Brake application and release require separate checks.
+**Unverified** — The upper plate fixing has conflicting specifications. Check brake application and release before riding.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=288s)
 

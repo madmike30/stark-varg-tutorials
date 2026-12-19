@@ -6,17 +6,17 @@ The manual and video disagree on switch timing. Firmware applicability is unclea
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Update indication
 
 ![Update indication](assets/screenshots/step_01.jpg)
 
-The film shows the status indicator near the controls.
+The film shows the status indicator near the controls. Yellow can also indicate a fault. The app message distinguishes the status.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Yellow can also indicate a fault. Confirm the message in the app.
-
-[Stark video  00:05](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=5s)
+[Stark video  00:05  /  Cropped frame](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=5s)
 
 ## 2. Switch location
 
@@ -28,7 +28,7 @@ Partial view. The full action is not visible.
 
 **Unverified** — The manual, overlay and description give different hold times. Do not rely on the overlay.
 
-[Stark video  00:20](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=20s)
+[Stark video  00:20  /  Cropped frame](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=20s)
 
 ## 3. Status changes
 
@@ -38,20 +38,16 @@ The indicator changes color during the recorded update.
 
 Partial view. The full action is not visible.
 
-**Unverified** — One image cannot confirm the sequence or success.
-
-[Stark video  00:30](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=30s)
+[Stark video  00:30  /  Cropped frame](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=30s)
 
 ## 4. End state
 
 ![End state](assets/screenshots/step_04.jpg)
 
-The closing view shows the controls after the update attempt.
+The closing view shows the controls after the update attempt. Standby alone does not confirm the installed firmware version.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Confirm the installed version separately. The final frame is inconclusive.
-
-[Stark video  00:33](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=33s)
+[Stark video  00:33  /  Cropped frame](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=33s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

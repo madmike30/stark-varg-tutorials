@@ -22,8 +22,6 @@ The outer spoiler covers the battery and wiring access area.
 
 The fan and pump branches run near the subframe retainer.
 
-**Unverified** — Harness version and electrical isolation remain unverified.
-
 [Stark video  02:20](https://www.youtube.com/watch?v=SW23dNSCWpA&t=140s)
 
 ## 3. CAN connections
@@ -40,9 +38,7 @@ The inverter CAN branch is distinct from the battery branch.
 
 ![Frame route](assets/screenshots/step_04.jpg)
 
-The loom runs forward through the frame and front holders.
-
-**Unverified** — A brake hose may share the route on some configurations.
+The loom runs forward through the frame and front holders. A brake hose may share the route on some configurations.
 
 [Stark video  04:24](https://www.youtube.com/watch?v=SW23dNSCWpA&t=264s)
 
@@ -52,7 +48,7 @@ The loom runs forward through the frame and front holders.
 
 The replacement runs rearward from the front connector area.
 
-**Unverified** — Confirm the exact loom and charging module variants.
+**Unverified** — Harness descriptions and model fitment disagree. The loom and charging module need an exact match.
 
 [Stark video  05:14](https://www.youtube.com/watch?v=SW23dNSCWpA&t=314s)
 
@@ -62,7 +58,7 @@ The replacement runs rearward from the front connector area.
 
 The loom sits in channels beneath the holder, clear of the mounting faces.
 
-**Unverified** — The film does not establish all clip positions.
+**Unverified** — The clip positions for this harness variant remain unconfirmed.
 
 [Stark video  06:40](https://www.youtube.com/watch?v=SW23dNSCWpA&t=400s)
 

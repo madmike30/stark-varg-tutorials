@@ -20,9 +20,7 @@ The outer panels and carbon cover conceal the rear hose route.
 
 ![Rear drain point](assets/screenshots/step_02.jpg)
 
-The collection hose connects at the rear caliper with the rear wheel out.
-
-**Unverified** — The filmed circuit uses a hand lever. Foot brake variants differ.
+The collection hose connects at the rear caliper with the rear wheel out. This circuit uses the hand lever. Foot brake models differ.
 
 [Stark video  03:23](https://www.youtube.com/watch?v=KCcWJrdij60&t=203s)
 
@@ -30,9 +28,7 @@ The collection hose connects at the rear caliper with the rear wheel out.
 
 ![Handlebar union](assets/screenshots/step_03.jpg)
 
-The hose eye separates from the rear hand master cylinder.
-
-**Unverified** — The sealing arrangement must match the fitted cylinder.
+The hose eye separates from the rear hand master cylinder. Seal selection depends on the fitted cylinder.
 
 [Stark video  04:37](https://www.youtube.com/watch?v=KCcWJrdij60&t=277s)
 
@@ -60,11 +56,9 @@ The rear line follows the frame toward the bar, clear of the steering stops.
 
 ![Hose retention](assets/screenshots/step_06.jpg)
 
-The hose runs between the swingarm and handlebar. This wide view establishes the route only.
+The hose runs between the swingarm and handlebar. This wide view establishes the route only. Verify individual clip and strap positions against the bike before reassembly.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The individual clips and lower strap are not visible here. Verify their placement before assembly.
 
 [Stark video  08:38](https://www.youtube.com/watch?v=KCcWJrdij60&t=518s)
 
@@ -74,7 +68,7 @@ Partial view. The full action is not visible.
 
 The film shows a washer on either side of the hose eye.
 
-**Unverified** — The fitting must be identified independently of the handlebar clamp.
+**Unverified** — The washer positions are visible, but the exact seal specification for this union is not confirmed.
 
 [Stark video  08:54](https://www.youtube.com/watch?v=KCcWJrdij60&t=534s)
 
@@ -86,7 +80,7 @@ The rear hand lever operates the circuit shown at the rear caliper.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film alone does not verify air removal or bleeder closure.
+**Unverified** — The closing specification for this rear hand brake bleeder is unconfirmed.
 
 [Stark video  10:56](https://www.youtube.com/watch?v=KCcWJrdij60&t=656s)
 
@@ -94,9 +88,7 @@ Partial view. The full action is not visible.
 
 ![Panel clearance](assets/screenshots/step_09.jpg)
 
-The rear hose runs beneath the carbon panel as the outer bodywork returns.
-
-**Unverified** — Panel retention, pressure, leaks and brake release require separate checks.
+The rear hose runs beneath the carbon panel as the outer bodywork returns. Check panel retention, pressure, leaks and brake release before use.
 
 [Stark video  14:33](https://www.youtube.com/watch?v=KCcWJrdij60&t=873s)
 

@@ -6,17 +6,17 @@ The reassembly text says disconnect the controls immediately before the powered 
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
+Original MX images are cropped to exclude on-screen instructions.
+
 ## 1. Outer assembly
 
 ![Outer assembly](assets/screenshots/step_01.jpg)
 
 The seat and spoiler lift away together.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
-[Stark video  00:28](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=28s)
+[Stark video  00:28  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=28s)
 
 ## 2. Fender clearance
 
@@ -26,9 +26,7 @@ The front fender moves clear of the fork legs after the carbon panel comes away.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The isolation sequence is missing.
-
-[Stark video  01:08](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=68s)
+[Stark video  01:08  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=68s)
 
 ## 3. VCU mounting
 
@@ -38,9 +36,7 @@ The module is supported as it comes away from its side and upper mounts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The upper fastening operation is partly hidden.
-
-[Stark video  01:32](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=92s)
+[Stark video  01:32  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=92s)
 
 ## 4. Module position
 
@@ -48,11 +44,9 @@ Partial view. The full action is not visible.
 
 The side fixing is distinct from the upper bolt.
 
-Partial view. The full action is not visible.
+**Unverified** — The battery reconnection sequence is missing.
 
-**Unverified** — The film does not show complete electrical handover.
-
-[Stark video  01:52](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=112s)
+[Stark video  01:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=112s)
 
 ## 5. Fender refit
 
@@ -60,11 +54,7 @@ Partial view. The full action is not visible.
 
 The four mounting positions are underneath the fender.
 
-Partial view. The full action is not visible.
-
-**Unverified** — Confirm correct hardware before restoring access.
-
-[Stark video  02:36](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=156s)
+[Stark video  02:36  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=156s)
 
 ## 6. Carbon assembly
 
@@ -72,11 +62,9 @@ Partial view. The full action is not visible.
 
 The carbon panel fits separately beneath the outer assembly.
 
-Partial view. The full action is not visible.
-
 **Unverified** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
 
-[Stark video  03:16](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
+[Stark video  03:16  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
 
 ## 7. Outer panel fastening
 
@@ -84,10 +72,8 @@ Partial view. The full action is not visible.
 
 The panel sides and rear center mount are separate.
 
-Partial view. The full action is not visible.
+**Unverified** — Red panel settings conflict. The reassembly text contradicts the controls check.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint. The controls check is inconsistent.
-
-[Stark video  03:52](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=232s)
+[Stark video  03:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=232s)
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.

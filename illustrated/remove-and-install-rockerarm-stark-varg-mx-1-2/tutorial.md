@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The shock clears the linkage area before the rocker covers come off.
 
-**Unverified** — The recording does not establish safe support points or the load on this joint.
+**Unverified** — The film does not establish independent support for the shock and rocker during removal.
 
 [Stark video  02:22](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=142s)
 
@@ -20,9 +20,7 @@ The shock clears the linkage area before the rocker covers come off.
 
 ![Reverse-thread insert](assets/screenshots/step_02.jpg)
 
-The right insert uses a reverse thread. It is separate from the upper spindle.
-
-**Unverified** — Confirm the exact insert before applying force.
+The right insert uses a reverse thread. It is separate from the upper spindle. Confirm the insert and thread direction before applying force.
 
 [Stark video  03:19](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=199s)
 
@@ -31,8 +29,6 @@ The right insert uses a reverse thread. It is separate from the upper spindle.
 ![Rocker removal](assets/screenshots/step_03.jpg)
 
 The upper spindle is withdrawn before the rocker moves free of the frame.
-
-**Unverified** — The recording does not establish safe support points or the load on this joint.
 
 [Stark video  03:34](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=214s)
 
@@ -50,9 +46,7 @@ The linkage comes together around the connecting shaft and spacers.
 
 ![Right insert seating](assets/screenshots/step_05.jpg)
 
-The upper spindle is located before the reverse-thread insert returns on the right.
-
-**Unverified** — The insert and spindle have different retention requirements.
+The upper spindle is located before the reverse-thread insert returns on the right. The insert and spindle have separate retention requirements.
 
 [Stark video  05:02](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=302s)
 
@@ -63,8 +57,6 @@ The upper spindle is located before the reverse-thread insert returns on the rig
 The covers close the spindle ends before both shock shafts return.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Partial view. The frame does not show the entire action.
 
 [Stark video  06:32](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=392s)
 

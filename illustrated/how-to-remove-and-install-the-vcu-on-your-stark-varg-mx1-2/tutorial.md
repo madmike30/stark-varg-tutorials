@@ -22,17 +22,13 @@ The red panel sides, seat base and front fasteners retain the outer assembly.
 
 The fender comes away after the carbon panel, exposing the VCU area.
 
-**Unverified** — Safe electrical handling is not established.
-
 [Stark video  02:27](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=147s)
 
 ## 3. VCU removal
 
 ![VCU removal](assets/screenshots/step_03.jpg)
 
-The film shows the module clear of its center and side mounts.
-
-**Unverified** — The harness connection requires qualified isolation.
+The film shows the module clear of its center and side mounts. Electrical isolation by a qualified technician is required before connector handling.
 
 [Stark video  03:25](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=205s)
 
@@ -42,7 +38,7 @@ The film shows the module clear of its center and side mounts.
 
 The two side screws differ from the center fastener.
 
-**Unverified** — The VCU side screw settings conflict between documents.
+**Unverified** — The service sheet and manual disagree on the side screws. The carrier revision remains unconfirmed.
 
 [Stark video  03:43](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=223s)
 
@@ -51,8 +47,6 @@ The two side screws differ from the center fastener.
 ![Fender bushings](assets/screenshots/step_05.jpg)
 
 The fender positions depend on the bushings sitting correctly at the mounts.
-
-**Unverified** — Confirm the installed hardware.
 
 [Stark video  04:49](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=289s)
 

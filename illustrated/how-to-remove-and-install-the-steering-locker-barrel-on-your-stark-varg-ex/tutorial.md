@@ -14,8 +14,6 @@ The lock assembly sits under the steering head.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The manual identifies location only.
-
 [Stark video  00:15](https://www.youtube.com/watch?v=FmNoajqid1w&t=15s)
 
 ## 2. Cover access
@@ -25,8 +23,6 @@ Partial view. The full action is not visible.
 The cover moves clear of the area below the clamp.
 
 Partial view. The full action is not visible.
-
-**Unverified** — This view does not establish a safe access sequence.
 
 [Stark video  01:02](https://www.youtube.com/watch?v=FmNoajqid1w&t=62s)
 
@@ -38,7 +34,7 @@ The housing sits beneath the lower clamp.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Retention and anti-rotation details are missing.
+**Unverified** — The barrel retention and anti-rotation arrangement are not documented.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=FmNoajqid1w&t=108s)
 
@@ -50,8 +46,6 @@ The housing lines up under the steering head.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film cannot confirm full engagement or clearance.
-
 [Stark video  02:35](https://www.youtube.com/watch?v=FmNoajqid1w&t=155s)
 
 ## 5. Housing fastener
@@ -62,7 +56,7 @@ The barrel housing has a separate fixing from the cover.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Security hardware and installation settings are unverified.
+**Unverified** — The housing fastener specification is unverified.
 
 [Stark video  02:50](https://www.youtube.com/watch?v=FmNoajqid1w&t=170s)
 
