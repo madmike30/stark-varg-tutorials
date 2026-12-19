@@ -1,12 +1,12 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-gear-oil-change-stark-varg-mx-1-2",
-  "title": "DRAFT - Gear oil change with level port - Stark VARG MX 1.2",
+  "title": "Gear oil change with separate level bolt - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=MzsXAV4Ee1E",
   "source_family": "MX 1.2",
-  "applicability_label": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
   "applicable_models": [
-    "MX 1.2"
+    "MX 1.2",
+    "EX"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "tutorial_markdown": "tutorial.md",
@@ -17,7 +17,9 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=94",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=88"
   ],
   "frames": [
     {
@@ -26,7 +28,15 @@
       "title": "Remove the skid plate",
       "body": "Support the plate, remove its two side and two underside fasteners and lower it clear.",
       "section": "Drain",
-      "reviewed": true
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Skid plate procedure",
+          "slug": "remove-and-install-skidplate-stark-varg-mx-1-2",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=3"
+        }
+      ],
+      "reference_view": true
     },
     {
       "name": "step_02_drain-the-transmission",
@@ -40,7 +50,7 @@
       "name": "step_03_open-the-fill-port",
       "timestamp": 82.0,
       "title": "Open the fill port",
-      "body": "Remove the right cover cap. With the bike safely supported, follow the service sheet for draining and flushing with a little fresh oil. Return the bike to level.",
+      "body": "Remove the right cover metal cap. With support, lean the bike slightly right to drain. Flush through the filler opening with a little fresh oil, then return to level.",
       "section": "Drain",
       "reviewed": true,
       "reference_view": true
@@ -71,7 +81,8 @@
           "title": "Stark part SMX1-PT-CS-15",
           "url": "https://starkfuture.com/parts-and-accessories/product/gear-oil-drain-plug"
         }
-      ]
+      ],
+      "reference_view": true
     },
     {
       "name": "step_06_fill-to-the-level-opening",
@@ -91,8 +102,8 @@
     {
       "name": "step_07_seal-the-level-port",
       "timestamp": 138.0,
-      "title": "Seal the level port",
-      "body": "Manual only. Fit a new washer to the small level bolt and tighten to **5 Nm**. The syringe in this photo shows the fill port, not the level bolt.",
+      "title": "Finish filling and seal the separate level port",
+      "body": "This photo shows the filler only. The separate M5 level bolt is not shown. Confirm I14580-050008-08 using the linked Stark listing. Fit its new washer and tighten the level bolt to **5 Nm** (not shown in the film).",
       "section": "Fill and verify",
       "reviewed": true,
       "reference_view": true,
@@ -119,7 +130,8 @@
       "torque_nm": 5,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf#page=4",
-      "torque_reference": "07.019.06 p. 4"
+      "torque_reference": "07.019.06 p. 4",
+      "reference_view": true
     },
     {
       "name": "step_09_locate-the-skid-plate",
@@ -127,7 +139,15 @@
       "title": "Locate the skid plate",
       "body": "Seat the plate under the motor and start all four fasteners before tightening.",
       "section": "Fill and verify",
-      "reviewed": true
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Skid plate procedure",
+          "slug": "remove-and-install-skidplate-stark-varg-mx-1-2",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=3"
+        }
+      ],
+      "reference_view": true
     },
     {
       "name": "step_10_secure-the-plate",
@@ -140,8 +160,8 @@
       "component": "Skid plate bolts",
       "torque_nm": 15,
       "torque_source": "manual",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=64",
-      "torque_reference": "MX 1.2 owner manual Rev. 2 p. 64",
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4",
+      "torque_reference": "05.041.01 p. 4",
       "related": [
         {
           "title": "Stark part STD-SC-0008",
@@ -150,14 +170,15 @@
       ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "a3d3b19122daedd2a7537e5b9a6d8da6cbac898d18e2a471bfe724cfb27113d4",
   "preparation": [
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "MX 1.2 footage. EX only with the same separate level bolt I14580-050008-08 and four-bolt skid plate. Workshop service (MX 1.2 p. 88, EX p. 94). Switch off, unplug the charger, let the motor cool and support the motorcycle. Wear protective equipment.",
     "Cold, level bike with a separate oil level bolt only. Locate the level opening using 07.019.06 p. 4 before draining. Stop if the housing differs.",
-    "Use SAE 75W-90, a drain pan, new sealing washers and a torque wrench. The film meters 80 ml and omits the level check. Do not rely on volume alone."
+    "Use synthetic SAE 75W-90, TRX 25, 30 and 45, pan, funnel, two new sealing washers and torque wrench. The film measures oil by volume and omits the level check. Do not rely on volume."
   ],
   "critical_checks": [
     "Clean the case, check all three closures for leaks and verify skid plate retention. Dispose of waste oil appropriately."
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

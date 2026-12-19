@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 2026-12-19 — Workshop library and source review
+- Add 16 reviewed references. Six guides now cover matched hardware on both MX 1.2 and EX. The SM entry covers delivery inventory only.
+- Restrict four pallet inspections, three detached lighting tasks and the dual hand-brake guard procedure to their named configurations. Full vehicle assembly, mask and fender access, and foot-brake guard brackets remain outside these tasks.
+- Record separate reasons for all 66 withheld recordings. Validate manual model coverage and allow only reviewed EX catalog-only joints outside Torque Finder.
+- No physical testing. Replace superseded downloads. For rollback, restore the previous reviewed library and reader together, retaining archive exclusions.
 - Carry the dark garage design through Workshop, Saved, offline guides, torque lookup and reader dialogs. Include the local typeface and controls in offline storage.
 - Keep manual links and the safety disclaimer in normal reading order at narrow widths.
 - Rebuild the guide library with the approved dark garage layout, direct Workshop entry, real step previews and local fonts. The generated cover is illustrative only. Release wake lock on transitions to related guides.

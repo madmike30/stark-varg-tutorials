@@ -1,5 +1,7 @@
 # Stark source discrepancies
 
+> Historical review. See [current publication decisions](PUBLICATION_REVIEW.md) for corrected scope and [current review register](WORKSHOP_REVIEW.md) for release status. Earlier counts, authorization and source decisions below refer to the original drafts.
+
 Evidence comparison only. Do not select a setting from this table. Torque numbers are in Nm unless indicated. The links identify the model, the video moment and the printed page. A parts revision or a different tightening stage can change the answer. The full list of missing evidence is in [the review register](WORKSHOP_REVIEW.md).
 
 The source check covered all 57 English PDF files in the [Stark catalog snapshot](data/stark_documents.json). The snapshot includes SHA-256 digests. The recordings for MX use embedded titles. MX 1.2 uses timed captions.

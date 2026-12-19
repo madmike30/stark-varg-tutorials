@@ -15,8 +15,8 @@
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
   "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "draft",
-  "title": "DRAFT - Rear wheel - MX 1.2",
+  "status": "approved",
+  "title": "Rear wheel - Stark VARG MX 1.2",
   "source_sha256": "47f83106c3945627a56129527b312fccc26a454a7464d698f073640c8f461537",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=63",
@@ -26,11 +26,12 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf"
   ],
   "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "Support the motorcycle with the rear tire clear of the ground. Switch off and disconnect the charger. Keep fingers away from the sprocket. Use hand rotation only."
+    "MX 1.2 only. Use an ALN 10, torque wrench, cloth and lithium grease. See 09.015.01 pp. 2-5 and MX 1.2 manual pp. 92-94. EX chain measurement differs.",
+    "Support the motorcycle with the rear tire clear of the ground. Switch off and disconnect the charger. Keep fingers away from the sprocket. Use hand rotation only.",
+    "Support the brake caliper if disturbed. Do not operate the rear brake with the wheel removed. Retain spacers in their original positions."
   ],
   "critical_checks": [
-    "Check chain tension, free wheel rotation and rear brake operation before riding."
+    "With the cloth removed, confirm alignment, chain slack and free rotation. Verify rear brake application and release while stationary. Do not ride with binding, abnormal brake feel or loose hardware."
   ],
   "frames": [
     {
@@ -51,14 +52,16 @@
       "timestamp": 30.12,
       "title": "Remove the adjuster",
       "body": "Remove the lock nut and chain tension adjuster while supporting the wheel.",
-      "reviewed": true
+      "reviewed": true,
+      "reference_view": true
     },
     {
       "name": "step_03_withdraw-the-axle",
       "timestamp": 35.08,
       "title": "Withdraw the axle",
       "body": "Pull the shaft out from the opposite side.",
-      "reviewed": true
+      "reviewed": true,
+      "reference_view": true
     },
     {
       "name": "step_04_release-the-chain",
@@ -78,7 +81,7 @@
       "name": "step_06_align-the-wheel",
       "timestamp": 64.52,
       "title": "Align the wheel",
-      "body": "First clean the axle and apply lithium grease. This preparation is off camera. Guide the disc between the brake pads and align the hub with the swingarm.",
+      "body": "Clean and lithium-grease the axle. Check spacers are seated, guide the disc between the brake pads and align the hub with the swingarm. Preparation is off camera.",
       "reviewed": true,
       "reference_view": true,
       "related": [
@@ -93,7 +96,8 @@
       "timestamp": 69.52,
       "title": "Seat the chain",
       "body": "Fit the chain to the rear sprocket.",
-      "reviewed": true
+      "reviewed": true,
+      "reference_view": true
     },
     {
       "name": "step_08_install-the-axle",
@@ -113,14 +117,21 @@
       "name": "step_10_take-up-chain-slack",
       "timestamp": 94.08,
       "title": "Take up chain slack",
-      "body": "Keep hands clear. With power off, use a cloth between the chain and rear sprocket and turn the wheel backward by hand.",
-      "reviewed": true
+      "body": "Check both adjusters match and slack is 45-50 mm at the end of the chain slider (MX 1.2 p. 94). If not, stop and follow the manual adjustment procedure. With power off and fingers clear, position a cloth between chain and rear sprocket. Turn the wheel slightly backward by hand.",
+      "reviewed": true,
+      "related": [
+        {
+          "title": "MX 1.2 chain check p. 94",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
+        }
+      ],
+      "reference_view": true
     },
     {
       "name": "step_11_tighten-the-axle-lock-nut",
       "timestamp": 102.32,
       "title": "Tighten the axle lock nut",
-      "body": "Tighten to **80 Nm**.",
+      "body": "Tighten the rear axle lock nut to **80 Nm**.",
       "reviewed": true,
       "torque_source": "manual",
       "torque_reference": "09.015.01 p. 5 and MX 1.2 manual p. 63",
@@ -136,5 +147,6 @@
       "reviewed": true,
       "reference_view": true
     }
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

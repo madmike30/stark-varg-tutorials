@@ -15,7 +15,9 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/remove-and-install-front-sprocket-stark-varg-mx-1-2.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "references": [],
+  "references": [
+    "https://starkfuture.com/parts-and-accessories/product/m5x12-bolt"
+  ],
   "frames": [
     {
       "name": "step_01_remove-the-guard",
@@ -37,7 +39,8 @@
       "title": "Hold the rear brake",
       "body": "Have an assistant maintain brake pressure while you loosen the countershaft bolt.",
       "section": "Remove",
-      "reviewed": true
+      "reviewed": true,
+      "reference_view": true
     },
     {
       "name": "step_03_keep-the-hardware-in-order",
@@ -110,7 +113,7 @@
       "name": "step_09_refit-the-guard",
       "timestamp": 208,
       "title": "Refit the guard",
-      "body": "Restore both bolts to their original holes. The film specifies **5 Nm**. The linked M5 x 16 listing covers lower holes only. Check each bolt length before use.",
+      "body": "The lower I14580-050016-08 and upper I14580-050012-08 cover listings agree with the filmed **5 Nm**. Keep the original lengths in their own holes. Do not substitute the longer lower bolt.",
       "section": "Install",
       "reviewed": true,
       "torque_source": "video",
@@ -121,6 +124,10 @@
         {
           "title": "Stark part I14580-050016-08",
           "url": "https://starkfuture.com/parts-and-accessories/product/m5x16-left-motor-cover-and-sprocket-guard-bolt"
+        },
+        {
+          "url": "https://starkfuture.com/parts-and-accessories/product/m5x12-bolt",
+          "title": "Upper cover bolt I14580-050012-08"
         }
       ]
     }
@@ -129,10 +136,10 @@
   "source_sha256": "d66decddb276f379cf7f7e51ed9e8faaa2db8f8c77f812977503a4bed3e9f44a",
   "preparation": [
     "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "For a like-for-like replacement only. Record the sprocket offset, washer face and bushing position before removal. Stop for unknown orientation or threadlocker specification.",
+    "Stop before disassembly unless the exact sprocket offset, washer face, bushing position and applicable threadlocker grade have been verified. Like-for-like hardware only.",
     "Secure the rear wheel with the rear brake and assistance as needed. Keep fingers clear of the chain. No rear sprocket settings apply."
   ],
   "critical_checks": [
-    "Check washer seating, guard clearance, chain line and tension before use. Stop if the assembly binds or the chain rubs."
+    "Check washer seating, guard clearance, chain line and tension per MX 1.2 p. 94. Do not use this chain measurement for EX."
   ]
 }

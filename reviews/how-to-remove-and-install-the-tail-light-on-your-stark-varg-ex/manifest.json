@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-tail-light-on-your-stark-varg-ex",
-  "title": "LIMITED DRAFT - Two-bolt tail lamp - Stark VARG EX",
+  "title": "Tail lamp on detached fender - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=i4CMmfv86wQ",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -20,24 +19,7 @@
   ],
   "frames": [
     {
-      "name": "step_01_expose-the-rear-fender",
-      "timestamp": 12,
-      "title": "Expose the rear fender",
-      "body": "Remove the side, center and front spoiler fasteners. Lift off the outer unit to reach the rear fender.",
-      "section": "Remove",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_02_access-the-rear-harness",
-      "timestamp": 95,
-      "title": "Access the rear harness",
-      "body": "Support the lower fender and release its mounting bolts. Ease the fender away without pulling on the leads.",
-      "section": "Remove",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_free-the-lamp-lead",
+      "name": "step_01_free-the-lamp-lead",
       "timestamp": 128,
       "title": "Free the lamp lead",
       "body": "Trace the tail lamp wire to its connector. Release the latch and ease the wire out of its guides.",
@@ -46,7 +28,7 @@
       "reference_view": true
     },
     {
-      "name": "step_04_remove-the-lamp-bolts",
+      "name": "step_02_remove-the-lamp-bolts",
       "timestamp": 147,
       "title": "Remove the lamp bolts",
       "body": "Support the lamp and undo its two fasteners on the inside of the fender.",
@@ -54,7 +36,7 @@
       "reviewed": true
     },
     {
-      "name": "step_05_position-the-replacement",
+      "name": "step_03_position-the-replacement",
       "timestamp": 166,
       "title": "Position the replacement",
       "body": "Match the original lamp orientation and guide its lead through the opening. Seat the lamp flush.",
@@ -62,7 +44,7 @@
       "reviewed": true
     },
     {
-      "name": "step_06_secure-the-tail-lamp",
+      "name": "step_04_secure-the-tail-lamp",
       "timestamp": 192,
       "title": "Secure the tail lamp",
       "body": "Start both fasteners by hand. For the two matching 6 x 14 T30 lamp bolts use **2 Nm** each.",
@@ -76,65 +58,27 @@
       "part_url": "https://starkfuture.com/parts-and-accessories/product/6x14-t30-front-and-rear-lights-bolt"
     },
     {
-      "name": "step_07_restore-the-wiring",
+      "name": "step_05_restore-the-wiring",
       "timestamp": 218,
       "title": "Restore the wiring",
-      "body": "Return the lead to its guides and reconnect the matching plug. Check the latch before closing the bodywork.",
+      "body": "Return the lamp lead to its guides. Check for trapped wires. Preserve connector positions for final reconnection during the separate fender installation.",
       "section": "Install",
       "reviewed": true,
       "reference_view": true
-    },
-    {
-      "name": "step_08_align-the-fender",
-      "timestamp": 247,
-      "title": "Align the fender",
-      "body": "Check that the harness clears both mounting faces and the rear tire. Hold the fender in position.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_secure-the-lower-fender",
-      "timestamp": 339,
-      "title": "Check carrier hardware",
-      "body": "Identify the lower fender attachments before tightening. Check whether the longer carrier kit bolts have replaced standard hardware.",
-      "section": "Install",
-      "reviewed": true,
-      "reference_view": true,
-      "related": [
-        {
-          "title": "Stark part I14580-060020-08",
-          "url": "https://starkfuture.com/parts-and-accessories/product/m6x20-homologation-kit-bolt"
-        }
-      ]
-    },
-    {
-      "name": "step_10_restore-the-bodywork",
-      "timestamp": 390,
-      "title": "Restore the bodywork",
-      "body": "Fit the outer assembly using the EX bodywork steps at the end of the carrier guide. Test all rear lights.",
-      "section": "Install",
-      "reviewed": true,
-      "reference_view": true,
-      "related": [
-        {
-          "title": "How to remove and install the License Plate Holder",
-          "slug": "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex",
-          "url": "https://www.youtube.com/watch?v=-GyfgsF6rUk"
-        }
-      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "74ab2df1c35e9ef4dcb7b8d08e7ffa8b50aa07ca8583b12ea0239dc07e6e0d15",
   "preparation": [
-    "Scope: EX component identification only. Exclude unidentified fender or carrier mounts. The lamp bolt setting is specific to the two lamp bolts.",
+    "Bench job only. Start with the detached EX fender and disconnected harness. Excludes bodywork, carrier and fender mounting. Have a verified refit procedure before starting.",
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Match the EX market equipment on pp. 32-35 before disassembly. Photograph and label every plug and guide. Stop if the hardware or harness differs.",
     "Use the matching two-bolt rear light only. Preserve any separate indicators fitted to the bike."
   ],
   "critical_checks": [
+    "Check the lamp is secure and wiring is clear. Stop here. Complete the separate fender installation before functional checks.",
     "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."
   ],
-  "scope_limit": "EX component identification only.",
-  "remaining_hold": "Exclude unidentified fender or carrier mounts. The lamp bolt setting is specific to the two lamp bolts."
+  "excluded_procedure": "Carrier and fender mounting",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

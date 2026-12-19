@@ -7,7 +7,43 @@ from pathlib import Path
 from build_workshop import ROOT, category, workshop
 
 
+# Catalog-only exceptions require an individually reviewed joint, not just a shared SKU.
+PART_JOINTS = {
+    ("STD-SC-0041", "Headlight module bolts"): None,
+    ("STD-SC-0041", "Rear lamp bolts"): None,
+    ("STD-SC-0038", "Upper guard pivot"): None,
+    ("STD-SC-0003", "Lower guard screw on master cylinder"):
+        "Handguard bottom mounting bolt on master cylinder",
+}
+
+
+def verify_setting(frame, models, documents, parts):
+    source = frame.get("torque_source")
+    if source is None:
+        return  # workshop() separately rejects any unlabelled value.
+    if source == "manual":
+        url, _, page = frame["torque_url"].partition("#page=")
+        if page.isdigit() and int(page) > 0 and any(
+            row["pdfs"].get(url) and models.issubset(row["models"])
+            for row in documents.values()
+        ):
+            return
+    if source == "part" and models == {"EX"}:
+        part = parts.get(frame.get("part_url"))
+        key = (frame.get("torque_reference"), frame.get("component"))
+        if (part and key in PART_JOINTS and key[0] == part["sku"]
+                and models.issubset(part["models"]) and frame.get("mount") == PART_JOINTS[key]):
+            setting = (part.get("mounts", {}).get(frame["mount"])
+                       if frame.get("mount") else part.get("torque_nm"))
+            if setting and setting == frame.get("torque_nm"):
+                return
+    raise ValueError(f"Unverified public setting: {frame.get('component')}")
+
+
 def catalog():
+    documents = json.loads((ROOT / "data/stark_documents.json").read_text(encoding="utf8"))
+    parts = {row["url"]: row for row in json.loads(
+        (ROOT / "data/stark_parts.json").read_text(encoding="utf8")).values()}
     items = []
     root = ROOT / "guides"
     reviews = ROOT / "reviews"
@@ -20,8 +56,11 @@ def catalog():
             raise ValueError(f"Not eligible for publication: {slug}")
         if m["status"] != "approved" or not m.get("editorial_review"):
             raise ValueError(f"Editorial approval required: {slug}")
-        if any(f.get("torque_source") not in (None, "manual") for f in m["frames"]):
-            raise ValueError(f"Manual torque sources required: {slug}")
+        models = set(m["applicable_models"])
+        if m["source_family"] not in models:
+            raise ValueError(f"Missing source model: {slug}")
+        for frame in m["frames"]:
+            verify_setting(frame, models, documents, parts)
         g = workshop(directory, m)
         pdf = directory / m["pdf_output"]
         expected = {pdf, directory / "tutorial.md"}

@@ -1,6 +1,6 @@
 {
   "slug": "how-to-charge-the-stark-varg",
-  "title": "DRAFT - Charging the bike - Stark VARG MX",
+  "title": "Charging with the Gen 1 stand and port - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=o2_6Vm1RVm4",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -16,13 +16,14 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=6"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=6",
+    "https://starkfuture.com/parts-and-accessories/product/charging-port-cap-gen-1"
   ],
   "frames": [
     {
       "name": "step_01_check-the-bike-is-stable",
       "title": "Check the bike is stable",
-      "body": "Balance the bike on the skid plate on the charger stand. This is a view of the setup from the side.",
+      "body": "Switch off. Balance the bike on the skid plate on the charger stand. This is a view of the setup from the side.",
       "timestamp": 5.0,
       "reviewed": true,
       "reference_view": true,
@@ -45,7 +46,7 @@
     },
     {
       "name": "step_03_uncoil-the-charger-leads",
-      "title": "Uncoil the charger leads",
+      "title": "Open the charger box",
       "body": "Open the charger box. Leave the mains cable unplugged.",
       "timestamp": 11.0,
       "reviewed": true,
@@ -54,7 +55,7 @@
     {
       "name": "step_04_connect-the-bike-first",
       "title": "Connect the bike first",
-      "body": "Push the charging plug fully into the port and check that it is seated.",
+      "body": "With the bike off, connect to the motorcycle first. Ignore the alternate powered branch in the footage.",
       "timestamp": 18.7,
       "reviewed": true,
       "annotation": {
@@ -89,7 +90,7 @@
     {
       "name": "step_07_confirm-charging",
       "title": "Confirm charging",
-      "body": "Check the charging symbol on the display. Steady dark blue means charging without active cooling.",
+      "body": "If the dashboard is fitted, check for its charging symbol. Steady dark blue indicates charging without cooling on the matching switch.",
       "timestamp": 26.0,
       "reviewed": true,
       "annotation": {
@@ -102,7 +103,7 @@
     {
       "name": "step_08_optional-cooling",
       "title": "Optional cooling",
-      "body": "Hold the plus button until the light stays light blue. Briefly press plus again to turn cooling off.",
+      "body": "Hold plus until the indicator stays light blue. Check firmware applicability before using this option.",
       "timestamp": 44.8,
       "reviewed": true,
       "annotation": {
@@ -114,8 +115,8 @@
     },
     {
       "name": "step_09_disconnect-the-bike-at-completion",
-      "title": "Disconnect the bike at completion",
-      "body": "Disconnect the charger from the bike immediately after charging. Page 63 requires this. The film shows the connector being fitted, not removed.",
+      "title": "Disconnect both ends at completion",
+      "body": "Disconnect from both the bike and AC immediately after charging. MX p. 63 gives no order. This image shows connection only.",
       "timestamp": 29.0,
       "reviewed": true,
       "reference_view": true,
@@ -123,23 +124,26 @@
     },
     {
       "name": "step_10_disconnect-the-ac-supply",
-      "title": "Disconnect the AC supply",
-      "body": "Immediately disconnect the charger from the AC socket as well. The film shows the lead only. See page 63.",
+      "title": "Check disconnection and restore the cap",
+      "body": "Check that both ends are unplugged. Refit and secure the matching port cap. The clip shows the lead only. Cap restoration is not shown.",
       "timestamp": 9.0,
       "reviewed": true,
       "reference_view": true,
       "section": "Disconnect"
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "5c41cf761e5f6208666d928f0c5dca88dc782e28bd197147f652103a84276045",
   "preparation": [
+    "Original MX with separate Gen 1 charge port, black plastic inverter lid and quarter-turn cap only. Stop if converted or different. Switch off before connecting.",
     "Original MX charger stand. Follow the MX Owners Manual, May 2025 Rev. 9, pp. 29 and 63-66. The film opens the box earlier and shows more than one starting state. This guide follows the manual and uses the bike-off branch.",
     "Never charge a damaged or seawater-exposed battery or use damaged cables. Keep the battery and charger dry. Do not charge below 4 degrees Celsius.",
-    "Stay with the bike in a dry, ventilated area away from flammable materials. Do not cover it. Use only a suitable grounded outlet with earth leakage protection."
+    "Stay with the bike in a dry, ventilated area away from flammable materials. Do not cover it. Use only a suitable grounded outlet with earth leakage protection.",
+    "MX manual p. 64. Avoid contact with leaking battery fluid. In case of exposure rinse with plenty of clean water immediately and consult a doctor."
   ],
   "critical_checks": [
     "Stop using the equipment if it swells or makes unusual noises. If too hot to touch, switch off and unplug immediately.",
     "Verify that both ends are disconnected after charging. The video omits AC connection and disconnection."
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

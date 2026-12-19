@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-head-light-on-your-stark-varg-ex",
-  "title": "DRAFT - Four-bolt headlight module - Stark VARG EX",
+  "title": "Headlight module on detached mask - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=gmOusU7eCRQ",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -20,32 +19,7 @@
   ],
   "frames": [
     {
-      "name": "step_01_free-the-mask",
-      "timestamp": 27,
-      "title": "Free the mask",
-      "body": "Remove the dock surround and insert for access. Support the mask while undoing its top fixing.",
-      "section": "Remove",
-      "reviewed": true
-    },
-    {
-      "name": "step_02_release-the-hose",
-      "timestamp": 35,
-      "title": "Release the hose",
-      "body": "Tilt the mask forward and ease the front brake hose out of the retainers. Keep the wiring slack.",
-      "section": "Remove",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_disconnect-the-light",
-      "timestamp": 37,
-      "title": "Disconnect the light",
-      "body": "Unlatch the lamp plug by its housing and move the mask to a padded bench.",
-      "section": "Remove",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_04_remove-the-four-bolts",
+      "name": "step_01_remove-the-four-bolts",
       "timestamp": 50,
       "title": "Remove the four bolts",
       "body": "Support the lens and remove all four module bolts. Keep them separate from the upper mask fixing.",
@@ -53,7 +27,7 @@
       "reviewed": true
     },
     {
-      "name": "step_05_free-the-side-leads",
+      "name": "step_02_free-the-side-leads",
       "timestamp": 58,
       "title": "Free the side leads",
       "body": "Record lead routing and connector positions. Release the side leads and lift the module out.",
@@ -61,7 +35,7 @@
       "reviewed": true
     },
     {
-      "name": "step_06_locate-the-replacement",
+      "name": "step_03_locate-the-replacement",
       "timestamp": 73,
       "title": "Locate the replacement",
       "body": "Match the orientation and seat the lamp squarely. Keep wires clear of all four bosses.",
@@ -69,7 +43,7 @@
       "reviewed": true
     },
     {
-      "name": "step_07_secure-the-module",
+      "name": "step_04_secure-the-module",
       "timestamp": 81,
       "title": "Secure the module",
       "body": "Start all four bolts by hand. For the matched 6 x 14 T30 lamp bolts use **2 Nm** each. The setting comes from the part listing.",
@@ -83,47 +57,24 @@
       "part_url": "https://starkfuture.com/parts-and-accessories/product/6x14-t30-front-and-rear-lights-bolt"
     },
     {
-      "name": "step_08_restore-the-side-leads",
+      "name": "step_05_restore-the-side-leads",
       "timestamp": 134,
       "title": "Restore the side leads",
       "body": "Return the leads to their original paths and check each connector latch.",
       "section": "Install",
       "reviewed": true
-    },
-    {
-      "name": "step_09_reconnect-the-lamp",
-      "timestamp": 165,
-      "title": "Reconnect the lamp",
-      "body": "Hold the mask near the triple clamp, join the lamp connector and check for pinched wires.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_seat-the-mask",
-      "timestamp": 169,
-      "title": "Seat the mask",
-      "body": "Restore the hose in its guides and engage the mask mounts. Secure the upper fixing only to the verified mask specification.",
-      "section": "Install",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_11_restore-the-cradle",
-      "timestamp": 219,
-      "title": "Restore the cradle",
-      "body": "Seat the insert and press the dock rim back into place. Check retention around its perimeter.",
-      "section": "Install",
-      "reviewed": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "69cacfd87e8ef297b1e1f9bd5524f6b86b7162d201e4412144738b68f7a090b3",
   "preparation": [
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Identify the EX lighting package on pp. 32-35 first. Match the original connectors and four STD-SC-0041 module bolts.",
-    "The mask top fixing is separate. Establish its specification before disassembly. The module setting does not apply to the mask. Use a padded bench."
+    "Bench job only. Start with the disconnected mask on a padded bench and record cable routing. Mask removal and installation are outside this procedure. Have verified mounting instructions before starting."
   ],
   "critical_checks": [
+    "Check module seating, all four fasteners and lead routing. Stop here. Complete the separate mask installation before performing functional checks.",
     "Verify retention, hose clearance and free steering. Test all lighting modes and indicators fitted to this version. Verify beam aim before use."
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

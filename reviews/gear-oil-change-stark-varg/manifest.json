@@ -1,6 +1,6 @@
 {
   "slug": "gear-oil-change-stark-varg",
-  "title": "DRAFT - Gear Oil Change - Stark VARG MX",
+  "title": "Gear Oil Change - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=24lAXWuuTGI",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -16,7 +16,8 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.019.06_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=96"
   ],
   "frames": [
     {
@@ -25,12 +26,8 @@
       "body": "Switch off, disconnect the charger and let the motor cool. Use the side stand or a helper before moving the workshop stand away.",
       "timestamp": 9.4,
       "reviewed": true,
-      "annotation": {
-        "x": 0.57,
-        "y": 0.46,
-        "label": "Rear support"
-      },
-      "section": "Preparation"
+      "section": "Preparation",
+      "reference_view": true
     },
     {
       "name": "step_02_remove-both-side-bolts",
@@ -38,7 +35,8 @@
       "body": "Remove the skid plate bolt on each side with the TRX 45.",
       "timestamp": 19.0,
       "reviewed": true,
-      "section": "Preparation"
+      "section": "Preparation",
+      "reference_view": true
     },
     {
       "name": "step_03_remove-both-underside-bolts",
@@ -49,9 +47,10 @@
       "annotation": {
         "x": 0.46,
         "y": 0.53,
-        "label": "First bolt"
+        "label": "Underside bolt"
       },
-      "section": "Preparation"
+      "section": "Preparation",
+      "reference_view": true
     },
     {
       "name": "step_04_lower-the-skid-plate",
@@ -101,18 +100,18 @@
       "section": "Drain and flush"
     },
     {
-      "name": "step_08_flush-the-motor",
-      "title": "Flush the motor",
-      "body": "Use a funnel to pour a little fresh oil through the filler opening.",
-      "timestamp": 72.0,
+      "name": "step_08_drain-the-remaining-oil",
+      "title": "Drain the remaining oil",
+      "body": "Lean the supported bike slightly to the right until the remaining oil drains.",
+      "timestamp": 75.0,
       "reviewed": true,
       "section": "Drain and flush"
     },
     {
-      "name": "step_09_drain-the-remaining-oil",
-      "title": "Drain the remaining oil",
-      "body": "Lean the supported bike slightly to the right until the remaining oil drains.",
-      "timestamp": 75.0,
+      "name": "step_09_flush-the-motor",
+      "title": "Flush the motor",
+      "body": "Use a funnel to pour a little fresh oil through the filler opening.",
+      "timestamp": 72.0,
       "reviewed": true,
       "section": "Drain and flush"
     },
@@ -156,20 +155,7 @@
       "section": "Fill and close"
     },
     {
-      "name": "step_13_replace-the-level-bolt-washer",
-      "title": "Replace the level bolt washer",
-      "body": "Remove the old washer and fit a new one.",
-      "timestamp": 104.5,
-      "reviewed": true,
-      "annotation": {
-        "x": 0.53,
-        "y": 0.61,
-        "label": "Level bolt"
-      },
-      "section": "Fill and close"
-    },
-    {
-      "name": "step_14_level-the-bike",
+      "name": "step_13_level-the-bike",
       "title": "Level the bike",
       "body": "Position a pan below the open level port. Keep the bike level while filling.",
       "timestamp": 110.0,
@@ -177,11 +163,25 @@
       "section": "Fill and close"
     },
     {
-      "name": "step_15_fill-to-the-level-opening",
+      "name": "step_14_fill-to-the-level-opening",
       "title": "Fill to the level opening",
-      "body": "Pour fresh oil through the funnel. Stop when oil starts coming out of the level opening.",
+      "body": "Pour fresh oil through the funnel. Stop when oil starts coming out of the level opening. The photo shows pouring. The level port outlet is outside the frame.",
       "timestamp": 114.0,
       "reviewed": true,
+      "section": "Fill and close",
+      "reference_view": true
+    },
+    {
+      "name": "step_15_replace-the-level-bolt-washer",
+      "title": "Replace the level bolt washer",
+      "body": "Remove the old level bolt washer and fit a new one before closing the port. The video prepares the washer earlier.",
+      "timestamp": 104.5,
+      "reviewed": true,
+      "annotation": {
+        "x": 0.53,
+        "y": 0.61,
+        "label": "Level bolt"
+      },
       "section": "Fill and close"
     },
     {
@@ -241,9 +241,10 @@
       "annotation": {
         "x": 0.56,
         "y": 0.46,
-        "label": "First bolt"
+        "label": "Underside bolt"
       },
-      "section": "Refit the skid plate"
+      "section": "Refit the skid plate",
+      "reference_view": true
     },
     {
       "name": "step_21_tighten-the-skid-plate",
@@ -256,7 +257,8 @@
       "torque_nm": 15,
       "torque_reference": "05.041.01 (2023-06), p. 4",
       "section": "Refit the skid plate",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4",
+      "reference_view": true
     },
     {
       "name": "step_22_return-the-bike-to-the-stand",
@@ -268,17 +270,18 @@
       "section": "Refit the skid plate"
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "75d1c09a567ad038aec09412993a24f32a9e4d8389326e0ffc683c420a2769b1",
   "preparation": [
     "Original MX only. Historical sources: 07.019.06 (July 2023) and 05.041.01 (June 2023). Confirm the applicable current instructions before service.",
     "Power off, charger disconnected and motor cool. Work in a safe area with protective gear. Use the side stand if fitted or have a second person hold the bike for skid plate work.",
     "Tools: TRX 25 and TRX 30 for the oil procedure, TRX 45 for the skid plate. Have a torque wrench suitable for the specified settings.",
     "Supplies: synthetic 75W-90 gear oil, one new drain plug washer, one new level bolt washer, suitable oil containers, a funnel and cleaning materials.",
-    "Sequence follows the film. The video shows washer replacement before filling and the tilt after flushing. Reference views cover operations omitted from the footage."
+    "Workshop service on the original level-port motor only (MX owner manual p. 96). Follow 07.019.06 pp. 3-4. The film reverses the tilt and flush. The guide follows the sheet, so video times move backward."
   ],
   "critical_checks": [
     "Confirm the drain plug and level bolt have new washers and that both bolts and the filler cap have been tightened to their respective specifications.",
     "Check that all four skid plate bolts are fitted and tightened. Inspect for leakage and clear tools and containers before use."
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

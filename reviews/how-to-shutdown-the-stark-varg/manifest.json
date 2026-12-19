@@ -13,8 +13,8 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/how-to-shutdown-the-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "draft",
-  "title": "DRAFT - Hard shutdown - Original MX",
+  "status": "approved",
+  "title": "Hard shutdown - Original MX",
   "source_sha256": "7d78d3296890c6c03aff4392cb987ee225d63286d02d2baa80fbd740e6cced82",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
@@ -24,8 +24,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=4"
   ],
   "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
-    "This historical clip starts in Standby. It shows a separate procedure from normal power-off. The MX manual page 28 identifies the controls. This exact sequence comes from the clip."
+    "Original MX red power switch with two silver buttons only. Check the July 2023 LED guide against your firmware before use.",
+    "Start in standby (slow red flash). See the July 2023 Stark LED guide pp. 3-4. This is distinct from entering standby."
   ],
   "critical_checks": [
     "Check for a completely dark LED over time. A slow red flash indicates standby in the separate power-off tutorial."
@@ -35,7 +35,7 @@
       "name": "step_01_hold-plus-and-minus-together",
       "timestamp": 8.0,
       "title": "Hold plus and minus together",
-      "body": "Start in standby. Release both silver buttons when the light turns white.",
+      "body": "From standby hold the plus and minus buttons together until the indicator turns white.",
       "reviewed": true,
       "section": "Shutdown",
       "related": [
@@ -49,9 +49,11 @@
       "name": "step_02_check-that-the-led-stays-off",
       "timestamp": 14.0,
       "title": "Check that the LED stays off",
-      "body": "The final caption identifies a completely unlit indicator as the shutdown confirmation.",
+      "body": "Verify that the light remains off. A still image alone cannot confirm shutdown.",
       "reviewed": true,
-      "section": "Shutdown"
+      "section": "Shutdown",
+      "reference_view": true
     }
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

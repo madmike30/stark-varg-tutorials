@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "sm-unboxing",
-  "title": "LIMITED DRAFT - Delivery inspection and unpacking - Stark VARG SM",
+  "title": "Delivery inventory on the pallet only - Stark VARG SM",
   "video_url": "https://www.youtube.com/watch?v=wnhEzmKqg8I",
   "source_family": "SM",
   "applicability_label": "SM",
@@ -30,6 +29,10 @@
         {
           "title": "sm-manual p. 53",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=53"
+        },
+        {
+          "title": "Official assembly entry",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20SM%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=54"
         }
       ]
     },
@@ -88,17 +91,18 @@
       "reviewed": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "c781507f352ce4112720e99c9393fc68b3d54636567f3ed2a5c6317732db4b59",
   "preparation": [
-    "Scope: Packaging and inventory only. This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps.",
+    "Packaging and inventory only. Leave the bike restrained to the pallet. No assembly, control fitting or commissioning. Stop before releasing any bike restraints.",
     "Keep the motorcycle powered down and the charger disconnected. Wear eye and hand protection. Keep blades away from the motorcycle.",
     "Keep the shipment upright on a level surface. Check for transport damage before opening. Stop for impact damage, leaks or damaged wiring. Use help to lift the carton.",
-    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging."
+    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging.",
+    "Check the package label and scan the original box QR code for the matching assembly procedure (owner manual p. 54). Stop for missing items, a different crate or damage."
   ],
   "critical_checks": [
     "Account for loose hardware and record any damage. Leave the motorcycle secured. Continue only with the matching assembly procedure and verified specifications."
   ],
-  "scope_limit": "Packaging and inventory only.",
-  "remaining_hold": "This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps."
+  "excluded_procedure": "Assembly and commissioning",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

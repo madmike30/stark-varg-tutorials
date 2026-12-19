@@ -26,6 +26,8 @@ def report():
         tally[status] += 1
         model = " / ".join(review.get("applicable_models") or [item["source_family"] if "source_family" in item else item["applicability_label"]])
         title = f'[{clean(item["title"])}]({item["video_url"]})'
+        if status == "approved":
+            title = f'[{clean(review["title"])}]({item["video_url"]})'
         frames = review.get("frames", [])
         evidence = f"[{status}](reviews/{slug}/manifest.json)" if review else status
         if review.get("scope_limit"):
@@ -67,17 +69,17 @@ def report():
                     ref = f"[{clean(ref)}]({pdf}" + (f"#page={page[1]}" if page else "") + ")"
             if f.get("disputed"):
                 ref += " (conflicting sources, excluded from lookup)"
-            fasteners.append(f'| {model} | {clean(item["title"])} | [{i}]({url}) | {clean(f["component"])} | {f["torque_nm"]} | {ref} |')
+            fasteners.append(f'| {model} | {clean(review["title"] if status == "approved" else item["title"])} | [{i}]({url}) | {clean(f["component"])} | {f["torque_nm"]} | {ref} |')
     lines = [
         "# Workshop editorial audit", "",
         "Review evidence only. Do not use these tables as service instructions. Blocked entries have no approved procedure. Sampled observations in a blocked timeline are not a complete list of actions.", "",
         f'{len(table)} videos. {tally["draft"]} drafts, {tally["blocked"]} blocked, {tally["pending"]} pending, {tally["approved"]} approved.', "",
         f'{tally["steps"]} draft and approved steps, {tally["annotations"]} annotations and {tally["reference"]} partial or reference views. Torque entries by source include {tally["manual"]} manual references, {tally["part"]} parts catalog references and {tally["video"]} video-only references.', "",
         "The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.", "",
-        "See the [conflict comparison](STARK_CONFLICTS.md) and [draft verification](DRAFT_VERIFICATION.md) for model-specific findings.", "",
+        "See [all publication decisions](PUBLICATION_REVIEW.md), the [conflict comparison](STARK_CONFLICTS.md) and [draft verification](DRAFT_VERIFICATION.md) for model-specific findings.", "",
         f'{tally["limited"]} of the drafts are limited reviews. Their remaining holds are included below. All limited reviews are excluded from torque search.', "",
-        "## Holds", "", "| Model | Video | Reason for review | References |", "|---|---|---|---|", *holds, "",
-        "## Reviewed fasteners", "", "Values below are draft records. Verify the exact fastener, stage and model. A temporary setting must never be used as the final setting.", "",
+        "## Holds and limited reviews", "", "| Model | Video | Reason for review | References |", "|---|---|---|---|", *holds, "",
+        "## Reviewed fasteners", "", "Values below include unpublished records. Verify the exact fastener, stage and model. A temporary setting must never be used as the final setting.", "",
         "| Model | Procedure | Step and video | Fastener | Nm | Evidence |", "|---|---|---:|---|---:|---|", *fasteners, "",
         "## All videos", "", "| Model | Source | Review | Steps |", "|---|---|---|---:|", *table, "",
     ]

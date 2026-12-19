@@ -1,5 +1,7 @@
 # Recheck of the 43 remaining recordings
 
+> Historical review. See [current publication decisions](PUBLICATION_REVIEW.md) for corrected scope and [current review register](WORKSHOP_REVIEW.md) for release status. Earlier counts, authorization and source decisions below refer to the original drafts.
+
 Source baseline in local Git commit `84af167` preserves the original observation timelines. The live Stark catalog had the same 61 document codes and English PDF URLs as the [snapshot](data/stark_documents.json). The [parts index](data/stark_parts.json) records the additional hardware evidence. Dates are portal update dates, not manufacturing dates. A linked page may cover only the adjacent component or the nearest owner table. It does not imply a complete published procedure.
 
 22 limited reviews and 21 holds. None of the 43 is approved for unrestricted service. A limited review is excluded from the public reader and torque finder. It covers only the task named in its title. Values below are evidence, not service instructions.

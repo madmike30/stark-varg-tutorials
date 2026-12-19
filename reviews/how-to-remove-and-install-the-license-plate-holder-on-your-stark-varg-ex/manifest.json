@@ -16,7 +16,8 @@
   "pdf_output": "output/pdf/how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/m6x20-homologation-kit-bolt"
   ],
   "frames": [
     {
@@ -175,5 +176,5 @@
     "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."
   ],
   "scope_limit": "EX component identification only.",
-  "remaining_hold": "Distinguish four M6 x 20 carrier mounts from the two rear-end screws and standard lower fender hardware."
+  "remaining_hold": "Match the four long kit bolts to the actual variant before installation. The two rear-end screws are a different joint. Do not transfer a standard lower fender setting."
 }

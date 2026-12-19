@@ -8,25 +8,31 @@
   "pdf_output": "output/pdf/remove-and-install-brake-pedal-stark-varg-mx-1-2.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "source_family": "MX 1.2",
-  "applicability_label": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
   "applicable_models": [
-    "MX 1.2"
+    "MX 1.2",
+    "EX"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "ex_review": "EX owner tables pp. 68-70 compared. Shared values do not establish that the full procedure applies to EX.",
   "source_scope": "Visual review of video-only stream and separate timed captions.",
-  "status": "draft",
-  "title": "DRAFT - Rear foot brake pedal - MX 1.2",
+  "status": "approved",
+  "title": "Rear foot brake pedal only - Stark VARG MX 1.2 / EX",
   "source_sha256": "8abaa218e4ff59badbb527566a36d7fe5d61a9abba31ce6efe669fd81486c89c",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=3",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4",
+    "https://starkfuture.com/parts-and-accessories/product/complete-pedal-kit"
   ],
   "preparation": [
-    "Stark VARG MX 1.2 visual review. EX procedure not established. Not approved for service.",
-    "This is a visual review of a motorcycle equipped with the foot brake. The owner manual p. 62 lists pedal link, sway and peg fasteners separately. Keep the spring and its housing together when removing the linkage."
+    "For the matching SMX1-BR-LS mechanical rear pedal only. MX 1.2 footage. Excludes hydraulic work, brake light switch removal and conversion from hand brake. Switch off, disconnect the charger and secure the bike.",
+    "See Stark 02.018.01 pp. 3-4, MX 1.2 p. 62 and EX p. 68. Keep the spring and housing together. Stop if hardware or access differs.",
+    "Use TRX 30, HEX 13 and a suitable torque wrench. Keep clear of the spring and support the pedal."
   ],
   "critical_checks": [
-    "The closing caption requires an operational check of both the pedal and complete brake system."
+    "Check pedal return, brake application and release while stationary. Do not ride with a fault."
   ],
   "frames": [
     {
@@ -51,13 +57,14 @@
       "title": "Slide the pedal clear",
       "body": "Guide it forward through the gap between the side plate and battery.",
       "reviewed": true,
-      "section": "Removal"
+      "section": "Removal",
+      "reference_view": true
     },
     {
       "name": "step_04_align-the-replacement-pedal",
       "timestamp": 70.0,
       "title": "Align the replacement pedal",
-      "body": "Slide the pedal into place and align the pivot.",
+      "body": "Slide the pedal back through the gap between the side plate and battery. Align the pivot.",
       "reviewed": true,
       "section": "Installation"
     },
@@ -68,11 +75,11 @@
       "body": "Start the sway bolt by hand and tighten to **20 Nm**.",
       "reviewed": true,
       "torque_source": "manual",
-      "torque_reference": "MX 1.2 owner manual p. 62",
+      "torque_reference": "02.018.01 p. 4",
       "torque_nm": 20,
       "component": "Brake pedal sway bolt",
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_06_reassemble-the-link",
@@ -89,11 +96,11 @@
       "body": "Install the link bolt while holding the spring in position. Tighten to **10 Nm**.",
       "reviewed": true,
       "torque_source": "manual",
-      "torque_reference": "MX 1.2 owner manual p. 62",
+      "torque_reference": "02.018.01 p. 4",
       "torque_nm": 10,
       "component": "Brake pedal link bolt",
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4"
     },
     {
       "name": "step_08_brake-operation",
@@ -104,5 +111,6 @@
       "reference_view": true,
       "section": "Installation"
     }
-  ]
+  ],
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

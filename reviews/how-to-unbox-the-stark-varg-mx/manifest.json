@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-unbox-the-stark-varg-mx",
-  "title": "LIMITED DRAFT - Delivery inspection and unpacking - Stark VARG MX",
+  "title": "Delivery inventory on the pallet only - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=NN7uaOUArxw",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -23,9 +22,16 @@
       "name": "step_01_release-the-carton-bands",
       "timestamp": 13.0,
       "title": "Release the carton bands",
-      "body": "Control the ends of the outer bands as you release them. Leave the bike restraints intact.",
+      "body": "Control the ends of the outer bands as you release them. Leave the bike restraints intact. Open the top flaps and remove the phone box before lifting the carton (MX p. 45).",
       "section": "Unpack",
-      "reviewed": true
+      "reviewed": true,
+      "related": [
+        {
+          "title": "Official assembly entry",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=45"
+        }
+      ],
+      "reference_view": true
     },
     {
       "name": "step_02_lift-the-carton",
@@ -45,15 +51,16 @@
       "name": "step_03_check-the-delivery",
       "timestamp": 32.0,
       "title": "Check the delivery",
-      "body": "Compare the loose packages, wheel, fender, stand, controls and motorcycle against the owner inventory.",
+      "body": "Check the phone, USB cable and SIM pin, toolbox, controls and handlebar, front wheel and fender, stand, charger box with pegs and front spacers, and chassis with rear wheel (MX p. 46). Inspect only accessible items. Defer any check that requires moving the secured bike.",
       "section": "Unpack",
       "reviewed": true,
       "related": [
         {
-          "title": "mx-manual p. 46",
+          "title": "Delivery inventory",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=46"
         }
-      ]
+      ],
+      "reference_view": true
     },
     {
       "name": "step_04_check-the-toolbox",
@@ -80,17 +87,18 @@
       "reviewed": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "06966e3d19f632716893d289c91d755705adc955b09d4ad40bc30314201cd644",
   "preparation": [
-    "Scope: Packaging and inventory only. This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps.",
+    "Packaging and inventory only. Leave the bike restrained to the pallet. No assembly, control fitting or commissioning. Stop before releasing any bike restraints.",
     "Keep the motorcycle powered down and the charger disconnected. Wear eye and hand protection. Keep blades away from the motorcycle.",
     "Keep the shipment upright on a level surface. Check for transport damage before opening. Stop for impact damage, leaks or damaged wiring. Use help to lift the carton.",
-    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging."
+    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging.",
+    "Check the package label and scan the original box QR code for the matching assembly procedure (owner manual p. 45). Stop for missing items, a different crate or damage."
   ],
   "critical_checks": [
     "Account for loose hardware and record any damage. Leave the motorcycle secured. Continue only with the matching assembly procedure and verified specifications."
   ],
-  "scope_limit": "Packaging and inventory only.",
-  "remaining_hold": "This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps."
+  "excluded_procedure": "Assembly and commissioning",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

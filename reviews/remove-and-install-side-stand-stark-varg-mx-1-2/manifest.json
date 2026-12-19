@@ -1,12 +1,12 @@
 {
-  "legacy_blocked": true,
   "slug": "remove-and-install-side-stand-stark-varg-mx-1-2",
-  "title": "LIMITED DRAFT - Twin-spring stand leg and bracket - Stark VARG MX 1.2",
+  "title": "Side stand leg and bracket with intact strap - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=fdXu24nS1u8",
   "source_family": "MX 1.2",
-  "applicability_label": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
   "applicable_models": [
-    "MX 1.2"
+    "MX 1.2",
+    "EX"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "tutorial_markdown": "tutorial.md",
@@ -18,7 +18,9 @@
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.038.03_EN.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/side-stand-kit",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=70"
   ],
   "frames": [
     {
@@ -38,7 +40,7 @@
     },
     {
       "name": "step_02_unload-both-springs-first",
-      "timestamp": 116,
+      "timestamp": 117,
       "title": "Unload both springs first",
       "body": "Use the hook to release the springs from the leg plate, then the upper spring bolt. Keep the pivot installed until spring tension is removed.",
       "section": "Remove",
@@ -53,12 +55,17 @@
     },
     {
       "name": "step_03_remove-the-pivot",
-      "timestamp": 111,
+      "timestamp": 119,
       "title": "Remove the pivot",
-      "body": "Support the leg, remove the pivot bolt and ease the leg out of the strap. Collect the bushing and seals.",
+      "body": "With both springs unloaded, support the leg, remove the pivot bolt, then release the leg from the strap. Collect the bushing and seals. The empty pivot bore identifies the location only. Removal is not shown.",
       "section": "Remove",
       "reviewed": true,
-      "reference_view": true
+      "reference_view": true,
+      "annotation": {
+        "x": 0.493,
+        "y": 0.698,
+        "label": "Pivot bore"
+      }
     },
     {
       "name": "step_04_remove-the-bracket",
@@ -98,18 +105,18 @@
     },
     {
       "name": "step_07_fit-the-leg",
-      "timestamp": 432,
+      "timestamp": 439,
       "title": "Fit the leg",
-      "body": "Fit the leg with the bushing and seals seated. Clean the pivot threads, apply medium-strength threadlocker and start the bolt by hand.",
+      "body": "Fit the leg with its bushing and seals seated. Clean the pivot threads, apply medium-strength threadlocker and start the bolt by hand. The view shows the leg only.",
       "section": "Install",
       "reviewed": true,
       "reference_view": true
     },
     {
       "name": "step_08_secure-the-pivot-before-loading",
-      "timestamp": 464,
+      "timestamp": 441,
       "title": "Secure the pivot before loading",
-      "body": "Retain the leg in the strap. Tighten the pivot to **35 Nm** before hooking the springs. The film order differs.",
+      "body": "Retain the leg in the strap and tighten the pivot to **35 Nm** before hooking the springs (05.038.01 p. 6). The video changes this order. Use the view only to identify the leg and pivot area.",
       "section": "Install",
       "reviewed": true,
       "reference_view": true,
@@ -121,7 +128,7 @@
     },
     {
       "name": "step_09_attach-the-spring-pair",
-      "timestamp": 451,
+      "timestamp": 443,
       "title": "Attach the spring pair",
       "body": "Nest the small spring inside the larger one. Hook the pair at the upper bolt, then use the spring hook at the leg plate. The film does not show this full sequence.",
       "section": "Install",
@@ -139,17 +146,17 @@
       ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "117002cc6e2a27f8bbba21ca3b88230957c59fe3559096fb34c4a64364f804ce",
   "preparation": [
-    "Scope: Two nested springs with the original intact strap only. Stop if the strap mount requires replacement or if the kit differs.",
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Support the motorcycle independently. Use a spring hook, eye protection, grease, medium-strength threadlocker and a torque wrench. Stay clear of the spring path.",
+    "Matching SMX1-F-SS-KT hardware only. Retain the original intact strap and spring anchors. Use the original leg or a matching preassembled leg with its spring plate installed. Stop for damaged anchors or if bodywork or strap work is required.",
+    "MX 1.2 footage. Match the exact two-spring layout on EX. Follow 05.038.01 pp. 3-6, including unloading before pivot removal and tightening before reloading. Switch off, unplug the charger and support the motorcycle independently.",
+    "Support the motorcycle independently. Use TRX 45, a spring hook, eye protection, lithium grease, medium-strength threadlocker and a torque wrench. Stay clear of the spring path.",
     "The film moves the leg before spring release. Follow the component procedure for spring tension. Film images identify positions only."
   ],
   "critical_checks": [
     "Check spring seating, smooth folding and return, pivot security and strap retention. Test support on firm level ground with assistance."
   ],
-  "scope_limit": "Two nested springs with the original intact strap only.",
-  "remaining_hold": "Stop if the strap mount requires replacement or if the kit differs."
+  "excluded_procedure": "Strap work, bare leg conversion and spring plate transfer",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

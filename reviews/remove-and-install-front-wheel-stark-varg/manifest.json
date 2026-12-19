@@ -16,7 +16,10 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=57",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=58",
+    "https://starkfuture.com/parts-and-accessories/product/front-wheel-spacer-2"
   ],
   "frames": [
     {
@@ -63,7 +66,7 @@
     {
       "name": "step_06_slide-the-wheel-out",
       "title": "Slide the wheel out",
-      "body": "Guide the wheel clear of the fork legs.",
+      "body": "Guide the wheel clear of the fork legs. Retain both stock spacers with the wheel.",
       "timestamp": 35.0,
       "reviewed": true,
       "annotation": {
@@ -71,15 +74,17 @@
         "y": 0.57,
         "label": "Front wheel"
       },
-      "section": "Removal"
+      "section": "Removal",
+      "reference_view": true
     },
     {
       "name": "step_07_refit-the-wheel",
       "title": "Refit the wheel",
-      "body": "Clean the axle and apply lithium grease first (manual p. 4). Guide the disc between the brake pads on the caliper side.",
+      "body": "Clean and grease the axle with lithium grease. Seat one spacer per side (MX p. 57). Guide the disc between the brake pads and align the hub and spacers.",
       "timestamp": 41.0,
       "reviewed": true,
-      "section": "Installation"
+      "section": "Installation",
+      "reference_view": true
     },
     {
       "name": "step_08_insert-the-axle-from-the-right",
@@ -118,7 +123,8 @@
         "label": "Clamp bolt"
       },
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5",
+      "reference_view": true
     },
     {
       "name": "step_11_torque-the-axle-lock-bolt",
@@ -164,7 +170,8 @@
         "y": 0.54,
         "label": "Lever"
       },
-      "section": "Installation"
+      "section": "Installation",
+      "reference_view": true
     },
     {
       "name": "step_14_tighten-all-four-clamp-bolts",
@@ -177,7 +184,8 @@
       "torque_nm": 15,
       "torque_reference": "09.001.01 (2023-06), p. 5",
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.001.01_EN.pdf#page=5",
+      "reference_view": true
     },
     {
       "name": "step_15_check-brake-operation",
@@ -192,6 +200,7 @@
   "status": "draft",
   "source_sha256": "7d528e7d24322e47ce61cd767a3e6aeb47b92b3c50c39ed167a101f8fda2e7b6",
   "preparation": [
+    "HOLD. Front locking specification conflict. Stock MX hub without accessory disc guard only. The guard holder changes the left spacer arrangement.",
     "Original MX. Use Stark 09.001.01 (June 2023), pp. 2-5 and MX Owners Manual Rev. 9, p. 73. The manual calls the fastener an axle lock bolt. The video calls it a nut.",
     "Front axle only. The parts page lists a shared front/rear nut at 80 Nm. The front wheel sheet, film and MX table agree on 35 Nm. Never transfer a rear setting to the front.",
     "Switch the bike off and disconnect the charger. Keep it secure on the stand. Watch for forward tipping as the wheel goes back in. Use protective equipment.",
@@ -199,6 +208,6 @@
   ],
   "critical_checks": [
     "Confirm that the lock bolt was torqued and all four clamp bolts reached the final setting after alignment. The temporary right clamp setting is not the final one.",
-    "Do not ride until front brake operation is confirmed."
+    "With the bike securely supported check for free rotation without binding or wobble. Verify the front brake stops and releases the wheel. Stop if lever feel is abnormal."
   ]
 }

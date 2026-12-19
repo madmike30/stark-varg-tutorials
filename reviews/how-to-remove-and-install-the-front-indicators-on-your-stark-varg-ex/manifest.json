@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-front-indicators-on-your-stark-varg-ex",
-  "title": "LIMITED DRAFT - Integrated front indicator inserts - Stark VARG EX",
+  "title": "Integrated indicator inserts on detached mask - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=J5YUXsPOPCE",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -92,16 +91,16 @@
       }
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "99265b1aff7fd1bcf885c340102f0fb3138e223b43862b537862c269cfa996b6",
   "preparation": [
-    "Scope: Detached EX mask with integrated strips only. Mask fastener and separate market-specific stalk installation are excluded.",
+    "Bench job only. Start with an already detached EX mask with integrated strips. Excludes mask removal, mounting and external stalks. Do not start without a verified separate mask refit procedure.",
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Check the original market equipment on EX pp. 32-33. External homologation indicators can disable the built-in pair. Preserve the approved configuration."
   ],
   "critical_checks": [
     "Once the mask has been refitted to its verified specification, test both sides separately. Confirm correct left and right operation and cable slack at both steering stops."
   ],
-  "scope_limit": "Detached EX mask with integrated strips only.",
-  "remaining_hold": "Mask fastener and separate market-specific stalk installation are excluded."
+  "excluded_procedure": "Mask mounting and external stalks",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "mx-1-2-unboxing",
-  "title": "LIMITED DRAFT - Delivery inspection and unpacking - Stark VARG MX 1.2",
+  "title": "Delivery inventory on the pallet only - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=0Ssr0jnhGEU",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -30,6 +29,10 @@
         {
           "title": "mx-1-2-manual p. 47",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=47"
+        },
+        {
+          "title": "Official assembly entry",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=48"
         }
       ]
     },
@@ -81,17 +84,18 @@
       "reviewed": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "048ecb1b4b0ba90ef657bdf6654d1ed2752789d00bfe20bb57a6ad3364f609cc",
   "preparation": [
-    "Scope: Packaging and inventory only. This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps.",
+    "Packaging and inventory only. Leave the bike restrained to the pallet. No assembly, control fitting or commissioning. Stop before releasing any bike restraints.",
     "Keep the motorcycle powered down and the charger disconnected. Wear eye and hand protection. Keep blades away from the motorcycle.",
     "Keep the shipment upright on a level surface. Check for transport damage before opening. Stop for impact damage, leaks or damaged wiring. Use help to lift the carton.",
-    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging."
+    "Keep the motorcycle restrained to its pallet throughout this guide. Identify shipping restraints before cutting any packaging.",
+    "Check the package label and scan the original box QR code for the matching assembly procedure (owner manual p. 48). Stop for missing items, a different crate or damage."
   ],
   "critical_checks": [
     "Account for loose hardware and record any damage. Leave the motorcycle secured. Continue only with the matching assembly procedure and verified specifications."
   ],
-  "scope_limit": "Packaging and inventory only.",
-  "remaining_hold": "This is not an assembly or first-ride checklist. Do not release motorcycle restraints or fit controls from these steps."
+  "excluded_procedure": "Assembly and commissioning",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

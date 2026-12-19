@@ -1,5 +1,7 @@
 # Verification of 77 Workshop source sequences
 
+> Historical review. See [current publication decisions](PUBLICATION_REVIEW.md) for corrected scope and [current review register](WORKSHOP_REVIEW.md) for release status. Earlier counts, authorization and source decisions below refer to the original drafts.
+
 This is an editorial evidence log. See [current statuses](WORKSHOP_REVIEW.md) and the [public catalog](data/library.json) for publication decisions. No physical testing was performed.
 
 The 25 scope-limited records are excluded from publication and torque search. See [43-recording review](RECHECK_43.md) and [source conflicts](STARK_CONFLICTS.md). Only the independent references in the public catalog are distributed by the website.

@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-hand-guards-on-your-stark-varg-ex",
-  "title": "LIMITED DRAFT - Dual hand brake guards - Stark VARG EX",
+  "title": "Handguards with two hand brakes only - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=L_xPYdc5tjw",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -100,16 +99,16 @@
       "part_url": "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt"
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "0d9a3902c796c2ee65f20cbcf4381b3702750f4a54c1ddf0605dedcd33a88106",
   "preparation": [
-    "Scope: EX with two hand brake master cylinders and matched guard hardware only. Exclude the left bracket on foot brake versions and any unidentified nut, spacer or pivot stack.",
+    "Only EX with two hand brake master cylinders and matching upper STD-SC-0038 and lower STD-SC-0003 mountings. Exclude the left bracket on foot brake versions. Stop for an unidentified pivot stack, spacer or nut.",
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Secure the lever and master cylinder independently. Record the pivot stack before removal. Do not actuate an unsupported lever or open the hydraulic circuit."
   ],
   "critical_checks": [
     "Verify each pivot is retained, both levers return freely and both brakes operate correctly. Verify throttle clearance, switch operation and full steering travel. Stop for any drag or play."
   ],
-  "scope_limit": "EX with two hand brake master cylinders and matched guard hardware only.",
-  "remaining_hold": "Exclude the left bracket on foot brake versions and any unidentified nut, spacer or pivot stack."
+  "excluded_procedure": "Rear foot brake bracket",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }
