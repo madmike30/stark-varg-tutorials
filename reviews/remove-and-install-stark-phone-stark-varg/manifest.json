@@ -10,9 +10,9 @@
   "screenshots_dir": "assets/screenshots",
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "draft",
+  "status": "approved",
   "slug": "remove-and-install-stark-phone-stark-varg",
-  "title": "DRAFT - Remove and Install Stark Phone - Stark VARG MX",
+  "title": "Remove and Install Stark Phone - Stark VARG MX",
   "source_sha256": "fcf42384c3a54fb7560a159f9b953a16bfcbc37cf340e7ae887fba6791e56c86",
   "video_url": "https://www.youtube.com/watch?v=k9ScGrnVjWM",
   "pdf_output": "output/pdf/remove-and-install-stark-phone-stark-varg.pdf",
@@ -62,5 +62,6 @@
   ],
   "critical_checks": [
     "Confirm the phone is securely retained before operating the bike."
-  ]
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

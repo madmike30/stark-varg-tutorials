@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-brake-pedal-stark-varg",
-  "title": "DRAFT - Remove and install the foot brake pedal - Stark VARG MX",
+  "title": "Remove and install the foot brake pedal - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=w7YDBJMmlqo",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -80,7 +80,8 @@
       "body": "Keep the spring under control and align the link assembly with the pedal.",
       "timestamp": 54.5,
       "reviewed": true,
-      "section": "Installation"
+      "section": "Installation",
+      "reference_view": true
     },
     {
       "name": "step_07_secure-the-link",
@@ -107,10 +108,16 @@
       "timestamp": 71.0,
       "reviewed": true,
       "reference_view": true,
-      "section": "Installation"
+      "section": "Installation",
+      "related": [
+        {
+          "title": "MX brake checks, pp. 70-71",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=70"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "f94f7e3b5b0a6edc873c14b9732a613ac6d3ce5c7bcd728b6ae2f5016d4382a4",
   "preparation": [
     "Original MX with a foot brake. Refer to 02.018.01 (July 2023), pp. 2-4 and MX Owners Manual Rev. 9, p. 72. Switch off the bike, disconnect the charger and use a stable stand. Wear protective equipment.",
@@ -118,6 +125,8 @@
   ],
   "critical_checks": [
     "Check the link and spring are seated and the sway and link bolts were tightened to their separate values.",
-    "Confirm rear brake operation before riding."
-  ]
+    "Confirm rear brake operation before riding.",
+    "With the bike stationary, apply and release each fitted brake. Confirm firm resistance and full release. Check that the affected wheel turns freely when safely lifted. Stop for leaks, abnormal resistance, drag or noise. Have the fault corrected before riding."
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

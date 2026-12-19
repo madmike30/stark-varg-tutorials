@@ -13,18 +13,19 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/how-to-turn-off-the-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "draft",
-  "title": "DRAFT - Turn off to standby - Original MX",
+  "status": "approved",
+  "title": "Turn off to standby - Original MX",
   "source_sha256": "93ba46b15891471a3399bf73288622437e19a3379a32bb9d2cb4087615bf19ad",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf"
   ],
   "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Original MX with the red power button and two silver buttons only. Match the July 2023 LED guide to your firmware first. Stop for any different indication.",
     "The clip demonstrates standby rather than hard shutdown. The red power button is on the left control switch (MX manual p. 28)."
   ],
   "critical_checks": [
@@ -35,12 +36,16 @@
       "name": "step_01_hold-the-red-button",
       "timestamp": 6.0,
       "title": "Hold the red button",
-      "body": "Release when the indicator turns red.",
+      "body": "Stop and stabilize the bike. From neutral, engaged or update-available mode, keep the throttle closed. Hold the red power button until the LED lights solid red, then release.",
       "reviewed": true,
       "section": "Standby",
       "related": [
         {
           "title": "MX indicator guide",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
+        },
+        {
+          "title": "Stark LED guide",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
         }
       ]
@@ -53,5 +58,6 @@
       "reviewed": true,
       "section": "Standby"
     }
-  ]
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

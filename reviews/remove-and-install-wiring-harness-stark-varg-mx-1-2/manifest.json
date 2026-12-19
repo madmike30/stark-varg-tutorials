@@ -18,7 +18,8 @@
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.007.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf#page=4"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.005.01_EN.pdf#page=4",
+    "https://starkfuture.com/parts-and-accessories/product/wiring-harness"
   ],
   "frames": [
     {
@@ -336,7 +337,7 @@
     "Have the technician verify locks, cable clearance, bushing placement and system status before returning the motorcycle to service."
   ],
   "publication_blocked": true,
-  "block_reason": "High-voltage handling order conflicts with the battery document. CAN appears at 02:44. Repeated left-side captions and a different-model harness sheet cannot establish this route.",
+  "block_reason": "High-voltage handling order conflicts with the battery document. CAN appears at 02:44. Repeated left-side captions and a different-model harness sheet cannot establish this route. SEX1-WH-81 fitment includes MX 1.2 but its description says EX. SMX1-WH-80 describes MX 1.2 but the fitment lists original MX only. Match actual loom and connectors.",
   "review_blockers": [
     "Rear center seat base bolt: video and MX 1.2 Owners Manual Rev. 2 p. 64 specify 10 Nm, but portal 01.007.02 (MX 1.2, linked file 01.007.01_EN.pdf) p. 4 gives 8 Nm. MX 1.2 Owners Manual Rev. 2 p. 42 limits HV service to specially trained technicians. Stark 07.005.01 p. 4 lists battery CAN disconnection and protection before the HV plug. Video SW23dNSCWpA at 01:18 disconnects HV before battery CAN at 02:44. Confirm isolation and power restoration sequence. Both removal captions at 02:25 and 03:10 say left. Confirm holder sides. The MX-only harness sheet 04.027.01 p. 7 gives 3 Nm for subframe and front bracket bolts, not applicable proof for MX 1.2 video settings of 5 Nm."
   ],

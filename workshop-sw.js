@@ -1,5 +1,5 @@
-const shell = "workshop-shell-v1";
-const assets = ["workshop.html","workshop.webmanifest","assets/workshop.css","assets/workshop.js","assets/workshop.svg","data/workshop.json"];
+const shell = "workshop-shell-v2";
+const assets = ["workshop.html","workshop.webmanifest","assets/workshop.css","assets/workshop.js","assets/workshop.svg","data/library.json"];
 const urls = new Set(assets.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener("install",event=>event.waitUntil(caches.open(shell).then(cache=>cache.addAll(assets))));
 self.addEventListener("activate",event=>event.waitUntil(self.clients.claim()));
@@ -8,7 +8,7 @@ self.addEventListener("fetch", event=>{
   if (event.request.method !== "GET" || !url.href.startsWith(self.registration.scope)) return;
   if (url.pathname.endsWith("/workshop.html")) url.search = "";
   const shellRequest = urls.has(url.href);
-  if (!shellRequest && !url.pathname.includes("/videos/")) return;
+  if (!shellRequest && !url.pathname.includes("/guides/")) return;
   event.respondWith((async()=>{
     try {
       const response=await fetch(event.request);

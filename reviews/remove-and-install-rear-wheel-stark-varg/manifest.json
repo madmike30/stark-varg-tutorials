@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-rear-wheel-stark-varg",
-  "title": "DRAFT - Remove and install the rear wheel - Stark VARG MX",
+  "title": "Remove and install the rear wheel - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=A4FPF4G-vMA",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -101,7 +101,8 @@
       "body": "Check that the chain is fully seated on the sprocket teeth.",
       "timestamp": 40.5,
       "reviewed": true,
-      "section": "Installation"
+      "section": "Installation",
+      "reference_view": true
     },
     {
       "name": "step_10_insert-the-axle",
@@ -167,18 +168,32 @@
       "timestamp": 80.0,
       "reviewed": true,
       "reference_view": true,
-      "section": "Installation"
+      "section": "Installation",
+      "related": [
+        {
+          "title": "MX brake checks, pp. 70-71",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=70"
+        },
+        {
+          "title": "MX chain adjustment, pp. 101-103",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=101"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "b95200501d95ddd8017916c4edca76442048bd5847f7bb79c3928b2052a56251",
   "preparation": [
     "Original MX. Follow Stark 09.015.01 (June 2023), pp. 2-5, and MX Owners Manual Rev. 9, p. 73. The video describes the rear axle lock bolt as the axle lock nut.",
     "Switch the bike off and disconnect the charger. Support the bike securely with the rear wheel clear. Wear protective equipment. Keep fingers clear of the chain and sprocket throughout.",
-    "Prepare an ALN 10 tool, a torque wrench capable of 80 Nm, lithium grease, cleaning supplies and a cloth for chain tensioning."
+    "Prepare an ALN 10 tool, a torque wrench capable of 80 Nm, lithium grease, cleaning supplies and a cloth for chain tensioning.",
+    "Keep the hydraulic circuit closed. Never operate the brake with the pads clear of the disc. Keep the pads and disc free of grease."
   ],
   "critical_checks": [
     "Confirm that the chain runs on the sprocket, the adjuster is seated, the axle lock bolt is tight and the cloth has been removed.",
-    "Verify rear brake operation before riding. Stop if the wheel binds or braking is abnormal."
-  ]
+    "Verify rear brake operation before riding. Stop if the wheel binds or braking is abnormal.",
+    "Remove the cloth. With power off, check matching adjuster positions and 45-50 mm chain slack at the end of the chain guide. Turn the lifted rear wheel by hand only. Stop for misalignment or incorrect slack.",
+    "With the bike stationary, apply and release each fitted brake. Confirm firm resistance and full release. Check that the affected wheel turns freely when safely lifted. Stop for leaks, abnormal resistance, drag or noise. Have the fault corrected before riding."
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

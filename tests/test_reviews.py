@@ -52,7 +52,9 @@ class ReviewTests(unittest.TestCase):
             for f in m["frames"]:
                 if f.get("torque_source") == "part":
                     part = by_url[f["part_url"]]
-                    self.assertEqual(part["torque_nm"], f["torque_nm"])
+                    self.assertIn(m["source_family"], part["models"])
+                    setting = part["mounts"][f["mount"]] if "mount" in f else part["torque_nm"]
+                    self.assertEqual(setting, f["torque_nm"])
                     self.assertIn(part["sku"], f["torque_reference"])
                 if f.get("disputed"):
                     self.assertIn("conflict", f["body"].lower())

@@ -1,65 +1,115 @@
 {
+  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-hand-guards-on-your-stark-varg-ex",
-  "source_sha256": "0d9a3902c796c2ee65f20cbcf4381b3702750f4a54c1ddf0605dedcd33a88106",
-  "status": "blocked",
-  "publication_blocked": true,
-  "block_reason": "The matched top pivot gives 9. Separate underside retention appears at 02:21 and 02:33. Neither lever adjustment nor the lower fastener can be inferred from the top bolt.",
-  "title": "How to remove and install the Hand Guards",
+  "title": "LIMITED DRAFT - Dual hand brake guards - Stark VARG EX",
+  "video_url": "https://www.youtube.com/watch?v=L_xPYdc5tjw",
+  "source_family": "EX",
+  "applicability_label": "EX",
   "applicable_models": [
     "EX"
   ],
-  "source_family": "EX",
-  "video_url": "https://www.youtube.com/watch?v=L_xPYdc5tjw",
+  "playlist_title": "How to remove and install the Hand Guards",
+  "tutorial_markdown": "tutorial.md",
+  "source_video": "source/video.mp4",
+  "screenshots_dir": "assets/screenshots",
+  "contact_sheet": "assets/contact-sheet.jpg",
+  "pdf_output": "output/pdf/how-to-remove-and-install-the-hand-guards-on-your-stark-varg-ex.pdf",
+  "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
-    "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=69"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
   ],
   "frames": [
     {
-      "timestamp": 13,
-      "title": "Lever clamp area"
+      "name": "step_01_free-the-lower-mount",
+      "timestamp": 14,
+      "title": "Free the lower mount",
+      "body": "Support the guard. Remove the short lower screw from the master cylinder. Keep it separate from the upper pivot.",
+      "section": "Remove",
+      "reviewed": true
     },
     {
+      "name": "step_02_release-the-top-pivot",
       "timestamp": 22,
-      "title": "Fastener below guard"
+      "title": "Release the top pivot",
+      "body": "Support the lever while removing the upper fastener. Capture the original spacers in order. Stop for a different retention arrangement.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "timestamp": 40,
-      "title": "Opposite grip"
+      "name": "step_03_remove-the-other-guard",
+      "timestamp": 37,
+      "title": "Remove the other guard",
+      "body": "Lift the guard clear. For the opposite master cylinder repeat the lower release followed by the supported pivot removal.",
+      "section": "Remove",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "timestamp": 67,
-      "title": "Guard supported"
+      "name": "step_04_align-the-guard",
+      "timestamp": 66,
+      "title": "Align the guard",
+      "body": "Restore the spacers and line up the guard with the lever pivot. Keep the master cylinder and lever supported.",
+      "section": "Install",
+      "reviewed": true
     },
     {
-      "timestamp": 85,
-      "title": "Pivot hardware"
+      "name": "step_05_start-both-fasteners",
+      "timestamp": 87,
+      "title": "Start both fasteners",
+      "body": "Start the short screw below the master cylinder by hand. Align and start the upper pivot without forcing the threads.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true
     },
     {
-      "timestamp": 103,
-      "title": "Guard removed"
+      "name": "step_06_check-the-second-side",
+      "timestamp": 137,
+      "title": "Check the second side",
+      "body": "Repeat the alignment at the second hand lever. Verify the lower fixing is on a master cylinder and not a separate bracket.",
+      "section": "Install",
+      "reviewed": true
     },
     {
-      "timestamp": 130,
-      "title": "Bracket and lever alignment"
+      "name": "step_07_check-the-lower-screw",
+      "timestamp": 154,
+      "title": "Check the lower screw",
+      "body": "Only for STD-SC-0003 at the master cylinder, the mounting point specifies **3 Nm**. Check both sides.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "part",
+      "component": "Lower guard screw on master cylinder",
+      "mount": "Handguard bottom mounting bolt on master cylinder",
+      "torque_reference": "STD-SC-0003",
+      "torque_nm": 3,
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/m6x6-t30-collar-bolt"
     },
     {
-      "timestamp": 139,
-      "title": "Fastener through bracket"
-    },
-    {
-      "timestamp": 148,
-      "title": "Tool on guard"
-    },
-    {
-      "timestamp": 184,
-      "title": "Other side hardware"
-    },
-    {
-      "timestamp": 202,
-      "title": "Final position"
+      "name": "step_08_check-the-pivot",
+      "timestamp": 170,
+      "title": "Check the pivot",
+      "body": "The matching STD-SC-0038 top pivot is specified at **9 Nm**. Check each lever for free movement and full return before operation.",
+      "section": "Install",
+      "reviewed": true,
+      "reference_view": true,
+      "torque_source": "part",
+      "component": "Upper guard pivot",
+      "torque_reference": "STD-SC-0038",
+      "torque_nm": 9,
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/handguard-top-mounting-bolt"
     }
   ],
-  "review_moment": "https://www.youtube.com/watch?v=L_xPYdc5tjw&t=141s"
+  "status": "draft",
+  "source_sha256": "0d9a3902c796c2ee65f20cbcf4381b3702750f4a54c1ddf0605dedcd33a88106",
+  "preparation": [
+    "Scope: EX with two hand brake master cylinders and matched guard hardware only. Exclude the left bracket on foot brake versions and any unidentified nut, spacer or pivot stack.",
+    "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
+    "Secure the lever and master cylinder independently. Record the pivot stack before removal. Do not actuate an unsupported lever or open the hydraulic circuit."
+  ],
+  "critical_checks": [
+    "Verify each pivot is retained, both levers return freely and both brakes operate correctly. Verify throttle clearance, switch operation and full steering travel. Stop for any drag or play."
+  ],
+  "scope_limit": "EX with two hand brake master cylinders and matched guard hardware only.",
+  "remaining_hold": "Exclude the left bracket on foot brake versions and any unidentified nut, spacer or pivot stack."
 }

@@ -176,6 +176,6 @@
     }
   ],
   "publication_blocked": true,
-  "block_reason": "The switch fastener is partly hidden. The 0.5 screw listing does not establish the exact EX mounting, lower guard retention or mask setting.",
+  "block_reason": "The switch fastener is partly hidden. The 0.5 screw listing does not establish the exact EX mounting, lower guard retention or mask setting. The matched SSM1-BR-FW-13 screw is SM only, so it cannot establish the EX setting.",
   "review_moment": "https://www.youtube.com/watch?v=9rKa7Zdby4A&t=108s"
 }

@@ -254,7 +254,7 @@ def parse_markdown(markdown_path: Path, manifest: dict):
             continue
 
         if line.startswith("## "):
-            if not (manifest.get("status") == "draft" and line == "## Critical checks" and block_kind == "step"):
+            if not (manifest.get("status") in ("draft", "approved") and line == "## Critical checks" and block_kind == "step"):
                 flush_kept_block(story, kept_block)
             block_kind = "section"
             if story:
@@ -355,6 +355,9 @@ def main():
             canvas.setFont("Helvetica-Bold", 9)
             canvas.drawString(2 * cm, 1.2 * cm, "DRAFT  /  REVIEW REQUIRED BEFORE SERVICE")
 
+        elif manifest.get("status") == "approved":
+            canvas.setFont("Helvetica", 8)
+            canvas.drawString(2 * cm, 1.2 * cm, "Independent reference  /  Verify model and hardware against current Stark instructions")
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
 
 

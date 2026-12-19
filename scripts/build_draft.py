@@ -1,4 +1,4 @@
-"""Build an isolated review copy from independently authored, source-bound actions."""
+"""Build an isolated guide from independently authored, source-bound actions."""
 import argparse
 import hashlib
 import json
@@ -33,8 +33,8 @@ def write_tutorial(out, m):
 
 def build(manifest_path, source, destination):
     m = json.loads(manifest_path.read_text(encoding="utf-8-sig"))
-    if m["status"] != "draft" or m["slug"] != manifest_path.parent.name:
-        raise ValueError("Expected a draft manifest named for this guide")
+    if m["status"] not in ("draft", "approved") or m["slug"] != manifest_path.parent.name:
+        raise ValueError("Expected a reviewed manifest named for this guide")
     with source.open("rb") as f:
         if hashlib.file_digest(f, "sha256").hexdigest() != m["source_sha256"]:
             raise ValueError("Different video revision. Review the timeline again.")
@@ -66,7 +66,7 @@ def build(manifest_path, source, destination):
     cap.release()
     write_tutorial(out, m)
     build_contact_sheet(photos, out / "assets/contact-sheet.jpg")
-    workshop(out, m, draft=True)
+    workshop(out, m, draft=m["status"] == "draft")
     subprocess.run([sys.executable, str(ROOT / "scripts/build_tutorial_pdf.py"), str(out)], check=True)
     pdf = PdfReader(out / m["pdf_output"])
     count = sum(len(page.images) for page in pdf.pages)

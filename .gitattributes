@@ -1,3 +1,4 @@
 *.pdf binary
 *.jpg binary
 *.png binary
+guides/**/tutorial.md text eol=lf

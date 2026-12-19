@@ -1,11 +1,12 @@
 {
   "slug": "remove-and-install-footpegs-stark-varg-mx-1-2",
-  "title": "DRAFT - Remove and install both foot pegs - Stark VARG MX 1.2",
+  "title": "Remove and install both foot pegs - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=3jf77p82xLY",
   "source_family": "MX 1.2",
-  "applicability_label": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
   "applicable_models": [
-    "MX 1.2"
+    "MX 1.2",
+    "EX"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "tutorial_markdown": "tutorial.md",
@@ -16,7 +17,8 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=68"
   ],
   "frames": [
     {
@@ -103,13 +105,16 @@
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf#page=5"
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "7acdb3adf02d218750f792d8bec6175a1f6117e2a6e776f20e19d3e16a828132",
   "preparation": [
-    "MX 1.2 only. Refer to 05.015.01 (June 2023), pp. 2-5 and MX 1.2 Owners Manual Rev. 2, p. 62. Switch off, disconnect the charger and secure the motorcycle. Wear protective gear and beware of the sharp peg teeth.",
-    "Use TRX 45, a suitable torque wrench, a clean cloth, lithium grease and medium-strength threadlocker. Keep the pins and springs with their respective sides."
+    "MX 1.2 footage. EX only with the correct OEM sprung pegs for your bike. See EX Owners Manual (November 2026), p. 68. Refer to 05.015.01 (June 2023), pp. 2-5 and MX 1.2 Owners Manual Rev. 2, p. 62. Switch off, disconnect the charger and secure the motorcycle. Wear protective gear and beware of the sharp peg teeth.",
+    "Use TRX 45, a suitable torque wrench, a clean cloth, lithium grease and medium-strength threadlocker. Keep the pins and springs with their respective sides.",
+    "Use the matching sprung pegs only. Record the original spring orientation and preload on each side. Match the illustration in 05.015.01 p. 4 before inserting either pin."
   ],
   "critical_checks": [
-    "Check the spring on each side sits correctly. Verify both pins are secured and the foot pegs move and return freely."
-  ]
+    "Check the spring on each side sits correctly. Verify both pins are secured and the foot pegs move and return freely.",
+    "Verify both pins are fully home and retained. Move and release each peg. It must return positively to its riding position without binding or axial looseness."
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

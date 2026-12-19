@@ -1,0 +1,14 @@
+# GitHub Pages serves the reviewed guide tree, never the extraction archive.
+exclude:
+  - videos
+  - reviews
+  - references
+  - scripts
+  - tests
+  - docs
+  - tmp
+  - data/tutorials.json
+  - data/workshop.json
+  - data/stark_documents.json
+  - data/stark_parts.json
+  - "*.md"

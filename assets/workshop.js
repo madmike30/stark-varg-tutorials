@@ -109,7 +109,7 @@ function library() {
   });
   const page = box("library",box("flex",el("h1","Workshop"),portable ? el("small","Review copy") : link("Library","index.html#library","plain")),
     search, box("flex wrap", model, category, mode, save),
-    el("p",portable ? "Drafts for review only. Do not use for service." : "Legacy guides await a new video review. Torque Finder shows manual-matched steps only.","notice"), count, results);
+    el("p",portable ? "Drafts for review only. Do not use for service." : "Independent reference. Match your model and hardware before work. Torque Finder lists manual settings only.","notice"), count, results);
   app.replaceChildren(page);
   function render() {
     storage.set("model", model.value);
@@ -168,7 +168,7 @@ function library() {
   render();
 }
 function imagePath(item, n) {
-  return versionedPath(item, "videos/"+item.slug+"/assets/screenshots/"+item.guide.images[n]);
+  return versionedPath(item, (portable ? "videos/" : "guides/")+item.slug+"/assets/screenshots/"+item.guide.images[n]);
 }
 function sourceText(s) {
   if (s.torque_source==="part") return "Stark parts · "+s.torque_reference;
@@ -252,7 +252,7 @@ function reader() {
   const n = g.steps.length;
   const header = el("header");
   const name = el("strong");
-  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":"")),active.title);
+  name.append(el("small","VARG "+active.applicability_label+(g.draft?" · Draft":" · Independent reference")),active.title);
   header.append(button("×",closeGuide,"plain","Close guide"), name, button("☰",menu,"plain","Guide contents"));
   const view=box("reader",header);
   app.replaceChildren(view);
@@ -262,7 +262,7 @@ function reader() {
   if (!step) {
     app.className="prep";
     view.className="";
-    view.append(box("detail",el("h1","Before you start"),...(g.draft?[el("p","Draft for review. Confirm the model and official procedure before service.","notice")]:[]),...g.preparation.map(t=>el("p",t)),
+    view.append(box("detail",el("h1","Before you start"),el("p",g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Check your model and hardware against current Stark instructions.","notice"),...g.preparation.map(t=>el("p",t)),
       button("Start · "+n+" steps",()=>jump(1),"primary")));
     return;
   }
@@ -322,9 +322,9 @@ async function download(item) {
   storage.set("offline:"+progressKey(item),true);
 }
 const registration = !portable && "serviceWorker" in navigator && location.protocol !== "file:" && navigator.serviceWorker.register("workshop-sw.js").catch(()=>{notify("Offline support unavailable.");return null;});
-const dataset = portable ? Promise.resolve(window.preview) : fetch("data/workshop.json").then(r=>r.json());
+const dataset = portable ? Promise.resolve(window.preview) : fetch("data/library.json").then(r=>r.json());
 dataset.then(data=>{
-  catalog=data.tutorials;
+  catalog=portable ? data.tutorials : data.tutorials.filter(i=>i.guide?.draft===false && !i.guide.limited && !i.blocked);
   window.addEventListener("popstate",route);
   route();
 }).catch(()=>app.textContent="Workshop data unavailable. Reconnect to load the library.");

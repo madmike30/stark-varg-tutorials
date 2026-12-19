@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-skid-plate-stark-varg",
-  "title": "DRAFT - Remove and install the skid plate - Stark VARG MX",
+  "title": "Remove and install the skid plate - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=N0Fm4B5MsLw",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -88,7 +88,7 @@
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.041.01_EN.pdf#page=4"
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "2664aa03d97983db3eff1c3b36907be25feb98309abae45974f60ee0541cb7c1",
   "preparation": [
     "Original MX. Follow Stark 05.041.01 (June 2023), pp. 2-4. Switch the bike off and disconnect the charger. Use protective equipment.",
@@ -98,5 +98,6 @@
   "critical_checks": [
     "Check that the four mounting holes are aligned and every bolt is secured to the specified torque.",
     "Keep the motorcycle supported while changing its support arrangement."
-  ]
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

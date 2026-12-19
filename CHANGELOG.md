@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- Publish Workshop Mode and printable independent references from one reviewed collection. Keep source-only entries and superseded exports off Pages. Model selection, step progress, offline copies and optional screen wake lock are available in the reader.
+- Recheck part fitment and mounting positions. Restrict three additional EX procedures and record a dual-hand-brake-only review. Withhold the disputed MX 1.2 seat setting.
+- This is an editorial release without physical testing. Replace previously downloaded copies. To withdraw a guide remove its public export and dependent guides, regenerate the public index and verify a new Pages deployment. Preserve the legacy exclusions during rollback.
 - Align four review arrows with the visible hose, pivot recess and indicator parts after checking the phone viewport.
 - Recheck 43 recordings against Stark documents and parts. Add 21 limited private reviews with 212 new images and record the 22 remaining holds with direct sources.
 - Keep limited procedures out of publication and torque search. Allow private previews for assembly videos that have no legacy guide.

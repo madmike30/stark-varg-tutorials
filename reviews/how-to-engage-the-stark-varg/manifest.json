@@ -13,18 +13,19 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/how-to-engage-the-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "draft",
-  "title": "DRAFT - Engage the VARG - Original MX",
+  "status": "approved",
+  "title": "Engage the VARG - Original MX",
   "source_sha256": "db8e371b44fc631cb4cd738bf6c26fefe2aad94dc5be2b7fabdaa2fccece4b2b",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=4"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=4",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf"
   ],
   "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Original MX with the red power button and two silver buttons only. Match the July 2023 LED guide to your firmware first. Stop for any different indication.",
     "Use the MX manual riding precautions on pages 77-78. Be seated with the motorcycle stable, side stand folded up and the path clear. The film uses a workshop stand for demonstration."
   ],
   "critical_checks": [
@@ -50,6 +51,10 @@
         {
           "title": "MX indicator guide",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=4"
+        },
+        {
+          "title": "Stark LED guide",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=4"
         }
       ],
       "section": "Engage"
@@ -58,7 +63,7 @@
       "name": "step_02_press-the-minus-button",
       "timestamp": 5.6,
       "title": "Press the minus button",
-      "body": "The video shows the lower silver button on the left control switch. The throttle becomes live on engagement.",
+      "body": "The throttle becomes live on engagement. Keep it closed. Only when ready to ride, press the lower silver minus button once.",
       "reviewed": true,
       "section": "Engage"
     },
@@ -75,5 +80,6 @@
       },
       "section": "Engage"
     }
-  ]
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

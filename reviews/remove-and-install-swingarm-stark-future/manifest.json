@@ -107,14 +107,21 @@
       "name": "step_09_secure-the-pivot-clamp",
       "timestamp": 192.0,
       "title": "Secure the pivot clamp",
-      "body": "For the original MX only, tighten the pivot clamp bolt to **35 Nm**.",
+      "body": "The original MX owner table gives **35 Nm**. The current left pivot screw listing conflicts at 25. Stop until the exact clamp and fastener specification is verified.",
       "section": "Install",
       "reviewed": true,
       "component": "Swingarm clamp bolt",
       "torque_nm": 35,
       "torque_source": "manual",
       "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=74",
-      "torque_reference": "MX owner manual p. 74"
+      "torque_reference": "MX owner manual p. 74",
+      "disputed": true,
+      "related": [
+        {
+          "title": "Stark part I14580-080030-08",
+          "url": "https://starkfuture.com/parts-and-accessories/product/m8x30-bolt"
+        }
+      ]
     },
     {
       "name": "step_10_restore-the-linkage",

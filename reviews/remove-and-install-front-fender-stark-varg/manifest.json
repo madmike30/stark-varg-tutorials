@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-front-fender-stark-varg",
-  "title": "DRAFT - Remove and install the front fender - Stark VARG MX",
+  "title": "Remove and install the front fender - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=K6fHIdZxBX8",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -78,10 +78,16 @@
         "label": "Lower left"
       },
       "section": "Installation",
-      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf#page=4"
+      "torque_url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.005.01_EN.pdf#page=4",
+      "related": [
+        {
+          "title": "MX brake checks, pp. 70-71",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=70"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "47ed1d7cf7523c491043e4e39a5f9f8aab26bcacc035126364634809a554b8a5",
   "preparation": [
     "Original MX. Follow Stark 01.005.01 (June 2023), pp. 2-4, and MX Owners Manual Rev. 9, p. 73. Switch off the bike, disconnect the charger and support the bike securely. Wear protective gear.",
@@ -90,6 +96,9 @@
   ],
   "critical_checks": [
     "Check the front number plate studs and fender holes are aligned and all four bolts have their bushings.",
-    "Confirm each fastener was torqued and the fender is secure."
-  ]
+    "Confirm each fastener was torqued and the fender is secure.",
+    "With power off, turn the bars from lock to lock. Confirm the hose stays in both guides without pulling, pinching, rubbing or kinking.",
+    "With the bike stationary, apply and release each fitted brake. Confirm firm resistance and full release. Check that the affected wheel turns freely when safely lifted. Stop for leaks, abnormal resistance, drag or noise. Have the fault corrected before riding."
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

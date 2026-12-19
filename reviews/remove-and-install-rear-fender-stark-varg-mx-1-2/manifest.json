@@ -169,13 +169,16 @@
   "source_sha256": "7dedabd4040327281c61933863e8836bb6f74febc7d4a9ce500655fcfc47a0ee",
   "preparation": [
     "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Match the single seat-base bolt under the rear fender to the MX 1.2 owner table, p. 64. The portal links to a sheet marked 01.007.01 for the earlier MX. Stop if the fitted assembly differs.",
+    "For the matching MX 1.2 outer assembly only, with four front screws, two side panel fasteners and a single seat base bolt. Excludes the carbon panel. Use owner Rev. 2 pp. 63-64. Do not substitute the older MX sheet.",
     "Keep the two red panel fasteners separate from the structural side plate hardware. Use a calibrated torque wrench.",
     "This guide covers the four-bolt lower fender shown. Check the fastener layout before removal."
   ],
   "critical_checks": [
     "Check that the seat and side panels are seated, all seven fasteners are secure and no wiring is trapped.",
-    "Check fender clearance and all four lower fender fasteners."
+    "Check fender clearance and all four lower fender fasteners.",
+    "Check that the seat cannot lift, the side tabs are fully engaged and the rear tire path and wiring are clear."
   ],
-  "legacy_blocked": true
+  "legacy_blocked": true,
+  "publication_blocked": true,
+  "block_reason": "MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly."
 }

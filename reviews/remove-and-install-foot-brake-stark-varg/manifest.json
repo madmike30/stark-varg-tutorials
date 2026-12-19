@@ -1,6 +1,6 @@
 {
   "slug": "remove-and-install-foot-brake-stark-varg",
-  "title": "DRAFT - Remove and install the foot brake assembly - Stark VARG MX",
+  "title": "Remove and install the foot brake assembly - Stark VARG MX",
   "video_url": "https://www.youtube.com/watch?v=2k2su-4IE58",
   "source_family": "MX",
   "applicability_label": "MX",
@@ -114,7 +114,8 @@
       "body": "Align and secure the caliper in its swingarm guide.",
       "timestamp": 66.3,
       "reviewed": true,
-      "section": "Install the brake assembly"
+      "section": "Install the brake assembly",
+      "reference_view": true
     },
     {
       "name": "step_12_fit-the-master-cylinder",
@@ -235,18 +236,32 @@
       "timestamp": 153.0,
       "reviewed": true,
       "reference_view": true,
-      "section": "Install the rear wheel"
+      "section": "Install the rear wheel",
+      "related": [
+        {
+          "title": "MX brake checks, pp. 70-71",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=70"
+        },
+        {
+          "title": "MX chain adjustment, pp. 101-103",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=101"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "84f4f2cf2cace0248a5eeef73f0f7725ec8e65c22d30f13d949bbb219cb6017b",
   "preparation": [
     "Original MX foot brake. Follow 02.012.01 (July 2023), 02.027.01 and 09.015.01. Switch off the motorcycle, disconnect the charger and secure it on the stand. Wear protective equipment and keep clear of the chain and sprocket.",
     "Prepare HEX 8, TRX 30, ALN 10 and HEX 13 tools, torque wrenches for 10 and 80 Nm, lithium grease, a cleaning cloth and a cloth for chain tensioning.",
-    "Keep the hydraulic system connected throughout. Where the video caption calls mounting bolts link bolts, follow 02.027.01 p. 4 for identification."
+    "Keep the hydraulic system connected throughout. Where the video caption calls mounting bolts link bolts, follow 02.027.01 p. 4 for identification.",
+    "Keep the hydraulic circuit closed. Never operate the brake with the pads clear of the disc. Keep the pads and disc free of grease."
   ],
   "critical_checks": [
     "Check the brake hose is secured to the swingarm and the brake caliper, master cylinder and pedal link are seated correctly.",
-    "Check the chain and adjuster, confirm axle torque and remove the cloth. Verify brake operation before riding."
-  ]
+    "Check the chain and adjuster, confirm axle torque and remove the cloth. Verify brake operation before riding.",
+    "Remove the cloth. With power off, check matching adjuster positions and 45-50 mm chain slack at the end of the chain guide. Turn the lifted rear wheel by hand only. Stop for misalignment or incorrect slack.",
+    "With the bike stationary, apply and release each fitted brake. Confirm firm resistance and full release. Check that the affected wheel turns freely when safely lifted. Stop for leaks, abnormal resistance, drag or noise. Have the fault corrected before riding."
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

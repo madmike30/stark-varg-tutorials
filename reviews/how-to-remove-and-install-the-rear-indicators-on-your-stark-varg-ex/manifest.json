@@ -1,7 +1,7 @@
 {
   "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-rear-indicators-on-your-stark-varg-ex",
-  "title": "DRAFT - Separate rear indicators - Stark VARG EX",
+  "title": "LIMITED DRAFT - Separate rear indicators - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=dm2rDAD4Esc",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -71,16 +71,17 @@
     {
       "name": "step_06_identify-the-indicator-screw",
       "timestamp": 445,
-      "title": "Identify the indicator screw",
-      "body": "For the matching single M4 x 6 bolt use **2 Nm** per indicator. The value is from the parts catalog. Repeat on the opposite side if needed.",
+      "title": "Check the indicator bushing",
+      "body": "Retain the indicator bushing. Verify the EX screw and setting before tightening. The SM screw specification does not apply.",
       "section": "Install",
       "reviewed": true,
       "reference_view": true,
-      "torque_source": "part",
-      "torque_nm": 2,
-      "component": "External indicator retaining screw",
-      "torque_reference": "BN20146-040006-28",
-      "part_url": "https://starkfuture.com/parts-and-accessories/product/m4x6-rear-indicator-bolt"
+      "related": [
+        {
+          "title": "Stark part STD-BU-0026",
+          "url": "https://starkfuture.com/parts-and-accessories/product/rear-indicator-bushing"
+        }
+      ]
     },
     {
       "name": "step_07_retain-the-leads",
@@ -109,11 +110,14 @@
   "status": "draft",
   "source_sha256": "3c06eced3b2d8041cd68c142916e7b3e0ea6ec9e2363b30e3719f659490d09d6",
   "preparation": [
+    "Scope: EX component identification only. The previously referenced BN20146-040006-28 is listed only for SM. EX bolt torque is unverified.",
     "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
     "Match the EX market equipment on pp. 32-35 before disassembly. Photograph and label every plug and guide. Stop if the hardware or harness differs.",
     "External stalks with one M4 x 6 fixing per indicator only. Preserve the original market configuration."
   ],
   "critical_checks": [
     "Verify secure mounts and tire clearance. Check tail and brake lights, left and right signals and plate lighting as equipped. Stop if a warning appears or a lamp fails."
-  ]
+  ],
+  "scope_limit": "EX component identification only.",
+  "remaining_hold": "The previously referenced BN20146-040006-28 is listed only for SM. EX bolt torque is unverified."
 }

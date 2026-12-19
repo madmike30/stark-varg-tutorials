@@ -13,18 +13,19 @@
   "contact_sheet": "assets/contact-sheet.jpg",
   "pdf_output": "output/pdf/how-to-turn-on-the-stark-varg.pdf",
   "pdf_render_dir": "tmp/pdfs",
-  "status": "draft",
-  "title": "DRAFT - Turn on the VARG - Original MX",
+  "status": "approved",
+  "title": "Turn on the VARG - Original MX",
   "source_sha256": "4b16e951686f9cf785391c4fdc61d1a47c8a5d5de284f6fc0533eccd23f68076",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=28",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=29",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=77",
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/varg_owners_manual.pdf#page=78",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf"
   ],
   "preparation": [
-    "Original Stark VARG MX archival video. Check applicability to your firmware before use.",
+    "Original MX with the red power button and two silver buttons only. Match the July 2023 LED guide to your firmware first. Stop for any different indication.",
     "Review riding precautions in the MX manual on pages 77-78. When preparing to ride, remain seated with the bike stable, stand folded up and path clear."
   ],
   "critical_checks": [
@@ -42,6 +43,10 @@
         {
           "title": "MX indicator guide",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
+        },
+        {
+          "title": "Stark LED guide",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20-%20Control%20switch%20LED%20and%20bike%20statuses%20guide%202023-07%20ENG.pdf#page=3"
         }
       ]
     },
@@ -49,9 +54,10 @@
       "name": "step_02_verify-neutral",
       "timestamp": 8.4,
       "title": "Verify neutral",
-      "body": "For the normal startup shown, check for a fast green flash. Yellow or magenta can signal an update. Check the indicator guide before proceeding. A still image cannot establish the flash pattern.",
+      "body": "Check for blinking green before proceeding. Stop for a yellow or magenta signal and check the indicator guide. A still image cannot establish the flash pattern.",
       "reviewed": true,
       "section": "Power on"
     }
-  ]
+  ],
+  "editorial_review": "Independent source and visual review. Editorial reference only. No physical testing or manufacturer endorsement."
 }

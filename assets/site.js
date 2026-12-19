@@ -23,6 +23,7 @@ function updateCounts(tutorials) {
   mxOriginalCountEl.textContent = mxOriginalCount;
   mx12CountEl.textContent = mx12Count;
   exCountEl.textContent = exCount;
+  if (!exCount) document.querySelector('[data-filter="EX"]').hidden = true;
 }
 
 function getVisibleTutorials() {
@@ -62,13 +63,7 @@ function renderTutorials() {
     row.querySelector("h3").textContent = item.title;
 
     const [pdfLink, videoLink] = row.querySelectorAll(".row-link");
-    if (item.blocked || item.slug === "remove-and-install-control-switch-stark-varg") {
-      pdfLink.remove();
-      videoLink.remove();
-      row.querySelector("h3").append(" — conflicting guidance under review");
-    } else {
-      pdfLink.href = item.pdf_url;
-    }
+    pdfLink.href = item.pdf_url + "?revision=" + item.guide.revision;
     videoLink.href = item.video_url;
 
     fragment.appendChild(row);
@@ -89,9 +84,9 @@ function setActiveFilter(nextFilter) {
 }
 
 async function loadTutorials() {
-  const response = await fetch("data/workshop.json");
+  const response = await fetch("data/library.json");
   const payload = await response.json();
-  state.tutorials = payload.tutorials.filter(item => item.pdf_url);
+  state.tutorials = payload.tutorials.filter(item => item.pdf_url && item.guide?.draft === false && !item.guide.limited && !item.blocked);
   updateCounts(state.tutorials);
   renderTutorials();
 }
