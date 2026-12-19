@@ -2,9 +2,9 @@
 
 Review evidence only. Do not use these tables as service instructions. Blocked entries have no approved procedure. Sampled observations in a blocked timeline are not a complete list of actions.
 
-98 videos. 41 drafts, 23 blocked, 0 pending, 34 approved.
+98 videos. 40 drafts, 23 blocked, 0 pending, 35 approved.
 
-762 draft and approved steps, 70 annotations and 221 partial or reference views. Torque entries by source include 108 manual references, 11 parts catalog references and 11 video-only references.
+752 draft and approved steps, 69 annotations and 224 partial or reference views. Torque entries by source include 108 manual references, 11 parts catalog references and 10 video-only references.
 
 The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.
 
@@ -137,7 +137,6 @@ Values below include unpublished records. Verify the exact fastener, stage and m
 | MX 1.2 | Remove and Install Carbon Fiber Spoiler | [7](https://www.youtube.com/watch?v=BPgD2QsgliA&t=157s) | Carbon assembly to frame bolts | 8 | [01.021.01 p. 4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf#page=4) (conflicting sources, excluded from lookup) |
 | MX 1.2 | Adjust an installed chain - Stark VARG MX 1.2 | [7](https://www.youtube.com/watch?v=tQw_BhAxjc4&t=320s) | Rear axle lock nut | 80 | [MX 1.2 owner manual Rev. 2 p. 94](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94) |
 | MX 1.2 | Remove and Install Control Switch | [7](https://www.youtube.com/watch?v=eYEhCEVRSfY&t=108s) | Control switch bolt | 2.5 | [MX 1.2 owner manual Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62) |
-| MX 1.2 | Remove and Install Docking Station | [10](https://www.youtube.com/watch?v=p3jrXkU519k&t=253s) | Connector bracket to frame bolt | 3 | Video only. Confirm with Stark |
 | MX 1.2 | Remove and Install Footbrake | [11](https://www.youtube.com/watch?v=JBqwHpLQ798&t=286s) | Master cylinder bracket to frame | 10 | Video only. Confirm with Stark |
 | MX 1.2 | Remove and Install Footbrake | [13](https://www.youtube.com/watch?v=JBqwHpLQ798&t=319s) | Pedal stopper bolt | 10 | Video only. Confirm with Stark |
 | MX 1.2 | Remove and Install Footbrake | [14](https://www.youtube.com/watch?v=JBqwHpLQ798&t=356s) | Brake pedal sway bolt | 20 | [02.018.01 p. 4 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4) |
@@ -249,7 +248,7 @@ Values below include unpublished records. Verify the exact fastener, stage and m
 | MX 1.2 | [Adjust an installed chain - Stark VARG MX 1.2](https://www.youtube.com/watch?v=tQw_BhAxjc4) | [approved](reviews/remove-and-install-chain-stark-varg-mx-1-2/manifest.json) | 8 |
 | MX 1.2 | [Remove and Install Control Switch](https://www.youtube.com/watch?v=eYEhCEVRSfY) | [draft](reviews/remove-and-install-control-switch-stark-varg-mx-1-2/manifest.json) | 10 |
 | MX 1.2 | [Remove and Install Countershaft Replacement](https://www.youtube.com/watch?v=N5_INHPwDQ0) | [blocked](reviews/remove-and-install-countershaft-replacement-stark-varg-mx-1-2/manifest.json) | — |
-| MX 1.2 | [Remove and Install Docking Station](https://www.youtube.com/watch?v=p3jrXkU519k) | [draft](reviews/remove-and-install-docking-station-stark-varg-mx-1-2/manifest.json) | 14 |
+| MX 1.2 / EX | [Replace the one-piece docking station foam - Stark VARG MX 1.2 / EX](https://www.youtube.com/watch?v=p3jrXkU519k) | [approved](reviews/remove-and-install-docking-station-stark-varg-mx-1-2/manifest.json) | 4 |
 | MX 1.2 | [Remove and Install Footbrake](https://www.youtube.com/watch?v=JBqwHpLQ798) | [draft](reviews/remove-and-install-footbrake-stark-varg-mx-1-2/manifest.json) | 27 |
 | MX 1.2 / EX | [Remove and install both foot pegs - Stark VARG MX 1.2 / EX](https://www.youtube.com/watch?v=3jf77p82xLY) | [approved](reviews/remove-and-install-footpegs-stark-varg-mx-1-2/manifest.json) | 7 |
 | MX 1.2 | [Remove and Install Front Brake](https://www.youtube.com/watch?v=pJ9P35kyWkI) | [draft](reviews/remove-and-install-front-brake-stark-varg-mx-1-2/manifest.json) | 12 |

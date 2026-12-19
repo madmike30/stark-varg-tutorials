@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 - Source decisions and dock foam
+- Record 54 evidence decisions across 64 recordings with confidence, rationale and remaining holds. Keep unresolved service values out of guides and Torque Finder.
+- Publish one-piece dock foam replacement for matching MX 1.2 and EX hardware. Exclude charger module, harness, connector bracket and bodywork. Restore the preceding catalog and guides together for rollback.
+
 ## 2026-12-19 - Verified service scopes
 - Add installed-chain adjustment for MX 1.2 and the EX external horn kit with access open. Chain joining, access and electrical commissioning remain excluded. Two kit-specific settings stay out of Torque Finder.
 - Extend original MX front fender coverage to matching MX 1.2 hardware. The number plate bolt remains in place.

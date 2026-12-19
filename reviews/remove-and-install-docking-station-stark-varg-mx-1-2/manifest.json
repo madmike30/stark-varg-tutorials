@@ -1,12 +1,12 @@
 {
-  "legacy_blocked": true,
   "slug": "remove-and-install-docking-station-stark-varg-mx-1-2",
-  "title": "DRAFT - Wireless charging module - Stark VARG MX 1.2",
+  "title": "Replace the one-piece docking station foam - Stark VARG MX 1.2 / EX",
   "video_url": "https://www.youtube.com/watch?v=p3jrXkU519k",
   "source_family": "MX 1.2",
-  "applicability_label": "MX 1.2",
+  "applicability_label": "MX 1.2 / EX",
   "applicable_models": [
-    "MX 1.2"
+    "MX 1.2",
+    "EX"
   ],
   "playlist_title": "Stark VARG MX 1.2 Tutorials",
   "tutorial_markdown": "tutorial.md",
@@ -17,176 +17,92 @@
   "pdf_render_dir": "tmp/pdfs",
   "references": [
     "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf",
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.006.01_EN.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=60",
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=61",
+    "https://starkfuture.com/parts-and-accessories/product/docking-station-mechanism-2",
+    "https://starkfuture.com/parts-and-accessories/product/docking-station-foam"
   ],
   "frames": [
     {
-      "name": "step_01_expose-the-side-connector",
-      "timestamp": 118.4,
-      "title": "Expose the side connector",
-      "body": "Remove the outer assembly and carbon panel using the linked guide. Keep spacers with their bolts.",
-      "section": "Access",
       "reviewed": true,
+      "timestamp": 125.5,
+      "title": "Release the phone",
+      "body": "Support the phone. Unfasten the TX10 locking bolt before pressing the release lever. Lift out the phone. The film skips unlocking.",
+      "name": "step_01_release-the-phone",
+      "reference_view": true,
       "related": [
         {
-          "title": "Remove and Install Carbon Fiber Spoiler",
-          "slug": "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=BPgD2QsgliA"
+          "title": "MX 1.2 manual pp. 53-54",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=53"
+        },
+        {
+          "title": "EX manual p. 60",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=60"
         }
       ]
     },
     {
-      "name": "step_02_empty-the-dock",
-      "timestamp": 127.0,
-      "title": "Empty the dock",
-      "body": "Release the phone and lift out the foam.",
-      "section": "Access",
-      "reviewed": true
-    },
-    {
-      "name": "step_03_release-the-number-plate",
-      "timestamp": 143.6,
-      "title": "Release the number plate",
-      "body": "Remove the upper bolt. Lift the plate from the fender and free the hose from its guides. See the plate guide for the matching hardware.",
-      "section": "Access",
       "reviewed": true,
+      "timestamp": 126.5,
+      "title": "Lift off the foam",
+      "body": "Note the orientation of the one-piece rim. Lift it clear by hand. Stop if it resists or pulls on the charging insert.",
+      "name": "step_02_lift-off-the-foam",
+      "reference_view": true,
       "related": [
         {
-          "title": "Remove and Install Front Number Plate",
-          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+          "title": "Stark foam SMX1-SF-D-33",
+          "url": "https://starkfuture.com/parts-and-accessories/product/docking-station-foam"
         }
       ]
     },
     {
-      "name": "step_04_disconnect-the-module",
-      "timestamp": 161.7,
-      "title": "Disconnect the module",
-      "body": "Unclip the connector cover. Record plug positions, release the latches and disconnect the controls.",
-      "section": "Access",
-      "reviewed": true
-    },
-    {
-      "name": "step_05_release-the-side-connector",
-      "timestamp": 180.4,
-      "title": "Release the side connector",
-      "body": "Remove the small frame bracket bolt, lift the plug out of the bracket and unplug the harness.",
-      "section": "Access",
       "reviewed": true,
+      "timestamp": 324.8,
+      "title": "Seat the replacement rim",
+      "body": "Match the original orientation and work the foam around the outside of the dock. Keep the latch and charging surface clear.",
+      "name": "step_03_seat-the-replacement-rim",
       "annotation": {
-        "x": 0.48,
-        "y": 0.44,
-        "label": "Harness plug"
-      }
-    },
-    {
-      "name": "step_06_slide-the-insert-down",
-      "timestamp": 198.1,
-      "title": "Slide the insert down",
-      "body": "Guide the lead clear as you slide the charging module down out of its rails.",
-      "section": "Access",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_feed-the-new-lead",
-      "timestamp": 213.0,
-      "title": "Feed the new lead",
-      "body": "Pass the cable through the docking mechanism and upper triple clamp along the original route.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_08_seat-the-module",
-      "timestamp": 224.5,
-      "title": "Seat the module",
-      "body": "Slide the insert upward until retained. Check that its cable moves freely.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_09_reconnect-the-harness",
-      "timestamp": 240.8,
-      "title": "Reconnect the harness",
-      "body": "Latch the module plug to the harness and seat the joined connector in the side bracket.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_10_secure-the-side-bracket",
-      "timestamp": 253.8,
-      "title": "Secure the side bracket",
-      "body": "The film specifies **3 Nm** for the connector bracket to frame bolt only. Verify before use.",
-      "section": "Install",
-      "reviewed": true,
-      "annotation": {
-        "x": 0.62,
-        "y": 0.48,
-        "label": "Bracket bolt"
+        "x": 0.35,
+        "y": 0.47,
+        "label": "Foam rim"
       },
-      "torque_source": "video",
-      "torque_nm": 3,
-      "component": "Connector bracket to frame bolt",
-      "torque_reference": "Video 04:03"
-    },
-    {
-      "name": "step_11_close-the-connector-cover",
-      "timestamp": 279.5,
-      "title": "Close the connector cover",
-      "body": "Reconnect each control to its original socket, check retention and clip the cover on.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_12_refit-the-number-plate",
-      "timestamp": 292.4,
-      "title": "Refit the number plate",
-      "body": "Seat the hose, engage both lower tabs and align the upper hole. Follow the linked plate guide for the fixing. Stop if the specification for this bike is uncertain.",
-      "section": "Install",
-      "reviewed": true,
       "related": [
         {
-          "title": "Remove and Install Front Number Plate",
-          "slug": "remove-and-install-front-number-plate-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=5MwxP4-j-fg"
+          "title": "Stark foam SMX1-SF-D-33",
+          "url": "https://starkfuture.com/parts-and-accessories/product/docking-station-foam"
         }
       ]
     },
     {
-      "name": "step_13_refit-the-phone",
-      "timestamp": 331.0,
-      "title": "Refit the phone",
-      "body": "Seat the foam and lock the phone into its cradle.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_14_refit-both-body-assemblies",
-      "timestamp": 376.1,
-      "title": "Refit both body assemblies",
-      "body": "Follow the linked procedure for the carbon panel and outer bodywork. The shorter carbon bolts go at the top.",
-      "section": "Install",
       "reviewed": true,
+      "timestamp": 331,
+      "title": "Refit and lock the phone",
+      "body": "Seat the supplied phone and confirm the latch catches. Restore the TX10 lock. The lock is outside this view.",
+      "name": "step_04_refit-and-lock-the-phone",
+      "reference_view": true,
       "related": [
         {
-          "title": "Remove and Install Carbon Fiber Spoiler",
-          "slug": "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
-          "url": "https://www.youtube.com/watch?v=BPgD2QsgliA"
+          "title": "MX 1.2 manual pp. 53-54",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=53"
+        },
+        {
+          "title": "EX manual p. 60",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf#page=60"
         }
       ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "f9a2a6dda7afe29eb05b9f1143422fd58f736d3064ad44c3113113c3cbd8aa21",
   "preparation": [
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Check for the two short upper bolts and black spacers. The component sheet separates the assembly from a wiring screw. Owner p. 62 gives 3 Nm for carbon bolts. Verify the layout before work.",
-    "Review only. The MX 1.2 plate specification differs between sources. Identify the fixing before work and stop if its setting cannot be confirmed.",
-    "Sliding wireless insert only. Leave the four handlebar clamp bolts in place. The frame connector bracket setting is film-only."
+    "MX 1.2 footage. Only for the matching EX or MX 1.2 locking dock SMX1-SF-D-80 with removable one-piece foam SMX1-SF-D-33. Stop for separate pads, a different dock or a damaged latch.",
+    "Support the bike securely, switch off and disconnect the charger. Have the correct foam, the supplied Stark phone and a TX10 driver ready. Leave the dock, wiring, number plate and bodywork in place.",
+    "The source film replaces the charger. Follow only the foam steps here. The phone is the dashboard and must be installed for EX road use."
   ],
   "critical_checks": [
-    "Check that the hose stays in its guides and all controls move freely from lock to lock.",
-    "After complete assembly, power up and connect the phone. Verify battery status and normal operation before riding.",
-    "Confirm phone retention and charging. Check that no lead rubs against the frame."
-  ]
+    "Confirm the foam lies flat and clears the latch and screen. Verify retention without pressing the release lever. If the lock will not engage, stop.",
+    "Check the dashboard and wireless charging before riding. Do not ride with the phone loose or the display unavailable."
+  ],
+  "excluded_procedure": "Wireless charging module, wiring, connector bracket, number plate and bodywork. The module bracket setting is film-only. The plate and rear seat base settings remain disputed.",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

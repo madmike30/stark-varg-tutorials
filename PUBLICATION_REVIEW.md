@@ -1,6 +1,6 @@
 # Publication decisions for the remaining 82 recordings
 
-Status on 2026-12-19. This is a source review, not service instructions. No physical testing. The previous library had 16 entries. Of the next 59 drafts and 23 holds, 18 drafts now have a publishable task. All 23 previous holds remain. The 41 other drafts are also excluded. A limited task never clears the entire source video.
+Status on 2026-12-19. This is a source review, not service instructions. No physical testing. The previous library had 16 entries. Of the next 59 drafts and 23 holds, 19 drafts now have a publishable task. All 23 previous holds remain. The 40 other drafts are also excluded. A limited task never clears the entire source video.
 
 Official portal recheck: 61 records, no added, removed, changed or unavailable documents. The three playlists exposed 46 MX entries (three unavailable), 40 MX 1.2 and 13 EX. No new accessible titles. Two additional assembly recordings are already indexed from the document portal.
 
@@ -26,6 +26,7 @@ Official portal recheck: 61 records, no added, removed, changed or unavailable d
 | SM | [Delivery inventory on the pallet only](guides/sm-unboxing/tutorial.md) | Inventory only. Restraints stay on. No assembly or commissioning | [Review](reviews/sm-unboxing/manifest.json) |
 | MX 1.2 | [Adjust an installed chain](guides/remove-and-install-chain-stark-varg-mx-1-2/tutorial.md) | Correctly joined chain only. No riveting or EX measurements. | [Review](reviews/remove-and-install-chain-stark-varg-mx-1-2/manifest.json) |
 | EX | [Mount external horn kit](guides/how-to-remove-and-install-the-horn-on-your-stark-varg-ex/tutorial.md) | Access open. No mask, panel or harness work. Use the OEM kit order rather than the filmed reconnect timing. | [Review](reviews/how-to-remove-and-install-the-horn-on-your-stark-varg-ex/manifest.json) |
+| MX 1.2 / EX | [One-piece dock foam](guides/remove-and-install-docking-station-stark-varg-mx-1-2/tutorial.md) | SMX1-SF-D-33 on matching locking dock only. Charger module and connector bracket remain on hold. | [Review](reviews/remove-and-install-docking-station-stark-varg-mx-1-2/manifest.json) |
 
 ## Cross-model findings
 
@@ -38,6 +39,8 @@ Shared tasks are gear oil with separate level bolt, mechanical rear pedal, side 
 An EX headlight mask is not an MX number plate. An SM-only indicator screw cannot establish an EX setting. The [front spacer](https://starkfuture.com/parts-and-accessories/product/front-wheel-spacer-2) is shared, but a disc guard replaces the left spacer. The [axle nut](https://starkfuture.com/parts-and-accessories/product/wheel-shaft-lock-nut) is shared between two joints with different settings in the manual.
 
 ## Withheld tasks
+
+[54 decisions across the original 64 recordings](reviews/DECISIONS.md) distinguish source confidence from publication approval. Only the foam subtask advanced in this pass.
 
 Each row links to the film and source record. The record identifies matched documents, time points, part numbers and unresolved steps. See [comparisons](STARK_CONFLICTS.md) for competing values. Blocked and draft are editorial states. Neither is public.
 
@@ -53,7 +56,7 @@ Each row links to the film and source record. The record identifies matched docu
 | MX 1.2 | [Remove and Install Subframe](https://www.youtube.com/watch?v=BqxuHpaQHlE) | The subframe is moved after releasing radiator mounts in the film. The sheet requires coolant draining and electrical disconnections. Variant, isolation and load path are unsettled. | [blocked](reviews/remove-and-install-subframe-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Wiring Harness](https://www.youtube.com/watch?v=SW23dNSCWpA) | High-voltage handling order conflicts with the battery document. CAN appears at 02:44. Repeated left-side captions and a different-model harness sheet cannot establish this route. SEX1-WH-81 fitment includes MX 1.2 but its description says EX. SMX1-WH-80 describes MX 1.2 but the fitment lists original MX only. Match actual loom and connectors. | [blocked](reviews/remove-and-install-wiring-harness-stark-varg-mx-1-2/manifest.json) |
 
-### Controls and bodywork (15)
+### Controls and bodywork (14)
 
 | Model | Source film | Reason | Record |
 |---|---|---|---|
@@ -66,7 +69,6 @@ Each row links to the film and source record. The record identifies matched docu
 | MX | [Remove and Install Throttle](https://www.youtube.com/watch?v=zP623x53H-I) | Dock lid 5 Nm versus 10 Nm. Throttle installation depends on restoring the correct lid hardware. | [draft](reviews/remove-and-install-throttle-stark-varg/manifest.json) |
 | MX 1.2 | [Remove and Install Carbon Fiber Spoiler](https://www.youtube.com/watch?v=BPgD2QsgliA) | The film and component sheet give 8 Nm at the frame. The owner table has a competing 3 Nm assignment. | [draft](reviews/remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Control Switch](https://www.youtube.com/watch?v=eYEhCEVRSfY) | MX 1.2 plate must come off. Its bolt is 5 Nm in the owner table versus 8 Nm in film and service sheet. EX has a mask and different switch setup. | [draft](reviews/remove-and-install-control-switch-stark-varg-mx-1-2/manifest.json) |
-| MX 1.2 | [Remove and Install Docking Station](https://www.youtube.com/watch?v=p3jrXkU519k) | Sliding insert only. The bracket-to-frame setting is film-only. The shared phone dock does not establish bracket fitment. | [draft](reviews/remove-and-install-docking-station-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Front Number Plate](https://www.youtube.com/watch?v=5MwxP4-j-fg) | MX 1.2 plate fixing 5 Nm in the owner table versus 8 Nm in the sheet and film. EX mask not interchangeable. | [draft](reviews/remove-and-install-front-number-plate-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Mud Flap](https://www.youtube.com/watch?v=Xw7sG88qKC8) | Mud flap 2 versus 3 Nm, plus disputed rear bodywork access. | [draft](reviews/remove-and-install-mud-flap-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Rear Fender](https://www.youtube.com/watch?v=tFFOnzXoS5U) | MX 1.2 portal 01.007.02 links a sheet with 8 Nm at the rear center against 10 Nm in the owner table and film. Withhold this assembly. | [blocked](reviews/remove-and-install-rear-fender-stark-varg-mx-1-2/manifest.json) |
@@ -131,6 +133,6 @@ Each row links to the film and source record. The record identifies matched docu
 
 | Model | Source film | Reason | Record |
 |---|---|---|---|
-| EX | [How to remove and install the License Plate Holder](https://www.youtube.com/watch?v=-GyfgsF6rUk) | Stark lists four I14580-060020-08 longer kit bolts at 8 Nm instead of the stock lower fender screws, and two STD-SC-0040 at 5 Nm at the rear end. Film does not establish every mounting position or variant. | [draft](reviews/how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex/manifest.json) |
+| EX | [How to remove and install the License Plate Holder](https://www.youtube.com/watch?v=-GyfgsF6rUk) | Stark lists four I14580-060020-08 longer kit bolts at 8 Nm instead of the stock lower fender screws, and two STD-SC-0040 at 5 Nm at the rear end. The kit identifies the rear and middle pairs beneath the fender. Regional hardware, retained front screws and harness routing still need a match. | [draft](reviews/how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex/manifest.json) |
 | EX | [How to remove and install the Rear Indicators](https://www.youtube.com/watch?v=dm2rDAD4Esc) | Indicator screw BN20146-040006-28 lists SM only. There is no confirmed EX setting for the filmed joint. | [draft](reviews/how-to-remove-and-install-the-rear-indicators-on-your-stark-varg-ex/manifest.json) |
 | EX | [How to remove and install the Steering Locker Barrel](https://www.youtube.com/watch?v=FmNoajqid1w) | Owner page locates the lock only. Barrel mounting security, anti-rotation retention and release checks are missing. | [blocked](reviews/how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex/manifest.json) |
