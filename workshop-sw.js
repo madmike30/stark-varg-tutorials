@@ -1,4 +1,4 @@
-const shell = "workshop-shell-v3";
+const shell = "workshop-shell-v4";
 const assets = ["workshop.html","assets/garage/tomorrow.ttf","assets/garage/search.svg","assets/garage/menu.svg","assets/garage/file-text.svg","workshop.webmanifest","assets/workshop.css","assets/workshop.js","assets/workshop.svg","data/library.json"];
 const urls = new Set(assets.map(path=>new URL(path,self.registration.scope).href));
 self.addEventListener("install",event=>event.waitUntil(caches.open(shell).then(cache=>cache.addAll(assets))));

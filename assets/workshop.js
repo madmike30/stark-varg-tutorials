@@ -147,12 +147,17 @@ function library() {
       if (mode === "Torque Finder") {
         g?.steps.forEach((s, n) => {
           if (g.limited || s.disputed || s.torque_source !== "manual" || !s.torque_nm || !match([i.title,s.component,s.title].join(" "))) return;
-          const photo = el("img");
-          photo.src = imagePath(i, n);
-          photo.alt = s.component;
-          photo.width = 140;
+          let preview;
+          if (s.reference_view) {
+            preview = el("p","Partial view. Open the step to identify the correct fastener.","notice");
+          } else {
+            preview = el("img");
+            preview.src = imagePath(i, n);
+            preview.alt = s.component;
+            preview.width = 140;
+          }
           results.append(box("card",el("small",i.applicability_label+" · "+i.title+(g.draft?" · Draft":"")),
-            photo,el("h2",s.component+" · "+s.torque_nm+" Nm"),el("p",sourceText(s)),
+            preview,el("h2",s.component+" · "+s.torque_nm+" Nm"),el("p",sourceText(s)),
             button("View step "+(n+1),()=>openGuide(i,n+1))));
         });
         continue;
@@ -204,11 +209,11 @@ function photoFor(item, n, large=false) {
   const s = item.guide.steps[n];
   const img = el("img");
   img.src = imagePath(item,n);
-  img.alt = s.title;
+  img.alt = s.reference_view ? "Reference view only. See the step for identification." : s.title;
   img.onerror = () => notify("Image unavailable. Check your connection before continuing.");
   const frame = button("", () => {
     if (large) frame.classList.toggle("magnify");
-    else {show(s.title,box("zoom-wrap",photoFor(item,n,true)));panel.className="large";}
+    else {show(s.reference_view ? "Reference view only" : s.title,box("zoom-wrap",photoFor(item,n,true)));panel.className="large";}
   }, "photo", "Zoom image");
   frame.append(img);
   const a = s.annotation;

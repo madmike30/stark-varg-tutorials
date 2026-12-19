@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-19 — Workshop library and source review
+- Omit partial views from Torque Finder and identify them in zoom.
 - Add 16 reviewed references. Six guides now cover matched hardware on both MX 1.2 and EX. The SM entry covers delivery inventory only.
 - Restrict four pallet inspections, three detached lighting tasks and the dual hand-brake guard procedure to their named configurations. Full vehicle assembly, mask and fender access, and foot-brake guard brackets remain outside these tasks.
 - Record separate reasons for all 66 withheld recordings. Validate manual model coverage and allow only reviewed EX catalog-only joints outside Torque Finder.
