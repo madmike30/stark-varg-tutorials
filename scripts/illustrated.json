@@ -95,7 +95,7 @@
     [
       10,
       "Identify the cap and closeout",
-      "The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork.",
+      "The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork. Verify sealing and circulation before use.",
       "MX 1.2 uses Gen 2 cooling. The original MX procedure does not verify this cap setting. Confirm the fitted radiator and cap."
     ]
   ],
@@ -391,7 +391,7 @@
     [
       1,
       "Rear harness",
-      "The rear connectors and carrier are exposed before the indicator is separated.",
+      "The rear connectors and carrier are exposed before the indicator is separated. Confirm carrier hardware separately.",
       "Match the EU or US indicator stalk and its wiring to the fitted carrier before transfer."
     ],
     [
@@ -515,7 +515,7 @@
     [
       25,
       "Outer panel closure",
-      "The film ends with the outer bodywork around the VCU.",
+      "The film ends with the outer bodywork around the VCU. Electrical commissioning is unverified. Do not energize.",
       "Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting."
     ]
   ],
@@ -591,7 +591,7 @@
     [
       47,
       "Panel closure",
-      "The lower corners of the outer bodywork are secured separately from the seat base.",
+      "The lower corners of the outer bodywork are secured separately from the seat base. Electrical handover is missing. Do not energize.",
       "The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate."
     ]
   ],
@@ -679,7 +679,7 @@
     [
       31,
       "Outer assembly",
-      "The side fixings sit below the rear center fixing.",
+      "The side fixings sit below the rear center fixing. Final electrical checks are absent. Do not energize.",
       "The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate."
     ]
   ],
@@ -1249,7 +1249,7 @@
     [
       13,
       "Temporary clamp conflict",
-      "The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts.",
+      "The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts. Do not select a setting from this image.",
       "The film and sheet differ on bolt count and temporary setting. The four-bolt catalog entry describes final tightening only."
     ],
     [
@@ -1405,7 +1405,7 @@
     [
       18,
       "Front assembly",
-      "The lower tabs return to the fender with the hose in its guides.",
+      "The lower tabs return to the fender with the hose in its guides. Check steering, throttle return and both brakes before use.",
       "The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision."
     ]
   ],
@@ -1645,7 +1645,7 @@
     [
       4,
       "Identify the access route",
-      "The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut.",
+      "The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut. Never open a hot or pressurized system.",
       ""
     ],
     [
@@ -2487,7 +2487,7 @@
     [
       49,
       "Panel refit",
-      "The body panel fixing is separate from the frame mounting hardware.",
+      "The body panel fixing is separate from the frame mounting hardware. Do not energize without verified electrical handover.",
       "The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate."
     ]
   ],

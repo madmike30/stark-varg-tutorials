@@ -64,7 +64,7 @@ The upper bolts and lower mounts are distinct.
 
 ![Outer panel closure](assets/screenshots/step_07.jpg)
 
-The film ends with the outer bodywork around the VCU.
+The film ends with the outer bodywork around the VCU. Electrical commissioning is unverified. Do not energize.
 
 **Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
 

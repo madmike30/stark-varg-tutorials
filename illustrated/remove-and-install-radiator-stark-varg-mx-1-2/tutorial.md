@@ -10,7 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the access route](assets/screenshots/step_01.jpg)
 
-The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut.
+The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut. Never open a hot or pressurized system.
 
 [Stark video  01:13](https://www.youtube.com/watch?v=NoN5L__G2m8&t=73s)
 

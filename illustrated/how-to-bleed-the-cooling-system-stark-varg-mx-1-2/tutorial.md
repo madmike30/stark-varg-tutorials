@@ -84,7 +84,7 @@ The final level check is made with the system cold. A falling level or trapped a
 
 ![Identify the cap and closeout](assets/screenshots/step_09.jpg)
 
-The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork.
+The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork. Verify sealing and circulation before use.
 
 Partial view. The full action is not visible.
 

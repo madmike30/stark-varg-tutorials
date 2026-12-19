@@ -80,7 +80,7 @@ The rubber guide seats in the center opening where the internal lead meets the c
 
 ![Front assembly](assets/screenshots/step_09.jpg)
 
-The lower tabs return to the fender with the hose in its guides.
+The lower tabs return to the fender with the hose in its guides. Check steering, throttle return and both brakes before use.
 
 **Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
 

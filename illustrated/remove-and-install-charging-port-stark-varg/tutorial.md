@@ -64,7 +64,7 @@ Partial view. The full action is not visible.
 
 ![Outer assembly](assets/screenshots/step_06.jpg)
 
-The side fixings sit below the rear center fixing.
+The side fixings sit below the rear center fixing. Final electrical checks are absent. Do not energize.
 
 **Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 

@@ -96,7 +96,7 @@ Coolant work follows the pump housing and flange views.
 
 ![Panel refit](assets/screenshots/step_09.jpg)
 
-The body panel fixing is separate from the frame mounting hardware.
+The body panel fixing is separate from the frame mounting hardware. Do not energize without verified electrical handover.
 
 **Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 

@@ -86,7 +86,7 @@ The panel returns over the mounts.
 
 ![Panel closure](assets/screenshots/step_08.jpg)
 
-The lower corners of the outer bodywork are secured separately from the seat base.
+The lower corners of the outer bodywork are secured separately from the seat base. Electrical handover is missing. Do not energize.
 
 **Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 

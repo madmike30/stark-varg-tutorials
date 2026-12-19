@@ -44,7 +44,7 @@ The axle passes through the hub before the lock bolt is started. This stage prec
 
 ![Temporary clamp conflict](assets/screenshots/step_05.jpg)
 
-The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts.
+The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts. Do not select a setting from this image.
 
 Partial view. The full action is not visible.
 

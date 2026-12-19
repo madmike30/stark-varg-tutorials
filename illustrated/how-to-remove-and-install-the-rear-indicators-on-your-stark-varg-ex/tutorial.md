@@ -10,7 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Rear harness](assets/screenshots/step_01.jpg)
 
-The rear connectors and carrier are exposed before the indicator is separated.
+The rear connectors and carrier are exposed before the indicator is separated. Confirm carrier hardware separately.
 
 **Unverified** — Match the EU or US indicator stalk and its wiring to the fitted carrier before transfer.
 
