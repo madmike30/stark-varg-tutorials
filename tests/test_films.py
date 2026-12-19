@@ -24,9 +24,10 @@ class FilmDirectoryTests(unittest.TestCase):
             article = html.split(f'id="{slug}"')[1].split("</article>")[0]
             self.assertIn(m["video_url"], article)
             self.assertNotIn(".pdf", article)
+            self.assertNotRegex(article.split('<p class="note">')[1].split('</p>')[0], r"\d|\bNm\b")
+            self.assertIn("&amp;t=", article)
             if slug in slugs:
                 self.assertIn("workshop.html?guide=" + slug, article)
             else:
                 self.assertIn("Unverified video", article)
-                self.assertIn("&amp;t=", article)
                 self.assertNotIn("workshop.html", article)

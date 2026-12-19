@@ -40,12 +40,13 @@ def chapters(record):
 
 
 def build():
+    notes = json.loads(read("scripts/film_notes.json"))
     held = {}
     for row in read("PUBLICATION_REVIEW.md").split("## Withheld tasks")[1].splitlines():
         if row.startswith("| ") and "](reviews/" in row:
             _, model, film, reason, link, _ = [s.strip() for s in row.split("|")]
             slug = link.split("reviews/")[1].split("/")[0]
-            held[slug] = (model, film[1:film.index("]")], reason)
+            held[slug] = (model, film[1:film.index("]")], notes.get(slug, reason))
     guides = {i["slug"]: i for i in json.loads(read("data/library.json"))["tutorials"]}
     records = [json.loads(p.read_text(encoding="utf8")) for p in (ROOT / "reviews").glob("*/manifest.json")]
     if set(held) & set(guides) or set(held) | set(guides) != {m["slug"] for m in records}:
@@ -74,6 +75,12 @@ def build():
             if guide:
                 title = guide["title"]
                 note = "Workshop covers only the named task. Check preparation and exclusions before starting."
+                if m.get("excluded_procedure"):
+                    note = {
+                        "remove-and-install-control-switch-stark-varg-mx-1-2": "Switch only. Number plate access remains unverified because fixing specifications conflict.",
+                        "remove-and-install-footbrake-stark-varg-mx-1-2": "Connected cylinder only. The full conversion, bracket and pedal stop settings are unverified.",
+                        "remove-and-install-rear-fender-stark-varg-mx-1-2": "Assembled lower fender only. Seat and spoiler access remain unverified.",
+                    }.get(slug, "Limited task only. The full film procedure remains unverified. Check the guide exclusions.")
                 status = "Workshop guide"
             else:
                 family, title, note = held[slug]
@@ -86,9 +93,8 @@ def build():
                           '<ul class="link-list">', f'<li><a href="{url}">Watch full video</a></li>'])
             if guide:
                 lines.append(f'<li><a href="workshop.html?guide={slug}&amp;step=0">Open guide</a></li>')
-            else:
-                for seconds, topic in chapters(m):
-                    lines.append(f'<li><a href="{url}&amp;t={seconds}s">{seconds//60:02}:{seconds%60:02} · {topic}</a></li>')
+            for seconds, topic in chapters(m):
+                lines.append(f'<li><a href="{url}&amp;t={seconds}s">{seconds//60:02}:{seconds%60:02} · {topic}</a></li>')
             lines.append('</ul></article>')
         lines.append('</section>')
     lines.append('<ul class="link-list"><li><a href="#library">Back to models</a></li></ul></main></body></html>')
