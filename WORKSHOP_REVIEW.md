@@ -2,9 +2,9 @@
 
 Review evidence only. Do not use these tables as service instructions. Blocked entries have no approved procedure. Sampled observations in a blocked timeline are not a complete list of actions.
 
-98 videos. 40 drafts, 22 blocked, 0 pending, 36 approved.
+98 videos. 38 drafts, 22 blocked, 0 pending, 38 approved.
 
-759 draft and approved steps, 73 annotations and 228 partial or reference views. Torque entries by source include 109 manual references, 11 parts catalog references and 10 video-only references.
+734 draft and approved steps, 79 annotations and 227 partial or reference views. Torque entries by source include 107 manual references, 11 parts catalog references and 8 video-only references.
 
 The [source snapshot](data/stark_documents.json) records the manufacturer portal model tags and PDF hashes. Cross-model applicability requires separate evidence. Earlier readiness reports describe the legacy library only.
 
@@ -135,13 +135,9 @@ Values below include unpublished records. Verify the exact fastener, stage and m
 | MX 1.2 / EX | Rear foot brake pedal only - Stark VARG MX 1.2 / EX | [7](https://www.youtube.com/watch?v=k-nXZX6ZC_s&t=145s) | Brake pedal link bolt | 10 | [02.018.01 p. 4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4) |
 | MX 1.2 | Remove and Install Carbon Fiber Spoiler | [7](https://www.youtube.com/watch?v=BPgD2QsgliA&t=157s) | Carbon assembly to frame bolts | 8 | [01.021.01 p. 4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/01.021.01_EN.pdf#page=4) (conflicting sources, excluded from lookup) |
 | MX 1.2 | Adjust an installed chain - Stark VARG MX 1.2 | [7](https://www.youtube.com/watch?v=tQw_BhAxjc4&t=320s) | Rear axle lock nut | 80 | [MX 1.2 owner manual Rev. 2 p. 94](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94) |
-| MX 1.2 | Remove and Install Control Switch | [7](https://www.youtube.com/watch?v=eYEhCEVRSfY&t=108s) | Control switch bolt | 2.5 | [MX 1.2 owner manual Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62) |
-| MX 1.2 | Remove and Install Footbrake | [11](https://www.youtube.com/watch?v=JBqwHpLQ798&t=286s) | Master cylinder bracket to frame | 10 | Video only. Confirm with Stark |
-| MX 1.2 | Remove and Install Footbrake | [13](https://www.youtube.com/watch?v=JBqwHpLQ798&t=319s) | Pedal stopper bolt | 10 | Video only. Confirm with Stark |
-| MX 1.2 | Remove and Install Footbrake | [14](https://www.youtube.com/watch?v=JBqwHpLQ798&t=356s) | Brake pedal sway bolt | 20 | [02.018.01 p. 4 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.018.01_EN.pdf#page=4) |
-| MX 1.2 | Remove and Install Footbrake | [17](https://www.youtube.com/watch?v=JBqwHpLQ798&t=447s) | Foot brake master cylinder bolts | 10 | [02.027.01 p. 4 and MX 1.2 Rev. 2 p. 63](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4) |
-| MX 1.2 | Remove and Install Footbrake | [19](https://www.youtube.com/watch?v=JBqwHpLQ798&t=508s) | Pedal link bolt | 10 | [02.027.01 p. 4 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4) |
-| MX 1.2 | Remove and Install Footbrake | [25](https://www.youtube.com/watch?v=JBqwHpLQ798&t=572s) | Rear wheel axle lock bolt | 80 | [09.015.01 p. 5 and MX 1.2 Rev. 2 p. 63](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5) |
+| MX 1.2 | Replace the control switch with connectors exposed - Stark VARG MX 1.2 | [5](https://www.youtube.com/watch?v=eYEhCEVRSfY&t=108s) | Control switch bolt | 2.5 | [MX 1.2 owner manual Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=62) |
+| MX 1.2 | Detach and refit the foot brake master cylinder with hose connected - Stark VARG MX 1.2 | [4](https://www.youtube.com/watch?v=JBqwHpLQ798&t=447s) | Foot brake master cylinder bolts | 10 | [02.027.01 p. 4 and MX 1.2 Rev. 2 p. 63](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4) |
+| MX 1.2 | Detach and refit the foot brake master cylinder with hose connected - Stark VARG MX 1.2 | [6](https://www.youtube.com/watch?v=JBqwHpLQ798&t=508s) | Pedal link bolt | 10 | [02.027.01 p. 4 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4) |
 | MX 1.2 / EX | Remove and install both foot pegs - Stark VARG MX 1.2 / EX | [5](https://www.youtube.com/watch?v=3jf77p82xLY&t=68s) | Right foot peg pin | 20 | [05.015.01 p. 5 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf#page=5) |
 | MX 1.2 / EX | Remove and install both foot pegs - Stark VARG MX 1.2 / EX | [7](https://www.youtube.com/watch?v=3jf77p82xLY&t=91s) | Left foot peg pin | 20 | [05.015.01 p. 5 and MX 1.2 Rev. 2 p. 62](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/05.015.01_EN.pdf#page=5) |
 | MX 1.2 | Remove and Install Front Brake | [6](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=155s) | Front master cylinder clamp bolts | 6 | [02.009.01 p. 5](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.009.01_EN.pdf#page=5) (conflicting sources, excluded from lookup) |
@@ -246,10 +242,10 @@ Values below include unpublished records. Verify the exact fastener, stage and m
 | MX 1.2 / EX | [Rear foot brake pedal only - Stark VARG MX 1.2 / EX](https://www.youtube.com/watch?v=k-nXZX6ZC_s&list=PLkap5aPwLLRBqClumfq428p7DvfueeWdW&index=) | [approved](reviews/remove-and-install-brake-pedal-stark-varg-mx-1-2/manifest.json) | 8 |
 | MX 1.2 | [Remove and Install Carbon Fiber Spoiler](https://www.youtube.com/watch?v=BPgD2QsgliA) | [draft](reviews/remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2/manifest.json) | 8 |
 | MX 1.2 | [Adjust an installed chain - Stark VARG MX 1.2](https://www.youtube.com/watch?v=tQw_BhAxjc4) | [approved](reviews/remove-and-install-chain-stark-varg-mx-1-2/manifest.json) | 8 |
-| MX 1.2 | [Remove and Install Control Switch](https://www.youtube.com/watch?v=eYEhCEVRSfY) | [draft](reviews/remove-and-install-control-switch-stark-varg-mx-1-2/manifest.json) | 10 |
+| MX 1.2 | [Replace the control switch with connectors exposed - Stark VARG MX 1.2](https://www.youtube.com/watch?v=eYEhCEVRSfY) | [approved](reviews/remove-and-install-control-switch-stark-varg-mx-1-2/manifest.json) | 6 |
 | MX 1.2 | [Remove and Install Countershaft Replacement](https://www.youtube.com/watch?v=N5_INHPwDQ0) | [blocked](reviews/remove-and-install-countershaft-replacement-stark-varg-mx-1-2/manifest.json) | — |
 | MX 1.2 / EX | [Replace the one-piece docking station foam - Stark VARG MX 1.2 / EX](https://www.youtube.com/watch?v=p3jrXkU519k) | [approved](reviews/remove-and-install-docking-station-stark-varg-mx-1-2/manifest.json) | 4 |
-| MX 1.2 | [Remove and Install Footbrake](https://www.youtube.com/watch?v=JBqwHpLQ798) | [draft](reviews/remove-and-install-footbrake-stark-varg-mx-1-2/manifest.json) | 27 |
+| MX 1.2 | [Detach and refit the foot brake master cylinder with hose connected - Stark VARG MX 1.2](https://www.youtube.com/watch?v=JBqwHpLQ798) | [approved](reviews/remove-and-install-footbrake-stark-varg-mx-1-2/manifest.json) | 6 |
 | MX 1.2 / EX | [Remove and install both foot pegs - Stark VARG MX 1.2 / EX](https://www.youtube.com/watch?v=3jf77p82xLY) | [approved](reviews/remove-and-install-footpegs-stark-varg-mx-1-2/manifest.json) | 7 |
 | MX 1.2 | [Remove and Install Front Brake](https://www.youtube.com/watch?v=pJ9P35kyWkI) | [draft](reviews/remove-and-install-front-brake-stark-varg-mx-1-2/manifest.json) | 12 |
 | MX 1.2 | [Remove and Install Front Brake Caliper](https://www.youtube.com/watch?v=QYF3S5mr1m8) | [draft](reviews/remove-and-install-front-brake-caliper-stark-varg-mx-1-2/manifest.json) | 18 |

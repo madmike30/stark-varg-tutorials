@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-19 - Complete film directory
+- Link all 98 source recordings by model, with timestamped topic notes for 60 unreleased jobs. Keep unverified procedures separate from Workshop, downloads and torque search. Refresh the internal audit and catalog.
+
 ## 2026-12-19 - MX 1.2 switch and closed brake circuit
 - Add two six-step tasks with source images, torque references and final checks. The switch requires exposed connectors. The foot brake cylinder stays connected to its hose and the wheel must already be off. Neither task covers restoring access.
 - Distinguish red spoiler panel bolts from structural beam mounts in the source decisions. Keep the conflicting settings out of Workshop.
