@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-19 - Verified service scopes
+- Add installed-chain adjustment for MX 1.2 and the EX external horn kit with access open. Chain joining, access and electrical commissioning remain excluded. Two kit-specific settings stay out of Torque Finder.
+- Extend original MX front fender coverage to matching MX 1.2 hardware. The number plate bolt remains in place.
+- Re-download the revised fender guide if stored offline. Restore the preceding reviewed library and guide files together for rollback.
+
 ## 2026-12-19 — Workshop library and source review
 - Omit partial views from Torque Finder and identify them in zoom.
 - Add 16 reviewed references. Six guides now cover matched hardware on both MX 1.2 and EX. The SM entry covers delivery inventory only.

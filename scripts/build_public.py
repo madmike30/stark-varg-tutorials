@@ -9,6 +9,8 @@ from build_workshop import ROOT, category, workshop
 
 # Catalog-only exceptions require an individually reviewed joint, not just a shared SKU.
 PART_JOINTS = {
+    ("SEX1-HM-HR-80", "Horn to bracket using original panel bolt"): None,
+    ("SEX1-HM-HR-80", "Kit bolt through panel and horn bracket"): None,
     ("STD-SC-0041", "Headlight module bolts"): None,
     ("STD-SC-0041", "Rear lamp bolts"): None,
     ("STD-SC-0038", "Upper guard pivot"): None,

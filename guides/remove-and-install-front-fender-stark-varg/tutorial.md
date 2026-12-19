@@ -1,12 +1,12 @@
-# Remove and install the front fender - Stark VARG MX
+# Remove and install the four-bolt front fender - Stark VARG MX / MX 1.2
 
 Source video: https://www.youtube.com/watch?v=K6fHIdZxBX8
 
-Applicable models: MX
+Applicable models: MX / MX 1.2
 
 ## Preparation
 
-- Original MX. Follow Stark 01.005.01 (June 2023), pp. 2-4, and MX Owners Manual Rev. 9, p. 73. Switch off the bike, disconnect the charger and support the bike securely. Wear protective gear.
+- Original MX footage. MX and MX 1.2 only with matching four-bolt fender, M6x16 bolts I14580-060016-08 and bushings STD-BU-0006. Leave the number plate bolt installed. Switch off, disconnect the charger and support the bike securely. Wear protective equipment.
 - Use a TRX 30 driver, a torque wrench suitable for 8 Nm and a container for the four bolt and bushing sets. The bolts and bushings can drop out.
 - Upper, lower, left and right refer to the four corners of the underside close-up on screen. These are location labels. Stark does not specify a tightening sequence in 01.005.01. The film skips some individual operations.
 

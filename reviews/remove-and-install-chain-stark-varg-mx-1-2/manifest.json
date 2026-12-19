@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "remove-and-install-chain-stark-varg-mx-1-2",
-  "title": "LIMITED DRAFT - Set slack on an installed chain - Stark VARG MX 1.2",
+  "title": "Adjust an installed chain - Stark VARG MX 1.2",
   "video_url": "https://www.youtube.com/watch?v=tQw_BhAxjc4",
   "source_family": "MX 1.2",
   "applicability_label": "MX 1.2",
@@ -21,79 +20,89 @@
   ],
   "frames": [
     {
-      "name": "step_01_inspect-the-installed-link",
-      "timestamp": 264.68,
-      "title": "Inspect the installed link",
-      "body": "Check free articulation. Stop for binding or uncertain pin formation. This view cannot verify a rivet diameter.",
-      "section": "Adjustment",
       "reviewed": true,
-      "reference_view": true
+      "timestamp": 262,
+      "title": "Check the installed link",
+      "body": "With the wheel stopped, check that the link moves freely. This does not verify rivet size or correct assembly.",
+      "name": "step_01_check-the-installed-link"
     },
     {
-      "name": "step_02_release-the-axle-lock",
-      "timestamp": 273.28,
-      "title": "Release the axle lock",
-      "body": "Loosen the rear wheel lock nut while the bike is secured.",
-      "section": "Adjustment",
       "reviewed": true,
+      "timestamp": 267,
+      "title": "Loosen the rear axle lock nut",
+      "body": "Loosen the nut on the brake side. Leave the axle in place.",
+      "name": "step_02_loosen-the-rear-axle-lock-nut",
       "related": [
         {
-          "title": "mx-1-2-manual p. 93",
+          "title": "MX 1.2 adjusters p. 93",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93"
         }
       ]
     },
     {
-      "name": "step_03_adjust-the-chain-side",
-      "timestamp": 278.4,
+      "reviewed": true,
+      "timestamp": 278,
       "title": "Adjust the chain side",
-      "body": "Turn the chain-side adjuster clockwise to increase tension or counterclockwise to decrease it. Count the clicks.",
-      "section": "Adjustment",
-      "reviewed": true,
+      "body": "Turn the chain-side adjuster clockwise to increase tension or counterclockwise to reduce it. Count each quarter-turn click.",
+      "name": "step_03_adjust-the-chain-side",
       "related": [
         {
-          "title": "mx-1-2-manual p. 93",
+          "title": "MX 1.2 adjusters p. 93",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93"
         }
       ]
     },
     {
-      "name": "step_04_match-the-other-side",
-      "timestamp": 288.36,
-      "title": "Match the other side",
-      "body": "Make an equal adjustment on the opposite side. Check wheel alignment.",
-      "section": "Adjustment",
       "reviewed": true,
+      "timestamp": 284,
+      "title": "Match the brake side",
+      "body": "Turn the opposite adjuster by the same number of clicks in the same direction. Check the alignment marks.",
+      "name": "step_04_match-the-brake-side",
       "related": [
         {
-          "title": "mx-1-2-manual p. 94",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
+          "title": "MX 1.2 adjusters p. 93",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=93"
         }
       ]
     },
     {
-      "name": "step_05_measure-at-the-slider-end",
-      "timestamp": 302.4,
+      "reviewed": true,
+      "timestamp": 289.5,
       "title": "Measure at the slider end",
-      "body": "Use the owner diagram to check for 45-50 mm at the end of the chain slider. Recheck both sides after any change. This wide view does not show a measurement.",
-      "section": "Adjustment",
-      "reviewed": true,
+      "body": "With the wheel still, measure slack at the end of the chain slider as shown on p. 94. Aim for 45-50 mm. Repeat both adjustments equally if needed. The film shows a hand check, not a scale.",
+      "name": "step_05_measure-at-the-slider-end",
       "reference_view": true,
       "related": [
         {
-          "title": "mx-1-2-manual p. 94",
+          "title": "MX 1.2 measurement diagram p. 94",
           "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
         }
       ]
     },
     {
-      "name": "step_06_secure-the-rear-axle",
-      "timestamp": 317.84,
-      "title": "Secure the rear axle",
-      "body": "Seat the adjusters with a cloth at the rear sprocket and a slight backward wheel rotation as in the manual. Tighten the lock nut to **80 Nm**. Remove the cloth. Cloth placement is not clear in this shot.",
-      "section": "Adjustment",
       "reviewed": true,
-      "reference_view": true,
+      "timestamp": 316.5,
+      "title": "Seat the adjusters",
+      "body": "With the wheel stopped, position the cloth between the chain and rear sprocket. Move hands clear. Turn the tire slightly backward by hand to seat the axle against both adjusters.",
+      "name": "step_06_seat-the-adjusters",
+      "annotation": {
+        "x": 0.496,
+        "y": 0.304,
+        "label": "Cloth"
+      },
+      "related": [
+        {
+          "title": "MX 1.2 measurement diagram p. 94",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
+        }
+      ]
+    },
+    {
+      "name": "step_07_tighten-the-axle-lock-nut",
+      "timestamp": 320,
+      "title": "Tighten the axle lock nut",
+      "body": "With the cloth still in place, tighten the rear axle lock nut to **80 Nm**. The setting comes from the owner manual.",
+      "reviewed": true,
       "component": "Rear axle lock nut",
       "torque_nm": 80,
       "torque_source": "manual",
@@ -101,31 +110,30 @@
       "torque_reference": "MX 1.2 owner manual Rev. 2 p. 94",
       "related": [
         {
-          "title": "09.015.01 p. 5",
-          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/09.015.01_EN.pdf#page=5"
+          "title": "MX 1.2 measurement diagram p. 94",
+          "url": "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20MX%201.2%20Owners%20Manual%20ENG%202025-08%20Rev%202.pdf#page=94"
         }
       ]
     },
     {
-      "name": "step_07_verify-operation",
-      "timestamp": 331.76,
-      "title": "Verify operation",
-      "body": "With power off, confirm free wheel rotation and check that the rear brake applies and releases.",
-      "section": "Adjustment",
       "reviewed": true,
+      "timestamp": 326.2,
+      "title": "Remove the cloth and test",
+      "body": "Turn the tire forward by hand to free the cloth. Stop the wheel before retrieving it. Check free rotation and confirm the rear brake applies and releases. The photo shows cloth removal only.",
+      "name": "step_08_remove-the-cloth-and-test",
       "reference_view": true
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "02c01419cff521bd058bde8435e4239000932cb473146f0f4ae191724647cfd8",
   "preparation": [
-    "Scope: Only for an intact chain with a verified joining link. Rivet sizing is excluded. The axle value is from owner p. 94 because the caption is outside this recording.",
-    "MX 1.2 only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Work upright with the rear wheel lifted and supported. Rotate the wheel by hand only. Keep hands clear of sprockets and chain."
+    "MX 1.2 only. Start with an intact, correctly joined chain and aligned rear wheel. Stop for binding, wear, uneven adjusters or uncertain link installation. This is not a joining procedure.",
+    "Switch off and disconnect the charger. Secure the bike upright with the rear wheel lifted. Wear protective equipment. Rotate only by hand at the tire. Keep fingers away from the sprockets.",
+    "Have a measuring scale, correct sockets, a torque wrench and a clean cloth ready. Use the MX 1.2 owner manual Rev. 2, pp. 92-94. Do not use the EX measurement."
   ],
   "critical_checks": [
-    "Remove the cloth, rotate the wheel by hand and recheck slack and alignment. Test the rear brake before use."
+    "Remove the cloth before turning the wheel freely. Confirm alignment and recheck slack. Repeat the adjustment if needed. Do not ride if slack varies abnormally or the wheel or brake binds."
   ],
-  "scope_limit": "Only for an intact chain with a verified joining link.",
-  "remaining_hold": "Rivet sizing is excluded. The axle value is from owner p. 94 because the caption is outside this recording."
+  "excluded_procedure": "Chain replacement, joining and rivet sizing. EX uses a different measurement point.",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

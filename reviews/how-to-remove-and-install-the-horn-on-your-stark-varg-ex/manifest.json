@@ -1,7 +1,6 @@
 {
-  "legacy_blocked": true,
   "slug": "how-to-remove-and-install-the-horn-on-your-stark-varg-ex",
-  "title": "DRAFT - External horn and bracket - Stark VARG EX",
+  "title": "Mount the external horn kit with access open - Stark VARG EX",
   "video_url": "https://www.youtube.com/watch?v=9P_dmj_X0LQ",
   "source_family": "EX",
   "applicability_label": "EX",
@@ -16,128 +15,108 @@
   "pdf_output": "output/pdf/how-to-remove-and-install-the-horn-on-your-stark-varg-ex.pdf",
   "pdf_render_dir": "tmp/pdfs",
   "references": [
-    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf"
+    "https://assets.starkfuture.com/frontend-assets/cms/technical-documents/Stark%20VARG%20EX%20Owners%20Manual%20ENG%202026-11%20compressed.pdf",
+    "https://starkfuture.com/parts-and-accessories/product/horn-kit",
+    "https://starkfuture.com/parts-and-accessories/product/horn-cable"
   ],
   "frames": [
     {
-      "name": "step_01_expose-the-frame",
-      "timestamp": 119,
-      "title": "Expose the frame",
-      "body": "The clip removes the outer bodywork. Keep the center, side and front fasteners separate. Use the correct bodywork procedure for your variant.",
-      "section": "Access",
       "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_02_access-the-connector",
-      "timestamp": 157,
-      "title": "Access the connector",
-      "body": "Support the lamp mask if moved for access. Free the hose from the guides and disconnect the lamp by its plug.",
-      "section": "Access",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_03_support-the-horn",
-      "timestamp": 235,
-      "title": "Support the horn",
-      "body": "Record the bracket orientation at the lower right carbon mount. Release the mount and separate the horn from its bracket. Keep the two bolts identified.",
-      "section": "Access",
-      "reviewed": true,
-      "reference_view": true
-    },
-    {
-      "name": "step_04_trace-the-cable",
-      "timestamp": 247,
-      "title": "Trace the cable",
-      "body": "Follow the cable beside the frame, release the connector latch and remove the horn and lead.",
-      "section": "Access",
-      "reviewed": true,
+      "timestamp": 233,
+      "title": "Identify the lower right mount",
+      "body": "Support the carbon panel and remove its lower right bolt. Keep it for the horn. The photo locates the mount on a bike with the horn already fitted.",
+      "name": "step_01_identify-the-lower-right-mount",
+      "reference_view": true,
       "related": [
         {
-          "title": "Stark part SEX1-WH-HB-03",
-          "url": "https://starkfuture.com/parts-and-accessories/product/horn-cable"
+          "title": "Stark horn kit SEX1-HM-HR-80",
+          "url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
         }
       ]
     },
     {
-      "name": "step_05_connect-the-horn-lead",
-      "timestamp": 273,
-      "title": "Connect the horn lead",
-      "body": "Use the green horn connection on the dock wiring. Match the plug and latch. Color is from the cable listing, not readable in this view.",
-      "section": "Install",
+      "name": "step_02_fasten-the-horn-to-its-bracket",
+      "timestamp": 338,
+      "title": "Fasten the horn to its bracket",
+      "body": "Use the original panel bolt to attach the horn to the metal bracket at **5 Nm**. This front-facing bolt sits below the horn. The tool in the film acts on the other bolt.",
       "reviewed": true,
-      "reference_view": true,
-      "related": [
-        {
-          "title": "Stark part SEX1-WH-HB-03",
-          "url": "https://starkfuture.com/parts-and-accessories/product/horn-cable"
-        }
-      ]
-    },
-    {
-      "name": "step_06_route-beside-the-frame",
-      "timestamp": 280,
-      "title": "Route beside the frame",
-      "body": "Run the cable through the silicone guide at the triple clamp and between the carbon panel and frame rail. Check slack before securing it.",
-      "section": "Install",
-      "reviewed": true
-    },
-    {
-      "name": "step_07_attach-horn-to-bracket",
-      "timestamp": 292,
-      "title": "Attach horn to bracket",
-      "body": "For this kit, reuse the original lower right carbon panel bolt to mount the horn on the bracket at **5 Nm**. The photo shows placement only.",
-      "section": "Install",
-      "reviewed": true,
-      "reference_view": true,
       "torque_source": "part",
       "torque_nm": 5,
       "component": "Horn to bracket using original panel bolt",
       "torque_reference": "SEX1-HM-HR-80",
-      "part_url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/horn-kit",
+      "reference_view": true,
+      "annotation": {
+        "x": 0.5,
+        "y": 0.49,
+        "label": "Horn bolt"
+      },
+      "related": [
+        {
+          "title": "Stark horn kit SEX1-HM-HR-80",
+          "url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
+        }
+      ]
     },
     {
-      "name": "step_08_secure-the-bracket",
-      "timestamp": 427,
-      "title": "Secure the bracket",
-      "body": "Sandwich the metal bracket between the frame and carbon panel. Use the replacement bolt supplied in the kit here at **5 Nm**. Do not transfer this value to other panel bolts.",
-      "section": "Install",
+      "name": "step_03_secure-the-bracket-to-the-frame",
+      "timestamp": 339,
+      "title": "Secure the bracket to the frame",
+      "body": "Place the metal bracket between the panel and frame. Fit the supplied kit bolt through the panel and bracket into the frame. Tighten to **5 Nm**. The tool approaches from the side.",
       "reviewed": true,
-      "reference_view": true,
       "torque_source": "part",
       "torque_nm": 5,
       "component": "Kit bolt through panel and horn bracket",
       "torque_reference": "SEX1-HM-HR-80",
-      "part_url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
+      "part_url": "https://starkfuture.com/parts-and-accessories/product/horn-kit",
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark horn kit SEX1-HM-HR-80",
+          "url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
+        }
+      ]
     },
     {
-      "name": "step_09_restore-the-mask",
-      "timestamp": 450,
-      "title": "Restore the mask",
-      "body": "Reconnect the light, reseat the hose in its guides and restore the mask and dock surround. Verify the mask fixing separately.",
-      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "timestamp": 281,
+      "title": "Route the cable",
+      "body": "Pass the lead between the right carbon panel and frame rail and through the silicone guide at the triple clamp. Keep it clear of moving parts. The full route is not visible.",
+      "name": "step_04_route-the-cable",
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark horn kit SEX1-HM-HR-80",
+          "url": "https://starkfuture.com/parts-and-accessories/product/horn-kit"
+        }
+      ]
     },
     {
-      "name": "step_10_restore-the-bodywork",
-      "timestamp": 509,
-      "title": "Restore the bodywork",
-      "body": "Refit any displaced panels with their original spacers and hardware. Verify all fasteners against the exact bodywork variant before testing.",
-      "section": "Install",
       "reviewed": true,
-      "reference_view": true
+      "timestamp": 274,
+      "title": "Connect at the dock",
+      "body": "Match the horn lead to the green horn connector on the docking station wiring and engage the latch. Confirm the connector by fit and function. The color is not visible here.",
+      "name": "step_05_connect-at-the-dock",
+      "reference_view": true,
+      "related": [
+        {
+          "title": "Stark horn cable SEX1-WH-HB-03",
+          "url": "https://starkfuture.com/parts-and-accessories/product/horn-cable"
+        }
+      ]
     }
   ],
-  "status": "draft",
+  "status": "approved",
   "source_sha256": "016840d46920129fd9ec14745c0fe5645344053d5c45ac89e5f07c999d728aae",
   "preparation": [
-    "EX only. Switch off, disconnect the charger and support the motorcycle securely. Wear suitable protective equipment.",
-    "Stark homologation kit SEX1-HM-HR-80 only. The two bolt roles come from the kit instructions. Do not interchange them.",
-    "Review the access sequence first. The film also removes panels and the lamp mask. Confirm these separate fixings before disturbing them. This guide covers the horn hardware only."
+    "EX only. Use the external horn kit SEX1-HM-HR-80. Start with the right carbon panel mount, cable route and green dock connector already accessible. Leave unrelated hardware alone.",
+    "Switch off and disconnect the charger. Support the bike securely. Wear protective equipment. Have a matching driver and low-range torque wrench ready.",
+    "Start only if you can identify the original lower right panel bolt, the separate kit bolt and the bracket orientation. Follow the kit installation order here. The film reconnects the cable earlier and shows an assembled horn."
   ],
   "critical_checks": [
-    "Verify both fixings, cable slack and clearance at both steering stops. Check the horn, lamp and front brake after full reassembly."
-  ]
+    "Check that the lead is secure, clear of heat and pinch points and has slack at both steering stops. Stop if the steering, hose or lead snags.",
+    "Close all access using the verified instructions for your exact equipment before power-up. Do not ride with access open. Check the horn, lighting, steering and front brake after complete reassembly."
+  ],
+  "excluded_procedure": "Mask, bodywork and docking station access and restoration. Not an MX horn.",
+  "editorial_review": "Independent source and image review for the titled task only. No physical testing or manufacturer endorsement."
 }

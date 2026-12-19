@@ -1,6 +1,6 @@
 # Publication decisions for the remaining 82 recordings
 
-Status on 2026-12-19. This is a source review, not service instructions. No physical testing. The previous library had 16 entries. Of the next 59 drafts and 23 holds, 16 drafts now have a publishable task. All 23 previous holds remain. The 43 other drafts are also excluded. A limited task never clears the entire source video.
+Status on 2026-12-19. This is a source review, not service instructions. No physical testing. The previous library had 16 entries. Of the next 59 drafts and 23 holds, 18 drafts now have a publishable task. All 23 previous holds remain. The 41 other drafts are also excluded. A limited task never clears the entire source video.
 
 Official portal recheck: 61 records, no added, removed, changed or unavailable documents. The three playlists exposed 46 MX entries (three unavailable), 40 MX 1.2 and 13 EX. No new accessible titles. Two additional assembly recordings are already indexed from the document portal.
 
@@ -24,8 +24,12 @@ Official portal recheck: 61 records, no added, removed, changed or unavailable d
 | EX | [Delivery inventory on the pallet only](guides/how-to-unbox-the-stark-varg-ex/tutorial.md) | Inventory only. Restraints stay on. No assembly or commissioning | [Review](reviews/how-to-unbox-the-stark-varg-ex/manifest.json) |
 | MX 1.2 | [Delivery inventory on the pallet only](guides/mx-1-2-unboxing/tutorial.md) | Inventory only. Restraints stay on. No assembly or commissioning | [Review](reviews/mx-1-2-unboxing/manifest.json) |
 | SM | [Delivery inventory on the pallet only](guides/sm-unboxing/tutorial.md) | Inventory only. Restraints stay on. No assembly or commissioning | [Review](reviews/sm-unboxing/manifest.json) |
+| MX 1.2 | [Adjust an installed chain](guides/remove-and-install-chain-stark-varg-mx-1-2/tutorial.md) | Correctly joined chain only. No riveting or EX measurements. | [Review](reviews/remove-and-install-chain-stark-varg-mx-1-2/manifest.json) |
+| EX | [Mount external horn kit](guides/how-to-remove-and-install-the-horn-on-your-stark-varg-ex/tutorial.md) | Access open. No mask, panel or harness work. Use the OEM kit order rather than the filmed reconnect timing. | [Review](reviews/how-to-remove-and-install-the-horn-on-your-stark-varg-ex/manifest.json) |
 
 ## Cross-model findings
+
+The original MX front fender film also applies to the MX 1.2 with the same four-bolt layout. Compare [MX](https://starkfuture.com/parts-and-accessories/spare-parts/varg/bodywork-varg-mx-1-0/5-front-fender-varg-mx-1-0) and [MX 1.2](https://starkfuture.com/parts-and-accessories/spare-parts/varg-1.2/bodywork-varg-mx-1-2/5-front-fender-varg-mx-1-2). Both use SMX1-P-FF-01-G, I14580-060016-08 and STD-BU-0006. The plate bolt is untouched.
 
 31 of the 40 portal records tagged MX 1.2 are also tagged EX. In the reviewed parts sample, 64 of 68 listings tagged MX 1.2 also fit EX. Neither overlap is a procedure-level approval. [Portal snapshot](data/stark_documents.json) and [part records](data/stark_parts.json).
 
@@ -54,7 +58,7 @@ Each row links to the film and source record. The record identifies matched docu
 | Model | Source film | Reason | Record |
 |---|---|---|---|
 | MX | [Bleeding the Cooling System](https://www.youtube.com/watch?v=dZMHxFu8dU4) | Requires disputed MX spoiler access. The original four-screw pump and powered purge also require verified neutral and closed-throttle checks. | [draft](reviews/bleeding-the-cooling-system-stark-varg/manifest.json) |
-| MX | [How to UPDATE the Stark VARG Software](https://www.youtube.com/watch?v=LiSrJl6rhaI) | Update timing differs between firmware instructions and film. The image itself still displays the disputed timing. | [draft](reviews/how-to-update-the-stark-varg-software/manifest.json) |
+| MX | [How to UPDATE the Stark VARG Software](https://www.youtube.com/watch?v=LiSrJl6rhaI) | MX Rev. 9 p. 71 says 5 seconds, the film overlay says 12 and the video description says at least 15. The image itself still displays the disputed timing. | [draft](reviews/how-to-update-the-stark-varg-software/manifest.json) |
 | MX | [Remove and Install Control Switch](https://www.youtube.com/watch?v=2n49aoU9KEk) | Switch bolt 3 Nm conflicts with film and owner table. The connector lid is also unresolved. | [draft](reviews/remove-and-install-control-switch-stark-varg/manifest.json) |
 | MX | [Remove and Install Docking Station](https://www.youtube.com/watch?v=-VddwbLEZko) | The lid attachment in the component sheet is 5 Nm. The owner table lists 10 Nm for the box and does not unambiguously distinguish the mounting points. | [draft](reviews/remove-and-install-docking-station-stark-varg/manifest.json) |
 | MX | [Remove and Install Rear Mud Flap](https://www.youtube.com/watch?v=9CoUnXaVy3Q) | Mud flap screw 3 Nm in owner table and film versus 2 Nm in the earlier component sheet. | [draft](reviews/remove-and-install-rear-mud-flap-stark-varg/manifest.json) |
@@ -112,23 +116,21 @@ Each row links to the film and source record. The record identifies matched docu
 | MX 1.2 | [Remove and Install The Forks](https://www.youtube.com/watch?v=FoGSZn_VOdI) | The temporary front axle alignment procedure and wheel/caliper refit dependency remain disputed. | [draft](reviews/remove-and-install-the-forks-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install The Right Side Plate](https://www.youtube.com/watch?v=YB6k0gPqjXY) | Left caption at 03:24 is likely copied into right-side footage. The lower beam bolt is still 30 versus 45 in the listing. Verify the inner and outer motor mounts separately. | [blocked](reviews/remove-and-install-the-right-side-plate-stark-varg-mx-1-2/manifest.json) |
 
-### Drive and cooling systems (7)
+### Drive and cooling systems (6)
 
 | Model | Source film | Reason | Record |
 |---|---|---|---|
 | MX | [Remove and installing chain](https://www.youtube.com/watch?v=zD5KW3tjKPg) | Chain model alone cannot establish clip versus rivet link or final rivet dimensions. Measurements are missing. | [draft](reviews/remove-and-installing-chain/manifest.json) |
 | MX 1.2 | [How To Bleed The Cooling System](https://www.youtube.com/watch?v=iItNWwhdmEQ) | Gen 2 return line is established, but the cap setting and powered pump activation procedure are film-only. | [draft](reviews/how-to-bleed-the-cooling-system-stark-varg-mx-1-2/manifest.json) |
-| MX 1.2 | [Remove and Install Chain](https://www.youtube.com/watch?v=tQw_BhAxjc4) | Joining link and final rivet measurement unresolved. EX p. 100 and MX 1.2 p. 94 specify different slack and reference points. | [draft](reviews/remove-and-install-chain-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Countershaft Replacement](https://www.youtube.com/watch?v=N5_INHPwDQ0) | A welded kit could explain the missing nut on refit. Verify actual shaft construction, bearing installation and heat limits. The main gear bolt at 11:50 is distinct. The linked service sheet covers only the oil refill. | [blocked](reviews/remove-and-install-countershaft-replacement-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Front Sprocket](https://www.youtube.com/watch?v=m_4MPSopNKg) | The guard bolt sizes and settings are now identified. Washer face and threadlocker grade remain unverified. EX gearing and chain checks are separate. | [draft](reviews/remove-and-install-front-sprocket-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Radiator](https://www.youtube.com/watch?v=NoN5L__G2m8) | Return hose supports Gen 2. Film moves the radiator in place. Sheet removes the subframe. Confirm safe access, harness clearance and powered bleed. | [blocked](reviews/remove-and-install-radiator-stark-varg-mx-1-2/manifest.json) |
 | MX 1.2 | [Remove and Install Water Pump](https://www.youtube.com/watch?v=aTduBP2kUcI) | The film removes the fender while the procedure requires subframe removal. Gen 2 return hose at 06:40 clarifies the pump version but not safe access or the powered purge. | [blocked](reviews/remove-and-install-water-pump-stark-varg-mx-1-2/manifest.json) |
 
-### EX equipment and access (4)
+### EX equipment and access (3)
 
 | Model | Source film | Reason | Record |
 |---|---|---|---|
-| EX | [How to remove and install the Horn](https://www.youtube.com/watch?v=9P_dmj_X0LQ) | Two horn kit joints are confirmed. Access and restoration require unresolved mask and carbon-panel mountings. | [draft](reviews/how-to-remove-and-install-the-horn-on-your-stark-varg-ex/manifest.json) |
 | EX | [How to remove and install the License Plate Holder](https://www.youtube.com/watch?v=-GyfgsF6rUk) | Stark lists four I14580-060020-08 longer kit bolts at 8 Nm instead of the stock lower fender screws, and two STD-SC-0040 at 5 Nm at the rear end. Film does not establish every mounting position or variant. | [draft](reviews/how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex/manifest.json) |
 | EX | [How to remove and install the Rear Indicators](https://www.youtube.com/watch?v=dm2rDAD4Esc) | Indicator screw BN20146-040006-28 lists SM only. There is no confirmed EX setting for the filmed joint. | [draft](reviews/how-to-remove-and-install-the-rear-indicators-on-your-stark-varg-ex/manifest.json) |
 | EX | [How to remove and install the Steering Locker Barrel](https://www.youtube.com/watch?v=FmNoajqid1w) | Owner page locates the lock only. Barrel mounting security, anti-rotation retention and release checks are missing. | [blocked](reviews/how-to-remove-and-install-the-steering-locker-barrel-on-your-stark-varg-ex/manifest.json) |
