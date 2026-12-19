@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer panels and carbon cover conceal the rear hose route.
 
-**Unverified** — Bodywork fasteners and front plate access have conflicting specifications.
+**Unverified** — Identify the plastic side pair in 01.007.01. The front plate sheet and STD-SC-0004 agree, but the owner table differs.
 
 [Stark video  01:59](https://www.youtube.com/watch?v=KCcWJrdij60&t=119s)
 
@@ -40,7 +40,7 @@ The replacement lever sits on the bar with clearance for its full stroke.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The clamp version and tightening specification remain unresolved.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  07:01](https://www.youtube.com/watch?v=KCcWJrdij60&t=421s)
 

@@ -34,7 +34,7 @@ The pump housing sits below the hoses. This close-up does not show the full flan
 
 Partial view. The full action is not visible.
 
-**Unverified** — The flange gap and safe powered purge conditions need a matching procedure.
+**Unverified** — The flange gap is documented in 10.003.05 for the original four-screw pump only. Confirm the fitted pump and safe purge conditions before any powered check.
 
 [Stark video  00:50  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=50s)
 
@@ -76,7 +76,7 @@ The seat and spoiler sit over the cooling system.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
+**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
 
 [Stark video  01:47  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=107s)
 

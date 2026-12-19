@@ -98,7 +98,7 @@ Coolant work follows the pump housing and flange views.
 
 The body panel fixing is separate from the frame mounting hardware.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
+**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 
 [Stark video  17:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=1056s)
 

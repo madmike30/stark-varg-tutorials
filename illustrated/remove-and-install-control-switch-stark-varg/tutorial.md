@@ -86,11 +86,9 @@ The connectors sit in slots under the clipped lid.
 
 ![Steering clearance](assets/screenshots/step_09.jpg)
 
-The lead needs slack throughout steering travel.
+The lead needs slack throughout steering travel. The film skips refitting the switch lead strap. Verify the strap, the brake hose in the plate guides and free steering throughout travel.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film omits strap refitting. Hose retention and steering clearance remain unchecked.
 
 [Stark video  01:06  /  Cropped frame](https://www.youtube.com/watch?v=2n49aoU9KEk&t=66s)
 

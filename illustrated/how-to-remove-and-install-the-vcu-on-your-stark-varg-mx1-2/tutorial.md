@@ -38,7 +38,7 @@ The film shows the module clear of its center and side mounts. Electrical isolat
 
 The two side screws differ from the center fastener.
 
-**Unverified** — The service sheet and manual disagree on the side screws. The carrier revision remains unconfirmed.
+**Unverified** — The film and MX 1.2 table favor the side pair over the center entry. The service sheet differs. V1 hardware does not confirm a rubber-mounted carrier.
 
 [Stark video  03:43](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=223s)
 
@@ -66,7 +66,7 @@ The upper bolts and lower mounts are distinct.
 
 The film ends with the outer bodywork around the VCU.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Electrical commissioning is unverified.
+**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
 
 [Stark video  07:57](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=477s)
 

@@ -78,7 +78,7 @@ The battery CAN latch is a separate check from frame retention.
 
 The outer panels cover the loom after the holders are restored.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Commissioning is outside this evidence.
+**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting. Commissioning is outside this guide.
 
 [Stark video  11:18](https://www.youtube.com/watch?v=SW23dNSCWpA&t=678s)
 

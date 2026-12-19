@@ -38,7 +38,7 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 Each side has a screw aligning the flap with the fender.
 
-**Unverified** — Earlier instructions conflict with the film and owner table. Check screw revision.
+**Unverified** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
 
 [Stark video  00:38  /  Cropped frame](https://www.youtube.com/watch?v=9CoUnXaVy3Q&t=38s)
 

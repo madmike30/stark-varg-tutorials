@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The mud flap and chain protector are cleared separately to expose the linkage area.
 
-**Unverified** — The film does not establish the fitted guard variant. Mud flap settings differ between sources.
+**Unverified** — Confirm the guard version. The STD-SC-0019 mud flap pair and chain protector use different attachments. The mud flap sheet conflicts with the manual.
 
 [Stark video  01:54  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=114s)
 

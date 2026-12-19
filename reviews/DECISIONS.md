@@ -1,5 +1,7 @@
 # Workshop source decisions
 
+See the [subsequent source matches](SOURCE-MATCHES.md) for updated interpretations, including the exact side spoiler location in case 3.
+
 2026-12-19. Evidence review only. These are interpretations of source material, not service specifications. No physical tests or manufacturer approval. Only the bounded tasks explicitly linked below are approved. All 64 complete parent procedures remain withheld.
 
 High means several matching sources support the interpretation or fitment is explicitly excluded. Medium means the evidence favors one reading with an unresolved alternative. Low means the hardware or procedure cannot be reliably identified. No score overrides a conflicting service document.

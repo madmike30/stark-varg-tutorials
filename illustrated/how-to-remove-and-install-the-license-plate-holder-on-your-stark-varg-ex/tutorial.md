@@ -52,7 +52,7 @@ The plugs pass through the opening as the carrier lowers away from the fender.
 
 Each lead passes through the fender opening, clear of the carrier mounting faces.
 
-**Unverified** — The harness route depends on regional lighting equipment that the film does not identify.
+**Unverified** — Match the regional harness and lighting kit before routing the leads. The film does not identify the market.
 
 [Stark video  04:10](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=250s)
 
@@ -78,7 +78,7 @@ Partial view. The full action is not visible.
 
 ![Kit hardware](assets/screenshots/step_09.jpg)
 
-The longer kit bolts occupy middle and rear positions beneath the fender.
+The four M6x20 kit bolts sit under the fender. The two 6x18 screws belong at the rear tip. Keep the retained front pair separate.
 
 Partial view. The full action is not visible.
 
@@ -90,11 +90,9 @@ Partial view. The full action is not visible.
 
 ![Panel closure](assets/screenshots/step_10.jpg)
 
-The outer spoiler mounts sit above the carrier.
+The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
 
 [Stark video  08:49](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=529s)
 

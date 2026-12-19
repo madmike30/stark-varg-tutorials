@@ -38,7 +38,7 @@ The lever clamp comes away, leaving cylinder, hose and caliper connected as one 
 
 Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.
 
-**Unverified** — The service sheet and clamp listing disagree on tightening.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  01:04  /  Cropped frame](https://www.youtube.com/watch?v=HPDYJlpExLc&t=64s)
 
@@ -46,9 +46,7 @@ Both bolts hold the cylinder at the selected lever angle. Clearance matters thro
 
 ![Disc alignment](assets/screenshots/step_05.jpg)
 
-The disc runs between the pads as the caliper meets both fork mounting holes.
-
-**Unverified** — The caliper bolt thread preparation is only partly shown.
+The disc runs between the pads as the caliper meets both fork mounting holes. Procedure 02.005.01 specifies clean bolts and medium-strength threadlocker on both front caliper mounting bolts only.
 
 [Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=HPDYJlpExLc&t=70s)
 

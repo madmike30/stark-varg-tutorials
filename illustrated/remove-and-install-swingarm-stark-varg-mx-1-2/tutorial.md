@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The film clears the outer bodywork and separates the chain before fender and wheel removal.
 
-**Unverified** — The red panel and seat base fasteners have unresolved settings. The lower structural mount is a separate joint.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  02:19](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=139s)
 
@@ -52,7 +52,7 @@ Partial view. The full action is not visible.
 
 The shaft passes through the aligned swingarm. This forward pivot is distinct from the rocker spindle.
 
-**Unverified** — The caption conflicts with the manual and part listing. Do not transfer a rocker setting to this shaft.
+**Unverified** — The forward shaft SMX1-SR-S-10 matches the manual. The film caption conflicts. Do not transfer the rocker shaft setting.
 
 [Stark video  07:39](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=459s)
 

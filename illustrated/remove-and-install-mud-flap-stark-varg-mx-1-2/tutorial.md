@@ -44,7 +44,7 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 The flap has a screw at each side.
 
-**Unverified** — Earlier instructions conflict with the film and owner table. Check screw revision.
+**Unverified** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
 
 [Stark video  03:09](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=189s)
 
@@ -54,7 +54,7 @@ The flap has a screw at each side.
 
 The assembled fender sits underneath the outer panels.
 
-**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  04:52](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=292s)
 

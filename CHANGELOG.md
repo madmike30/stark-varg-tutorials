@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19 - Component and procedure matches
+- Update 45 illustrated Workshop guides and their PDFs. Resolve or consolidate 15 local notices and retain 183. Preserve mandatory stops, all images, 38 reviewed guides and Torque Finder. Refresh saved copies of changed guides.
+- Distinguish plastic from structural mounts, correct the front sprocket washer location, clarify brake hardware and preserve model-specific electrical limits. [Source matches](reviews/SOURCE-MATCHES.md).
+
 ## 2026-12-19 - Step uncertainty audit
 - Reassess 343 step warnings in the 60 illustrated guides. Retain 198 unresolved issues at the point of use, place 78 safety or identification details in the text and remove 67 redundant alerts. [Decision log](reviews/uncertainty-audit.csv).
 - Distinguish cropped MX photos from partial actions in Workshop and PDFs. Zoom keeps the actual warning or the step text. Model restrictions, service holds and Torque Finder remain unchanged.

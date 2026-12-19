@@ -66,7 +66,7 @@ Partial view. The full action is not visible.
 
 The side fixings sit below the rear center fixing.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Final electrical checks are absent.
+**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=136s)
 

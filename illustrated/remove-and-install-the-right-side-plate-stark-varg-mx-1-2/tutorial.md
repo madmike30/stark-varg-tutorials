@@ -104,7 +104,7 @@ Partial view. The full action is not visible.
 
 The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.
 
-**Unverified** — The panel and rear center fixing settings conflict across sources. The lower beam is a separate joint.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  12:34](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=754s)
 

@@ -74,7 +74,7 @@ The switch buttons face the rider, with the power button inboard of the grip.
 
 The lever position leaves room for travel past the controls.
 
-**Unverified** — The brake clamp setting differs between the service sheet and parts listing.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  02:05  /  Cropped frame](https://www.youtube.com/watch?v=hMoE3P0_q7E&t=125s)
 

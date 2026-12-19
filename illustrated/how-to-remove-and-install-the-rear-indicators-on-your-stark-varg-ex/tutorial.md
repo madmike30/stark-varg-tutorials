@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The rear connectors and carrier are exposed before the indicator is separated.
 
-**Unverified** — Carrier hardware and regional wiring need verification.
+**Unverified** — Match the EU or US indicator stalk and its wiring to the fitted carrier before transfer.
 
 [Stark video  03:20](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=200s)
 
@@ -60,7 +60,7 @@ The bushing belongs with the indicator assembly.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The screw listing applies to SM and does not confirm EX settings.
+**Unverified** — The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting.
 
 [Stark video  07:25](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=445s)
 

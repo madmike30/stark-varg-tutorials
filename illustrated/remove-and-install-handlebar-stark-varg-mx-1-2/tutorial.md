@@ -54,7 +54,7 @@ The bar sits centrally on the lower clamps with wiring clear of the four dock bo
 
 The clamp arrows face forward on the filmed controls.
 
-**Unverified** — The clamp specifications conflict for both hand brakes.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  06:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=394s)
 
@@ -82,7 +82,7 @@ The rubber guide seats in the center opening where the internal lead meets the c
 
 The lower tabs return to the fender with the hose in its guides.
 
-**Unverified** — The service sheet and model table disagree on the upper plate fastener. Check steering, throttle return and both brakes before use.
+**Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
 
 [Stark video  09:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=574s)
 

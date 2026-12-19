@@ -88,7 +88,7 @@ The protective cover clips over the connectors beneath the foam and phone.
 
 The hose sits in its guides and both tabs enter the lower slots.
 
-**Unverified** — The film and service sheet disagree with the owner manual on the upper plate fixing.
+**Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
 
 [Stark video  03:05](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=185s)
 

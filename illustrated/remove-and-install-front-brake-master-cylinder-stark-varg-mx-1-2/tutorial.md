@@ -44,7 +44,7 @@ The adjustment screw passes close to the throttle housing during lever travel.
 
 The two bridge bolts secure the cylinder to the bar.
 
-**Unverified** — The service sheet and component listing disagree on the clamp setting.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  03:16](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=196s)
 

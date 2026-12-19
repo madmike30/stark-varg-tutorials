@@ -30,7 +30,7 @@ The clamp halves meet around the bar as both bolts enter by hand.
 
 The lever angle sets the clearance to adjacent controls.
 
-**Unverified** — The clamp setting differs between the service sheet and the parts listing.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  00:31  /  Cropped frame](https://www.youtube.com/watch?v=RATa3ZFhgU8&t=31s)
 

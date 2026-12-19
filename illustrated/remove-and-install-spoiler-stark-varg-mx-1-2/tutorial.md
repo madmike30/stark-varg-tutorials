@@ -66,7 +66,7 @@ Partial view. The full action is not visible.
 
 The rear center bolt passes through the underside of the fender.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision.
+**Unverified** — The MX 1.2 table, film and STD-SC-0007 agree on the center bolt. The earlier sheet differs. Confirm the fitted revision.
 
 [Stark video  02:30](https://www.youtube.com/watch?v=PepXYSDov4Y&t=150s)
 
@@ -74,11 +74,9 @@ The rear center bolt passes through the underside of the fender.
 
 ![Panel fixings](assets/screenshots/step_08.jpg)
 
-The lower corners return to their mounts.
+The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
 
 [Stark video  02:40](https://www.youtube.com/watch?v=PepXYSDov4Y&t=160s)
 

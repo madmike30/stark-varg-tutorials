@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
 
-Both the rear center fixing and the red panel fasteners remain disputed.
+Confirm the rear center bolt revision. The two plastic side bolts have separate mounting points.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -76,11 +76,9 @@ The seat bolt enters from underneath the rear fender.
 
 ![Red panel mounts](assets/screenshots/step_08.jpg)
 
-Each panel has its own lower corner fixing.
+The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint.
 
 [Stark video  00:45  /  Cropped frame](https://www.youtube.com/watch?v=VXPgR7LWs-s&t=45s)
 

@@ -22,11 +22,9 @@ The front, rear center and side fixings hold the assembly over the battery.
 
 ![Carbon panel](assets/screenshots/step_02.jpg)
 
-The panel comes away above the battery mounts.
+The panel comes away above the battery mounts. Stop here. Battery procedure 07.005.01 requires VCU work omitted from the film. Do not proceed from these images.
 
 Partial view. The full action is not visible.
-
-**Unverified** — Required VCU work is missing from the film.
 
 [Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=70s)
 
@@ -46,11 +44,9 @@ Partial view. The full action is not visible.
 
 ![Battery support](assets/screenshots/step_04.jpg)
 
-The chassis lifts away while the battery remains on the stand.
+The chassis lifts away while the battery remains on the stand. Stop before lifting. The film omits skid plate transfer and the full lift setup required by 07.005.01.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film omits skid plate transfer and the complete lift setup.
 
 [Stark video  02:30  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=150s)
 
@@ -92,7 +88,7 @@ The panel returns over the mounts.
 
 The lower corners of the outer bodywork are secured separately from the seat base.
 
-**Unverified** — Red panel settings conflict. The structural lower beam is a different joint. Electrical handover is missing.
+**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
 
 [Stark video  03:58  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=238s)
 

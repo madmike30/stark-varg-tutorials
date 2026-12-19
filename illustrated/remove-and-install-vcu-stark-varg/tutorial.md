@@ -72,7 +72,7 @@ The carbon panel fits separately beneath the outer assembly.
 
 The panel sides and rear center mount are separate.
 
-**Unverified** — Red panel settings conflict. The reassembly text contradicts the controls check.
+**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate. The controls check contradicts the reconnection text.
 
 [Stark video  03:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=232s)
 

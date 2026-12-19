@@ -18,9 +18,7 @@ The pedal links to the rear master cylinder beside the frame. The caliper bleed 
 
 ![Foot brake union](assets/screenshots/step_02.jpg)
 
-The hose eye comes away from the cylinder with its sealing washers.
-
-**Unverified** — The union setting comes from the film alone. The exact fitting needs verification.
+The hose eye comes away from the cylinder with its sealing washers. The EX switch is integrated into its fitting. Keep this MX hose connection separate from the EX design. See step 7 before refitting.
 
 [Stark video  02:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=128s)
 
@@ -46,7 +44,7 @@ The two bracket bolts release the supported cylinder from its mounting face.
 
 The film shows compound on the mounting threads before the cylinder returns to the bracket.
 
-**Unverified** — The mounting bolt threadlocker grade is unidentified.
+**Unverified** — STD-SC-0016 identifies a mounting pair. It does not confirm the threadlocker grade.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 
@@ -66,7 +64,7 @@ The hose eye sits beside the right plate at the foot brake cylinder.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The seal arrangement and final union setting require confirmation.
+**Unverified** — The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection.
 
 [Stark video  05:55](https://www.youtube.com/watch?v=_zuf6jAthuo&t=355s)
 
@@ -74,9 +72,7 @@ Partial view. The full action is not visible.
 
 ![Rear circuit identity](assets/screenshots/step_08.jpg)
 
-The caliper in view belongs to the rear wheel.
-
-**Unverified** — A front brake caption appears here. It cannot establish the rear bleed method.
+The caliper in view belongs to the rear wheel. The front brake caption is incorrect. Do not use it for the rear circuit.
 
 [Stark video  07:05](https://www.youtube.com/watch?v=_zuf6jAthuo&t=425s)
 
@@ -88,7 +84,7 @@ The bleeder and its protective cap are separate parts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Rear bleeder closure is unverified. Check fluid level and pedal response before use.
+**Unverified** — The rear bleed method and bleeder closure are unverified. Check fluid level and pedal response before use.
 
 [Stark video  08:44](https://www.youtube.com/watch?v=_zuf6jAthuo&t=524s)
 

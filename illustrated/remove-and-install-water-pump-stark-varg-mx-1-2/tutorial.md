@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
 
-The film and sheet show different pump access routes. Powered purging is unresolved.
+Pump service requires subframe removal. Powered purging is unresolved.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer bodywork and skid plate are already clear. The pan catches coolant below the pump circuit.
 
-**Unverified** — The panel settings remain disputed. Only a cold, depressurized system is safe to open.
+**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting. Only open a cold, depressurized system.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=aTduBP2kUcI&t=157s)
 
@@ -20,9 +20,7 @@ The outer bodywork and skid plate are already clear. The pan catches coolant bel
 
 ![Compare access routes](assets/screenshots/step_02.jpg)
 
-The film moves the rear fender away and exposes the pump area with the subframe still in place.
-
-**Unverified** — The written procedure calls for subframe removal. Safe access has not been established.
+The film moves the rear fender away and exposes the pump area with the subframe still in place. Procedure 10.003.01 requires subframe removal first. Do not copy the in-place shortcut.
 
 [Stark video  03:55](https://www.youtube.com/watch?v=aTduBP2kUcI&t=235s)
 
@@ -90,7 +88,7 @@ The film continues to pump operation, rechecking the level and restoring the cap
 
 Partial view. The full action is not visible.
 
-**Unverified** — Powered purging, cap closure and outer fasteners remain unresolved. Do not energize the bike from these images.
+**Unverified** — Gen 2 pump activation and cap closure are unverified. Do not energize or ride based on the film. Check side bolts separately in 01.007.01.
 
 [Stark video  10:11](https://www.youtube.com/watch?v=aTduBP2kUcI&t=611s)
 

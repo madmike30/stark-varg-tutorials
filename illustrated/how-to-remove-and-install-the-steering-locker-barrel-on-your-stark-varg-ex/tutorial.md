@@ -64,11 +64,9 @@ Partial view. The full action is not visible.
 
 ![Cover refit](assets/screenshots/step_06.jpg)
 
-The fitted cover conceals the barrel mounting.
+The fitted cover conceals the barrel mounting. Before use, verify that the lock releases completely and the steering moves freely from stop to stop.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not establish full lock release or unrestricted steering.
 
 [Stark video  03:52](https://www.youtube.com/watch?v=FmNoajqid1w&t=232s)
 

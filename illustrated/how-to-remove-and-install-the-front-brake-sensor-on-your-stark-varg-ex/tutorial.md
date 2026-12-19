@@ -26,7 +26,7 @@ The guard moves clear of the brake lever and exposes the control area.
 
 ![Switch connector](assets/screenshots/step_03.jpg)
 
-A plug separates from the connector group below the bar.
+A plug separates from the connector group below the bar. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.
 
 **Unverified** — The socket identity and pin assignment are unclear.
 
@@ -36,7 +36,7 @@ A plug separates from the connector group below the bar.
 
 ![Lever mounting point](assets/screenshots/step_04.jpg)
 
-The camera looks toward the switch beside the lever housing.
+The camera looks toward the switch beside the lever housing. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.
 
 Partial view. The full action is not visible.
 
@@ -58,7 +58,7 @@ The lead returns through the upper clamp area and is retained beside the lever.
 
 The tool engages the fastener underneath the guard.
 
-**Unverified** — The view does not establish whether this guard uses the standard lower screw or a different mounting kit.
+**Unverified** — Confirm the fitted guard. STD-SC-0003 is the lower master cylinder screw, separate from the clamp pair and top pivot.
 
 [Stark video  03:32](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=212s)
 
@@ -68,7 +68,7 @@ The tool engages the fastener underneath the guard.
 
 The shell returns to the front bracket with its upper fixing behind the light.
 
-**Unverified** — The mask fixing is unverified. Check brake light operation after assembly.
+**Unverified** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=288s)
 

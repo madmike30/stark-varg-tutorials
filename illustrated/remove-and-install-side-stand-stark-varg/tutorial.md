@@ -54,7 +54,7 @@ The bracket returns against the side plate. Its two mounting bolts differ from t
 
 Partial view. The full action is not visible.
 
-**Unverified** — The filmed bracket setting conflicts with the service sheets.
+**Unverified** — Both stand procedures and the manual match the two M8x20 bracket bolts. The original film differs. Confirm the bracket revision.
 
 [Stark video  01:20  /  Cropped frame](https://www.youtube.com/watch?v=Y32ZHBcOuaA&t=80s)
 
@@ -66,7 +66,7 @@ The pivot passes through the leg and bracket. The bushing and seals belong to th
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film and service sheet disagree on pivot tightening.
+**Unverified** — The manual and stand procedure agree with the single M8x24 pivot listing. The film differs. Verify the pivot separately from the bracket.
 
 [Stark video  01:35  /  Cropped frame](https://www.youtube.com/watch?v=Y32ZHBcOuaA&t=95s)
 

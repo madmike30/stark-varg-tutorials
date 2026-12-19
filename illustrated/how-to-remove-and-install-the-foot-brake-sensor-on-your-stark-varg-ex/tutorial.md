@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The side and underside mounts are clear and the upper frame is exposed.
 
-**Unverified** — The panel fastener specifications are unresolved.
+**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
 
 [Stark video  02:04](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=124s)
 

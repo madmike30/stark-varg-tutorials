@@ -18,9 +18,7 @@ The rear fender slides out after the outer assembly comes away.
 
 ![Radiator supports](assets/screenshots/step_02.jpg)
 
-The radiator bushings come out separately from the fan bracket and cable holder.
-
-**Unverified** — The sheet calls for coolant draining and electrical disconnection. The film shows a different access route.
+The radiator bushings come out separately from the fan bracket and cable holder. Before subframe removal, 05.022.01 requires coolant draining and the specified hose and electrical disconnections.
 
 [Stark video  03:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=204s)
 
@@ -94,7 +92,7 @@ Partial view. The full action is not visible.
 
 The rear seat bolt and side fixings secure different parts.
 
-**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  13:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=804s)
 

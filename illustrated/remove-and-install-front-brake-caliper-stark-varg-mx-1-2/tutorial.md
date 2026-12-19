@@ -34,9 +34,7 @@ The supported caliper moves off the disc once both fork mounts are free.
 
 ![Replacement alignment](assets/screenshots/step_04.jpg)
 
-The caliper sits over the disc with both mounting holes aligned.
-
-**Unverified** — The shot does not establish the thread treatment for the mounting bolts.
+The caliper sits over the disc with both mounting holes aligned. Procedure 02.005.01 specifies clean bolts and medium-strength threadlocker on both front caliper mounting bolts only.
 
 [Stark video  03:08](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=188s)
 

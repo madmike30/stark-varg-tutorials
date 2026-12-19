@@ -70,7 +70,7 @@ The carbon panel attaches to the frame beneath the outer unit.
 
 The seat and spoiler share the outer mounting points.
 
-**Unverified** — The seat base and red panel settings conflict. The lower structural mount is a different joint.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  03:02](https://www.youtube.com/watch?v=BPgD2QsgliA&t=182s)
 

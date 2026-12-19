@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 With the handguard and dock surround clear, the mask stays tethered by its wiring.
 
-**Unverified** — The headlamp mask fixing has no confirmed specification here.
+**Unverified** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  01:10](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=70s)
 
@@ -44,7 +44,7 @@ The replacement lead emerges near the central connector bank.
 
 ![Plug position](assets/screenshots/step_05.jpg)
 
-The lead meets the socket group under the bar.
+The lead meets the socket group under the bar. Rear switch SEX1-BR-RWH-80 fits the EX and SM Brembo hand cylinder. It excludes both MX generations.
 
 Partial view. The full action is not visible.
 
@@ -58,7 +58,7 @@ Partial view. The full action is not visible.
 
 The wire sits outside the clamp faces as the control returns to the grip.
 
-**Unverified** — The master cylinder clamp setting is disputed.
+**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
 
 [Stark video  03:14](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=194s)
 
@@ -68,7 +68,7 @@ The wire sits outside the clamp faces as the control returns to the grip.
 
 The lead lies beneath the lever pivot at the switch mount.
 
-**Unverified** — The switch retaining screw and its setting are unconfirmed.
+**Unverified** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
 
 [Stark video  03:18](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=198s)
 

@@ -38,7 +38,7 @@ The upper lock nut, lower clamp and top cap appear in the access sequence.
 
 ![Bearing and seal](assets/screenshots/step_04.jpg)
 
-The bearing and seal are shown separately. The lower bearing seat appears in the next view.
+The bearing and seal are shown separately. The lower bearing seat appears in the next view. Stark specifies upper and lower bearings as a pair. This film covers only the upper bearing.
 
 **Unverified** — The film does not establish the correct seal orientation.
 

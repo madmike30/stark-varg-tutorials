@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
 
-Radiator access differs between the film and sheet. Powered bleeding needs verification.
+Radiator service requires subframe removal. Powered bleeding needs verification.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +10,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the access route](assets/screenshots/step_01.jpg)
 
-The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe.
-
-**Unverified** — The written procedure removes the subframe. The film shows a different route. Never open a hot or pressurized system.
+The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut.
 
 [Stark video  01:13](https://www.youtube.com/watch?v=NoN5L__G2m8&t=73s)
 
@@ -58,7 +56,7 @@ The mounting bolts release the radiator. Its path passes close to the harness an
 
 Partial view. The full action is not visible.
 
-**Unverified** — Do not force the unit past the harness. The safe clearance and support method remain unresolved.
+**Unverified** — With the subframe removed, confirm support and hose clearance. Never force the radiator past the harness.
 
 [Stark video  06:10](https://www.youtube.com/watch?v=NoN5L__G2m8&t=370s)
 
@@ -96,7 +94,7 @@ The remaining work includes circulation, a cold level check, sealing and refitti
 
 Partial view. The full action is not visible.
 
-**Unverified** — The pump activation sequence, cap setting and bodywork fixings are not resolved. Do not energize or ride based on the film.
+**Unverified** — Gen 2 pump activation and cap closure are unverified. Do not energize or ride based on the film. Check side bolts separately in 01.007.01.
 
 [Stark video  12:37](https://www.youtube.com/watch?v=NoN5L__G2m8&t=757s)
 

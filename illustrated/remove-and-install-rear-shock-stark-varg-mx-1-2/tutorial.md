@@ -10,11 +10,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Lower mount access](assets/screenshots/step_01.jpg)
 
-The film opens on the lower linkage. The fender removal described in the service sheet is not shown.
+The film opens on the lower linkage. The fender removal described in the service sheet is not shown. Follow 08.058.01, removal step 2, before accessing the shock.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The service sheet calls for fender removal. This film skips that access step.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=88s)
 
@@ -76,7 +74,7 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — The red panel and rear center fixing specifications conflict across sources.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
 
 [Stark video  04:27](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=267s)
 

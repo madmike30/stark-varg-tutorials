@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.
 
-**Unverified** — The seat and panel fixing specifications conflict. Never open a hot or pressurized system.
+**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2. Never open a hot or pressurized system.
 
 [Stark video  01:12](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=72s)
 
@@ -88,7 +88,7 @@ The cap closes the radiator opening. The remaining footage returns the skid plat
 
 Partial view. The full action is not visible.
 
-**Unverified** — The cap setting for this pump generation remains unconfirmed. Verify sealing and circulation before use.
+**Unverified** — MX 1.2 uses Gen 2 cooling. The original MX procedure does not verify this cap setting. Confirm the fitted radiator and cap.
 
 [Stark video  05:24](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=324s)
 

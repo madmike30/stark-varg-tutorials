@@ -76,7 +76,7 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — The red panel and rear center fixing specifications conflict across sources.
+**Unverified** — Confirm the original MX center bolt revision. The current replacement listing differs. Identify the plastic side pair separately in 01.007.01.
 
 [Stark video  02:15  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=135s)
 

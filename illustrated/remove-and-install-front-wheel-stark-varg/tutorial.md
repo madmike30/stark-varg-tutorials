@@ -50,7 +50,7 @@ Partial view. The full action is not visible.
 
 The center fastener retains the axle independently of the fork clamp bolts.
 
-**Unverified** — The nut listing conflicts with the original MX wheel procedure and owner table.
+**Unverified** — The original MX front wheel procedure and manual agree. The shared front and rear nut listing SMX1-FW-S-03 differs. Confirm the fitted nut before tightening.
 
 [Stark video  01:08  /  Cropped frame](https://www.youtube.com/watch?v=dymHVOlRNpg&t=68s)
 

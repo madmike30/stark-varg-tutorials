@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The guard lifts away after the two fasteners are released. Record each bolt’s original hole and length separately.
 
-**Unverified** — The parts listing does not confirm which hole takes each bolt or the sealing requirements.
+**Unverified** — The motor cover uses longer lower bolts and shorter upper bolts. Confirm the guard holes and sealing separately.
 
 [Stark video  00:16](https://www.youtube.com/watch?v=m_4MPSopNKg&t=16s)
 
@@ -20,7 +20,7 @@ The guard lifts away after the two fasteners are released. Record each bolt’s 
 
 ![Track the washer and bolt](assets/screenshots/step_02.jpg)
 
-The center bolt and washer come away from the shaft. The washer has two faces and sits against the bushing.
+The washer sits between the center bolt head and the sprocket. The spacer bushing is on the seal side of the sprocket.
 
 [Stark video  01:04](https://www.youtube.com/watch?v=m_4MPSopNKg&t=64s)
 
@@ -60,7 +60,7 @@ The washer sits between the bolt head and the sprocket assembly. The center fast
 
 Partial view. The full action is not visible.
 
-**Unverified** — The footage does not identify which washer face belongs against the bushing.
+**Unverified** — The footage does not identify which washer face points toward the sprocket.
 
 [Stark video  02:00](https://www.youtube.com/watch?v=m_4MPSopNKg&t=120s)
 

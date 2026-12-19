@@ -48,7 +48,7 @@ The film shows one outer bolt involved in preliminary restraint. The service she
 
 Partial view. The full action is not visible.
 
-**Unverified** — The bolt count and temporary setting conflict. Do not choose between them from the image.
+**Unverified** — The film and sheet differ on bolt count and temporary setting. The four-bolt catalog entry describes final tightening only.
 
 [Stark video  01:45](https://www.youtube.com/watch?v=GLvPtIIWlus&t=105s)
 
