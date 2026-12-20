@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Outer panels](assets/screenshots/step_01.jpg)
 
-The front, rear center and side fixings hold the assembly over the battery.
+The front, rear center and side fixings hold the assembly over the battery. Identify the fitted electrical generation before access.
 
 **Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
@@ -70,7 +70,7 @@ Partial view. The full action is not visible.
 
 ![Upper and front mounts](assets/screenshots/step_06.jpg)
 
-Qualified high-voltage service only. Shaft insertion precedes final tightening.
+Qualified high-voltage service only. Insert the shaft before final tightening. Start final tightening at the front mounts, not at the upper shaft.
 
 **Verified instruction · For the battery in 07.005.01 p.7, follow the final tightening sequence of front mounts, upper shaft, then lower shaft.**
 
@@ -84,7 +84,7 @@ Partial view. The full action is not visible.
 
 The panel returns over the mounts.
 
-**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — Stop before tightening. Selected reference: 01.021.01 p.4, 8 Nm for assembly, 3 Nm for wiring. Owner tables list 3 Nm for carbon bolts. Verify the mount.
 
 [Stark video  03:34  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
 
@@ -94,7 +94,7 @@ The panel returns over the mounts.
 
 The lower corners of the outer bodywork are secured separately from the seat base. Electrical handover is missing. Do not energize.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 [Stark video  03:58  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=238s)
 

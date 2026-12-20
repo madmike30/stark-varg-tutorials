@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Lower clamp release](assets/screenshots/step_01.jpg)
 
-The lower pair of bolts belongs to the fork leg being removed. The opposite leg remains in its clamps.
+For left-leg removal, 08.022.01 p.4 clears the hose bracket and caliper before the wheel. The film shows the wheel off first. Support the leg before loosening its lower clamp pair.
 
 [Stark video  02:46](https://www.youtube.com/watch?v=FoGSZn_VOdI&t=166s)
 
@@ -62,7 +62,7 @@ Partial view. The full action is not visible.
 
 ![Second clamp pair](assets/screenshots/step_07.jpg)
 
-The lower pair has its own marking. Compare the heights of both legs before the wheel and brake return.
+The lower pair has its own marking. Compare the heights of both legs before the wheel and brake return. Wheel-first footage does not set the left-leg refit order.
 
 **Verified instruction · 08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function.**
 

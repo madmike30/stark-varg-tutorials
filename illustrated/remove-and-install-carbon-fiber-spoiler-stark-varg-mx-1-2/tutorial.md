@@ -62,7 +62,7 @@ The black spacers accompany the bolts, with shorter bolts at the top. Bolt lengt
 
 The carbon panel attaches to the frame beneath the outer unit.
 
-**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — Stop before tightening. Selected reference: 01.021.01 p.4, 8 Nm for assembly, 3 Nm for wiring. Owner tables list 3 Nm for carbon bolts. Verify the mount.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=BPgD2QsgliA&t=157s)
 
@@ -72,7 +72,7 @@ The carbon panel attaches to the frame beneath the outer unit.
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. The seat and spoiler share the outer mounting points.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 [Stark video  03:02](https://www.youtube.com/watch?v=BPgD2QsgliA&t=182s)
 

@@ -44,9 +44,9 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 ![Retaining hardware](assets/screenshots/step_05.jpg)
 
-The flap has a screw at each side.
+The flap has a screw at each side. Keep the slider and fender fixings separate.
 
-**Source conflict** — 01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate.
+**Source conflict** — Stop before tightening both STD-SC-0019 screws. Selected reference: owner table, 3 Nm. Sheet 01.012.01 specifies 2 Nm. Confirm the revision.
 
 [Stark video  03:09](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=189s)
 
@@ -56,7 +56,7 @@ The flap has a screw at each side.
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. The assembled fender sits underneath the outer panels.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 [Stark video  04:52](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=292s)
 

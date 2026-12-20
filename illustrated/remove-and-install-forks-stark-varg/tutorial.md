@@ -70,7 +70,7 @@ Partial view. The full action is not visible.
 
 ![Second clamp pair](assets/screenshots/step_07.jpg)
 
-The upper pair has its own marking. Compare the heights of both legs before the wheel and brake return.
+The upper pair has its own marking. Compare the heights of both legs before the wheel and brake return. Wheel-first footage does not set the left-leg refit order.
 
 **Verified instruction · 08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function.**
 

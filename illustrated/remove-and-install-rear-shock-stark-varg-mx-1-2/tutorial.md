@@ -66,7 +66,7 @@ Wheel height changes the alignment of the rocker and lower shock eye. The lower 
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 
@@ -78,7 +78,7 @@ Partial view. The full action is not visible.
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 Partial view. The full action is not visible.
 

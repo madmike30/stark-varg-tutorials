@@ -1,0 +1,143 @@
+{
+  "plate": {
+    "text": "Stop before tightening the upper plate bolt. Selected reference: 01.006.01 p.4, 8 Nm. MX 1.2 p.63 lists 5 Nm. Confirm the fitted revision first.",
+    "targets": [
+      [
+        "remove-and-install-front-brake-stark-varg-mx-1-2",
+        11
+      ],
+      [
+        "remove-and-install-front-number-plate-stark-varg-mx-1-2",
+        5
+      ],
+      [
+        "remove-and-install-handlebar-stark-varg-mx-1-2",
+        18
+      ],
+      [
+        "remove-and-install-rear-hand-brake-stark-varg-mx-1-2",
+        1
+      ],
+      [
+        "remove-and-install-throttle-stark-varg-mx-1-2",
+        11
+      ]
+    ]
+  },
+  "carbon": {
+    "text": "Stop before tightening. Selected reference: 01.021.01 p.4, 8 Nm for assembly, 3 Nm for wiring. Owner tables list 3 Nm for carbon bolts. Verify the mount.",
+    "targets": [
+      [
+        "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2",
+        21
+      ],
+      [
+        "remove-and-install-battery-stark-varg",
+        40
+      ],
+      [
+        "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
+        7
+      ],
+      [
+        "remove-and-install-vcu-stark-varg",
+        33
+      ]
+    ]
+  },
+  "lid": {
+    "text": "Stop before tightening the lid pair. Selected reference: 06.030.07 p.4, 5 Nm. MX p.72 lists 10 Nm for box bolts. Confirm the joint. Exclude the holder.",
+    "targets": [
+      [
+        "remove-and-install-control-switch-stark-varg",
+        9
+      ],
+      [
+        "remove-and-install-docking-station-stark-varg",
+        10
+      ],
+      [
+        "remove-and-install-throttle-stark-varg",
+        9
+      ]
+    ]
+  },
+  "flap": {
+    "text": "Stop before tightening both STD-SC-0019 screws. Selected reference: owner table, 3 Nm. Sheet 01.012.01 specifies 2 Nm. Confirm the revision.",
+    "targets": [
+      [
+        "remove-and-install-mud-flap-stark-varg-mx-1-2",
+        5
+      ],
+      [
+        "remove-and-install-rear-mud-flap-stark-varg",
+        4
+      ],
+      [
+        "remove-and-install-swingarm-stark-future",
+        2
+      ]
+    ]
+  },
+  "hose": {
+    "text": "Stop before tightening. Selected reference: MX 1.2 p.62, 5 Nm for the bracket pair. Sheet 02.011.01 p.4 gives 3 Nm. Verify the bracket and hose clearance.",
+    "targets": [
+      [
+        "remove-and-install-front-brake-stark-varg-mx-1-2",
+        10
+      ]
+    ]
+  },
+  "switch": {
+    "text": "Stop before tightening the switch clamp. Selected reference: MX p.72, 5 Nm. Sheet 06.010.01 p.5 gives 3 Nm. Confirm the switch revision.",
+    "targets": [
+      [
+        "remove-and-install-control-switch-stark-varg",
+        7
+      ],
+      [
+        "remove-and-install-handlebar-stark-varg",
+        10
+      ]
+    ]
+  },
+  "holder": {
+    "text": "Stop before tightening. The filmed single holder shows 5 Nm. MX 1.2 lists clip bolts at 3 Nm and the throttle bolt at 2.5 Nm. Neither identifies this screw.",
+    "targets": [
+      [
+        "remove-and-install-handlebar-stark-varg-mx-1-2",
+        14
+      ],
+      [
+        "remove-and-install-throttle-stark-varg-mx-1-2",
+        9
+      ]
+    ]
+  },
+  "vcu": {
+    "text": "Stop before tightening the side pair. Selected reference: MX 1.2 p.64, 2 Nm. Sheet 04.025.01 p.6 gives 5 Nm. Verify the carrier revision.",
+    "targets": [
+      [
+        "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2",
+        14
+      ]
+    ]
+  },
+  "case": {
+    "text": "Stop before tightening the case joint. MX 1.2 p.64 lists 20 Nm top and 30 Nm bottom for the plate. Neither identifies an inner or outer motor fixing.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
+        20
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        19
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        21
+      ]
+    ]
+  }
+}

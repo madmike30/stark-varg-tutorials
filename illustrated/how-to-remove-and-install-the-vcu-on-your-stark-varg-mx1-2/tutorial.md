@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Bodywork access](assets/screenshots/step_01.jpg)
 
-The red panel sides, seat base and front fasteners retain the outer assembly.
+The red panel sides, seat base and front fasteners retain the outer assembly. Identify the fitted electrical generation before access.
 
 **Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
@@ -42,7 +42,7 @@ Check fitted version · Confirm the VCU carrier and side pair. The center screw 
 
 **Verified instruction · MX 1.2 original center bolt only, 5 Nm on refit (owner p.64). Never apply this to the side pair. The VCU is VIN-coded. Do not swap units.**
 
-**Source conflict** — MX 1.2 p.64 and 04.025.01 p.6 conflict on the side pair. Confirm the carrier revision before tightening.
+**Source conflict** — Stop before tightening the side pair. Selected reference: MX 1.2 p.64, 2 Nm. Sheet 04.025.01 p.6 gives 5 Nm. Verify the carrier revision.
 
 [Stark video  03:43](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=223s)
 
@@ -60,7 +60,7 @@ The fender positions depend on the bushings sitting correctly at the mounts.
 
 The upper bolts and lower mounts are distinct.
 
-**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — Stop before tightening. Selected reference: 01.021.01 p.4, 8 Nm for assembly, 3 Nm for wiring. Owner tables list 3 Nm for carbon bolts. Verify the mount.
 
 [Stark video  05:59](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=359s)
 
@@ -70,7 +70,7 @@ The upper bolts and lower mounts are distinct.
 
 The red plastic corners close over the wiring. Keep the loom clear.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 **Safety stop** — Electrical handover is unverified. Do not energize from this film.
 

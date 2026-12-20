@@ -18,7 +18,7 @@ Check fitted version · Identify the slider under the swingarm. Keep the mud fla
 
 **Verified instruction · Original MX front swingarm slider SMX1-SR-S-08 only (MX p.72). On refit, tighten its two STD-SC-0004 screws to 5 Nm each. Excludes linkage and mud flap.**
 
-**Source conflict** — The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.
+**Source conflict** — Stop before tightening both STD-SC-0019 screws. Selected reference: owner table, 3 Nm. Sheet 01.012.01 specifies 2 Nm. Confirm the revision.
 
 [Stark video  01:54  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=114s)
 
@@ -80,7 +80,7 @@ Partial view. The full action is not visible.
 
 ![Chain connection](assets/screenshots/step_08.jpg)
 
-Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
+Check fitted version · Match chain, link and tool. Stark 03.011.02 p.6 gives an upper limit, not a complete acceptance range. Stop for an unknown link or conflicting limits.
 
 **Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 

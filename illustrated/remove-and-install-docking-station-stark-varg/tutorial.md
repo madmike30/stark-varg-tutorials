@@ -80,7 +80,7 @@ The cable passes through the triple clamp channel to the three labeled connectio
 
 The plugs sit in their slots beneath the lid.
 
-**Source conflict** — 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws.
+**Source conflict** — Stop before tightening the lid pair. Selected reference: 06.030.07 p.4, 5 Nm. MX p.72 lists 10 Nm for box bolts. Confirm the joint. Exclude the holder.
 
 [Stark video  01:19  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=79s)
 

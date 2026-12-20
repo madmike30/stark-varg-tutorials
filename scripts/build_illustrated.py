@@ -37,6 +37,7 @@ def records():
     from build_workshop import category
 
     manual = load("scripts/manual_instructions.json")
+    references = load("scripts/source_references.json")
     titles = held_films()
     content = load("scripts/illustrated.json")
     versions = load("scripts/fitted_versions.json")
@@ -66,6 +67,13 @@ def records():
                 "Source conflict", "Safety stop", "Missing specification", "Safety check"
             }):
                 raise ValueError(f"Invalid service notice at {slug} {index}")
+            if message.startswith("reference:"):
+                entry = references[message.removeprefix("reference:")]
+                if (label not in {"Source conflict", "Missing specification"}
+                        or [slug, index] not in entry["targets"]
+                        or not entry["text"].startswith("Stop before tightening")):
+                    raise ValueError(f"Unsafe source comparison at {slug} {index}")
+                message = entry["text"]
             safety = label == "Safety check"
             uncertainty = "" if safety else message
             catalog = ""

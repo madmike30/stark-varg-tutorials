@@ -42,7 +42,7 @@ The plate comes free after the upper pair is released. Keep track of each mounti
 
 ![Return the plate](assets/screenshots/step_04.jpg)
 
-The replacement aligns against the mounting faces before the top bolt is secured.
+The replacement aligns against the mounting faces before the top bolt is secured. Match the plate and fastener revision before thread preparation.
 
 **Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
@@ -52,7 +52,7 @@ The replacement aligns against the mounting faces before the top bolt is secured
 
 ![Middle fixing](assets/screenshots/step_05.jpg)
 
-The film shows a distinct middle fixing between the upper mount and beam.
+Check fitted version · Original MX only. Keep the case attachment separate from the plate mounts. Do not use the MX 1.2 top and bottom settings.
 
 **Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
 

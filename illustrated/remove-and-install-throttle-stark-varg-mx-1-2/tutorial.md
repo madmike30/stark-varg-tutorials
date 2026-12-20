@@ -72,7 +72,7 @@ The holder fastens to the upper clamp above the routed wiring.
 
 Partial view. The full action is not visible.
 
-**Missing specification** — Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint.
+**Missing specification** — Stop before tightening. The filmed single holder shows 5 Nm. MX 1.2 lists clip bolts at 3 Nm and the throttle bolt at 2.5 Nm. Neither identifies this screw.
 
 [Stark video  02:30](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=150s)
 
@@ -90,7 +90,7 @@ The protective cover clips over the connectors beneath the foam and phone.
 
 The hose sits in its guides and both tabs enter the lower slots.
 
-**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
+**Source conflict** — Stop before tightening the upper plate bolt. Selected reference: 01.006.01 p.4, 8 Nm. MX 1.2 p.63 lists 5 Nm. Confirm the fitted revision first.
 
 [Stark video  03:05](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=185s)
 

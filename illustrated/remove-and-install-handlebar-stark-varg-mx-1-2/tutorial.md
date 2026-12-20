@@ -66,7 +66,7 @@ Check fitted version · Stop for an unknown or replacement clamp, including SMX1
 
 The lead follows the silicone guide back to the splitter and retaining strap.
 
-**Missing specification** — Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint.
+**Missing specification** — Stop before tightening. The filmed single holder shows 5 Nm. MX 1.2 lists clip bolts at 3 Nm and the throttle bolt at 2.5 Nm. Neither identifies this screw.
 
 [Stark video  07:24](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=444s)
 
@@ -84,7 +84,7 @@ The rubber guide seats in the center opening where the internal lead meets the c
 
 The lower tabs return to the fender with the hose in its guides. Check steering, throttle return and both brakes before use.
 
-**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
+**Source conflict** — Stop before tightening the upper plate bolt. Selected reference: 01.006.01 p.4, 8 Nm. MX 1.2 p.63 lists 5 Nm. Confirm the fitted revision first.
 
 [Stark video  09:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=574s)
 

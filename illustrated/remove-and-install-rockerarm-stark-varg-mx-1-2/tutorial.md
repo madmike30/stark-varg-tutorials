@@ -38,7 +38,7 @@ The upper spindle is withdrawn before the rocker moves free of the frame.
 
 ![Rocker and pull rod](assets/screenshots/step_04.jpg)
 
-The linkage comes together around the connecting shaft and spacers.
+Check fitted version · Match shafts, spacers and threaded ends to the fitted linkage. Keep bearing lubrication separate from thread treatment.
 
 **Verified instruction · The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here.**
 

@@ -52,7 +52,7 @@ The right plate separates after the outer and inner case fasteners are released.
 
 ![Locate the replacement](assets/screenshots/step_05.jpg)
 
-The right plate aligns against the case after the insert is prepared.
+The right plate aligns against the case after the insert is prepared. Match the plate and fastener revision before thread preparation.
 
 **Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
@@ -64,7 +64,7 @@ The right plate aligns against the case after the insert is prepared.
 
 The inner case bolt is distinct from the lower beam joint.
 
-**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Stop before tightening the case joint. MX 1.2 p.64 lists 20 Nm top and 30 Nm bottom for the plate. Neither identifies an inner or outer motor fixing.
 
 [Stark video  05:31](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=331s)
 
@@ -84,7 +84,7 @@ Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardw
 
 The outer case fastener sits apart from the inner bolt and lower beam.
 
-**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Stop before tightening the case joint. MX 1.2 p.64 lists 20 Nm top and 30 Nm bottom for the plate. Neither identifies an inner or outer motor fixing.
 
 [Stark video  07:04](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=424s)
 
@@ -94,7 +94,7 @@ The outer case fastener sits apart from the inner bolt and lower beam.
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 

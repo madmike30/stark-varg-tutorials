@@ -44,7 +44,7 @@ The film distinguishes the bracket pins from the guide bores and rubber seals.
 
 ![Guide lubrication](assets/screenshots/step_05.jpg)
 
-The treated parts are the sliding surfaces. The disc and pads must stay clean.
+Check fitted version · Match the caliper and guide seals before selecting lubricant. Keep lubricant off pads and disc.
 
 **Missing specification** — The lubricant has not been matched to both the guide pins and rubber seals.
 

@@ -48,7 +48,7 @@ The shaft clamp and inner fastener are released before the left plate separates.
 
 ![Locate the replacement](assets/screenshots/step_05.jpg)
 
-The chain slider is positioned before the left plate returns to its mounts.
+The chain slider is positioned before the left plate returns to its mounts. Match the plate and fastener revision before thread preparation.
 
 **Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
@@ -62,7 +62,7 @@ The inner case bolt is distinct from the lower beam joint.
 
 Partial view. The full action is not visible.
 
-**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Stop before tightening the case joint. MX 1.2 p.64 lists 20 Nm top and 30 Nm bottom for the plate. Neither identifies an inner or outer motor fixing.
 
 [Stark video  05:38](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=338s)
 
@@ -92,7 +92,7 @@ Partial view. The full action is not visible.
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 

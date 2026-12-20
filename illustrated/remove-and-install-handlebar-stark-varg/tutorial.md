@@ -66,7 +66,7 @@ The markings on the dock identify the order for its four bolts. The sequence app
 
 The switch buttons face the rider, with the power button inboard of the grip.
 
-**Source conflict** — Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening.
+**Source conflict** — Stop before tightening the switch clamp. Selected reference: MX p.72, 5 Nm. Sheet 06.010.01 p.5 gives 3 Nm. Confirm the switch revision.
 
 [Stark video  01:49  /  Cropped frame](https://www.youtube.com/watch?v=hMoE3P0_q7E&t=109s)
 

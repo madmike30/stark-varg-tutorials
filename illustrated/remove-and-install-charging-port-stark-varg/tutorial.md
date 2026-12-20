@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Port access](assets/screenshots/step_01.jpg)
 
-The outer assembly lifts off to expose a separate charging port. Protective covers do not prove electrical isolation.
+Check fitted version · Match the separate port to 04.001.01. Its connector sequence differs from the film. Protective covers do not prove isolation.
 
 **Verified instruction · Use 04.001.01 pp.3-5 for the original separate MX port. The integrated port has a different harness.**
 
@@ -28,7 +28,7 @@ Partial view. The full action is not visible.
 
 ![Protected connections](assets/screenshots/step_02.jpg)
 
-The video distinguishes the power connection from the CAN connection.
+The film shows both connections. Use the battery procedure for the battery branch, not the sequence in the edit.
 
 **Verified instruction · Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter.**
 
@@ -74,7 +74,7 @@ Partial view. The full action is not visible.
 
 The side fixings sit below the rear center fixing. Final electrical checks are absent. Do not energize.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=136s)
 

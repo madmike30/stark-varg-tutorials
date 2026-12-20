@@ -12,7 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Isolation boundary](assets/screenshots/step_01.jpg)
 
-The outer spoiler covers the battery and wiring access area. Protective covers do not prove electrical isolation.
+The outer spoiler covers the battery and wiring access area. Protective covers do not prove electrical isolation. Identify the fitted electrical generation before access.
 
 **Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
@@ -30,7 +30,7 @@ The fan and pump branches run near the subframe retainer.
 
 ![CAN connections](assets/screenshots/step_03.jpg)
 
-The inverter CAN branch is distinct from the battery branch.
+The film reaches CAN later. Use the battery procedure from the start. The inverter CAN branch is separate.
 
 **Verified instruction · Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter.**
 
@@ -86,7 +86,7 @@ The battery CAN latch is a separate check from frame retention.
 
 The red plastic corners close over the wiring. Keep the loom clear.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 **Safety stop** — Electrical handover is unverified. Do not energize from this film.
 

@@ -68,7 +68,7 @@ Partial view. The full action is not visible.
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear center bolt passes through the underside of the fender.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 [Stark video  02:30](https://www.youtube.com/watch?v=PepXYSDov4Y&t=150s)
 
@@ -78,7 +78,7 @@ Check fitted version · Match the stock MX 1.2 center bolt before refit. The rea
 
 The two lower plastic corners meet the upper frame plates.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 Partial view. The full action is not visible.
 

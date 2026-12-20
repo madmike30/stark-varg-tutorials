@@ -66,7 +66,7 @@ Check fitted version · Confirm the slider on the underside of the swingarm. Sto
 
 ![Joining link inspection](assets/screenshots/step_07.jpg)
 
-Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
+Check fitted version · Match chain, link and tool. Stark 03.011.02 p.6 gives an upper limit, not a complete acceptance range. Stop for an unknown link or conflicting limits.
 
 **Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 

@@ -46,9 +46,9 @@ Hand-tighten the front axle lock until there is no play (09.001.01 p.5).
 
 ![Temporary right clamp](assets/screenshots/step_05.jpg)
 
-Use the written procedure throughout. The film shows a different restraint.
+Keep temporary restraint separate from final tightening.
 
-**Verified instruction · Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).**
+**Verified instruction · 09.001.01 p.5. Temporarily tighten both right clamp bolts to 5 Nm each. Do not substitute the filmed single-bolt hold or mix alignment methods.**
 
 Partial view. The full action is not visible.
 

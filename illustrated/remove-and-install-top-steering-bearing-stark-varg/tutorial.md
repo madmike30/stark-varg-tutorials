@@ -68,7 +68,7 @@ The recording returns the fork legs and dock before showing the bar position and
 
 ![Wheel and caliper](assets/screenshots/step_07.jpg)
 
-Verify steering adjustment before refitting the front end. Ignore the reversed film order. A caliper-only job assumes an installed disc.
+Verify steering adjustment before refitting the front end. Ignore the reversed film order. A caliper-only job assumes an installed disc. Wheel-first footage does not set the left-leg refit order.
 
 **Verified instruction · 08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function.**
 

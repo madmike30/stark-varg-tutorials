@@ -24,7 +24,7 @@ Partial view. The full action is not visible.
 
 ![Switch location](assets/screenshots/step_02.jpg)
 
-Identify both buttons. Blue alone does not confirm completion.
+Match the update prompt before holding the buttons. The film and its description give different durations. Blue alone does not confirm completion.
 
 **Verified instruction · Only for the magenta update prompt, hold + and - together for 5 seconds (MX p.71, MX 1.2 p.61, EX p.67). For other prompts follow the installed firmware instructions.**
 

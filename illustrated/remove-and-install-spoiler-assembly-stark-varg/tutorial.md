@@ -80,7 +80,7 @@ Check fitted version · Stop for a replacement or unknown center bolt. The seat 
 
 The two lower plastic corners meet the upper frame plates.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 Partial view. The full action is not visible.
 

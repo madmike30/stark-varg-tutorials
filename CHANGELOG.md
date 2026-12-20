@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Workshop decision follow-through
+- Apply the [54 reviewed choices](reviews/WORKSHOP-54.md) to the applicable hardware and procedure phases. Refresh 90 steps in 49 illustrated guides, including Markdown, Workshop and PDFs. Keep disputed settings in stop notices, outside verified instructions and Torque Finder. Refresh saved offline copies.
+
 ## 2026-12-20 - Public library coverage
 - Compare embedded Stark videos with both published collections. Include the MX 1.2 and SM unboxing guides outside the playlists. Check published video IDs against the review manifests. No change to service instructions, site content or PDFs.
 

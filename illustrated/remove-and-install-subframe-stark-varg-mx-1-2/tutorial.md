@@ -20,7 +20,7 @@ The rear fender slides out after the outer assembly comes away.
 
 ![Radiator supports](assets/screenshots/step_02.jpg)
 
-The radiator bushings, fan bracket and cable holder are separate parts.
+Check fitted version · Trace the fitted hose and electrical connections before moving the subframe. Keep radiator bushings, fan bracket and cable holder separate.
 
 **Verified instruction · Before subframe removal, 05.022.01 requires coolant draining and the specified hose and electrical disconnections.**
 
@@ -62,7 +62,7 @@ Partial view. The full action is not visible.
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 

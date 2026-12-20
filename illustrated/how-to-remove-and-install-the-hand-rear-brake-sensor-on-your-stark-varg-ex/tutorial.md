@@ -68,7 +68,7 @@ Check fitted version · Stop for an unknown or replacement clamp, including SMX1
 
 ![Sensor retention](assets/screenshots/step_07.jpg)
 
-The lead lies beneath the lever pivot at the switch mount.
+Check fitted version · Match the EX switch beneath the lever pivot. Keep its screw separate from the pivot and handguard hardware.
 
 **Missing specification** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
 

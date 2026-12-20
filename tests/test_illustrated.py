@@ -66,6 +66,27 @@ class IllustratedTests(unittest.TestCase):
                     link = page["/Annots"][0].get_object()["/A"]["/URI"]
                     self.assertEqual(link, item["video_url"] + "&t=" + str(int(step["timestamp"])) + "s")
 
+    def test_source_comparisons_stay_in_their_warning(self):
+        refs = json.loads((ROOT / "scripts/source_references.json").read_text(encoding="utf8"))
+        stages = json.loads((ROOT / "scripts/illustrated.json").read_text(encoding="utf8"))
+        data = json.loads((ROOT / "data/library.json").read_text(encoding="utf8"))
+        used = {key: [] for key in refs}
+        for guide in data["illustrated"]:
+            slug = guide["slug"]
+            for raw, step in zip(stages[slug], guide["guide"]["steps"], strict=True):
+                if " · reference:" not in raw[3]:
+                    continue
+                label, key = raw[3].split(" · reference:")
+                used[key].append([slug, raw[0]])
+                self.assertIn(label, ("Source conflict", "Missing specification"))
+                self.assertEqual(label, step["notice_label"])
+                self.assertEqual(step["uncertainty"], refs[key]["text"])
+                self.assertTrue(step["uncertainty"].startswith("Stop before tightening"))
+                self.assertNotIn("Selected reference:", step["verified_instruction"])
+        for key, targets in used.items():
+            self.assertTrue(targets)
+            self.assertCountEqual(targets, refs[key]["targets"])
+
     def test_scoped_manual_targets(self):
         def load(name):
             return json.loads((ROOT / name).read_text(encoding="utf8"))

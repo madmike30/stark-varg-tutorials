@@ -42,7 +42,7 @@ With the hub lined up between the fork legs, the axle enters from the right. The
 
 For the original front assembly, hand-tighten the lock until play is gone. Keep temporary restraint separate from final clamping.
 
-**Verified instruction · Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).**
+**Verified instruction · 09.001.01 p.5. Temporarily tighten both right clamp bolts to 5 Nm each. Do not substitute the filmed single-bolt hold or mix alignment methods.**
 
 Partial view. The full action is not visible.
 

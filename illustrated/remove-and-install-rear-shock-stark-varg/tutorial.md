@@ -66,7 +66,7 @@ Wheel height changes the alignment of the rocker and lower shock eye. The lower 
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 

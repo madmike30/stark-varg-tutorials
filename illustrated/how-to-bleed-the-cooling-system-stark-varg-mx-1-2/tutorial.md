@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. Never open a hot or pressurized system. The seat and spoiler lift away for radiator access.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 [Stark video  01:12](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=72s)
 
@@ -88,7 +88,7 @@ The final level check is made with the system cold. A falling level or trapped a
 
 ![Identify the cap and closeout](assets/screenshots/step_09.jpg)
 
-Check the cold level, cap and sealing separately from the drain plug. Follow the written skid plate sequence.
+Check fitted version · Match the cold-level and cap procedure to the fitted Gen 2 system. The drain plug does not establish cap closure. Follow the written skid plate sequence.
 
 Partial view. The full action is not visible.
 

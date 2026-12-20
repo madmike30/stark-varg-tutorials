@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Outer assembly](assets/screenshots/step_01.jpg)
 
-The seat and spoiler lift away together.
+The seat and spoiler lift away together. Identify the fitted electrical generation before access.
 
 **Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
@@ -44,7 +44,7 @@ Partial view. The full action is not visible.
 
 ![Module position](assets/screenshots/step_04.jpg)
 
-The side fixing is distinct from the upper bolt.
+The disconnect instruction is in the assembly sequence. Do not treat it as clearance for a powered check.
 
 **Verified instruction · The VCU is VIN-coded (04.025.01 p.3). Keep it with its assigned bike.**
 
@@ -66,7 +66,7 @@ The four mounting positions are underneath the fender.
 
 The carbon panel fits separately beneath the outer assembly.
 
-**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — Stop before tightening. Selected reference: 01.021.01 p.4, 8 Nm for assembly, 3 Nm for wiring. Owner tables list 3 Nm for carbon bolts. Verify the mount.
 
 [Stark video  03:16  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
 
@@ -76,7 +76,7 @@ The carbon panel fits separately beneath the outer assembly.
 
 The panel sides and rear center mount are separate.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 **Safety stop** — Electrical handover is unresolved. Do not power up from this footage.
 

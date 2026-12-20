@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Chassis overview](assets/screenshots/step_01.jpg)
 
-The exposed chassis shows how much equipment surrounds the power unit.
+The exposed chassis shows how much equipment surrounds the power unit. Identify the fitted electrical generation before access.
 
 **Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
@@ -72,7 +72,7 @@ Partial view. The full action is not visible.
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 **Source conflict** — Original MX foot brake: 07.001.01 p.10 skips steps 6 and 7 including shock refit after removal. Stop and verify the sequence. Never leave the shock disconnected.
 
@@ -82,7 +82,7 @@ The film does not establish the final load on both shock nuts. Do not infer it f
 
 ![Connector box](assets/screenshots/step_07.jpg)
 
-The cover appears after the harness and its retaining brackets.
+The cover appears after the harness and its retaining brackets. Qualified service only. Stop until electrical handover is verified. Do not power up.
 
 **Safety stop** — The cover fixing and electrical handover require separate verification.
 
@@ -106,7 +106,7 @@ Coolant work follows the pump housing and flange views.
 
 The body panel fixing is separate from the frame mounting hardware. Do not energize without verified electrical handover.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 [Stark video  17:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=1056s)
 

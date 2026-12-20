@@ -48,7 +48,7 @@ Partial view. The full action is not visible.
 
 ![Inspect the fixing thread](assets/screenshots/step_05.jpg)
 
-The filmed bolt receives locking compound before reassembly.
+Check fitted version · Match the sprocket bolt and locking method. Compound is visible in the film but its appearance cannot identify the grade.
 
 **Safety stop** — The grade and thread preparation are not identified. Stop until the exact requirements are known.
 

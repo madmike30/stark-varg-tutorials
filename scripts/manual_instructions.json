@@ -1,6 +1,6 @@
 {
   "panel": {
-    "text": "Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.",
+    "text": "Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.",
     "targets": [
       [
         "bleeding-the-cooling-system-stark-varg",
@@ -45,7 +45,7 @@
     ]
   },
   "shock": {
-    "text": "Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.",
+    "text": "08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.",
     "targets": [
       [
         "remove-and-install-left-side-plate-stark-varg-mx-1-2",
@@ -114,7 +114,7 @@
     ]
   },
   "temporary": {
-    "text": "Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).",
+    "text": "09.001.01 p.5. Temporarily tighten both right clamp bolts to 5 Nm each. Do not substitute the filmed single-bolt hold or mix alignment methods.",
     "targets": [
       [
         "remove-and-install-front-wheel-stark-varg-mx-1-2",
@@ -162,7 +162,7 @@
     ]
   },
   "mx12-seat": {
-    "text": "Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.",
+    "text": "Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.",
     "targets": [
       [
         "how-to-bleed-the-cooling-system-stark-varg-mx-1-2",

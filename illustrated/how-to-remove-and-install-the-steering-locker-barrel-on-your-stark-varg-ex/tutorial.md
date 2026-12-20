@@ -54,7 +54,7 @@ Partial view. The full action is not visible.
 
 ![Housing fastener](assets/screenshots/step_05.jpg)
 
-The barrel housing has a separate fixing from the cover.
+Check fitted version · Match the lock housing to the fitted barrel. Keep the housing screw separate from the cover and steering stop.
 
 Partial view. The full action is not visible.
 

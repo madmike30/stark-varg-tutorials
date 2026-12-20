@@ -64,7 +64,7 @@ Partial view. The full action is not visible.
 
 ![Leak inspection](assets/screenshots/step_06.jpg)
 
-The pump area is checked for escaping coolant before the panels return.
+Check fitted version · Verify the original pump and the return path before checking for leaks. Stop for a conversion or uncertain pump generation.
 
 **Verified instruction · 10.003.05 pp.4-5 requires circulation, coolant level, closure and leak checks on the original MX system.**
 
@@ -80,7 +80,7 @@ Partial view. The full action is not visible.
 
 The seat and spoiler sit over the cooling system.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+**Verified instruction · Red plastic only (01.007.01 p.4, step 3.2). Tighten both M8 side screws I14583-080030-10 to 20 Nm each. Do not use the lower beam setting here.**
 
 Partial view. The full action is not visible.
 

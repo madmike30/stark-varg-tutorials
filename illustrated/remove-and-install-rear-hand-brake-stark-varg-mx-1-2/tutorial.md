@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer panels and carbon cover conceal the rear hose route.
 
-**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
+**Source conflict** — Stop before tightening the upper plate bolt. Selected reference: 01.006.01 p.4, 8 Nm. MX 1.2 p.63 lists 5 Nm. Confirm the fitted revision first.
 
 [Stark video  01:59](https://www.youtube.com/watch?v=KCcWJrdij60&t=119s)
 
@@ -80,7 +80,7 @@ Check fitted version · Identify Brembo or Formula before opening the joint. Nev
 
 ![Rear bleed point](assets/screenshots/step_08.jpg)
 
-The rear hand lever operates the circuit shown at the rear caliper.
+Check fitted version · Trace the rear hand lever to its caliper. A foot-control procedure does not establish this circuit.
 
 Partial view. The full action is not visible.
 

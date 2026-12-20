@@ -28,7 +28,7 @@ The right motor cover and gasket separate from the case. Note the different fast
 
 ![Identify the drive end](assets/screenshots/step_03.jpg)
 
-The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.
+Check fitted version · Identify the countershaft kit and retention design before selecting a fixture. The shaft fixing and main gear fastener are separate.
 
 **Missing specification** — The fixture engagement and release order are not established for the fitted shaft.
 

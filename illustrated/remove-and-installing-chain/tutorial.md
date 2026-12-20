@@ -14,7 +14,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Locate the joining link](assets/screenshots/step_01.jpg)
 
-Identify the chain and joining link before work. A clip and a rivet require different methods. Stop if either part is unknown.
+Check fitted version · Identify the chain and link. A shared chain pitch does not identify a clip or rivet. Stop if either part is unknown.
 
 Partial view. The full action is not visible.
 
@@ -66,7 +66,7 @@ Partial view. The full action is not visible.
 
 ![Check both pin heads](assets/screenshots/step_07.jpg)
 
-Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
+Check fitted version · Match chain, link and tool. Stark 03.011.02 p.6 gives an upper limit, not a complete acceptance range. Stop for an unknown link or conflicting limits.
 
 **Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 

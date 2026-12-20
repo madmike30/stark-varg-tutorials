@@ -64,7 +64,7 @@ The spring and housing sit around the pushrod at the lower end of the cylinder.
 
 ![Hose clearance](assets/screenshots/step_07.jpg)
 
-The hose eye sits beside the right plate at the foot brake cylinder.
+Check fitted version · Match the foot cylinder and hose eye at the right plate. Do not transfer the hand brake union setting.
 
 Partial view. The full action is not visible.
 
@@ -76,7 +76,7 @@ Partial view. The full action is not visible.
 
 ![Rear circuit identity](assets/screenshots/step_08.jpg)
 
-The rear wheel identifies the caliper. The front brake caption is incorrect. Do not use it for the rear circuit.
+Identify the rear caliper by the rear wheel in view. Disregard the front caption. Check whether the fitted circuit uses hand or foot control.
 
 [Stark video  07:05](https://www.youtube.com/watch?v=_zuf6jAthuo&t=425s)
 
@@ -84,7 +84,7 @@ The rear wheel identifies the caliper. The front brake caption is incorrect. Do 
 
 ![Rear closure](assets/screenshots/step_09.jpg)
 
-The bleeder and its protective cap are separate parts.
+Check fitted version · Match the foot control and rear caliper. Separate the bleeder from its protective cap.
 
 Partial view. The full action is not visible.
 

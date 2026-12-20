@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 Check fitted version · Match the stock MX 1.2 center bolt before refit. The film clears the outer bodywork and separates the chain before fender and wheel removal.
 
-**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007 only: 10 Nm (owner p.64). The original MX center setting does not apply. Excludes side screws.**
 
 [Stark video  02:19](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=139s)
 
@@ -86,7 +86,7 @@ Partial view. The full action is not visible.
 
 The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
+**Verified instruction · 08.058.01 p.4. Install both shock mounts first. With the bike on its own weight, tighten the upper nut first, then the lower, to 40 Nm each. Do not final-tighten on the stand.**
 
 Partial view. The full action is not visible.
 
@@ -96,7 +96,7 @@ Partial view. The full action is not visible.
 
 ![Chain closure](assets/screenshots/step_09.jpg)
 
-Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
+Check fitted version · Match chain, link and tool. Stark 03.011.02 p.6 gives an upper limit, not a complete acceptance range. Stop for an unknown link or conflicting limits.
 
 **Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 

@@ -32,7 +32,7 @@ The plate comes away after its mounting bolts are released. Resistance may indic
 
 ![Locate the replacement](assets/screenshots/step_03.jpg)
 
-The replacement sits against the mounting faces with its pivot opening aligned to the supported axle.
+The replacement sits against the mounting faces with its pivot opening aligned to the supported axle. Match the plate and fastener revision before thread preparation.
 
 **Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
