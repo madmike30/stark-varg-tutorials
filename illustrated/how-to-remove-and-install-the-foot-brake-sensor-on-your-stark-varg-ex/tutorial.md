@@ -38,7 +38,7 @@ The wired fitting sits on the foot brake cylinder beside the shock. Opening the 
 
 Check fitted version · Confirm EX foot switch SEX1-BR-RWF-80 integrated in the banjo. Keep hand brake fittings separate.
 
-**Unresolved specification** — Verify the switch fitting and complete seal stack before installation.
+**Safety stop** — Stop until the switch fitting and seal stack are confirmed. The EX hose diagram places both SMX1-BR-FW-05 washers at the caliper, not the switch.
 
 [Stark video  04:00](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=240s)
 
@@ -50,7 +50,7 @@ The wrench engages the wired fitting on the cylinder.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The setting is hidden. Hand brake specifications cannot establish this joint.
+**Missing specification** — The setting is hidden. Hand brake specifications cannot establish this joint.
 
 [Stark video  04:28](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=268s)
 
@@ -66,9 +66,9 @@ The lead returns along the frame to the plug beneath the upper rail.
 
 ![Panel return](assets/screenshots/step_07.jpg)
 
-The bodywork covers the wiring route again.
+The bodywork covers the wiring route again. Safety check · After correct bleeding, verify brake and brake light operation before use.
 
-**Unresolved specification** — The bleed procedure is missing. Verify braking and brake light response before use.
+**Safety stop** — Bleeding procedure missing. Do not ride until the circuit has been properly bled and tested.
 
 [Stark video  05:43](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=343s)
 

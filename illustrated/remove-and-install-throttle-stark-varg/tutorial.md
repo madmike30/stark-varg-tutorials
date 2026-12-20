@@ -80,7 +80,7 @@ The lead follows the channel to the plug, which latches into its slot.
 
 The lid clips over the seated plugs.
 
-**Unresolved specification** — 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws.
+**Source conflict** — 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws.
 
 [Stark video  00:59  /  Cropped frame](https://www.youtube.com/watch?v=zP623x53H-I&t=59s)
 

@@ -18,7 +18,7 @@ Check fitted version · Identify the slider under the swingarm. Keep the mud fla
 
 **Verified instruction · Original MX front swingarm slider SMX1-SR-S-08 only (MX p.72). On refit, tighten its two STD-SC-0004 screws to 5 Nm each. Excludes linkage and mud flap.**
 
-**Unresolved specification** — The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.
+**Source conflict** — The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.
 
 [Stark video  01:54  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=114s)
 
@@ -28,7 +28,7 @@ Check fitted version · Identify the slider under the swingarm. Keep the mud fla
 
 The supported swingarm separates from the pull rod at the linkage pivots. Each shaft has a matching nut.
 
-**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
+**Safety stop** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  02:18  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=138s)
 
@@ -80,13 +80,13 @@ Partial view. The full action is not visible.
 
 ![Chain connection](assets/screenshots/step_08.jpg)
 
-Check fitted version · Match the chain marking, link type and tool. The final chain check concerns the joining link after wheel installation.
+Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
 
-**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+**Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
+**Safety check** — Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.
 
 [Stark video  05:36  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=336s)
 

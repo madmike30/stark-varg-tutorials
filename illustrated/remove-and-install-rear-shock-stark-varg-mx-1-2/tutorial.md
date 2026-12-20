@@ -18,7 +18,7 @@ Check fitted version · Identify the four lower fender mounts. Stop for a differ
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before releasing the shock. Confirm independent support and removal clearance.
+**Safety stop** — Stop before releasing the shock. Confirm independent support and removal clearance.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=88s)
 
@@ -30,7 +30,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
+**Safety stop** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
 
 [Stark video  02:03](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=123s)
 

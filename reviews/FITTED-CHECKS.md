@@ -18,9 +18,20 @@ This updates the [stock review](STOCK-HARDWARE.md). Model-specific service and o
 - Distinguish [original battery bushings](https://starkfuture.com/en-ZA/parts-and-accessories/product/battery-shaft-bushing) from [flex inserts](https://starkfuture.com/en-GB/parts-and-accessories/product/battery-flex-insert). The upper shaft release and electrical handover remain unresolved. Identify the [Gen 2 pump](https://starkfuture.com/parts-and-accessories/product/gen-2-water-pump) without reusing the original bleed or cap instructions.
 - The rendered MX 1.2 p.64 VCU center cell reads 5. Text extraction duplicated the digit. The side bolts still conflict with 04.025.01 p.6.
 
-## Remaining scope
+## Service notices
 
-33 historical IDs across 26 groups still have at least one unanswered detail. Counts use distinct guides with an active step linked to the historical ID. Groups overlap. Local safety checks outside the legacy ID mapping remain in the [step ledger](fitted-notices.csv).
+The [step ledger](fitted-notices.csv) covers all 120 notices. Seven Safety checks are conditional inspections, not competing settings. The remaining 113 steps in 49 guides include 56 Safety stops, 35 Missing specifications and 22 Source conflicts. These are step counts. A stop still applies if identification, preparation or safe completion is uncertain.
+
+The 22 conflicts reduce to ten questions. Seven concern competing written settings (front number plate, carbon spoiler, front connector box, switch clamp, fork hose bracket, mud flap, VCU side pair). Two concern sequence (control reconnection and original MX foot-brake shock refit). One compares the filmed holder setting to a catalog listing for a screw hidden in the frame. Never substitute the conversion bracket value.
+
+- Chain closure applies the RK chart only to the identified rivet link and tool. [03.011.02 p.6](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/03.011.02_EN.pdf#page=6) does not define a universal lower limit. Inspect both heads. Confirm guard retention and clearance independently of the footage. [02.027.01 p.4](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/02.027.01_EN.pdf#page=4) establishes the foot cylinder mount setting, not thread compound selection.
+- [Original powertrain pp.6, 9–11](https://assets.starkfuture.com/frontend-assets/cms/technical-documents/07.001.01_EN.pdf#page=10) and the conversion sheet distinguish temporary shaft retention from final tightening. Do not interpret the original foot-brake skip as permission to leave the shock disconnected.
+- [EX regional hardware](https://www.starkfuture.com/parts-and-accessories/spare-parts/varg-ex/bodywork-varg-ex/rear-fender-ex-varg-ex) and [holder bolt](https://starkfuture.com/parts-and-accessories/product/license_plate_holder_bolt) cannot resolve the front pair or indicator stalk setting. [EX washers](https://starkfuture.com/parts-and-accessories/spare-parts/varg-ex/brakes-varg-ex/brakes-rear-foot-brake-varg-ex/21-hose-varg-ex) belong at the caliper. [Subframe clip](https://starkfuture.com/parts-and-accessories/product/subframe-cable-holder) identity does not prove routing.
+- Match the [lower](https://starkfuture.com/parts-and-accessories/product/m5x16-left-motor-cover-and-sprocket-guard-bolt) and [upper](https://starkfuture.com/parts-and-accessories/product/m5x12-bolt) cover screws separately. Confirm [countershaft retention](https://starkfuture.com/parts-and-accessories/product/countershaft-safety-ring) by kit. The [upper](https://starkfuture.com/parts-and-accessories/product/top-steering-head-bearing-seal-ring) and [lower](https://starkfuture.com/parts-and-accessories/product/steering-head-bearing-lower-seal) steering seals are shared across EX and MX 1.2. Their listings do not establish bearing preload.
+
+## Historical scope
+
+33 historical IDs across 26 groups were reviewed before classification. Counts use distinct guides with a notice linked to the historical ID. Groups overlap. Local safety checks outside the legacy ID mapping remain in the [step ledger](fitted-notices.csv).
 
 | IDs | Question | Guides |
 | --- | --- | ---: |

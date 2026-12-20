@@ -12,9 +12,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the guard mounts](assets/screenshots/step_01.jpg)
 
-The guard lifts away after the two fasteners are released. Record each bolt’s original hole and length separately.
+Check fitted version · Left motor cover: two lower I14580-050016-08 and two upper I14580-050012-08. Record the original guard positions before removal.
 
-**Unresolved specification** — The motor cover uses longer lower bolts and shorter upper bolts. Confirm the guard holes and sealing separately.
+**Missing specification** — Confirm guard holes and sealing separately. Bolt length alone does not establish washer orientation or thread preparation.
 
 [Stark video  00:16](https://www.youtube.com/watch?v=m_4MPSopNKg&t=16s)
 
@@ -50,7 +50,7 @@ Partial view. The full action is not visible.
 
 The filmed bolt receives locking compound before reassembly.
 
-**Unresolved specification** — The grade and thread preparation are not identified. Stop until the exact requirements are known.
+**Safety stop** — The grade and thread preparation are not identified. Stop until the exact requirements are known.
 
 [Stark video  01:50](https://www.youtube.com/watch?v=m_4MPSopNKg&t=110s)
 
@@ -62,7 +62,7 @@ Check fitted version · Identify washer SMX1-PT-GB-10 between the sprocket and i
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The footage does not identify which washer face points toward the sprocket.
+**Missing specification** — The footage does not identify which washer face points toward the sprocket.
 
 [Stark video  02:00](https://www.youtube.com/watch?v=m_4MPSopNKg&t=120s)
 

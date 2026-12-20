@@ -58,7 +58,7 @@ Check fitted version · Identify Brembo or Formula before opening the joint. Nev
 
 **Stark parts catalog only · Brembo SMX1-BR-FW-06, 25 Nm with two SMX1-BR-FW-05 washers. Matching hand master or front caliper only. Excludes foot and rear caliper joints.**
 
-**Unresolved specification** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
+**Safety stop** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
 
 [Stark video  03:41](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=221s)
 
@@ -68,7 +68,7 @@ Check fitted version · Identify Brembo or Formula before opening the joint. Nev
 
 The front lever and caliper bleed screw appear in the fluid replacement sequence.
 
-**Unresolved specification** — 02.004.05 covers front bleeding but leaves final bleeder torque unspecified. Verify closure and brake function before use.
+**Missing specification** — 02.004.05 covers front bleeding but leaves final bleeder torque unspecified. Verify closure and brake function before use.
 
 [Stark video  05:00](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=300s)
 

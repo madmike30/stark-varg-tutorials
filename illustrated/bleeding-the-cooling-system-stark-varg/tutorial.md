@@ -70,7 +70,7 @@ The pump area is checked for escaping coolant before the panels return.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film does not establish a safe powered leak test. Do not energize the bike based on this footage.
+**Safety stop** — The film does not establish a safe powered leak test. Do not energize the bike based on this footage.
 
 [Stark video  01:37  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=97s)
 

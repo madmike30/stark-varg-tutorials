@@ -48,7 +48,7 @@ The top hole aligns with the upper triple clamp.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
+**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
 
 [Stark video  00:54](https://www.youtube.com/watch?v=5MwxP4-j-fg&t=54s)
 

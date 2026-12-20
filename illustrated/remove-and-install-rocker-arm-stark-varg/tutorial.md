@@ -32,7 +32,7 @@ The rear wheel comes clear after the axle and adjuster are removed. The protecto
 
 The pull rod joint opens and the linkage moves down before the remaining bolts are removed.
 
-**Unresolved specification** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
+**Safety stop** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
 
 [Stark video  01:22  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=82s)
 
@@ -68,7 +68,7 @@ Check fitted version · Confirm the original reverse lock nut. Stop for a replac
 
 Check fitted version · Confirm which slider or guard was removed. Keep the linkage shafts and retaining nuts separate.
 
-**Unresolved specification** — The film omits the guard refit. Verify all removed attachments and chain clearance before use.
+**Safety check** — Guard refit is not shown. Before use, verify all removed guards and sliders are secure and clear of the chain path. Stop if unsure.
 
 [Stark video  02:42  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=162s)
 
@@ -84,11 +84,11 @@ The disc aligns with the pads as the wheel returns between the swingarm ends. Ax
 
 ![Chain closure](assets/screenshots/step_09.jpg)
 
-Check fitted version · Match the chain marking, link type and tool. The chain passes around both sprockets. The link plate and pin forming appear before final axle retention.
+Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
 
-**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+**Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 
-**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
+**Safety check** — Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.
 
 [Stark video  03:46  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=226s)
 

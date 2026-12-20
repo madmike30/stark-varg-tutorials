@@ -30,7 +30,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
+**Safety stop** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
 
 [Stark video  01:00  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=60s)
 

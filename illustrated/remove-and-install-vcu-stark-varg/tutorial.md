@@ -16,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The seat and spoiler lift away together.
 
-**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  00:28  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=28s)
 
@@ -48,7 +48,7 @@ The side fixing is distinct from the upper bolt.
 
 **Verified instruction · The VCU is VIN-coded (04.025.01 p.3). Keep it with its assigned bike.**
 
-**Unresolved specification** — 04.025.01 p.7 says disconnect the controls where 04.028.01 p.4 and 04.027.01 p.8 say connect. Stop before any powered test.
+**Source conflict** — 04.025.01 p.7 says disconnect the controls where 04.028.01 p.4 and 04.027.01 p.8 say connect. Stop before any powered test.
 
 [Stark video  01:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=112s)
 
@@ -66,7 +66,7 @@ The four mounting positions are underneath the fender.
 
 The carbon panel fits separately beneath the outer assembly.
 
-**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  03:16  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
 
@@ -78,7 +78,7 @@ The panel sides and rear center mount are separate.
 
 **Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
-**Unresolved specification** — Electrical handover is unresolved. Do not power up from this footage.
+**Safety stop** — Electrical handover is unresolved. Do not power up from this footage.
 
 [Stark video  03:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=232s)
 

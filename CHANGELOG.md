@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Workshop safety checks and source conflicts
+- Update 50 illustrated guides and PDFs. Separate routine checks from safety stops, missing specifications and conflicting sources in Workshop and photo zoom. Scope chain inspections, EX hardware, MX shaft sequence and MX 1.2 holders by fitted part. Refresh offline copies. No changes to reviewed guides or Torque Finder.
+
 ## 2026-12-20 - Fitted component checks
 - Refresh 45 illustrated guides, their Workshop steps, film summaries and PDFs. Move five notices to hardware checks, distinguish five catalog-only references from verified instructions and keep 119 unresolved steps. Correct front slider and lower fender identification. Refresh offline copies. Reviewed guides and torque search are unchanged.
 

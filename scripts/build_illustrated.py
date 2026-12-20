@@ -61,6 +61,13 @@ def records():
             f = m["frames"][index-1]
             if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", " ".join((body, uncertainty, verified, fit)), re.I):
                 raise ValueError(f"Unsupported setting at {slug} {index}")
+            label, sep, message = uncertainty.partition(" · ")
+            if uncertainty and (not sep or not message.strip() or label not in {
+                "Source conflict", "Safety stop", "Missing specification", "Safety check"
+            }):
+                raise ValueError(f"Invalid service notice at {slug} {index}")
+            safety = label == "Safety check"
+            uncertainty = "" if safety else message
             catalog = ""
             matched = verified.startswith("manual:")
             if matched:
@@ -81,6 +88,10 @@ def records():
                               uncertainty=uncertainty, verified_instruction=verified, section="Reference",
                               reference_view=bool(f.get("reference_view") or not f.get("body")
                                                   or index in PARTIAL_VIEWS.get(slug, ()))))
+            if label:
+                steps[-1]["notice_label"] = label
+                if safety:
+                    steps[-1]["safety_check"] = message
             if catalog:
                 steps[-1]["catalog_reference"] = catalog
         if not any(s["uncertainty"] or s["verified_instruction"] for s in steps):
@@ -171,10 +182,13 @@ def publish(item, source_hash):
         if step["reference_view"]:
             md.append("Partial view. The full action is not visible.")
             y = text(y-5, md[-1], 11, "#795311", "Helvetica-Bold")
-        if step["uncertainty"]:
-            md.append("**Unresolved specification** — " + step["uncertainty"])
-            y = text(y-10, "Unresolved specification", 11, "#9D370E", "Helvetica-Bold")
-            y = text(y-4, step["uncertainty"], 13, "#762B0D")
+        if step.get("notice_label"):
+            label = step["notice_label"]
+            message = step["uncertainty"] or step["safety_check"]
+            md.append(f"**{label}** — {message}")
+            color = "#762B0D" if step["uncertainty"] else "#233640"
+            y = text(y-10, label, 11, color, "Helvetica-Bold")
+            y = text(y-4, message, 13, color)
         if y < 143:
             raise ValueError((item["slug"], n, y))
         md.append(f"[{stamp}]({url})")

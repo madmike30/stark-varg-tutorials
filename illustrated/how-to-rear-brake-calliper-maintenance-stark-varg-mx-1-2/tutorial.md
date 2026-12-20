@@ -46,7 +46,7 @@ The film distinguishes the bracket pins from the guide bores and rubber seals.
 
 The treated parts are the sliding surfaces. The disc and pads must stay clean.
 
-**Unresolved specification** — The lubricant has not been matched to both the guide pins and rubber seals.
+**Missing specification** — The lubricant has not been matched to both the guide pins and rubber seals.
 
 [Stark video  02:54](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=174s)
 
@@ -64,7 +64,7 @@ The bracket slides along the guides. Binding here affects caliper movement.
 
 The caliper returns to the swingarm and the pads sit beneath their retainers.
 
-**Unresolved specification** — The film does not establish the full pad retention sequence or final clip engagement.
+**Safety stop** — The film does not establish the full pad retention sequence or final clip engagement.
 
 [Stark video  04:35](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=275s)
 

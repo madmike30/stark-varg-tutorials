@@ -56,7 +56,7 @@ The disc fits between the pads as both mounting holes line up with the fork.
 
 The metal end of the guide captures the hose without crushing it.
 
-**Unresolved specification** — 02.011.01 p.4 and MX 1.2 p.62 disagree on the bracket pair. Verify the fitted bracket and protect the hose from crushing.
+**Source conflict** — 02.011.01 p.4 and MX 1.2 p.62 disagree on the bracket pair. Verify the fitted bracket and protect the hose from crushing.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=248s)
 
@@ -66,7 +66,7 @@ The metal end of the guide captures the hose without crushing it.
 
 The hose returns to the guides as the lower tabs meet the fender slots.
 
-**Unresolved specification** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision. Check brake application and release before riding.
+**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision. Check brake application and release before riding.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=288s)
 

@@ -31,7 +31,17 @@ class IllustratedTests(unittest.TestCase):
                     self.assertEqual(len(page.images), 1)
                     text = " ".join(page.extract_text().split())
                     self.assertIn("UNVERIFIED VISUAL GUIDE", text)
-                    self.assertEqual("Unresolved specification" in text, bool(step["uncertainty"]))
+                    label = step.get("notice_label")
+                    check = step.get("safety_check")
+                    self.assertEqual(bool(check), label == "Safety check")
+                    self.assertEqual(bool(step["uncertainty"]), label in {
+                        "Safety stop", "Source conflict", "Missing specification"
+                    })
+                    if label:
+                        message = step["uncertainty"] or check
+                        self.assertIn(label, text)
+                        self.assertIn(message, text)
+                        self.assertIn(f"**{label}** — {message}", md)
                     self.assertEqual("Check fitted version" in text, n == 0 or step["body"].startswith("Check fitted version · "))
                     if n == 0:
                         self.assertIn(fit, text)
@@ -48,8 +58,6 @@ class IllustratedTests(unittest.TestCase):
                     if verified:
                         self.assertIn("Verified instruction · " + verified, md)
                         self.assertIn(verified, text)
-                    if step["uncertainty"]:
-                        self.assertIn("**Unresolved specification** — " + step["uncertainty"], md)
                     self.assertEqual("Partial view." in text, step["reference_view"])
                     for key in ("title", "body", "uncertainty"):
                         self.assertIn(" ".join(step[key].split()), text)
@@ -62,6 +70,8 @@ class IllustratedTests(unittest.TestCase):
 
         stages = load("scripts/illustrated.json")
         manual = load("scripts/manual_instructions.json")
+        self.assertEqual(len(manual["rk-520mxu"]["targets"]), 5)
+        self.assertIn("UCT2100(50)", manual["rk-520mxu"]["text"])
         assigned = {key: [] for key in manual}
         for slug, steps in stages.items():
             frames = load(f"reviews/{slug}/manifest.json")["frames"]

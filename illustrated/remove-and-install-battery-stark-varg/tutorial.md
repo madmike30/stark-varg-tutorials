@@ -16,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The front, rear center and side fixings hold the assembly over the battery.
 
-**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  00:30  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=30s)
 
@@ -40,7 +40,7 @@ Check fitted version · Identify both battery shafts and front mounting bolts se
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before release. Verify independent support and how the upper retention clears before lifting.
+**Safety stop** — Stop before release. Verify independent support and how the upper retention clears before lifting.
 
 [Stark video  02:06  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
 
@@ -84,7 +84,7 @@ Partial view. The full action is not visible.
 
 The panel returns over the mounts.
 
-**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
+**Source conflict** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  03:34  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
 

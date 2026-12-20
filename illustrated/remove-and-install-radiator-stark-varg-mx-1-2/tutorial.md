@@ -100,7 +100,7 @@ Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outle
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
+**Safety stop** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  12:37](https://www.youtube.com/watch?v=NoN5L__G2m8&t=757s)
 

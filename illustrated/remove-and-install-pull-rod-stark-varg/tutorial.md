@@ -32,7 +32,7 @@ The joining link is separated so the chain can clear the linkage. Identify the c
 
 The front slider moves clear of the pull rod. Keep both linkage pivots supported before releasing retention.
 
-**Unresolved specification** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
+**Safety stop** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
 
 [Stark video  01:16  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=76s)
 
@@ -66,13 +66,13 @@ Check fitted version · Confirm the slider on the underside of the swingarm. Sto
 
 ![Joining link inspection](assets/screenshots/step_07.jpg)
 
-Check fitted version · Match the chain marking, link type and tool. After the chain is routed and the plate pressed on, the recording shows pin forming.
+Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
 
-**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+**Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
+**Safety check** — Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.
 
 [Stark video  02:30  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=150s)
 

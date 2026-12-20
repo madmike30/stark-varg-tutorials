@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 With the handguard and dock surround clear, the mask stays tethered by its wiring.
 
-**Unresolved specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
+**Missing specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  01:10](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=70s)
 
@@ -50,7 +50,7 @@ The lead meets the socket group under the bar. Rear switch SEX1-BR-RWH-80 fits t
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The socket and pin assignment are unverified.
+**Missing specification** — The socket and pin assignment are unverified.
 
 [Stark video  02:57](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=177s)
 
@@ -70,7 +70,7 @@ Check fitted version · Stop for an unknown or replacement clamp, including SMX1
 
 The lead lies beneath the lever pivot at the switch mount.
 
-**Unresolved specification** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
+**Missing specification** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
 
 [Stark video  03:18](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=198s)
 

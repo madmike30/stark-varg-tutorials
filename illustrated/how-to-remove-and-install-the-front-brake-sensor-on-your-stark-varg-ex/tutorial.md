@@ -30,7 +30,7 @@ The guard moves clear of the brake lever and exposes the control area.
 
 A plug separates from the connector group below the bar. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.
 
-**Unresolved specification** — The socket identity and pin assignment are unclear.
+**Missing specification** — The socket identity and pin assignment are unclear.
 
 [Stark video  01:05](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=65s)
 
@@ -42,7 +42,7 @@ The camera looks toward the switch beside the lever housing. The EX front switch
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The fixing is partly hidden. The SM screw listing does not verify EX hardware.
+**Missing specification** — The fixing is partly hidden. The SM screw listing does not verify EX hardware.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=108s)
 
@@ -70,7 +70,7 @@ Check fitted version · Match the lower guard mount before refit. Stop if the br
 
 The shell returns to the front bracket with its upper fixing behind the light.
 
-**Unresolved specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
+**Missing specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=288s)
 

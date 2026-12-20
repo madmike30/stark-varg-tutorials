@@ -22,7 +22,7 @@ The side, center and front fixings hold the outer assembly above the rear fender
 
 With the fender clear, the film removes the shock before the foot peg is released.
 
-**Unresolved specification** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
+**Safety stop** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=169s)
 
@@ -44,7 +44,7 @@ Partial view. The full action is not visible.
 
 The right plate separates after the outer and inner case fasteners are released.
 
-**Unresolved specification** — Stop before plate release. Verify independent frame and swingarm support with the structural plate absent.
+**Safety stop** — Stop before plate release. Verify independent frame and swingarm support with the structural plate absent.
 
 [Stark video  04:50](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=290s)
 
@@ -54,7 +54,7 @@ The right plate separates after the outer and inner case fasteners are released.
 
 The right plate aligns against the case after the insert is prepared.
 
-**Unresolved specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
+**Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
 [Stark video  05:08](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=308s)
 
@@ -64,7 +64,7 @@ The right plate aligns against the case after the insert is prepared.
 
 The inner case bolt is distinct from the lower beam joint.
 
-**Unresolved specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
 
 [Stark video  05:31](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=331s)
 
@@ -84,7 +84,7 @@ Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardw
 
 The outer case fastener sits apart from the inner bolt and lower beam.
 
-**Unresolved specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
 
 [Stark video  07:04](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=424s)
 

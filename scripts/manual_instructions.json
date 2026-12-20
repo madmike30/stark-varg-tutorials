@@ -351,7 +351,7 @@
     ]
   },
   "fan-catalog": {
-    "text": "Fan holder sides: four STD-SC-0020 at 3 Nm each. Lower fan mount: one I14580-060008-08 at 5 Nm. Neither entry covers the cable holder.",
+    "text": "Fan sides: four STD-SC-0020 at 3 Nm each. Lower fan: I14580-060008-08 at 5 Nm. Separate subframe holder STD-SC-0004: catalog 3 Nm vs film 5 Nm. Do not select by appearance.",
     "targets": [
       [
         "remove-and-install-subframe-stark-varg-mx-1-2",
@@ -396,5 +396,30 @@
       ]
     ],
     "source": "catalog"
+  },
+  "rk-520mxu": {
+    "text": "RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.",
+    "targets": [
+      [
+        "remove-and-install-pull-rod-stark-varg",
+        17
+      ],
+      [
+        "remove-and-install-rocker-arm-stark-varg",
+        51
+      ],
+      [
+        "remove-and-install-swingarm-stark-future",
+        16
+      ],
+      [
+        "remove-and-install-swingarm-stark-varg-mx-1-2",
+        55
+      ],
+      [
+        "remove-and-installing-chain",
+        7
+      ]
+    ]
   }
 }

@@ -30,7 +30,7 @@ The right motor cover and gasket separate from the case. Note the different fast
 
 The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.
 
-**Unresolved specification** — The fixture engagement and release order are not established for the fitted shaft.
+**Missing specification** — The fixture engagement and release order are not established for the fitted shaft.
 
 [Stark video  03:24](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=204s)
 
@@ -60,7 +60,7 @@ The housing is clean and the bearing faces are visible. The film then shows the 
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Bearing orientation, support and installation depth are not sufficiently documented.
+**Missing specification** — Bearing orientation, support and installation depth are not sufficiently documented.
 
 [Stark video  07:44](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=464s)
 
@@ -72,7 +72,7 @@ The film shows thermal preparation before the shaft assembly returns to the hous
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — No verified temperature limit or heating method is available here. Do not infer one from the footage.
+**Safety stop** — No verified temperature limit or heating method is available here. Do not infer one from the footage.
 
 [Stark video  09:02](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=542s)
 
@@ -80,11 +80,11 @@ Partial view. The full action is not visible.
 
 ![Compare shaft retention](assets/screenshots/step_08.jpg)
 
-Check fitted version · Verify the exact shaft revision and kit before deciding which retainer applies.
+Check fitted version · Omit ring SMX1-PT-GB-06 only when the exact welded shaft kit instructions confirm its omission.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — An absent ring does not prove a welded shaft or establish nut retention. Confirm kit instructions.
+**Missing specification** — An absent ring does not prove a welded shaft or establish nut retention. Confirm kit instructions.
 
 [Stark video  11:30](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=690s)
 
@@ -96,7 +96,7 @@ The shaft seal, O-ring and spacer precede the sprocket and washer in the film.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit.
+**Missing specification** — Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit.
 
 [Stark video  13:03](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=783s)
 

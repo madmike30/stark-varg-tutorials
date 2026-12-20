@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer spoiler covers the battery and wiring access area. Protective covers do not prove electrical isolation.
 
-**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  01:20](https://www.youtube.com/watch?v=SW23dNSCWpA&t=80s)
 
@@ -34,7 +34,7 @@ The inverter CAN branch is distinct from the battery branch.
 
 **Verified instruction · Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter.**
 
-**Unresolved specification** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
+**Safety stop** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
 
 [Stark video  03:03](https://www.youtube.com/watch?v=SW23dNSCWpA&t=183s)
 
@@ -52,7 +52,7 @@ The loom runs forward through the frame and front holders. A brake hose may shar
 
 Check fitted version · Match the loom label, connector layout and charging module. Stop if the match is uncertain. Do not infer compatibility from model tags alone.
 
-**Verified instruction · The MX 1.2 diagram lists SEX1-WH-81. The SMX1-WH-80 listing also mentions MX 1.2. Verify the exact replacement before routing.**
+**Verified instruction · Start with SEX1-WH-81 in the MX 1.2 diagram. SMX1-WH-80 also mentions MX 1.2, which does not prove interchangeability.**
 
 [Stark video  05:14](https://www.youtube.com/watch?v=SW23dNSCWpA&t=314s)
 
@@ -62,9 +62,9 @@ Check fitted version · Match the loom label, connector layout and charging modu
 
 Check fitted version · Keep the loom in its channels and clear of mounting faces. Match the holder to the rail.
 
-**Verified instruction · MX 1.2 diagram: SMX1-WH-F-02 on the subframe, SMX1-WH-F-03 on the upper frame and SMX1-WH-F-04 at the Gen 2 inverter.**
+**Verified instruction · MX 1.2: match both SMX1-WH-F-02 holders on the right upper subframe beam. SMX1-WH-F-03 is on the upper frame and SMX1-WH-F-04 at the Gen 2 inverter.**
 
-**Unresolved specification** — Verify clip routing and retention. The main rail conversion bracket in 07.001.08 is a different joint.
+**Missing specification** — Verify clip routing and retention. The main rail conversion bracket in 07.001.08 is a different joint.
 
 [Stark video  06:40](https://www.youtube.com/watch?v=SW23dNSCWpA&t=400s)
 
@@ -76,7 +76,7 @@ The battery CAN latch is a separate check from frame retention.
 
 **Verified instruction · Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter.**
 
-**Unresolved specification** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
+**Safety stop** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
 
 [Stark video  08:40](https://www.youtube.com/watch?v=SW23dNSCWpA&t=520s)
 
@@ -88,7 +88,7 @@ The red plastic corners close over the wiring. Keep the loom clear.
 
 **Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
-**Unresolved specification** — Electrical handover is unverified. Do not energize from this film.
+**Safety stop** — Electrical handover is unverified. Do not energize from this film.
 
 [Stark video  11:18](https://www.youtube.com/watch?v=SW23dNSCWpA&t=678s)
 

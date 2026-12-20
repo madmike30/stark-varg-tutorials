@@ -72,7 +72,7 @@ Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outle
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
+**Safety stop** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  05:05](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=305s)
 
@@ -92,7 +92,7 @@ Check the cold level, cap and sealing separately from the drain plug. Follow the
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm the Gen 2 cap procedure before closure. Never open a hot or pressurized system.
+**Safety stop** — Confirm the Gen 2 cap procedure before closure. Never open a hot or pressurized system.
 
 [Stark video  05:24](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=324s)
 

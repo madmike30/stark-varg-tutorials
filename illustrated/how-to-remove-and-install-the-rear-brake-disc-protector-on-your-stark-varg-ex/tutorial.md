@@ -38,7 +38,7 @@ The original carrier separates from the brake assembly. The protector replaces t
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.
+**Safety stop** — The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.
 
 [Stark video  02:12](https://www.youtube.com/watch?v=SSy8KthLilc&t=132s)
 
@@ -50,7 +50,7 @@ The film shows hardware moving to the replacement carrier and compound at the as
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Pin retention and compound selection are unverified. Disc bolt specifications do not apply.
+**Missing specification** — Pin retention and compound selection are unverified. Disc bolt specifications do not apply.
 
 [Stark video  02:56](https://www.youtube.com/watch?v=SSy8KthLilc&t=176s)
 

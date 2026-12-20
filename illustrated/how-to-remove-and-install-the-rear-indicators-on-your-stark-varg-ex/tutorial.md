@@ -4,7 +4,7 @@ Unverified guide. Use for visual reference only. Follow the matching Stark servi
 
 The SM screw listing cannot establish EX indicator torque. Match the market-specific stalks.
 
-Check fitted version · Match the indicator stalks to the market. EU and US/Canada equipment differ.
+Check fitted version · Match rear indicator set SEX1-RE-L-87 (EU) or SEX1-RE-L-88 (US). Verify other markets separately.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -56,13 +56,13 @@ Partial view. The full action is not visible.
 
 ![Bushing](assets/screenshots/step_06.jpg)
 
-Check fitted version · Identify the market-specific rear indicator set. Keep bushings, light screws and stalk fasteners separate.
+Check fitted version · Match EU SEX1-RE-L-87 or US SEX1-RE-L-88. Keep bushings, light screws and stalk fasteners separate.
 
 **Verified instruction · The Stark parts catalog lists two STD-BU-0026 bushings for the EX rear indicators. The mounting screw is separate.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The SM-only BN20146-040006-28 and light screws STD-SC-0041 and STD-SC-0042 do not identify the EX indicator screw or setting.
+**Missing specification** — The SM-only BN20146-040006-28 and light screws STD-SC-0041 and STD-SC-0042 do not identify the EX indicator screw or setting.
 
 [Stark video  07:25](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=445s)
 

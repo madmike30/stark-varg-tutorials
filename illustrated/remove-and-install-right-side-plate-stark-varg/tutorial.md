@@ -26,7 +26,7 @@ Partial view. The full action is not visible.
 
 The lower bolt sits apart from the two higher fasteners. The plate carries structural loads.
 
-**Unresolved specification** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
+**Safety stop** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
 
 [Stark video  01:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=103s)
 
@@ -44,7 +44,7 @@ The plate comes free after the upper pair is released. Keep track of each mounti
 
 The replacement aligns against the mounting faces before the top bolt is secured.
 
-**Unresolved specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
+**Missing specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=136s)
 
@@ -54,7 +54,7 @@ The replacement aligns against the mounting faces before the top bolt is secured
 
 The film shows a distinct middle fixing between the upper mount and beam.
 
-**Unresolved specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
+**Missing specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
 
 [Stark video  02:38  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=158s)
 

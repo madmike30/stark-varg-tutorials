@@ -32,7 +32,7 @@ The front wheel comes out before the fork legs move down through the clamps. The
 
 The upper lock nut, lower clamp and top cap appear in the access sequence.
 
-**Unresolved specification** — The steering stem requires independent support. The film does not establish the load path.
+**Safety stop** — The steering stem requires independent support. The film does not establish the load path.
 
 [Stark video  02:46  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=166s)
 
@@ -40,9 +40,9 @@ The upper lock nut, lower clamp and top cap appear in the access sequence.
 
 ![Bearing and seal](assets/screenshots/step_04.jpg)
 
-The bearing and seal are shown separately. The lower bearing seat appears in the next view. Stark specifies upper and lower bearings as a pair. This film covers only the upper bearing.
+Check fitted version · Renew upper STD-SR-0009 and lower STD-SR-0007 seals at steering service. Stark specifies paired bearings. Only the upper bearing is shown.
 
-**Unresolved specification** — The film does not establish the correct seal orientation.
+**Safety stop** — Stop until seal orientation and bearing seating are confirmed.
 
 [Stark video  03:02  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=182s)
 
@@ -52,7 +52,7 @@ The bearing and seal are shown separately. The lower bearing seat appears in the
 
 Check fitted version · Identify the cap bolt SMX1-SF-TC-08 separately from the steering adjustment and clamp bolts.
 
-**Unresolved specification** — Cap torque cannot set bearing preload. Stop for play or binding. MX p.93 directs steering play to service support.
+**Safety stop** — Cap torque cannot set bearing preload. Stop for play or binding. MX p.93 directs steering play to service support.
 
 [Stark video  03:42  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=222s)
 

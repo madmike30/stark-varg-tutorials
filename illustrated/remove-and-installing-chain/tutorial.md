@@ -66,13 +66,13 @@ Partial view. The full action is not visible.
 
 ![Check both pin heads](assets/screenshots/step_07.jpg)
 
-Check fitted version · Match the chain marking, link type and tool. A riveting tool forms the two heads. Each finished pin needs a separate measurement and the link must articulate freely.
+Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
 
-**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+**Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
+**Safety check** — Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.
 
 [Stark video  01:02  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=62s)
 

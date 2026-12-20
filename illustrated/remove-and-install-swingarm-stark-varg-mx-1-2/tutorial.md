@@ -24,7 +24,7 @@ Check fitted version · Match the stock MX 1.2 center bolt before refit. The fil
 
 The rear wheel and shock come out before the spindle covers and rear caliper are removed.
 
-**Unresolved specification** — Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel.
+**Safety stop** — Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=257s)
 
@@ -44,7 +44,7 @@ The shaft clamp and cap are released before the main shaft is withdrawn and the 
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
+**Safety stop** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  06:38](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=398s)
 
@@ -66,7 +66,7 @@ Check fitted version · Identify the original reverse lock nut before refit. The
 
 **Verified instruction · Stock MX 1.2 rocker reverse lock nut only, 20 Nm (MX 1.2 p.63). Excludes inserts and shaft lids.**
 
-**Unresolved specification** — The exact insert and thread treatment remain unverified.
+**Missing specification** — The exact insert and thread treatment remain unverified.
 
 [Stark video  09:31](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=571s)
 
@@ -96,11 +96,11 @@ Partial view. The full action is not visible.
 
 ![Chain closure](assets/screenshots/step_09.jpg)
 
-Check fitted version · Match the chain marking, link type and tool. After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.
+Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.
 
-**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+**Verified instruction · RK Europe UCT2100(50) chart only: 5.45-5.55 mm per formed head on a matching RK 520MXU rivet link. Never rivet a clip link.**
 
-**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
+**Safety check** — Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.
 
 [Stark video  17:57](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=1077s)
 

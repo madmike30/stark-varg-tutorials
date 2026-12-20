@@ -48,7 +48,7 @@ Check fitted version · Confirm the cylinder-to-bracket pair, not the bracket-to
 
 **Verified instruction · 02.027.01 p.4. Once thread preparation is confirmed, tighten both cylinder mounting bolts to 10 Nm each. The pedal link bolt is also 10 Nm. Excludes the hose union.**
 
-**Unresolved specification** — Verify thread preparation before tightening. The service procedure does not identify the compound shown in the film.
+**Safety check** — Stop until thread preparation is confirmed. The film shows compound but the service sheet specifies no grade. Do not guess.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 
@@ -68,7 +68,7 @@ The hose eye sits beside the right plate at the foot brake cylinder.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection.
+**Missing specification** — The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection.
 
 [Stark video  05:55](https://www.youtube.com/watch?v=_zuf6jAthuo&t=355s)
 
@@ -88,7 +88,7 @@ The bleeder and its protective cap are separate parts.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Shared rear hardware does not establish a foot brake bleed method or closure setting. Check fluid level and pedal response before use.
+**Safety stop** — Shared rear hardware does not establish a foot brake bleed method or closure setting. Check fluid level and pedal response before use.
 
 [Stark video  08:44](https://www.youtube.com/watch?v=_zuf6jAthuo&t=524s)
 

@@ -32,7 +32,7 @@ The radiator bushings, fan bracket and cable holder are separate parts.
 
 The upper and lower shock mounts connect the suspension to the assembly.
 
-**Unresolved specification** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
+**Safety stop** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
 
 [Stark video  04:33](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=273s)
 
@@ -74,11 +74,11 @@ Partial view. The full action is not visible.
 
 Check fitted version · Match each fixing separately. The hose and shock hide the cable holder screw. Stop if the mounting point is unclear.
 
-**Stark parts catalog only · Fan holder sides: four STD-SC-0020 at 3 Nm each. Lower fan mount: one I14580-060008-08 at 5 Nm. Neither entry covers the cable holder.**
+**Stark parts catalog only · Fan sides: four STD-SC-0020 at 3 Nm each. Lower fan: I14580-060008-08 at 5 Nm. Separate subframe holder STD-SC-0004: catalog 3 Nm vs film 5 Nm. Do not select by appearance.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The cable holder listing differs from the film. Verify the fitted holder and screw. Do not use fan settings.
+**Source conflict** — The subframe holder listing and film disagree. Stop until the screw and joint are confirmed. Exclude the conversion rail bracket.
 
 [Stark video  10:14](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=614s)
 

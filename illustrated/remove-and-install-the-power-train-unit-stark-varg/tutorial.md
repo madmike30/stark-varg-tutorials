@@ -16,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The exposed chassis shows how much equipment surrounds the power unit.
 
-**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Safety stop** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  01:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=66s)
 
@@ -40,7 +40,7 @@ Check fitted version · Identify the powertrain generation and battery mounts. D
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film does not establish safe battery and chassis support points.
+**Safety stop** — The film does not establish safe battery and chassis support points.
 
 [Stark video  04:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=291s)
 
@@ -50,7 +50,7 @@ Partial view. The full action is not visible.
 
 The pivot belongs to the rear suspension assembly, separate from the frame side plate.
 
-**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
+**Safety stop** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  08:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=501s)
 
@@ -58,9 +58,9 @@ The pivot belongs to the rear suspension assembly, separate from the frame side 
 
 ![Frame separation](assets/screenshots/step_05.jpg)
 
-This image alone cannot establish a generation conversion. Confirm the powertrain and harness bracket before continuing.
+Confirm generation and harness bracket. Secure the powertrain independently before separating the frame. Stop if support is uncertain.
 
-**Verified instruction · Both 07.001.01 and 07.001.08 separate the frame from a supported powertrain. Verify the lifting setup before separation.**
+**Verified instruction · Refit only (07.001.01 / 07.001.08 pp.9, 11): secure the frame-to-motor shaft temporarily. Final tightening follows battery refit (step 11 / 13 respectively).**
 
 Partial view. The full action is not visible.
 
@@ -74,6 +74,8 @@ The film does not establish the final load on both shock nuts. Do not infer it f
 
 **Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
+**Source conflict** — Original MX foot brake: 07.001.01 p.10 skips steps 6 and 7 including shock refit after removal. Stop and verify the sequence. Never leave the shock disconnected.
+
 [Stark video  12:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=726s)
 
 ## 7. Connector box
@@ -82,7 +84,7 @@ The film does not establish the final load on both shock nuts. Do not infer it f
 
 The cover appears after the harness and its retaining brackets.
 
-**Unresolved specification** — The cover fixing and electrical handover require separate verification.
+**Safety stop** — The cover fixing and electrical handover require separate verification.
 
 [Stark video  15:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=921s)
 
@@ -94,7 +96,7 @@ Coolant work follows the pump housing and flange views.
 
 **Verified instruction · 10.003.05 applies to the original four-screw MX pump only. An integrated return tank requires the matching cooling procedure.**
 
-**Unresolved specification** — Confirm the fitted cooling generation and safe electrical handover before any powered purge.
+**Safety stop** — Confirm the fitted cooling generation and safe electrical handover before any powered purge.
 
 [Stark video  16:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=996s)
 

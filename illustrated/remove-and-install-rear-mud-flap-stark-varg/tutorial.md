@@ -40,7 +40,7 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 Each side has a screw aligning the flap with the fender.
 
-**Unresolved specification** — 01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate.
+**Source conflict** — 01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate.
 
 [Stark video  00:38  /  Cropped frame](https://www.youtube.com/watch?v=9CoUnXaVy3Q&t=38s)
 

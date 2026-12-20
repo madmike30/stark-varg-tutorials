@@ -4,7 +4,7 @@ Unverified guide. Use for visual reference only. Follow the matching Stark servi
 
 Kit and standard mounts differ. Check regional equipment, front fixings and harness routing.
 
-Check fitted version · Identify the regional carrier and lighting loom. The EU bracket has a slider and the US/Canada bracket is one piece.
+Check fitted version · Match carrier SEX1-P-RF-05 and the regional bracket: SEX1-P-RF-06 (EU) or SEX1-P-RF-07 (US). Verify other markets separately.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -84,7 +84,7 @@ Check fitted version · Match the regional kit. Separate the four under-fender b
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm the retained front pair before tightening. Neither catalog entry applies to it.
+**Missing specification** — Stop until the front pair is identified. BN20146-060020-28 and I14580-060020-08 are different screws despite equal length.
 
 [Stark video  06:27](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=387s)
 

@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer panels and carbon cover conceal the rear hose route.
 
-**Unresolved specification** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
+**Source conflict** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision.
 
 [Stark video  01:59](https://www.youtube.com/watch?v=KCcWJrdij60&t=119s)
 
@@ -72,7 +72,7 @@ Check fitted version · Identify Brembo or Formula before opening the joint. Nev
 
 **Stark parts catalog only · Brembo SMX1-BR-FW-06, 25 Nm with two SMX1-BR-FW-05 washers. Matching hand master or front caliper only. Excludes foot and rear caliper joints.**
 
-**Unresolved specification** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
+**Safety stop** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
 
 [Stark video  08:54](https://www.youtube.com/watch?v=KCcWJrdij60&t=534s)
 
@@ -84,7 +84,7 @@ The rear hand lever operates the circuit shown at the rear caliper.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — A shared bleeder does not establish the hand brake bleed method or closure setting. Check fluid level and lever response before use.
+**Safety stop** — A shared bleeder does not establish the hand brake bleed method or closure setting. Check fluid level and lever response before use.
 
 [Stark video  10:56](https://www.youtube.com/watch?v=KCcWJrdij60&t=656s)
 

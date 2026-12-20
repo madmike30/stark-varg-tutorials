@@ -36,7 +36,7 @@
       12,
       "Leak inspection",
       "The pump area is checked for escaping coolant before the panels return.",
-      "The film does not establish a safe powered leak test. Do not energize the bike based on this footage.",
+      "Safety stop · The film does not establish a safe powered leak test. Do not energize the bike based on this footage.",
       "10.003.05 pp.4-5 requires circulation, coolant level, closure and leak checks on the original MX system."
     ],
     [
@@ -90,7 +90,7 @@
       8,
       "Recognize the circulation stage",
       "Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outlet and radiator return connection. Check for conversions.",
-      "Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
+      "Safety stop · Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
       "10.002.04 p.4 identifies the drain plug. Its setting does not apply to the radiator cap. The linked four-screw purge procedure is for original MX."
     ],
     [
@@ -103,7 +103,7 @@
       10,
       "Identify the cap and closeout",
       "Check the cold level, cap and sealing separately from the drain plug. Follow the written skid plate sequence.",
-      "Confirm the Gen 2 cap procedure before closure. Never open a hot or pressurized system."
+      "Safety stop · Confirm the Gen 2 cap procedure before closure. Never open a hot or pressurized system."
     ]
   ],
   "how-to-rear-brake-calliper-maintenance-stark-varg-mx-1-2": [
@@ -135,7 +135,7 @@
       7,
       "Guide lubrication",
       "The treated parts are the sliding surfaces. The disc and pads must stay clean.",
-      "The lubricant has not been matched to both the guide pins and rubber seals."
+      "Missing specification · The lubricant has not been matched to both the guide pins and rubber seals."
     ],
     [
       8,
@@ -147,7 +147,7 @@
       10,
       "Pad installation",
       "The caliper returns to the swingarm and the pads sit beneath their retainers.",
-      "The film does not establish the full pad retention sequence or final clip engagement."
+      "Safety stop · The film does not establish the full pad retention sequence or final clip engagement."
     ],
     [
       13,
@@ -179,13 +179,13 @@
       12,
       "Replacement fitting",
       "Check fitted version · Confirm EX foot switch SEX1-BR-RWF-80 integrated in the banjo. Keep hand brake fittings separate.",
-      "Verify the switch fitting and complete seal stack before installation."
+      "Safety stop · Stop until the switch fitting and seal stack are confirmed. The EX hose diagram places both SMX1-BR-FW-05 washers at the caliper, not the switch."
     ],
     [
       13,
       "Union fastening",
       "The wrench engages the wired fitting on the cylinder.",
-      "The setting is hidden. Hand brake specifications cannot establish this joint."
+      "Missing specification · The setting is hidden. Hand brake specifications cannot establish this joint."
     ],
     [
       15,
@@ -196,8 +196,8 @@
     [
       18,
       "Panel return",
-      "The bodywork covers the wiring route again.",
-      "The bleed procedure is missing. Verify braking and brake light response before use."
+      "The bodywork covers the wiring route again. Safety check · After correct bleeding, verify brake and brake light operation before use.",
+      "Safety stop · Bleeding procedure missing. Do not ride until the circuit has been properly bled and tested."
     ]
   ],
   "how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex": [
@@ -217,13 +217,13 @@
       5,
       "Switch connector",
       "A plug separates from the connector group below the bar. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.",
-      "The socket identity and pin assignment are unclear."
+      "Missing specification · The socket identity and pin assignment are unclear."
     ],
     [
       8,
       "Lever mounting point",
       "The camera looks toward the switch beside the lever housing. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.",
-      "The fixing is partly hidden. The SM screw listing does not verify EX hardware."
+      "Missing specification · The fixing is partly hidden. The SM screw listing does not verify EX hardware."
     ],
     [
       12,
@@ -242,7 +242,7 @@
       17,
       "Headlamp alignment",
       "The shell returns to the front bracket with its upper fixing behind the light.",
-      "The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly."
+      "Missing specification · The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly."
     ]
   ],
   "how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex": [
@@ -250,7 +250,7 @@
       6,
       "Light mask access",
       "With the handguard and dock surround clear, the mask stays tethered by its wiring.",
-      "The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly."
+      "Missing specification · The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly."
     ],
     [
       8,
@@ -274,7 +274,7 @@
       15,
       "Plug position",
       "The lead meets the socket group under the bar. Rear switch SEX1-BR-RWH-80 fits the EX and SM Brembo hand cylinder. It excludes both MX generations.",
-      "The socket and pin assignment are unverified."
+      "Missing specification · The socket and pin assignment are unverified."
     ],
     [
       17,
@@ -287,7 +287,7 @@
       18,
       "Sensor retention",
       "The lead lies beneath the lever pivot at the switch mount.",
-      "Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment."
+      "Missing specification · Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment."
     ],
     [
       23,
@@ -349,7 +349,7 @@
       10,
       "Kit hardware",
       "Check fitted version · Match the regional kit. Separate the four under-fender bolts from the rear tip and retained front pair.",
-      "Confirm the retained front pair before tightening. Neither catalog entry applies to it.",
+      "Missing specification · Stop until the front pair is identified. BN20146-060020-28 and I14580-060020-08 are different screws despite equal length.",
       "manual:ex-carrier-catalog"
     ],
     [
@@ -377,14 +377,14 @@
       5,
       "Carrier separation",
       "The original carrier separates from the brake assembly. The protector replaces that carrier.",
-      "The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.",
+      "Safety stop · The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.",
       "02.024.01 p.4 fits the assembled caliper before the rear wheel. That procedure does not cover transfer to the guard carrier."
     ],
     [
       7,
       "Transferred hardware",
       "The film shows hardware moving to the replacement carrier and compound at the assembly.",
-      "Pin retention and compound selection are unverified. Disc bolt specifications do not apply."
+      "Missing specification · Pin retention and compound selection are unverified. Disc bolt specifications do not apply."
     ],
     [
       9,
@@ -433,8 +433,8 @@
     [
       6,
       "Bushing",
-      "Check fitted version · Identify the market-specific rear indicator set. Keep bushings, light screws and stalk fasteners separate.",
-      "The SM-only BN20146-040006-28 and light screws STD-SC-0041 and STD-SC-0042 do not identify the EX indicator screw or setting.",
+      "Check fitted version · Match EU SEX1-RE-L-87 or US SEX1-RE-L-88. Keep bushings, light screws and stalk fasteners separate.",
+      "Missing specification · The SM-only BN20146-040006-28 and light screws STD-SC-0041 and STD-SC-0042 do not identify the EX indicator screw or setting.",
       "The Stark parts catalog lists two STD-BU-0026 bushings for the EX rear indicators. The mounting screw is separate."
     ],
     [
@@ -468,7 +468,7 @@
       5,
       "Barrel housing",
       "Check fitted version · Identify EX steering lock barrel SEX1-F-SL-01. The steering stop screw and nut are separate.",
-      "Confirm lock retention, anti-rotation and full release. Never use steering stop hardware as a barrel specification."
+      "Safety stop · Confirm lock retention, anti-rotation and full release. Never use steering stop hardware as a barrel specification."
     ],
     [
       6,
@@ -480,7 +480,7 @@
       7,
       "Housing fastener",
       "The barrel housing has a separate fixing from the cover.",
-      "The housing fastener specification is unverified."
+      "Missing specification · The housing fastener specification is unverified."
     ],
     [
       9,
@@ -494,7 +494,7 @@
       4,
       "Bodywork access",
       "The red panel sides, seat base and front fasteners retain the outer assembly.",
-      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Safety stop · The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
     ],
     [
       8,
@@ -512,7 +512,7 @@
       14,
       "Side screws",
       "Check fitted version · Confirm the VCU carrier and side pair. The center screw is a separate joint.",
-      "MX 1.2 p.64 and 04.025.01 p.6 conflict on the side pair. Confirm the carrier revision before tightening.",
+      "Source conflict · MX 1.2 p.64 and 04.025.01 p.6 conflict on the side pair. Confirm the carrier revision before tightening.",
       "manual:mx12-vcu-center"
     ],
     [
@@ -525,13 +525,13 @@
       21,
       "Carbon assembly",
       "The upper bolts and lower mounts are distinct.",
-      "The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
+      "Source conflict · The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
     ],
     [
       25,
       "Outer panel closure",
       "The red plastic corners close over the wiring. Keep the loom clear.",
-      "Electrical handover is unverified. Do not energize from this film.",
+      "Safety stop · Electrical handover is unverified. Do not energize from this film.",
       "manual:panel"
     ]
   ],
@@ -567,7 +567,7 @@
       7,
       "Outer panels",
       "The front, rear center and side fixings hold the assembly over the battery.",
-      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Safety stop · The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
     ],
     [
       14,
@@ -579,7 +579,7 @@
       22,
       "Battery shafts",
       "Check fitted version · Identify both battery shafts and front mounting bolts separately. Qualified service only.",
-      "Stop before release. Verify independent support and how the upper retention clears before lifting.",
+      "Safety stop · Stop before release. Verify independent support and how the upper retention clears before lifting.",
       "07.005.01 pp.4-5 names only the lower shaft withdrawal. Page 7 shows both shafts on refit. Never force the lift."
     ],
     [
@@ -606,7 +606,7 @@
       40,
       "Carbon panel refit",
       "The panel returns over the mounts.",
-      "The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
+      "Source conflict · The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
     ],
     [
       47,
@@ -657,7 +657,7 @@
       7,
       "Frame fixing",
       "The carbon panel attaches to the frame beneath the outer unit.",
-      "The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
+      "Source conflict · The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
     ],
     [
       8,
@@ -672,14 +672,14 @@
       8,
       "Port access",
       "The outer assembly lifts off to expose a separate charging port. Protective covers do not prove electrical isolation.",
-      "Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.",
+      "Safety stop · Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.",
       "Use 04.001.01 pp.3-5 for the original separate MX port. The integrated port has a different harness."
     ],
     [
       10,
       "Protected connections",
       "The video distinguishes the power connection from the CAN connection.",
-      "Qualified service only. Verify isolation and handover independently. Never energize from the film.",
+      "Safety stop · Qualified service only. Verify isolation and handover independently. Never energize from the film.",
       "Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter."
     ],
     [
@@ -698,7 +698,7 @@
       25,
       "Connector handover",
       "The covers and connectors appear again during reassembly.",
-      "Qualified service only. Verify isolation and handover independently. Never energize from the film.",
+      "Safety stop · Qualified service only. Verify isolation and handover independently. Never energize from the film.",
       "Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter."
     ],
     [
@@ -744,7 +744,7 @@
       7,
       "Clamp revision",
       "The switch has a separate clamp bolt.",
-      "Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening."
+      "Source conflict · Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening."
     ],
     [
       8,
@@ -756,7 +756,7 @@
       9,
       "Lid closure",
       "The connectors sit in slots under the clipped lid.",
-      "06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
+      "Source conflict · 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
     ],
     [
       10,
@@ -783,7 +783,7 @@
       11,
       "Identify the drive end",
       "The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.",
-      "The fixture engagement and release order are not established for the fitted shaft."
+      "Missing specification · The fixture engagement and release order are not established for the fitted shaft."
     ],
     [
       16,
@@ -801,25 +801,25 @@
       24,
       "Check bearing orientation",
       "The housing is clean and the bearing faces are visible. The film then shows the ball bearings and spacer.",
-      "Bearing orientation, support and installation depth are not sufficiently documented."
+      "Missing specification · Bearing orientation, support and installation depth are not sufficiently documented."
     ],
     [
       28,
       "Stop at the housing preparation",
       "The film shows thermal preparation before the shaft assembly returns to the housing.",
-      "No verified temperature limit or heating method is available here. Do not infer one from the footage."
+      "Safety stop · No verified temperature limit or heating method is available here. Do not infer one from the footage."
     ],
     [
       33,
       "Compare shaft retention",
-      "Check fitted version · Verify the exact shaft revision and kit before deciding which retainer applies.",
-      "An absent ring does not prove a welded shaft or establish nut retention. Confirm kit instructions."
+      "Check fitted version · Omit ring SMX1-PT-GB-06 only when the exact welded shaft kit instructions confirm its omission.",
+      "Missing specification · An absent ring does not prove a welded shaft or establish nut retention. Confirm kit instructions."
     ],
     [
       37,
       "Inspect the seal and drive end",
       "The shaft seal, O-ring and spacer precede the sprocket and washer in the film.",
-      "Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit."
+      "Missing specification · Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit."
     ],
     [
       44,
@@ -881,7 +881,7 @@
       10,
       "Lid closure",
       "The plugs sit in their slots beneath the lid.",
-      "06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
+      "Source conflict · 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
     ],
     [
       12,
@@ -1011,20 +1011,20 @@
       9,
       "Hose reconnection",
       "Check fitted version · Identify Brembo or Formula before opening the joint. Never mix fittings.",
-      "Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
+      "Safety stop · Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
       "manual:brembo-catalog"
     ],
     [
       14,
       "Air removal",
       "The film alternates between the hand lever, caliper bleed point and reservoir.",
-      "02.004.05 describes front bleeding, but its repeat reference omits lever release. Confirm the full procedure and closure before use."
+      "Safety stop · 02.004.05 describes front bleeding, but its repeat reference omits lever release. Confirm the full procedure and closure before use."
     ],
     [
       15,
       "Bleeder closure",
       "The collection hose leaves the bleed screw before the dust cap returns.",
-      "02.004.05 gives no bleeder torque. The lid setting is for the reservoir only. Confirm closure and verify brake operation."
+      "Missing specification · 02.004.05 gives no bleeder torque. The lid setting is for the reservoir only. Confirm closure and verify brake operation."
     ],
     [
       18,
@@ -1069,14 +1069,14 @@
       9,
       "Hose eye",
       "Check fitted version · Identify Brembo or Formula before opening the joint. Never mix fittings.",
-      "Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
+      "Safety stop · Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
       "manual:brembo-catalog"
     ],
     [
       14,
       "Bleed point",
       "The front lever and caliper bleed screw appear in the fluid replacement sequence.",
-      "02.004.05 covers front bleeding but leaves final bleeder torque unspecified. Verify closure and brake function before use."
+      "Missing specification · 02.004.05 covers front bleeding but leaves final bleeder torque unspecified. Verify closure and brake function before use."
     ],
     [
       17,
@@ -1121,13 +1121,13 @@
       10,
       "Hose bracket",
       "The metal end of the guide captures the hose without crushing it.",
-      "02.011.01 p.4 and MX 1.2 p.62 disagree on the bracket pair. Verify the fitted bracket and protect the hose from crushing."
+      "Source conflict · 02.011.01 p.4 and MX 1.2 p.62 disagree on the bracket pair. Verify the fitted bracket and protect the hose from crushing."
     ],
     [
       11,
       "Plate refit",
       "The hose returns to the guides as the lower tabs meet the fender slots.",
-      "01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision. Check brake application and release before riding."
+      "Source conflict · 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision. Check brake application and release before riding."
     ]
   ],
   "remove-and-install-front-number-plate-stark-varg-mx-1-2": [
@@ -1159,15 +1159,15 @@
       5,
       "Top mount",
       "The top hole aligns with the upper triple clamp.",
-      "01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
+      "Source conflict · 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
     ]
   ],
   "remove-and-install-front-sprocket-stark-varg-mx-1-2": [
     [
       1,
       "Identify the guard mounts",
-      "The guard lifts away after the two fasteners are released. Record each bolt’s original hole and length separately.",
-      "The motor cover uses longer lower bolts and shorter upper bolts. Confirm the guard holes and sealing separately."
+      "Check fitted version · Left motor cover: two lower I14580-050016-08 and two upper I14580-050012-08. Record the original guard positions before removal.",
+      "Missing specification · Confirm guard holes and sealing separately. Bolt length alone does not establish washer orientation or thread preparation."
     ],
     [
       3,
@@ -1191,13 +1191,13 @@
       6,
       "Inspect the fixing thread",
       "The filmed bolt receives locking compound before reassembly.",
-      "The grade and thread preparation are not identified. Stop until the exact requirements are known."
+      "Safety stop · The grade and thread preparation are not identified. Stop until the exact requirements are known."
     ],
     [
       7,
       "Review the washer seat",
       "Check fitted version · Identify washer SMX1-PT-GB-10 between the sprocket and its bolt SMX1-PT-GB-09. Keep the seal-side bushing separate.",
-      "The footage does not identify which washer face points toward the sprocket."
+      "Missing specification · The footage does not identify which washer face points toward the sprocket."
     ],
     [
       9,
@@ -1380,7 +1380,7 @@
       10,
       "Switch orientation",
       "The switch buttons face the rider, with the power button inboard of the grip.",
-      "Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening."
+      "Source conflict · Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening."
     ],
     [
       11,
@@ -1438,7 +1438,7 @@
       14,
       "Throttle lead",
       "The lead follows the silicone guide back to the splitter and retaining strap.",
-      "Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint."
+      "Missing specification · Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint."
     ],
     [
       16,
@@ -1450,7 +1450,7 @@
       18,
       "Front assembly",
       "The lower tabs return to the fender with the hose in its guides. Check steering, throttle return and both brakes before use.",
-      "01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
+      "Source conflict · 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
     ]
   ],
   "remove-and-install-left-side-plate-stark-varg": [
@@ -1458,7 +1458,7 @@
       1,
       "Swingarm pivot clamp",
       "The clamp grips the swingarm axle at the left plate. The axle needs support independent of the plate.",
-      "Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
+      "Safety stop · Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
     ],
     [
       3,
@@ -1470,7 +1470,7 @@
       4,
       "Locate the replacement",
       "The replacement sits against the mounting faces with its pivot opening aligned to the supported axle.",
-      "Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
+      "Missing specification · Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
     ],
     [
       5,
@@ -1504,7 +1504,7 @@
       10,
       "Shock and peg access",
       "With the fender clear, the film removes the shock before the foot peg is released.",
-      "Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
+      "Safety stop · Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
     ],
     [
       13,
@@ -1516,19 +1516,19 @@
       16,
       "Plate separation",
       "The shaft clamp and inner fastener are released before the left plate separates.",
-      "Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
+      "Safety stop · Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
     ],
     [
       19,
       "Locate the replacement",
       "The chain slider is positioned before the left plate returns to its mounts.",
-      "Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
+      "Missing specification · Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
     ],
     [
       20,
       "Inner motor fixing",
       "The inner case bolt is distinct from the lower beam joint.",
-      "Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
+      "Missing specification · Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
     ],
     [
       22,
@@ -1587,7 +1587,7 @@
       5,
       "Retaining hardware",
       "The flap has a screw at each side.",
-      "01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate."
+      "Source conflict · 01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate."
     ],
     [
       6,
@@ -1614,7 +1614,7 @@
       8,
       "Pull rod support",
       "The front slider moves clear of the pull rod. Keep both linkage pivots supported before releasing retention.",
-      "Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
+      "Safety stop · Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
     ],
     [
       10,
@@ -1638,9 +1638,9 @@
     [
       17,
       "Joining link inspection",
-      "Check fitted version · Match the chain marking, link type and tool. After the chain is routed and the plate pressed on, the recording shows pin forming.",
-      "Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.",
-      "RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link."
+      "Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.",
+      "Safety check · Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.",
+      "manual:rk-520mxu"
     ],
     [
       20,
@@ -1660,7 +1660,7 @@
       5,
       "Forward pivot",
       "With the shock clear, the shaft leaves the motor case end of the supported rod.",
-      "Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
+      "Safety stop · Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
     ],
     [
       6,
@@ -1672,7 +1672,7 @@
       7,
       "Pivot preparation",
       "The shafts and threaded ends are separate preparation areas.",
-      "Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.",
+      "Missing specification · Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.",
       "The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here."
     ],
     [
@@ -1756,7 +1756,7 @@
       34,
       "Stop at the purge stage",
       "Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outlet and radiator return connection. Check for conversions.",
-      "Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
+      "Safety stop · Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
       "10.002.04 p.4 identifies the drain plug. Its setting does not apply to the radiator cap. The linked four-screw purge procedure is for original MX."
     ]
   ],
@@ -1789,7 +1789,7 @@
       7,
       "Mount preparation",
       "Check fitted version · Confirm the cylinder-to-bracket pair, not the bracket-to-plate screws. The film shows compound on the mounting threads before the cylinder returns to the bracket.",
-      "Verify thread preparation before tightening. The service procedure does not identify the compound shown in the film.",
+      "Safety check · Stop until thread preparation is confirmed. The film shows compound but the service sheet specifies no grade. Do not guess.",
       "manual:foot-mount"
     ],
     [
@@ -1802,7 +1802,7 @@
       11,
       "Hose clearance",
       "The hose eye sits beside the right plate at the foot brake cylinder.",
-      "The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection."
+      "Missing specification · The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection."
     ],
     [
       12,
@@ -1814,7 +1814,7 @@
       14,
       "Rear closure",
       "The bleeder and its protective cap are separate parts.",
-      "Shared rear hardware does not establish a foot brake bleed method or closure setting. Check fluid level and pedal response before use."
+      "Safety stop · Shared rear hardware does not establish a foot brake bleed method or closure setting. Check fluid level and pedal response before use."
     ]
   ],
   "remove-and-install-rear-hand-brake-stark-varg-mx-1-2": [
@@ -1822,7 +1822,7 @@
       1,
       "Frame access",
       "The outer panels and carbon cover conceal the rear hose route.",
-      "01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
+      "Source conflict · 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
     ],
     [
       4,
@@ -1859,14 +1859,14 @@
       13,
       "Union seals",
       "Check fitted version · Identify Brembo or Formula before opening the joint. Never mix fittings.",
-      "Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
+      "Safety stop · Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.",
       "manual:brembo-catalog"
     ],
     [
       17,
       "Rear bleed point",
       "The rear hand lever operates the circuit shown at the rear caliper.",
-      "A shared bleeder does not establish the hand brake bleed method or closure setting. Check fluid level and lever response before use."
+      "Safety stop · A shared bleeder does not establish the hand brake bleed method or closure setting. Check fluid level and lever response before use."
     ],
     [
       22,
@@ -1898,7 +1898,7 @@
       4,
       "Retaining hardware",
       "Each side has a screw aligning the flap with the fender.",
-      "01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate."
+      "Source conflict · 01.012.01 and the owner table disagree on the two STD-SC-0019 mud flap screws. Confirm the revision. Keep the slider and fender bolts separate."
     ]
   ],
   "remove-and-install-rear-shock-stark-varg": [
@@ -1913,7 +1913,7 @@
       3,
       "Unload the mounts",
       "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
-      "Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
+      "Safety stop · Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
     ],
     [
       6,
@@ -1953,14 +1953,14 @@
       2,
       "Lower mount access",
       "Check fitted version · Identify the four lower fender mounts. Stop for a different pattern. The film leaves the fender attached.",
-      "Stop before releasing the shock. Confirm independent support and removal clearance.",
+      "Safety stop · Stop before releasing the shock. Confirm independent support and removal clearance.",
       "08.058.01 pp.3-4 calls for rear fender removal and refit. Its spoiler link does not cover that operation. See the MX 1.2 lower fender diagram."
     ],
     [
       3,
       "Unload the mounts",
       "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
-      "Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
+      "Safety stop · Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
     ],
     [
       6,
@@ -2006,7 +2006,7 @@
       3,
       "Identify the lower mount",
       "The lower bolt sits apart from the two higher fasteners. The plate carries structural loads.",
-      "The film does not establish how to support the swingarm and frame independently while the structural plate is free."
+      "Safety stop · The film does not establish how to support the swingarm and frame independently while the structural plate is free."
     ],
     [
       5,
@@ -2018,13 +2018,13 @@
       6,
       "Return the plate",
       "The replacement aligns against the mounting faces before the top bolt is secured.",
-      "Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
+      "Missing specification · Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
     ],
     [
       8,
       "Middle fixing",
       "The film shows a distinct middle fixing between the upper mount and beam.",
-      "Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
+      "Missing specification · Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
     ],
     [
       9,
@@ -2057,7 +2057,7 @@
       17,
       "Lower linkage",
       "The pull rod joint opens and the linkage moves down before the remaining bolts are removed.",
-      "Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
+      "Safety stop · Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot."
     ],
     [
       25,
@@ -2082,7 +2082,7 @@
       35,
       "Reconnect the linkage",
       "Check fitted version · Confirm which slider or guard was removed. Keep the linkage shafts and retaining nuts separate.",
-      "The film omits the guard refit. Verify all removed attachments and chain clearance before use."
+      "Safety check · Guard refit is not shown. Before use, verify all removed guards and sliders are secure and clear of the chain path. Stop if unsure."
     ],
     [
       42,
@@ -2093,9 +2093,9 @@
     [
       51,
       "Chain closure",
-      "Check fitted version · Match the chain marking, link type and tool. The chain passes around both sprockets. The link plate and pin forming appear before final axle retention.",
-      "Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.",
-      "RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link."
+      "Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.",
+      "Safety check · Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.",
+      "manual:rk-520mxu"
     ]
   ],
   "remove-and-install-rockerarm-stark-varg-mx-1-2": [
@@ -2103,7 +2103,7 @@
       3,
       "Shock clearance",
       "The shock clears the linkage area before the rocker covers come off.",
-      "Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
+      "Safety stop · Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
     ],
     [
       5,
@@ -2121,7 +2121,7 @@
       9,
       "Rocker and pull rod",
       "The linkage comes together around the connecting shaft and spacers.",
-      "Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.",
+      "Missing specification · Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.",
       "The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here."
     ],
     [
@@ -2318,7 +2318,7 @@
       15,
       "Shock shafts",
       "The upper and lower shock mounts connect the suspension to the assembly.",
-      "Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
+      "Safety stop · Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
     ],
     [
       18,
@@ -2343,7 +2343,7 @@
       31,
       "Hose and harness",
       "Check fitted version · Match each fixing separately. The hose and shock hide the cable holder screw. Stop if the mounting point is unclear.",
-      "The cable holder listing differs from the film. Verify the fitted holder and screw. Do not use fan settings.",
+      "Source conflict · The subframe holder listing and film disagree. Stop until the screw and joint are confirmed. Exclude the conversion rail bracket.",
       "manual:fan-catalog"
     ],
     [
@@ -2366,14 +2366,14 @@
       2,
       "Slider and mud flap clearance",
       "Check fitted version · Identify the slider under the swingarm. Keep the mud flap attachment separate.",
-      "The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.",
+      "Source conflict · The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.",
       "manual:mx-front-slider"
     ],
     [
       4,
       "Separate the pivots",
       "The supported swingarm separates from the pull rod at the linkage pivots. Each shaft has a matching nut.",
-      "Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
+      "Safety stop · Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
     ],
     [
       6,
@@ -2409,9 +2409,9 @@
     [
       16,
       "Chain connection",
-      "Check fitted version · Match the chain marking, link type and tool. The final chain check concerns the joining link after wheel installation.",
-      "Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.",
-      "RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link."
+      "Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.",
+      "Safety check · Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.",
+      "manual:rk-520mxu"
     ]
   ],
   "remove-and-install-swingarm-stark-varg-mx-1-2": [
@@ -2426,7 +2426,7 @@
       16,
       "Rear suspension clearance",
       "The rear wheel and shock come out before the spindle covers and rear caliper are removed.",
-      "Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel."
+      "Safety stop · Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel."
     ],
     [
       21,
@@ -2438,7 +2438,7 @@
       25,
       "Swingarm removal",
       "The shaft clamp and cap are released before the main shaft is withdrawn and the arm comes clear.",
-      "Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
+      "Safety stop · Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
     ],
     [
       29,
@@ -2451,7 +2451,7 @@
       35,
       "Rocker retention",
       "Check fitted version · Identify the original reverse lock nut before refit. The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.",
-      "The exact insert and thread treatment remain unverified.",
+      "Missing specification · The exact insert and thread treatment remain unverified.",
       "manual:mx12-reverse"
     ],
     [
@@ -2470,9 +2470,9 @@
     [
       55,
       "Chain closure",
-      "Check fitted version · Match the chain marking, link type and tool. After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.",
-      "Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.",
-      "RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link."
+      "Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.",
+      "Safety check · Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.",
+      "manual:rk-520mxu"
     ],
     [
       62,
@@ -2531,7 +2531,7 @@
       3,
       "Chassis overview",
       "The exposed chassis shows how much equipment surrounds the power unit.",
-      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Safety stop · The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
     ],
     [
       9,
@@ -2544,40 +2544,40 @@
       14,
       "Support arrangement",
       "Check fitted version · Identify the powertrain generation and battery mounts. Do not substitute the battery-only lifting setup.",
-      "The film does not establish safe battery and chassis support points.",
+      "Safety stop · The film does not establish safe battery and chassis support points.",
       "The frame moves relative to a secured powertrain in 07.001.01 and 07.001.08 pp.8-9. Confirm the full support setup first."
     ],
     [
       23,
       "Rear suspension",
       "The pivot belongs to the rear suspension assembly, separate from the frame side plate.",
-      "Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
+      "Safety stop · Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out."
     ],
     [
       26,
       "Frame separation",
-      "This image alone cannot establish a generation conversion. Confirm the powertrain and harness bracket before continuing.",
+      "Confirm generation and harness bracket. Secure the powertrain independently before separating the frame. Stop if support is uncertain.",
       "",
-      "Both 07.001.01 and 07.001.08 separate the frame from a supported powertrain. Verify the lifting setup before separation."
+      "Refit only (07.001.01 / 07.001.08 pp.9, 11): secure the frame-to-motor shaft temporarily. Final tightening follows battery refit (step 11 / 13 respectively)."
     ],
     [
       33,
       "Shock and hoses",
       "The film does not establish the final load on both shock nuts. Do not infer it from the stand.",
-      "",
+      "Source conflict · Original MX foot brake: 07.001.01 p.10 skips steps 6 and 7 including shock refit after removal. Stop and verify the sequence. Never leave the shock disconnected.",
       "manual:shock"
     ],
     [
       41,
       "Connector box",
       "The cover appears after the harness and its retaining brackets.",
-      "The cover fixing and electrical handover require separate verification."
+      "Safety stop · The cover fixing and electrical handover require separate verification."
     ],
     [
       45,
       "Cooling circuit",
       "Coolant work follows the pump housing and flange views.",
-      "Confirm the fitted cooling generation and safe electrical handover before any powered purge.",
+      "Safety stop · Confirm the fitted cooling generation and safe electrical handover before any powered purge.",
       "10.003.05 applies to the original four-screw MX pump only. An integrated return tank requires the matching cooling procedure."
     ],
     [
@@ -2599,7 +2599,7 @@
       10,
       "Shock and peg access",
       "With the fender clear, the film removes the shock before the foot peg is released.",
-      "Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
+      "Safety stop · Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance."
     ],
     [
       13,
@@ -2612,19 +2612,19 @@
       16,
       "Plate separation",
       "The right plate separates after the outer and inner case fasteners are released.",
-      "Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
+      "Safety stop · Stop before plate release. Verify independent frame and swingarm support with the structural plate absent."
     ],
     [
       18,
       "Locate the replacement",
       "The right plate aligns against the case after the insert is prepared.",
-      "Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
+      "Missing specification · Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film."
     ],
     [
       19,
       "Inner motor fixing",
       "The inner case bolt is distinct from the lower beam joint.",
-      "Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
+      "Missing specification · Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
     ],
     [
       20,
@@ -2637,7 +2637,7 @@
       21,
       "Outer case fixing",
       "The outer case fastener sits apart from the inner bolt and lower beam.",
-      "Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
+      "Missing specification · Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions."
     ],
     [
       29,
@@ -2707,7 +2707,7 @@
       9,
       "Connector lid",
       "The lid clips over the seated plugs.",
-      "06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
+      "Source conflict · 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws."
     ],
     [
       10,
@@ -2763,7 +2763,7 @@
       9,
       "Holder screw",
       "The holder fastens to the upper clamp above the routed wiring.",
-      "Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint."
+      "Missing specification · Confirm which fastener holds the lead. MX 1.2 lists separate clip and throttle bolts. The EX and SM clip listing does not identify this joint."
     ],
     [
       10,
@@ -2775,7 +2775,7 @@
       11,
       "Plate return",
       "The hose sits in its guides and both tabs enter the lower slots.",
-      "01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
+      "Source conflict · 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision."
     ]
   ],
   "remove-and-install-top-steering-bearing-stark-varg": [
@@ -2795,19 +2795,19 @@
       18,
       "Steering head access",
       "The upper lock nut, lower clamp and top cap appear in the access sequence.",
-      "The steering stem requires independent support. The film does not establish the load path."
+      "Safety stop · The steering stem requires independent support. The film does not establish the load path."
     ],
     [
       19,
       "Bearing and seal",
-      "The bearing and seal are shown separately. The lower bearing seat appears in the next view. Stark specifies upper and lower bearings as a pair. This film covers only the upper bearing.",
-      "The film does not establish the correct seal orientation."
+      "Check fitted version · Renew upper STD-SR-0009 and lower STD-SR-0007 seals at steering service. Stark specifies paired bearings. Only the upper bearing is shown.",
+      "Safety stop · Stop until seal orientation and bearing seating are confirmed."
     ],
     [
       24,
       "Steering adjustment",
       "Check fitted version · Identify the cap bolt SMX1-SF-TC-08 separately from the steering adjustment and clamp bolts.",
-      "Cap torque cannot set bearing preload. Stop for play or binding. MX p.93 directs steering play to service support."
+      "Safety stop · Cap torque cannot set bearing preload. Stop for play or binding. MX p.93 directs steering play to service support."
     ],
     [
       32,
@@ -2834,7 +2834,7 @@
       6,
       "Outer assembly",
       "The seat and spoiler lift away together.",
-      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Safety stop · The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
     ],
     [
       14,
@@ -2852,7 +2852,7 @@
       22,
       "Module position",
       "The side fixing is distinct from the upper bolt.",
-      "04.025.01 p.7 says disconnect the controls where 04.028.01 p.4 and 04.027.01 p.8 say connect. Stop before any powered test.",
+      "Source conflict · 04.025.01 p.7 says disconnect the controls where 04.028.01 p.4 and 04.027.01 p.8 say connect. Stop before any powered test.",
       "The VCU is VIN-coded (04.025.01 p.3). Keep it with its assigned bike."
     ],
     [
@@ -2865,13 +2865,13 @@
       33,
       "Carbon assembly",
       "The carbon panel fits separately beneath the outer assembly.",
-      "The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
+      "Source conflict · The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening."
     ],
     [
       39,
       "Outer panel fastening",
       "The panel sides and rear center mount are separate.",
-      "Electrical handover is unresolved. Do not power up from this footage.",
+      "Safety stop · Electrical handover is unresolved. Do not power up from this footage.",
       "manual:panel"
     ]
   ],
@@ -2935,7 +2935,7 @@
       31,
       "Stop before powered circulation",
       "Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outlet and radiator return connection. Check for conversions.",
-      "Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
+      "Safety stop · Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.",
       "10.002.04 p.4 identifies the drain plug. Its setting does not apply to the radiator cap. The linked four-screw purge procedure is for original MX."
     ]
   ],
@@ -2944,7 +2944,7 @@
       5,
       "Isolation boundary",
       "The outer spoiler covers the battery and wiring access area. Protective covers do not prove electrical isolation.",
-      "The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Safety stop · The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure."
     ],
     [
       9,
@@ -2956,7 +2956,7 @@
       13,
       "CAN connections",
       "The inverter CAN branch is distinct from the battery branch.",
-      "Qualified service only. Verify isolation and handover independently. Never energize from the film.",
+      "Safety stop · Qualified service only. Verify isolation and handover independently. Never energize from the film.",
       "Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter."
     ],
     [
@@ -2970,27 +2970,27 @@
       "Replacement loom",
       "Check fitted version · Match the loom label, connector layout and charging module. Stop if the match is uncertain. Do not infer compatibility from model tags alone.",
       "",
-      "The MX 1.2 diagram lists SEX1-WH-81. The SMX1-WH-80 listing also mentions MX 1.2. Verify the exact replacement before routing."
+      "Start with SEX1-WH-81 in the MX 1.2 diagram. SMX1-WH-80 also mentions MX 1.2, which does not prove interchangeability."
     ],
     [
       28,
       "Cable channels",
       "Check fitted version · Keep the loom in its channels and clear of mounting faces. Match the holder to the rail.",
-      "Verify clip routing and retention. The main rail conversion bracket in 07.001.08 is a different joint.",
-      "MX 1.2 diagram: SMX1-WH-F-02 on the subframe, SMX1-WH-F-03 on the upper frame and SMX1-WH-F-04 at the Gen 2 inverter."
+      "Missing specification · Verify clip routing and retention. The main rail conversion bracket in 07.001.08 is a different joint.",
+      "MX 1.2: match both SMX1-WH-F-02 holders on the right upper subframe beam. SMX1-WH-F-03 is on the upper frame and SMX1-WH-F-04 at the Gen 2 inverter."
     ],
     [
       33,
       "Battery interface",
       "The battery CAN latch is a separate check from frame retention.",
-      "Qualified service only. Verify isolation and handover independently. Never energize from the film.",
+      "Safety stop · Qualified service only. Verify isolation and handover independently. Never energize from the film.",
       "Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter."
     ],
     [
       39,
       "Bodywork refit",
       "The red plastic corners close over the wiring. Keep the loom clear.",
-      "Electrical handover is unverified. Do not energize from this film.",
+      "Safety stop · Electrical handover is unverified. Do not energize from this film.",
       "manual:panel"
     ]
   ],
@@ -3034,9 +3034,9 @@
     [
       7,
       "Check both pin heads",
-      "Check fitted version · Match the chain marking, link type and tool. A riveting tool forms the two heads. Each finished pin needs a separate measurement and the link must articulate freely.",
-      "Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.",
-      "RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link."
+      "Check fitted version · Match chain marking, joining link and tool. Stop if unidentified or if limits disagree. Never combine ranges.",
+      "Safety check · Measure both rivet heads separately. Reject cracks or binding. Check free movement before use.",
+      "manual:rk-520mxu"
     ],
     [
       8,

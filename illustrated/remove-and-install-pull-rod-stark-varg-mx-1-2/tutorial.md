@@ -24,7 +24,7 @@ With the shock clear, the shaft leaves the motor case end of the supported rod.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
+**Safety stop** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=169s)
 
@@ -46,7 +46,7 @@ The shafts and threaded ends are separate preparation areas.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.
+**Missing specification** — Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.
 
 [Stark video  03:32](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=212s)
 

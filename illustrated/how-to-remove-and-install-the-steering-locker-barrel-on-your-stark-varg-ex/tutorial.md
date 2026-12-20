@@ -36,7 +36,7 @@ Check fitted version · Identify EX steering lock barrel SEX1-F-SL-01. The steer
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm lock retention, anti-rotation and full release. Never use steering stop hardware as a barrel specification.
+**Safety stop** — Confirm lock retention, anti-rotation and full release. Never use steering stop hardware as a barrel specification.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=FmNoajqid1w&t=108s)
 
@@ -58,7 +58,7 @@ The barrel housing has a separate fixing from the cover.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The housing fastener specification is unverified.
+**Missing specification** — The housing fastener specification is unverified.
 
 [Stark video  02:50](https://www.youtube.com/watch?v=FmNoajqid1w&t=170s)
 

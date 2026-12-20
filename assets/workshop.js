@@ -215,10 +215,11 @@ function photoFor(item, n, large=false) {
     if (large) frame.classList.toggle("magnify");
     else {
       const title = item.illustrated ? "Unverified · "+s.title : s.reference_view ? "Reference view only" : s.title;
-      const warning = s.uncertainty ? "Unresolved specification · "+s.uncertainty : s.body;
+      const warning = s.uncertainty ? (s.notice_label || "Unresolved specification")+" · "+s.uncertainty : s.body;
       const notes = [];
       if (item.illustrated) {
         notes.push(el("p",warning,s.uncertainty ? "notice" : "source"));
+        if (s.safety_check) notes.push(el("p","Safety check · "+s.safety_check,"source"));
         if (s.uncertainty) notes.push(el("p",s.body,"source"));
         if (s.catalog_reference) notes.push(el("strong","Stark parts catalog only · "+s.catalog_reference,"source"));
         if (s.verified_instruction) notes.push(el("strong","Verified instruction · "+s.verified_instruction,"source"));
@@ -324,7 +325,8 @@ function reader() {
   },"plain");
   const status=box("progress",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress));
   const detail=box("detail",el("h1",s.title));
-  if (s.uncertainty) detail.append(el("p","Unresolved specification · "+s.uncertainty,"notice"));
+  if (s.safety_check) detail.append(el("p","Safety check · "+s.safety_check,"source"));
+  if (s.uncertainty) detail.append(el("p",(s.notice_label || "Unresolved specification")+" · "+s.uncertainty,"notice"));
   if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
   if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
   if (s.catalog_reference) detail.append(el("strong","Stark parts catalog only · "+s.catalog_reference,"source"));
