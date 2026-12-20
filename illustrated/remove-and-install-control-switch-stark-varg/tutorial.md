@@ -62,7 +62,7 @@ The buttons face the rider beside the left grip, with the power button inboard.
 
 The switch has a separate clamp bolt.
 
-**Unresolved specification** — The owner table and film conflict with the service sheet.
+**Unresolved specification** — Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening.
 
 [Stark video  00:48  /  Cropped frame](https://www.youtube.com/watch?v=2n49aoU9KEk&t=48s)
 
@@ -80,7 +80,7 @@ The lead follows the channel to the plug, which latches into its slot.
 
 The connectors sit in slots under the clipped lid.
 
-**Unresolved specification** — The MX holder and lid are separate parts. The controls sheet and box table differ. Confirm the two lid screws before tightening.
+**Unresolved specification** — 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws.
 
 [Stark video  01:03  /  Cropped frame](https://www.youtube.com/watch?v=2n49aoU9KEk&t=63s)
 

@@ -46,11 +46,11 @@ The caliper sits over the disc with both mounting holes aligned.
 
 ![Hose reconnection](assets/screenshots/step_05.jpg)
 
-The film shows washers beside the hose eye where the line returns to the caliper.
+Check fitted version · Identify Brembo or Formula before opening the joint. Never mix fittings.
 
-**Verified instruction · For the matching Brembo banjo, Stark lists two SMX1-BR-FW-05 copper washers per bolt. Never mix Formula and Brembo hose fittings.**
+**Stark parts catalog only · Brembo SMX1-BR-FW-06, 25 Nm with two SMX1-BR-FW-05 washers. Matching hand master or front caliper only. Excludes foot and rear caliper joints.**
 
-**Unresolved specification** — A matching bolt alone cannot verify the sealing stack.
+**Unresolved specification** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=257s)
 

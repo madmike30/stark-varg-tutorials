@@ -35,6 +35,14 @@ class IllustratedTests(unittest.TestCase):
                     self.assertEqual("Check fitted version" in text, n == 0 or step["body"].startswith("Check fitted version · "))
                     if n == 0:
                         self.assertIn(fit, text)
+                    reference = step.get("catalog_reference")
+                    self.assertEqual("Stark parts catalog only" in text, bool(reference))
+                    if reference:
+                        self.assertTrue(step["body"].startswith("Check fitted version · "))
+                        self.assertTrue(step["uncertainty"])
+                        self.assertFalse(step["verified_instruction"])
+                        self.assertIn(reference, text)
+                        self.assertIn(reference, md)
                     verified = step["verified_instruction"]
                     self.assertEqual("Verified instruction" in text, bool(verified))
                     if verified:
@@ -69,3 +77,11 @@ class IllustratedTests(unittest.TestCase):
         self.assertEqual(len(assigned["hand-clamp"]), 8)
         self.assertEqual(len(assigned["mx-seat"]), 2)
         self.assertEqual(len(assigned["mx12-seat"] + assigned["mx12-seat-panel"]), 9)
+        self.assertEqual(len(assigned["mx-front-slider"]), 2)
+        self.assertEqual(len(assigned["mx12-lower-fender"]), 1)
+        self.assertEqual(len(assigned["brembo-catalog"]), 3)
+        for key, targets in assigned.items():
+            if manual[key].get("source") == "catalog":
+                for slug, index in targets:
+                    stage = next(s for s in stages[slug] if s[0] == index)
+                    self.assertTrue(stage[3], (slug, index))

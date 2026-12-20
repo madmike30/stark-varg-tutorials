@@ -66,7 +66,7 @@ The markings on the dock identify the order for its four bolts. The sequence app
 
 The switch buttons face the rider, with the power button inboard of the grip.
 
-**Unresolved specification** — Switch mounting specifications conflict.
+**Unresolved specification** — Original MX p.72 and 06.010.01 p.5 disagree on the switch clamp. Verify the switch revision before tightening.
 
 [Stark video  01:49  /  Cropped frame](https://www.youtube.com/watch?v=hMoE3P0_q7E&t=109s)
 

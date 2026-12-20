@@ -2,9 +2,9 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Chain protector torque is video-only. No verified matching chain closure and linkage load sequence.
+Verify independent linkage support and chain closure. The slider setting applies only to the matched swingarm part.
 
-Check fitted version · Identify the upper protector and the fitted chain joining link. Confirm its manufacturer and closure type.
+Check fitted version · Match the front swingarm slider separately from the right plate slider and rear guide. Check the joining link and tool.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -30,9 +30,9 @@ The joining link is separated so the chain can clear the linkage. Identify the c
 
 ![Pull rod support](assets/screenshots/step_03.jpg)
 
-With the protector loosened, the two retaining nuts come off the supported rod before the pivot bolts are withdrawn.
+The front slider moves clear of the pull rod. Keep both linkage pivots supported before releasing retention.
 
-**Unresolved specification** — The film does not establish how the linkage is unloaded before the shafts are withdrawn.
+**Unresolved specification** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
 
 [Stark video  01:16  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=76s)
 
@@ -52,13 +52,13 @@ Both pivot bolts are installed before the film returns to the two pull rod nuts.
 
 [Stark video  02:04  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=124s)
 
-## 6. Chain protector
+## 6. Front chain slider
 
-![Chain protector](assets/screenshots/step_06.jpg)
+![Front chain slider](assets/screenshots/step_06.jpg)
 
-The protector fixing is separate from the pull rod nuts. Check that the upper guard matches the bike. A chain slider is a different part.
+Check fitted version · Confirm the slider on the underside of the swingarm. Stop for a different guard or fixing.
 
-**Unresolved specification** — The film identifies a protector setting, but its applicability to the fitted protector is unconfirmed.
+**Verified instruction · Original MX front swingarm slider SMX1-SR-S-08 only (MX p.72). On refit, tighten its two STD-SC-0004 screws to 5 Nm each. Excludes linkage and mud flap.**
 
 [Stark video  02:09  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=129s)
 
@@ -66,11 +66,13 @@ The protector fixing is separate from the pull rod nuts. Check that the upper gu
 
 ![Joining link inspection](assets/screenshots/step_07.jpg)
 
-After the chain is routed and the plate pressed on, the recording shows pin forming.
+Check fitted version · Match the chain marking, link type and tool. After the chain is routed and the plate pressed on, the recording shows pin forming.
+
+**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
+**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
 
 [Stark video  02:30  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=150s)
 

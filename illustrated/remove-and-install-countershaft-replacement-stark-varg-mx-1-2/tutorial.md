@@ -80,11 +80,11 @@ Partial view. The full action is not visible.
 
 ![Compare shaft retention](assets/screenshots/step_08.jpg)
 
-The retainer and gear are visible after the shaft is seated. The nut seen during removal is not clearly accounted for on refit.
+Check fitted version · Verify the exact shaft revision and kit before deciding which retainer applies.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The safety ring differs on welded kits. Its absence cannot establish whether the nut is required. Verify the exact shaft revision.
+**Unresolved specification** — An absent ring does not prove a welded shaft or establish nut retention. Confirm kit instructions.
 
 [Stark video  11:30](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=690s)
 

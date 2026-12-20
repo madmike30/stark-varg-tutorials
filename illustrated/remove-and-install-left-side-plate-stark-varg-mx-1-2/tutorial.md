@@ -22,7 +22,7 @@ The side, center and front fixings hold the outer assembly above the rear fender
 
 With the fender clear, the film removes the shock before the foot peg is released.
 
-**Unresolved specification** — The film does not establish how to unload the shock before removing its shafts.
+**Unresolved specification** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
 
 [Stark video  02:46](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=166s)
 
@@ -40,7 +40,7 @@ The beam joint is visible below the peg area with the outer bodywork already rem
 
 The shaft clamp and inner fastener are released before the left plate separates.
 
-**Unresolved specification** — The load path through the frame and swingarm while the plate is off remains unverified.
+**Unresolved specification** — Stop before plate release. Verify independent frame and swingarm support with the structural plate absent.
 
 [Stark video  04:15](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=255s)
 
@@ -50,7 +50,7 @@ The shaft clamp and inner fastener are released before the left plate separates.
 
 The chain slider is positioned before the left plate returns to its mounts.
 
-**Unresolved specification** — The film does not clearly separate the greased surfaces from the threads receiving locking compound.
+**Unresolved specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
 [Stark video  05:10](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=310s)
 
@@ -62,7 +62,7 @@ The inner case bolt is distinct from the lower beam joint.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Confirm the inner case bolt before tightening. The MX 1.2 catalog separates frame-to-motor bolts SMX1-F-A-06 from beam bolts I14580-100035-08.
+**Unresolved specification** — Confirm the exact case joint. The frame-to-motor pair SMX1-F-A-06 and lower beam bolts I14580-100035-08 have separate catalog positions.
 
 [Stark video  05:38](https://www.youtube.com/watch?v=n6UB5h2uEY4&t=338s)
 

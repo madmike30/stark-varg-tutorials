@@ -62,7 +62,7 @@ The black spacers accompany the bolts, with shorter bolts at the top. Bolt lengt
 
 The carbon panel attaches to the frame beneath the outer unit.
 
-**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=BPgD2QsgliA&t=157s)
 

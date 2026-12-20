@@ -36,9 +36,9 @@ The wired fitting sits on the foot brake cylinder beside the shock. Opening the 
 
 ![Replacement fitting](assets/screenshots/step_04.jpg)
 
-The new wired fitting aligns with the master cylinder.
+Check fitted version · Confirm EX foot switch SEX1-BR-RWF-80 integrated in the banjo. Keep hand brake fittings separate.
 
-**Unresolved specification** — The sealing stack is unverified.
+**Unresolved specification** — Verify the switch fitting and complete seal stack before installation.
 
 [Stark video  04:00](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=240s)
 

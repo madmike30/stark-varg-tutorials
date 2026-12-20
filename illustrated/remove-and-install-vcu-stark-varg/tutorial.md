@@ -46,7 +46,9 @@ Partial view. The full action is not visible.
 
 The side fixing is distinct from the upper bolt.
 
-**Unresolved specification** — The reconnection sequence is incomplete. 04.025.01 says disconnect before the power check, unlike 04.028.01. Do not energize from this film.
+**Verified instruction · The VCU is VIN-coded (04.025.01 p.3). Keep it with its assigned bike.**
+
+**Unresolved specification** — 04.025.01 p.7 says disconnect the controls where 04.028.01 p.4 and 04.027.01 p.8 say connect. Stop before any powered test.
 
 [Stark video  01:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=112s)
 
@@ -64,7 +66,7 @@ The four mounting positions are underneath the fender.
 
 The carbon panel fits separately beneath the outer assembly.
 
-**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  03:16  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
 

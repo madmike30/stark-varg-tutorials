@@ -32,11 +32,11 @@ Partial view. The full action is not visible.
 
 ![Barrel housing](assets/screenshots/step_03.jpg)
 
-The housing sits beneath the lower clamp.
+Check fitted version · Identify EX steering lock barrel SEX1-F-SL-01. The steering stop screw and nut are separate.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The barrel retention and anti-rotation arrangement are not documented.
+**Unresolved specification** — Confirm lock retention, anti-rotation and full release. Never use steering stop hardware as a barrel specification.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=FmNoajqid1w&t=108s)
 

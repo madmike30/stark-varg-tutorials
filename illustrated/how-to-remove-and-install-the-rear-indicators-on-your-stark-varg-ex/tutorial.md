@@ -56,13 +56,13 @@ Partial view. The full action is not visible.
 
 ![Bushing](assets/screenshots/step_06.jpg)
 
-The bushing belongs with the indicator assembly.
+Check fitted version · Identify the market-specific rear indicator set. Keep bushings, light screws and stalk fasteners separate.
 
 **Verified instruction · The Stark parts catalog lists two STD-BU-0026 bushings for the EX rear indicators. The mounting screw is separate.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting.
+**Unresolved specification** — The SM-only BN20146-040006-28 and light screws STD-SC-0041 and STD-SC-0042 do not identify the EX indicator screw or setting.
 
 [Stark video  07:25](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=445s)
 

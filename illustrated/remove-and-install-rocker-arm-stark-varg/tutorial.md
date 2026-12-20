@@ -2,9 +2,9 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Confirm the reverse nut and any replacement insert. Check the protector mounting separately.
+Verify the installed nut and insert. Confirm slider refit and chain clearance independently.
 
-Check fitted version · Match the reverse nut, threaded insert, protector and chain joining link to the original assembly.
+Check fitted version · Match the rocker nut and insert, front swingarm slider, separate chain guide and joining link.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -32,7 +32,7 @@ The rear wheel comes clear after the axle and adjuster are removed. The protecto
 
 The pull rod joint opens and the linkage moves down before the remaining bolts are removed.
 
-**Unresolved specification** — The film does not establish how to unload the linkage before the pivots are released.
+**Unresolved specification** — Stop before shaft withdrawal. Confirm how the linkage will be unloaded and supported at this pivot.
 
 [Stark video  01:22  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=82s)
 
@@ -66,9 +66,9 @@ Check fitted version · Confirm the original reverse lock nut. Stop for a replac
 
 ![Reconnect the linkage](assets/screenshots/step_07.jpg)
 
-The two linkage mounts align with their pivot bolts before nut retention and shaft lid refit. Check that the upper guard matches the bike. A chain slider is a different part.
+Check fitted version · Confirm which slider or guard was removed. Keep the linkage shafts and retaining nuts separate.
 
-**Unresolved specification** — The film does not establish the chain protector refit after linkage work.
+**Unresolved specification** — The film omits the guard refit. Verify all removed attachments and chain clearance before use.
 
 [Stark video  02:42  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=162s)
 
@@ -84,9 +84,11 @@ The disc aligns with the pads as the wheel returns between the swingarm ends. Ax
 
 ![Chain closure](assets/screenshots/step_09.jpg)
 
-The chain passes around both sprockets. The link plate and pin forming appear before final axle retention.
+Check fitted version · Match the chain marking, link type and tool. The chain passes around both sprockets. The link plate and pin forming appear before final axle retention.
 
-**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
+**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+
+**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
 
 [Stark video  03:46  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=226s)
 

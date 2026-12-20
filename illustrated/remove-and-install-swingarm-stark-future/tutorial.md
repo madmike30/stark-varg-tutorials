@@ -2,21 +2,23 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Pivot and suspension support, chain joining and guard attachment remain unresolved.
+Confirm suspension support, mud flap attachment and chain closure before work.
 
-Check fitted version · Check the pivot clamp revision, fitted chain guard and joining link before separation.
+Check fitted version · Identify the underside slider, separate mud flap screws, pivot clamp and joining link before work.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
 Original MX images are cropped to exclude on-screen instructions.
 
-## 1. Guard clearance
+## 1. Slider and mud flap clearance
 
-![Guard clearance](assets/screenshots/step_01.jpg)
+![Slider and mud flap clearance](assets/screenshots/step_01.jpg)
 
-The mud flap and chain protector are cleared separately to expose the linkage area.
+Check fitted version · Identify the slider under the swingarm. Keep the mud flap attachment separate.
 
-**Unresolved specification** — Confirm the guard version. The STD-SC-0019 mud flap pair and chain protector use different attachments. The mud flap sheet conflicts with the manual.
+**Verified instruction · Original MX front swingarm slider SMX1-SR-S-08 only (MX p.72). On refit, tighten its two STD-SC-0004 screws to 5 Nm each. Excludes linkage and mud flap.**
+
+**Unresolved specification** — The STD-SC-0019 mud flap pair has conflicting specifications in 01.012.01 and the MX table. Confirm before refit.
 
 [Stark video  01:54  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=114s)
 
@@ -26,7 +28,7 @@ The mud flap and chain protector are cleared separately to expose the linkage ar
 
 The supported swingarm separates from the pull rod at the linkage pivots. Each shaft has a matching nut.
 
-**Unresolved specification** — The film does not establish how to unload the linkage and support the arm independently of the pivot.
+**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  02:18  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=138s)
 
@@ -78,11 +80,13 @@ Partial view. The full action is not visible.
 
 ![Chain connection](assets/screenshots/step_08.jpg)
 
-The final chain check concerns the joining link after wheel installation.
+Check fitted version · Match the chain marking, link type and tool. The final chain check concerns the joining link after wheel installation.
+
+**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
+**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
 
 [Stark video  05:36  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=336s)
 

@@ -220,6 +220,7 @@ function photoFor(item, n, large=false) {
       if (item.illustrated) {
         notes.push(el("p",warning,s.uncertainty ? "notice" : "source"));
         if (s.uncertainty) notes.push(el("p",s.body,"source"));
+        if (s.catalog_reference) notes.push(el("strong","Stark parts catalog only · "+s.catalog_reference,"source"));
         if (s.verified_instruction) notes.push(el("strong","Verified instruction · "+s.verified_instruction,"source"));
         const crop = item.source_family === "MX" ? "Cropped frame" : "";
         const partial = s.reference_view ? "Action not fully visible" : "";
@@ -326,6 +327,7 @@ function reader() {
   if (s.uncertainty) detail.append(el("p","Unresolved specification · "+s.uncertainty,"notice"));
   if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
   if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
+  if (s.catalog_reference) detail.append(el("strong","Stark parts catalog only · "+s.catalog_reference,"source"));
   if (s.verified_instruction) detail.append(el("strong","Verified instruction · "+s.verified_instruction));
   if (s.torque_nm) detail.append(box("spec",el("span",s.component),el("strong",s.torque_nm+" Nm")),el("p",sourceText(s),"source"));
   const time=Math.floor(s.timestamp);

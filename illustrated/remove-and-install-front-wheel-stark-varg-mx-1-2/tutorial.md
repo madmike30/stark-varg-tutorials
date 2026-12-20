@@ -58,11 +58,9 @@ Partial view. The full action is not visible.
 
 ![Front axle retention](assets/screenshots/step_06.jpg)
 
-Confirm the original front lock before proceeding. Release the temporary right pair after securing the axle.
+Check fitted version · Stop for shared replacement SMX1-FW-S-03 or uncertain hardware. Release the temporary right pair only after securing the stock front lock.
 
 **Verified instruction · Original matching front axle lock only, tighten to 35 Nm (09.001.01 p.5).**
-
-**Unresolved specification** — Stop if replacement hardware is fitted or uncertain. The shared front and rear nut listing differs from the front procedure.
 
 [Stark video  01:50](https://www.youtube.com/watch?v=GLvPtIIWlus&t=110s)
 

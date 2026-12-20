@@ -94,13 +94,13 @@ Partial view. The full action is not visible.
 
 ![Stop at the purge stage](assets/screenshots/step_10.jpg)
 
-The remaining work includes circulation, a cold level check, sealing and refitting the covers.
+Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outlet and radiator return connection. Check for conversions.
 
-**Verified instruction · The bleed reference in 10.002.04 p.6 leads to 10.003.05 for the original four-screw MX pump only. Do not transfer it to Gen 2.**
+**Verified instruction · 10.002.04 p.4 identifies the drain plug. Its setting does not apply to the radiator cap. The linked four-screw purge procedure is for original MX.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.
+**Unresolved specification** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  12:37](https://www.youtube.com/watch?v=NoN5L__G2m8&t=757s)
 

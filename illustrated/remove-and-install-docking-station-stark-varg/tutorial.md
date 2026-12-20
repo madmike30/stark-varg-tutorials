@@ -80,7 +80,7 @@ The cable passes through the triple clamp channel to the three labeled connectio
 
 The plugs sit in their slots beneath the lid.
 
-**Unresolved specification** — The MX holder and lid are separate parts. The controls sheet and box table differ. Confirm the two lid screws before tightening.
+**Unresolved specification** — 06.030.07 p.4 and MX p.72 disagree on box bolts. Confirm the lid pair. A separate holder does not establish another pair of screws.
 
 [Stark video  01:19  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=79s)
 

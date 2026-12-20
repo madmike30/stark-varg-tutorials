@@ -38,11 +38,11 @@ The film shows the module clear of its center and side mounts. Electrical isolat
 
 ![Side screws](assets/screenshots/step_04.jpg)
 
-The two side screws differ from the center fastener.
+Check fitted version · Confirm the VCU carrier and side pair. The center screw is a separate joint.
 
-**Verified instruction · 04.025.01 p.3 identifies the VCU by VIN. Do not interchange units between bikes.**
+**Verified instruction · MX 1.2 original center bolt only, 5 Nm on refit (owner p.64). Never apply this to the side pair. The VCU is VIN-coded. Do not swap units.**
 
-**Unresolved specification** — The film and MX 1.2 table favor the side pair over the center entry. The service sheet differs. V1 hardware does not confirm a rubber-mounted carrier.
+**Unresolved specification** — MX 1.2 p.64 and 04.025.01 p.6 conflict on the side pair. Confirm the carrier revision before tightening.
 
 [Stark video  03:43](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=223s)
 
@@ -60,7 +60,7 @@ The fender positions depend on the bushings sitting correctly at the mounts.
 
 The upper bolts and lower mounts are distinct.
 
-**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  05:59](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=359s)
 

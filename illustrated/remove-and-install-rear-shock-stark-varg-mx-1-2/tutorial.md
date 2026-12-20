@@ -4,7 +4,7 @@ Unverified guide. Use for visual reference only. Follow the matching Stark servi
 
 The shock procedure names the rear fender but links to the spoiler. Confirm the fender hardware and suspension support before work.
 
-Check fitted version · Identify the rear fender and rear spoiler independently. The linked access sheet covers original MX.
+Check fitted version · Match the lower fender and distinguish it from the upper spoiler and mud flap.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,13 +12,13 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Lower mount access](assets/screenshots/step_01.jpg)
 
-The film opens at the linkage. The lower fender is still attached to the raised subframe when the shock comes out.
+Check fitted version · Identify the four lower fender mounts. Stop for a different pattern. The film leaves the fender attached.
 
-**Verified instruction · 08.058.01 pp.3-4 calls for rear fender removal and refit. The link to 01.011.01 covers the detached spoiler instead.**
+**Verified instruction · 08.058.01 pp.3-4 calls for rear fender removal and refit. Its spoiler link does not cover that operation. See the MX 1.2 lower fender diagram.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before mount release. Verify MX 1.2 fender hardware and support. Do not copy the film with the fender attached.
+**Unresolved specification** — Stop before releasing the shock. Confirm independent support and removal clearance.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=88s)
 

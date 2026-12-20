@@ -12,7 +12,7 @@
   "remove-and-install-handlebar-stark-varg": "Confirm the original controls and clamp before refit. Verify both lever clearance and brake function.",
   "remove-and-install-left-side-plate-stark-varg": "Identify the pivot clamp and support the assembly independently before release.",
   "remove-and-install-rear-mud-flap-stark-varg": "The mud flap screw specification differs between the film and component sheet.",
-  "remove-and-install-rocker-arm-stark-varg": "Confirm the reverse nut and any replacement insert. Check the protector mounting separately.",
+  "remove-and-install-rocker-arm-stark-varg": "Verify the installed nut and insert. Confirm slider refit and chain clearance independently.",
   "remove-and-install-side-stand-stark-varg": "Use the stand procedure for the bracket and pivot. Ignore the conflicting film captions.",
   "remove-and-install-spoiler-assembly-stark-varg": "Confirm the rear center bolt revision. The two plastic side bolts have separate mounting points.",
   "remove-and-install-throttle-stark-varg": "Throttle access depends on the unresolved dock lid fixing.",
@@ -41,11 +41,14 @@
   "remove-and-install-pull-rod-stark-varg-mx-1-2": "Check support and thread preparation at each pivot. Shock tightening applies only to the shock nuts.",
   "remove-and-install-the-power-train-unit-stark-varg": "Confirm high-voltage isolation, lifting points and the powertrain generation before any disassembly.",
   "remove-and-installing-chain": "The film omits final measurements. Match the chain, link type and tool before selecting a closure method.",
-  "remove-and-install-battery-stark-varg": "Qualified high-voltage service only. Confirm isolation, support and the matching battery procedure before work.",
+  "remove-and-install-battery-stark-varg": "Qualified service only. Confirm isolation and lifting support. The battery and VCU procedures overlap. Do not repeat connector operations.",
   "remove-and-install-forks-stark-varg": "Match the starting assembly before refitting the brake and wheel. Check hose routing and brake operation.",
   "remove-and-install-the-forks-stark-varg-mx-1-2": "Match the starting assembly before refitting the brake and wheel. Check hose routing and brake operation.",
   "remove-and-install-top-steering-bearing-stark-varg": "Match the starting assembly before refitting the brake and wheel. Check hose routing and brake operation.",
   "bleeding-the-cooling-system-stark-varg": "Use the original pump procedure only. Confirm neutral and a closed throttle before a powered purge.",
   "how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex": "Match the rear switch and hand cylinder. Verify switch retention, lever travel and stop light operation.",
-  "remove-and-install-handlebar-stark-varg-mx-1-2": "Check clamp and throttle holder separately. EX cable and switch fitment differ."
+  "remove-and-install-handlebar-stark-varg-mx-1-2": "Check clamp and throttle holder separately. EX cable and switch fitment differ.",
+  "remove-and-install-pull-rod-stark-varg": "Verify independent linkage support and chain closure. The slider setting applies only to the matched swingarm part.",
+  "remove-and-install-swingarm-stark-future": "Confirm suspension support, mud flap attachment and chain closure before work.",
+  "remove-and-install-subframe-stark-varg-mx-1-2": "Follow the subframe sheet for coolant draining and electrical disconnection. Confirm isolation and support before work."
 }

@@ -2,9 +2,9 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The subframe is moved after releasing radiator mounts in the film. The sheet requires coolant draining and electrical disconnections. Variant, isolation and load path are unsettled.
+Follow the subframe sheet for coolant draining and electrical disconnection. Confirm isolation and support before work.
 
-Check fitted version · Identify the fan side and bottom mounts, cable holders and upper fender kit separately.
+Check fitted version · Identify the fan mounts, cable holders and lower fender separately. Check that the fender uses the stock four-bolt layout.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -32,7 +32,7 @@ The radiator bushings, fan bracket and cable holder are separate parts.
 
 The upper and lower shock mounts connect the suspension to the assembly.
 
-**Unresolved specification** — The film does not establish safe support for shock shaft removal.
+**Unresolved specification** — Stop before releasing the shock shafts. Confirm independent support for the wheel and subframe. The slots described after removal are insufficient guidance.
 
 [Stark video  04:33](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=273s)
 
@@ -72,21 +72,25 @@ Partial view. The full action is not visible.
 
 ![Hose and harness](assets/screenshots/step_07.jpg)
 
-The breather hose, fan bracket and cable holder share the area beside the radiator.
+Check fitted version · Match each fixing separately. The hose and shock hide the cable holder screw. Stop if the mounting point is unclear.
 
-**Unresolved specification** — Distinguish the four fan side bolts from the single lower mount. The cable holder setting conflicts with the film. Verify the mounting point.
-
-[Stark video  10:14](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=614s)
-
-## 8. Rear fender mounts
-
-![Rear fender mounts](assets/screenshots/step_08.jpg)
-
-The refit footage returns to the assembled rear fender.
+**Stark parts catalog only · Fan holder sides: four STD-SC-0020 at 3 Nm each. Lower fan mount: one I14580-060008-08 at 5 Nm. Neither entry covers the cable holder.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — 01.010.01 pp.3-4 shows four outer and two inner positions on original MX. Confirm the upper pair on MX 1.2. Exclude the seat screw.
+**Unresolved specification** — The cable holder listing differs from the film. Verify the fitted holder and screw. Do not use fan settings.
+
+[Stark video  10:14](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=614s)
+
+## 8. Lower rear fender
+
+![Lower rear fender](assets/screenshots/step_08.jpg)
+
+Check fitted version · Match the four lower fender bolts on MX 1.2. Stop for a different mounting pattern. The wide shot hides individual heads.
+
+**Verified instruction · Stock MX 1.2 lower rear fender only (owner pp.22, 63). Tighten its four STD-SC-0004 bolts to 5 Nm each. Excludes upper bodywork, seat and mud flap.**
+
+Partial view. The full action is not visible.
 
 [Stark video  11:20](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=680s)
 

@@ -34,7 +34,7 @@ The video distinguishes the power connection from the CAN connection.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
+**Unresolved specification** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
 
 [Stark video  00:37  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=37s)
 
@@ -64,7 +64,7 @@ The covers and connectors appear again during reassembly.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
+**Unresolved specification** — Qualified service only. Verify isolation and handover independently. Never energize from the film.
 
 [Stark video  01:58  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=118s)
 

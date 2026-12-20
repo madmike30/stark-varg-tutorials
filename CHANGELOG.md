@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Fitted component checks
+- Refresh 45 illustrated guides, their Workshop steps, film summaries and PDFs. Move five notices to hardware checks, distinguish five catalog-only references from verified instructions and keep 119 unresolved steps. Correct front slider and lower fender identification. Refresh offline copies. Reviewed guides and torque search are unchanged.
+
 ## 2026-12-20 - Original hardware checks
 - Apply 11 scoped decisions and refine partial evidence across 41 illustrated guides and PDFs. Show hardware checks at the relevant step, including zoom. Preserve 124 unresolved notices, all raw disputes and the separation from Torque Finder. Refresh offline copies. No physical testing.
 

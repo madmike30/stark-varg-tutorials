@@ -327,5 +327,74 @@
         7
       ]
     ]
+  },
+  "mx-front-slider": {
+    "text": "Original MX front swingarm slider SMX1-SR-S-08 only (MX p.72). On refit, tighten its two STD-SC-0004 screws to 5 Nm each. Excludes linkage and mud flap.",
+    "targets": [
+      [
+        "remove-and-install-pull-rod-stark-varg",
+        13
+      ],
+      [
+        "remove-and-install-swingarm-stark-future",
+        2
+      ]
+    ]
+  },
+  "mx12-lower-fender": {
+    "text": "Stock MX 1.2 lower rear fender only (owner pp.22, 63). Tighten its four STD-SC-0004 bolts to 5 Nm each. Excludes upper bodywork, seat and mud flap.",
+    "targets": [
+      [
+        "remove-and-install-subframe-stark-varg-mx-1-2",
+        33
+      ]
+    ]
+  },
+  "fan-catalog": {
+    "text": "Fan holder sides: four STD-SC-0020 at 3 Nm each. Lower fan mount: one I14580-060008-08 at 5 Nm. Neither entry covers the cable holder.",
+    "targets": [
+      [
+        "remove-and-install-subframe-stark-varg-mx-1-2",
+        31
+      ]
+    ],
+    "source": "catalog"
+  },
+  "mx12-vcu-center": {
+    "text": "MX 1.2 original center bolt only, 5 Nm on refit (owner p.64). Never apply this to the side pair. The VCU is VIN-coded. Do not swap units.",
+    "targets": [
+      [
+        "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2",
+        14
+      ]
+    ]
+  },
+  "brembo-catalog": {
+    "text": "Brembo SMX1-BR-FW-06, 25 Nm with two SMX1-BR-FW-05 washers. Matching hand master or front caliper only. Excludes foot and rear caliper joints.",
+    "targets": [
+      [
+        "remove-and-install-front-brake-caliper-stark-varg-mx-1-2",
+        9
+      ],
+      [
+        "remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2",
+        9
+      ],
+      [
+        "remove-and-install-rear-hand-brake-stark-varg-mx-1-2",
+        13
+      ]
+    ],
+    "source": "catalog"
+  },
+  "ex-carrier-catalog": {
+    "text": "matching EX kit M6x20 bolts, 8 Nm each at the two middle and two rear positions. Rear-tip pair STD-SC-0040, 5 Nm each. Excludes front screws.",
+    "targets": [
+      [
+        "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex",
+        10
+      ]
+    ],
+    "source": "catalog"
   }
 }

@@ -56,7 +56,7 @@ The disc fits between the pads as both mounting holes line up with the fork.
 
 The metal end of the guide captures the hose without crushing it.
 
-**Unresolved specification** — The film and 02.011.01 match the STD-SC-0014 pair. The owner table differs. Verify the fitted bracket.
+**Unresolved specification** — 02.011.01 p.4 and MX 1.2 p.62 disagree on the bracket pair. Verify the fitted bracket and protect the hose from crushing.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=248s)
 
@@ -66,7 +66,7 @@ The metal end of the guide captures the hose without crushing it.
 
 The hose returns to the guides as the lower tabs meet the fender slots.
 
-**Unresolved specification** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision. Check brake application and release before riding.
+**Unresolved specification** — 01.006.01 p.4 and MX 1.2 p.63 disagree on the upper number plate bolt. Confirm the fitted revision. Check brake application and release before riding.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=288s)
 

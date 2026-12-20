@@ -21,7 +21,7 @@ PARTIAL_VIEWS = {
     "how-to-remove-and-install-the-front-brake-sensor-on-your-stark-varg-ex": {8},
     "remove-and-install-handlebar-stark-varg-mx-1-2": {4},
     "remove-and-install-rear-hand-brake-stark-varg-mx-1-2": {12},
-    "remove-and-install-subframe-stark-varg-mx-1-2": {18, 21, 33},
+    "remove-and-install-subframe-stark-varg-mx-1-2": {18, 21, 31, 33},
     "remove-and-install-battery-stark-varg": {31, 34},
     "remove-and-install-charging-port-stark-varg": {8},
     "remove-and-install-control-switch-stark-varg": {1, 5},
@@ -61,12 +61,17 @@ def records():
             f = m["frames"][index-1]
             if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", " ".join((body, uncertainty, verified, fit)), re.I):
                 raise ValueError(f"Unsupported setting at {slug} {index}")
+            catalog = ""
             matched = verified.startswith("manual:")
             if matched:
                 entry = manual[verified.split(":", 1)[1]]
                 if [slug, index] not in entry["targets"]:
                     raise ValueError(f"Wrong manual target at {slug} {index}")
                 verified = entry["text"]
+                if entry.get("source") == "catalog":
+                    if not uncertainty or not body.startswith("Check fitted version · "):
+                        raise ValueError(f"Catalog reference requires local checks at {slug} {index}")
+                    catalog, verified = verified, ""
             # Preserve the raw dispute. Only a frame-bound manual match with a
             # local hardware check can replace its unresolved warning.
             scoped = matched and body.startswith("Check fitted version · ")
@@ -76,6 +81,8 @@ def records():
                               uncertainty=uncertainty, verified_instruction=verified, section="Reference",
                               reference_view=bool(f.get("reference_view") or not f.get("body")
                                                   or index in PARTIAL_VIEWS.get(slug, ()))))
+            if catalog:
+                steps[-1]["catalog_reference"] = catalog
         if not any(s["uncertainty"] or s["verified_instruction"] for s in steps):
             raise ValueError(f"Missing source notes at {slug}")
         guide = dict(draft=True, limited=True, preparation=[note, "Check fitted version · " + fit, STOP], checks=[STOP],
@@ -153,6 +160,10 @@ def publish(item, source_hash):
         if n == 1:
             y = text(y, g["preparation"][1], 12, "#334155", "Helvetica-Bold") - 6
         y = text(y, step["body"], 14)
+        if step.get("catalog_reference"):
+            reference = "Stark parts catalog only · " + step["catalog_reference"]
+            md.append("**" + reference + "**")
+            y = text(y-5, reference, 12, "#334155", "Helvetica-Bold")
         if step["verified_instruction"]:
             instruction = "Verified instruction · " + step["verified_instruction"]
             md.append("**" + instruction + "**")

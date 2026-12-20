@@ -58,9 +58,9 @@ The lead returns through the upper clamp area and is retained beside the lever.
 
 ![Handguard mount](assets/screenshots/step_06.jpg)
 
-The tool engages the fastener underneath the guard.
+Check fitted version · Match the lower guard mount before refit. Stop if the bracket or screw differs.
 
-**Unresolved specification** — Confirm the fitted guard. STD-SC-0003 is the lower master cylinder screw, separate from the clamp pair and top pivot.
+**Verified instruction · EX handguard diagram: STD-SC-0003 at the master cylinder, STD-SC-0004 at the bracket, STD-SC-0038 at the top pivot. These are separate from the switch.**
 
 [Stark video  03:32](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=212s)
 

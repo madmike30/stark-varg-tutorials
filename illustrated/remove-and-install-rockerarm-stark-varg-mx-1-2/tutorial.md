@@ -14,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The shock clears the linkage area before the rocker covers come off.
 
-**Unresolved specification** — The film does not establish independent support for the shock and rocker during removal.
+**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  02:22](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=142s)
 
@@ -42,7 +42,7 @@ The linkage comes together around the connecting shaft and spacers.
 
 **Verified instruction · The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here.**
 
-**Unresolved specification** — Grease and threadlocker placement cannot be inferred from appearance.
+**Unresolved specification** — Verify bearing faces, shaft surfaces and thread treatment independently before applying lubricant or locking compound.
 
 [Stark video  04:36](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=276s)
 

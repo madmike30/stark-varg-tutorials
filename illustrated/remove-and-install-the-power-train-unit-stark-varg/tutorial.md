@@ -34,7 +34,9 @@ Identify the charging port and harness before work. Do not energize. The film ca
 
 ![Support arrangement](assets/screenshots/step_03.jpg)
 
-The battery mounts and support arrangement appear before the rear assembly is separated.
+Check fitted version · Identify the powertrain generation and battery mounts. Do not substitute the battery-only lifting setup.
+
+**Verified instruction · The frame moves relative to a secured powertrain in 07.001.01 and 07.001.08 pp.8-9. Confirm the full support setup first.**
 
 Partial view. The full action is not visible.
 
@@ -48,7 +50,7 @@ Partial view. The full action is not visible.
 
 The pivot belongs to the rear suspension assembly, separate from the frame side plate.
 
-**Unresolved specification** — The footage cannot establish the safe unloading sequence.
+**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  08:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=501s)
 

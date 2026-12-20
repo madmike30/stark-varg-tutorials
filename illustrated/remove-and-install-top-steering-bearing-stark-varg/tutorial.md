@@ -50,9 +50,9 @@ The bearing and seal are shown separately. The lower bearing seat appears in the
 
 ![Steering adjustment](assets/screenshots/step_05.jpg)
 
-Both clamps return around the steering head. The lock nut is distinct from the fork clamp fasteners.
+Check fitted version · Identify the cap bolt SMX1-SF-TC-08 separately from the steering adjustment and clamp bolts.
 
-**Unresolved specification** — The cap setting cannot establish bearing preload. Stop if there is steering play. The MX manual (p.93) directs this to support.
+**Unresolved specification** — Cap torque cannot set bearing preload. Stop for play or binding. MX p.93 directs steering play to service support.
 
 [Stark video  03:42  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=222s)
 

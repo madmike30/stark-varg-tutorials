@@ -16,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The clamp grips the swingarm axle at the left plate. The axle needs support independent of the plate.
 
-**Unresolved specification** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
+**Unresolved specification** — Stop before plate release. Verify independent frame and swingarm support with the structural plate absent.
 
 [Stark video  01:25  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=85s)
 
@@ -34,7 +34,7 @@ The plate comes away after its mounting bolts are released. Resistance may indic
 
 The replacement sits against the mounting faces with its pivot opening aligned to the supported axle.
 
-**Unresolved specification** — Thread preparation for the replacement plate bolts is not established.
+**Unresolved specification** — Confirm the thread treatment for each plate bolt. Do not infer locking compound or grease placement from the film.
 
 [Stark video  01:53  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=113s)
 

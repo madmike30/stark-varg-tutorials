@@ -66,11 +66,13 @@ Coolant enters at the radiator opening. Slow filling gives trapped air a path ou
 
 ![Recognize the circulation stage](assets/screenshots/step_07.jpg)
 
-The film moves from filling to powered circulation. Fluid movement alone cannot prove that the circuit is free of air.
+Check fitted version · Match Gen 2 pump SMX1-CL-WP-02 by the cover return outlet and radiator return connection. Check for conversions.
+
+**Verified instruction · 10.002.04 p.4 identifies the drain plug. Its setting does not apply to the radiator cap. The linked four-screw purge procedure is for original MX.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Powered pump activation is unverified. Stop before energizing the bike.
+**Unresolved specification** — Gen 2 powered purge and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  05:05](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=305s)
 
@@ -86,11 +88,11 @@ The final level check is made with the system cold. A falling level or trapped a
 
 ![Identify the cap and closeout](assets/screenshots/step_09.jpg)
 
-The film shows the skid plate returning late. Verify sealing and circulation before use.
+Check the cold level, cap and sealing separately from the drain plug. Follow the written skid plate sequence.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — MX 1.2 uses Gen 2 cooling. The original MX procedure does not verify this cap setting. Confirm the fitted radiator and cap.
+**Unresolved specification** — Confirm the Gen 2 cap procedure before closure. Never open a hot or pressurized system.
 
 [Stark video  05:24](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=324s)
 

@@ -54,11 +54,11 @@ Check fitted version · Stop for an unknown or replacement clamp, including SMX1
 
 ![Hose eye](assets/screenshots/step_06.jpg)
 
-The hose returns to the master cylinder with sealing washers at the joint.
+Check fitted version · Identify Brembo or Formula before opening the joint. Never mix fittings.
 
-**Verified instruction · For the matching Brembo banjo, Stark lists two SMX1-BR-FW-05 copper washers per bolt. Never mix Formula and Brembo hose fittings.**
+**Stark parts catalog only · Brembo SMX1-BR-FW-06, 25 Nm with two SMX1-BR-FW-05 washers. Matching hand master or front caliper only. Excludes foot and rear caliper joints.**
 
-**Unresolved specification** — The bolt listing does not establish the full sealing procedure.
+**Unresolved specification** — Stop until the seal arrangement, replacement requirements and bleed procedure are verified for this circuit.
 
 [Stark video  03:41](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=221s)
 

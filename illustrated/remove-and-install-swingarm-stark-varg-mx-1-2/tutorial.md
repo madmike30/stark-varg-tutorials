@@ -44,7 +44,7 @@ The shaft clamp and cap are released before the main shaft is withdrawn and the 
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film does not establish how to support the arm once the forward shaft is clear.
+**Unresolved specification** — Stop before separating the pivots. Verify how each moving assembly stays supported once the shaft is out.
 
 [Stark video  06:38](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=398s)
 
@@ -96,9 +96,11 @@ Partial view. The full action is not visible.
 
 ![Chain closure](assets/screenshots/step_09.jpg)
 
-After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.
+Check fitted version · Match the chain marking, link type and tool. After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.
 
-**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
+**Verified instruction · RK lists clip and rivet links for 520MXU. Use the UCT2100(50) rivet chart only with the matching link and tool. Never rivet a clip link.**
+
+**Unresolved specification** — Stop until the closure limits are confirmed. Never combine Stark and RK ranges. Check both heads and articulation on a riveted link.
 
 [Stark video  17:57](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=1077s)
 

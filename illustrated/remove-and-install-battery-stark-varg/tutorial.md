@@ -2,9 +2,9 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Qualified high-voltage service only. Confirm isolation, support and the matching battery procedure before work.
+Qualified service only. Confirm isolation and lifting support. The battery and VCU procedures overlap. Do not repeat connector operations.
 
-Check fitted version · Identify the battery revision, charging port and wiring before selecting a lifting or isolation procedure.
+Check fitted version · Match the top-front battery mount. Original MX bushing SMX1-B-CS-06 differs from the MX 1.2 and EX flex inserts SEX1-B-CS-06.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -34,11 +34,13 @@ Partial view. The full action is not visible.
 
 ![Battery shafts](assets/screenshots/step_03.jpg)
 
-The lower and upper shafts are separate from the front mounting bolts.
+Check fitted version · Identify both battery shafts and front mounting bolts separately. Qualified service only.
+
+**Verified instruction · 07.005.01 pp.4-5 names only the lower shaft withdrawal. Page 7 shows both shafts on refit. Never force the lift.**
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before release. Confirm independent support and how the upper shaft clears. 07.005.01 pp.4-5 describes withdrawing only the lower shaft before lifting.
+**Unresolved specification** — Stop before release. Verify independent support and how the upper retention clears before lifting.
 
 [Stark video  02:06  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
 
@@ -82,7 +84,7 @@ Partial view. The full action is not visible.
 
 The panel returns over the mounts.
 
-**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The carbon assembly setting in 01.021.01 p.4 conflicts with the owner table. Keep the wiring screw separate. Confirm the mounts before tightening.
 
 [Stark video  03:34  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
 

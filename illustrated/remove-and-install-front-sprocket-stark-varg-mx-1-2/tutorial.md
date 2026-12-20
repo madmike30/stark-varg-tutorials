@@ -58,7 +58,7 @@ The filmed bolt receives locking compound before reassembly.
 
 ![Review the washer seat](assets/screenshots/step_06.jpg)
 
-The washer sits between the bolt head and the sprocket assembly. The center fastener secures the stack.
+Check fitted version · Identify washer SMX1-PT-GB-10 between the sprocket and its bolt SMX1-PT-GB-09. Keep the seal-side bushing separate.
 
 Partial view. The full action is not visible.
 
