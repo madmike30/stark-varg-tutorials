@@ -117,14 +117,18 @@ def compare(old, current, known):
     }
 
 
+def published_video_ids():
+    library = json.loads((ROOT / "data/library.json").read_text(encoding="utf-8"))
+    return {video_id(row["video_url"]) for group in ("tutorials", "illustrated") for row in library[group]}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", type=Path, help="Save a new candidate file without overwriting")
     args = parser.parse_args()
     try:
         old = json.loads(BASELINE.read_text(encoding="utf-8")) if BASELINE.exists() else {}
-        guides = json.loads((ROOT / "data/tutorials.json").read_text(encoding="utf-8"))["tutorials"]
-        known = {video_id(row["video_url"]) for row in guides}
+        known = published_video_ids()
         current = snapshot()
         report = compare(old, current, known)
         if args.snapshot:

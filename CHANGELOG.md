@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Public library coverage
+- Compare embedded Stark videos with both published collections. Include the MX 1.2 and SM unboxing guides outside the playlists. Check published video IDs against the review manifests. No change to service instructions, site content or PDFs.
+
 ## 2026-12-20 - Workshop safety checks and source conflicts
 - Update 50 illustrated guides and PDFs. Separate routine checks from safety stops, missing specifications and conflicting sources in Workshop and photo zoom. Scope chain inspections, EX hardware, MX shaft sequence and MX 1.2 holders by fitted part. Keep brake thread preparation as a mandatory stop. Refresh offline copies. No changes to reviewed guides or Torque Finder.
 

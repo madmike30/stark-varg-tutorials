@@ -11,6 +11,13 @@ from sources import PLAYLISTS
 
 
 class Documents(unittest.TestCase):
+    def test_public_coverage_includes_document_only_and_illustrated_guides(self):
+        published = scan.published_video_ids()
+        manifests = list((scan.ROOT / "reviews").glob("*/manifest.json"))
+        expected = [scan.video_id(json.loads(p.read_text(encoding="utf-8"))["video_url"]) for p in manifests]
+        self.assertCountEqual(published, expected)
+        self.assertTrue({"0Ssr0jnhGEU", "wnhEzmKqg8I"} <= published)
+
     def test_snapshot_integrity(self):
         records = json.loads(scan.BASELINE.read_text(encoding="utf-8"))
         for row in records.values():
