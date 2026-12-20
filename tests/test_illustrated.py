@@ -37,6 +37,8 @@ class IllustratedTests(unittest.TestCase):
                     self.assertEqual(bool(step["uncertainty"]), label in {
                         "Safety stop", "Source conflict", "Missing specification"
                     })
+                    if item["slug"] == "remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2" and n == 4:
+                        self.assertEqual(label, "Safety stop")
                     if label:
                         message = step["uncertainty"] or check
                         self.assertIn(label, text)

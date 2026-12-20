@@ -48,7 +48,7 @@ Check fitted version · Confirm the cylinder-to-bracket pair, not the bracket-to
 
 **Verified instruction · 02.027.01 p.4. Once thread preparation is confirmed, tighten both cylinder mounting bolts to 10 Nm each. The pedal link bolt is also 10 Nm. Excludes the hose union.**
 
-**Safety check** — Stop until thread preparation is confirmed. The film shows compound but the service sheet specifies no grade. Do not guess.
+**Safety stop** — Stop until thread preparation is confirmed. The film shows compound but the service sheet specifies no grade. Do not guess.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 

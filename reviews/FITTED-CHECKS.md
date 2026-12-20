@@ -20,7 +20,7 @@ This updates the [stock review](STOCK-HARDWARE.md). Model-specific service and o
 
 ## Service notices
 
-The [step ledger](fitted-notices.csv) covers all 120 notices. Seven Safety checks are conditional inspections, not competing settings. The remaining 113 steps in 49 guides include 56 Safety stops, 35 Missing specifications and 22 Source conflicts. These are step counts. A stop still applies if identification, preparation or safe completion is uncertain.
+The [step ledger](fitted-notices.csv) covers all 120 notices. Six Safety checks are conditional inspections, not competing settings. The remaining 114 steps in 49 guides include 57 Safety stops, 35 Missing specifications and 22 Source conflicts. These are step counts. A stop still applies if identification, preparation or safe completion is uncertain.
 
 The 22 conflicts reduce to ten questions. Seven concern competing written settings (front number plate, carbon spoiler, front connector box, switch clamp, fork hose bracket, mud flap, VCU side pair). Two concern sequence (control reconnection and original MX foot-brake shock refit). One compares the filmed holder setting to a catalog listing for a screw hidden in the frame. Never substitute the conversion bracket value.
 
