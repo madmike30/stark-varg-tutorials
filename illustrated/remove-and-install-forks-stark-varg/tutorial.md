@@ -1,8 +1,10 @@
 # MX Remove and Install Forks
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Wheel and brake refitting sequence and front axle specification are unresolved. Fork fitment cannot be inferred from wheel hardware.
+Match the starting assembly before refitting the brake and wheel. Check hose routing and brake operation.
+
+Check fitted version · Confirm whether the wheel and caliper are both removed or a single fork leg is being serviced.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -70,9 +72,9 @@ Partial view. The full action is not visible.
 
 The upper pair has its own marking. Compare the heights of both legs before the wheel and brake return.
 
-Partial view. The full action is not visible.
+**Verified instruction · Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation.**
 
-**Unverified** — Wheel, caliper and hose guide refitting order remains unresolved.
+Partial view. The full action is not visible.
 
 [Stark video  01:42  /  Cropped frame](https://www.youtube.com/watch?v=g8WfkgsCqBI&t=102s)
 

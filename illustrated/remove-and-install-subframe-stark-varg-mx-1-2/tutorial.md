@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Subframe
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The subframe is moved after releasing radiator mounts in the film. The sheet requires coolant draining and electrical disconnections. Variant, isolation and load path are unsettled.
+
+Check fitted version · Identify the fan side and bottom mounts, cable holders and upper fender kit separately.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -18,7 +20,9 @@ The rear fender slides out after the outer assembly comes away.
 
 ![Radiator supports](assets/screenshots/step_02.jpg)
 
-The radiator bushings come out separately from the fan bracket and cable holder. Before subframe removal, 05.022.01 requires coolant draining and the specified hose and electrical disconnections.
+The radiator bushings, fan bracket and cable holder are separate parts.
+
+**Verified instruction · Before subframe removal, 05.022.01 requires coolant draining and the specified hose and electrical disconnections.**
 
 [Stark video  03:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=204s)
 
@@ -28,7 +32,7 @@ The radiator bushings come out separately from the fan bracket and cable holder.
 
 The upper and lower shock mounts connect the suspension to the assembly.
 
-**Unverified** — The film does not establish safe support for shock shaft removal.
+**Unresolved specification** — The film does not establish safe support for shock shaft removal.
 
 [Stark video  04:33](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=273s)
 
@@ -56,11 +60,11 @@ Partial view. The full action is not visible.
 
 ![Shock refit](assets/screenshots/step_06.jpg)
 
-The film shows the upper and lower mount positions.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
+
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The required suspension load during final tightening is unverified.
 
 [Stark video  06:53](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=413s)
 
@@ -70,7 +74,7 @@ Partial view. The full action is not visible.
 
 The breather hose, fan bracket and cable holder share the area beside the radiator.
 
-**Unverified** — The fan bracket and cable holder settings lack independent confirmation.
+**Unresolved specification** — Distinguish the four fan side bolts from the single lower mount. The cable holder setting conflicts with the film. Verify the mounting point.
 
 [Stark video  10:14](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=614s)
 
@@ -82,7 +86,7 @@ The refit footage returns to the assembled rear fender.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The upper fender hardware is not confirmed.
+**Unresolved specification** — The film shows four bolts and the fender listing names six. Identify the upper pair. The central seat screw is separate.
 
 [Stark video  11:20](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=680s)
 
@@ -90,9 +94,11 @@ Partial view. The full action is not visible.
 
 ![Outer assembly](assets/screenshots/step_09.jpg)
 
-The rear seat bolt and side fixings secure different parts.
+The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  13:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=804s)
 

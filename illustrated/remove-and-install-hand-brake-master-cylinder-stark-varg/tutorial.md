@@ -1,8 +1,10 @@
 # MX Remove and Install Hand Brake Master Cylinder
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The clamp setting remains disputed. Hydraulic closure needs separate verification.
+
+Check fitted version · Check the master cylinder brand. Formula and Brembo hydraulic parts are not interchangeable.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -30,7 +32,7 @@ The clamp halves meet around the bar as both bolts enter by hand.
 
 The lever angle sets the clearance to adjacent controls.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  00:31  /  Cropped frame](https://www.youtube.com/watch?v=RATa3ZFhgU8&t=31s)
 

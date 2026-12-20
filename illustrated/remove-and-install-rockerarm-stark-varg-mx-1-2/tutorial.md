@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Rockerarm
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Bearing, shaft and nut evidence does not resolve the loaded shock refit order.
+Confirm support and linkage preparation. The shock load check applies only to the shock nuts.
+
+Check fitted version · Distinguish the rocker shafts from the lower shock shaft before identifying the nuts.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The shock clears the linkage area before the rocker covers come off.
 
-**Unverified** — The film does not establish independent support for the shock and rocker during removal.
+**Unresolved specification** — The film does not establish independent support for the shock and rocker during removal.
 
 [Stark video  02:22](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=142s)
 
@@ -38,7 +40,7 @@ The upper spindle is withdrawn before the rocker moves free of the frame.
 
 The linkage comes together around the connecting shaft and spacers.
 
-**Unverified** — Grease and threadlocker placement cannot be inferred from appearance.
+**Unresolved specification** — Grease and threadlocker placement cannot be inferred from appearance.
 
 [Stark video  04:36](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=276s)
 
@@ -64,9 +66,9 @@ Partial view. The full action is not visible.
 
 ![Linkage check](assets/screenshots/step_07.jpg)
 
-The rocker joint and shock mounts need separate checks. The final load condition affects shock retention.
+The view shows the rocker joint. The film omits the separate final shock check.
 
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
+**Verified instruction · Shock nuts only (08.058.01, steps 7–9). With both mounts installed, the bike rests on its own weight for final tightening, upper nut then lower.**
 
 [Stark video  08:30](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=510s)
 

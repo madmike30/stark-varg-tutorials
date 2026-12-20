@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Front Brake Caliper
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-A matched banjo bolt cannot establish the seal stack and bleed/closure checks for each circuit. Exclude EX sensor variants.
+The front bleed sheet leaves the bleeder setting open. Verify seals, closure and brake operation.
+
+Check fitted version · Confirm the front caliper, hose and banjo match. Rear and front hydraulic hardware can differ.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -34,7 +36,9 @@ The supported caliper moves off the disc once both fork mounts are free.
 
 ![Replacement alignment](assets/screenshots/step_04.jpg)
 
-The caliper sits over the disc with both mounting holes aligned. Procedure 02.005.01 specifies clean bolts and medium-strength threadlocker on both front caliper mounting bolts only.
+The caliper sits over the disc with both mounting holes aligned.
+
+**Verified instruction · 02.005.01 specifies clean bolts and medium-strength threadlocker on the two front caliper mounting bolts only.**
 
 [Stark video  03:08](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=188s)
 
@@ -44,7 +48,9 @@ The caliper sits over the disc with both mounting holes aligned. Procedure 02.00
 
 The film shows washers beside the hose eye where the line returns to the caliper.
 
-**Unverified** — A matching bolt alone cannot verify the sealing stack.
+**Verified instruction · For the matching Brembo banjo, Stark lists two SMX1-BR-FW-05 copper washers per bolt. Never mix Formula and Brembo hose fittings.**
+
+**Unresolved specification** — A matching bolt alone cannot verify the sealing stack.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=257s)
 
@@ -54,7 +60,7 @@ The film shows washers beside the hose eye where the line returns to the caliper
 
 The film alternates between the hand lever, caliper bleed point and reservoir.
 
-**Unverified** — A complete circuit-specific bleed procedure is unverified.
+**Unresolved specification** — 02.004.05 describes front bleeding, but its repeat reference omits lever release. Confirm the full procedure and closure before use.
 
 [Stark video  05:59](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=359s)
 
@@ -66,7 +72,7 @@ The collection hose leaves the bleed screw before the dust cap returns.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Final bleeder tightening is unconfirmed.
+**Unresolved specification** — 02.004.05 gives no bleeder torque. The lid setting is for the reservoir only. Confirm closure and verify brake operation.
 
 [Stark video  06:36](https://www.youtube.com/watch?v=QYF3S5mr1m8&t=396s)
 

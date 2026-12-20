@@ -1,8 +1,10 @@
 # MX Remove and Install Side Stand
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The film and service sheets disagree on the stand bracket and pivot.
+Use the stand procedure for the bracket and pivot. Ignore the conflicting film captions.
+
+Check fitted version · Separate the two M8x20 bracket bolts from the single M8x24 leg pivot.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -52,9 +54,9 @@ The bracket comes away from the side plate separately from the leg.
 
 The bracket returns against the side plate. Its two mounting bolts differ from the leg pivot.
 
-Partial view. The full action is not visible.
+**Verified instruction · Stand bracket only (05.038.01 p.5). Tighten both M8x20 mounting bolts to 20 Nm each.**
 
-**Unverified** — Both stand procedures and the manual match the two M8x20 bracket bolts. The original film differs. Confirm the bracket revision.
+Partial view. The full action is not visible.
 
 [Stark video  01:20  /  Cropped frame](https://www.youtube.com/watch?v=Y32ZHBcOuaA&t=80s)
 
@@ -64,9 +66,9 @@ Partial view. The full action is not visible.
 
 The pivot passes through the leg and bracket. The bushing and seals belong to the pivot assembly.
 
-Partial view. The full action is not visible.
+**Verified instruction · Leg pivot only (05.038.01 p.6). Tighten the single M8x24 pivot bolt to 35 Nm.**
 
-**Unverified** — The manual and stand procedure agree with the single M8x24 pivot listing. The film differs. Verify the pivot separately from the bracket.
+Partial view. The full action is not visible.
 
 [Stark video  01:35  /  Cropped frame](https://www.youtube.com/watch?v=Y32ZHBcOuaA&t=95s)
 

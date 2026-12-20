@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Front Brake Master Cylinder
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The master cylinder clamp and hydraulic seal requirements remain unresolved.
+Verify the fitted clamp, hose seals and final bleeder closure before use.
+
+Check fitted version · Identify the hand cylinder, hose and matching seals. Keep Formula and Brembo components separate.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -44,7 +46,7 @@ The adjustment screw passes close to the throttle housing during lever travel.
 
 The two bridge bolts secure the cylinder to the bar.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  03:16](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=196s)
 
@@ -54,7 +56,9 @@ The two bridge bolts secure the cylinder to the bar.
 
 The hose returns to the master cylinder with sealing washers at the joint.
 
-**Unverified** — The bolt listing does not establish the full sealing procedure.
+**Verified instruction · For the matching Brembo banjo, Stark lists two SMX1-BR-FW-05 copper washers per bolt. Never mix Formula and Brembo hose fittings.**
+
+**Unresolved specification** — The bolt listing does not establish the full sealing procedure.
 
 [Stark video  03:41](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=221s)
 
@@ -64,7 +68,7 @@ The hose returns to the master cylinder with sealing washers at the joint.
 
 The front lever and caliper bleed screw appear in the fluid replacement sequence.
 
-**Unverified** — The exact bleed procedure and bleeder closure specification remain unverified.
+**Unresolved specification** — 02.004.05 covers front bleeding but leaves final bleeder torque unspecified. Verify closure and brake function before use.
 
 [Stark video  05:00](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=300s)
 

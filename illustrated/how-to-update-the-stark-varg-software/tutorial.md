@@ -1,8 +1,10 @@
 # MX How to UPDATE the Stark VARG Software
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The manual and video disagree on switch timing. Firmware applicability is unclear.
+Match the firmware prompt to the current owner manual before using the switch.
+
+Check fitted version · Check the installed firmware and update prompt. The manual timing applies to the magenta update state.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -22,11 +24,11 @@ Partial view. The full action is not visible.
 
 ![Switch location](assets/screenshots/step_02.jpg)
 
-The switch location is visible during the update request.
+Identify both buttons. Blue alone does not confirm completion.
+
+**Verified instruction · Only for the magenta update prompt, hold + and - together for 5 seconds (MX p.71, MX 1.2 p.61, EX p.67). For other prompts follow the installed firmware instructions.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The manual, overlay and description give different hold times. Do not rely on the overlay.
 
 [Stark video  00:20  /  Cropped frame](https://www.youtube.com/watch?v=LiSrJl6rhaI&t=20s)
 

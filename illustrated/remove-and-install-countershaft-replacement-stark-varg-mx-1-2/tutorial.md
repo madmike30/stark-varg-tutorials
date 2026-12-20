@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Countershaft Replacement
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Shaft construction, bearing fit and heat limits are unverified.
+
+Check fitted version · Identify the fitted shaft and gear assembly. Confirm whether the replacement is a welded kit.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -28,7 +30,7 @@ The right motor cover and gasket separate from the case. Note the different fast
 
 The guard and sprocket come away from the output end. The shaft fixing is separate from the main gear fastener.
 
-**Unverified** — The fixture engagement and release order are not established for the fitted shaft.
+**Unresolved specification** — The fixture engagement and release order are not established for the fitted shaft.
 
 [Stark video  03:24](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=204s)
 
@@ -58,7 +60,7 @@ The housing is clean and the bearing faces are visible. The film then shows the 
 
 Partial view. The full action is not visible.
 
-**Unverified** — Bearing orientation, support and installation depth are not sufficiently documented.
+**Unresolved specification** — Bearing orientation, support and installation depth are not sufficiently documented.
 
 [Stark video  07:44](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=464s)
 
@@ -70,7 +72,7 @@ The film shows thermal preparation before the shaft assembly returns to the hous
 
 Partial view. The full action is not visible.
 
-**Unverified** — No verified temperature limit or heating method is available here. Do not infer one from the footage.
+**Unresolved specification** — No verified temperature limit or heating method is available here. Do not infer one from the footage.
 
 [Stark video  09:02](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=542s)
 
@@ -82,7 +84,7 @@ The retainer and gear are visible after the shaft is seated. The nut seen during
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not identify the shaft revision. Do not assume the replacement omits the nut.
+**Unresolved specification** — The safety ring differs on welded kits. Its absence cannot establish whether the nut is required. Verify the exact shaft revision.
 
 [Stark video  11:30](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=690s)
 
@@ -94,7 +96,7 @@ The shaft seal, O-ring and spacer precede the sprocket and washer in the film.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit.
+**Unresolved specification** — Seal orientation and the washer and locking arrangement are not confirmed for the replacement kit.
 
 [Stark video  13:03](https://www.youtube.com/watch?v=N5_INHPwDQ0&t=783s)
 

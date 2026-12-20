@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Front Sprocket
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The motor cover bolt listings do not establish the two guard hole assignments or seal requirements. Washer face and threadlocker grade remain unverified. EX gearing and chain checks are separate.
+Check guard bolt positions and sealing. Washer orientation and threadlocker grade remain unverified.
+
+Check fitted version · Identify the guard and confirm upper and lower cover bolt positions before removal.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The guard lifts away after the two fasteners are released. Record each bolt’s original hole and length separately.
 
-**Unverified** — The motor cover uses longer lower bolts and shorter upper bolts. Confirm the guard holes and sealing separately.
+**Unresolved specification** — The motor cover uses longer lower bolts and shorter upper bolts. Confirm the guard holes and sealing separately.
 
 [Stark video  00:16](https://www.youtube.com/watch?v=m_4MPSopNKg&t=16s)
 
@@ -48,7 +50,7 @@ Partial view. The full action is not visible.
 
 The filmed bolt receives locking compound before reassembly.
 
-**Unverified** — The grade and thread preparation are not identified. Stop until the exact requirements are known.
+**Unresolved specification** — The grade and thread preparation are not identified. Stop until the exact requirements are known.
 
 [Stark video  01:50](https://www.youtube.com/watch?v=m_4MPSopNKg&t=110s)
 
@@ -60,7 +62,7 @@ The washer sits between the bolt head and the sprocket assembly. The center fast
 
 Partial view. The full action is not visible.
 
-**Unverified** — The footage does not identify which washer face points toward the sprocket.
+**Unresolved specification** — The footage does not identify which washer face points toward the sprocket.
 
 [Stark video  02:00](https://www.youtube.com/watch?v=m_4MPSopNKg&t=120s)
 

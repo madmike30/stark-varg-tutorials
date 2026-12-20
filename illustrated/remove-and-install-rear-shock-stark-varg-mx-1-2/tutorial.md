@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Rear Shock
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Shock support and tightening under load differ between film and procedure. Part fitment does not resolve loading.
+Confirm the required access and support before disturbing the shock. The film and linked documents differ.
+
+Check fitted version · Identify the rear fender and rear spoiler independently. The linked access sheet covers original MX.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +12,11 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Lower mount access](assets/screenshots/step_01.jpg)
 
-The film opens on the lower linkage. The fender removal described in the service sheet is not shown. Follow 08.058.01, removal step 2, before accessing the shock.
+The film opens at the linkage. The lower fender is still attached to the raised subframe when the shock comes out.
 
 Partial view. The full action is not visible.
+
+**Unresolved specification** — Stop before releasing the mounts. 08.058.01 names the fender but links to the rear spoiler (01.011.01). Verify the access route and support for this bike.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=88s)
 
@@ -24,7 +28,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not show how to support the wheel and subframe independently while unloading the shock.
+**Unresolved specification** — The film does not show how to support the wheel and subframe independently while unloading the shock.
 
 [Stark video  02:03](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=123s)
 
@@ -58,11 +62,11 @@ Wheel height changes the alignment of the rocker and lower shock eye. The lower 
 
 ![Final mount retention](assets/screenshots/step_06.jpg)
 
-The sheet distinguishes loaded final tightening from initial shaft installation. Both shock ends are involved.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
+
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
 
 [Stark video  03:42](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=222s)
 
@@ -74,7 +78,7 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  04:27](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=267s)
 

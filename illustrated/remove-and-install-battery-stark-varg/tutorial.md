@@ -1,8 +1,10 @@
 # MX Remove and Install Battery
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Film tightens the upper battery shaft before the front mounting bolts. Sheet puts front bolts first. Equal torque does not validate the order. Isolation proof is also missing.
+Qualified high-voltage service only. Confirm isolation, support and the matching battery procedure before work.
+
+Check fitted version · Identify the battery revision, charging port and wiring before selecting a lifting or isolation procedure.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -14,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The front, rear center and side fixings hold the assembly over the battery.
 
-**Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  00:30  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=30s)
 
@@ -36,7 +38,7 @@ The lower and upper shafts are separate from the front mounting bolts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The load support points for shaft removal are not established.
+**Unresolved specification** — The load support points for shaft removal are not established.
 
 [Stark video  02:06  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
 
@@ -64,11 +66,11 @@ Partial view. The full action is not visible.
 
 ![Upper and front mounts](assets/screenshots/step_06.jpg)
 
-The upper shaft appears before the front bolts in the filmed tightening sequence.
+Qualified high-voltage service only. Shaft insertion precedes final tightening.
+
+**Verified instruction · For the battery in 07.005.01 p.7, follow the final tightening sequence of front mounts, upper shaft, then lower shaft.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The service sheet places the front mount before the upper shaft. The film reverses that order.
 
 [Stark video  03:10  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=190s)
 
@@ -78,7 +80,7 @@ Partial view. The full action is not visible.
 
 The panel returns over the mounts.
 
-**Unverified** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
 
 [Stark video  03:34  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=214s)
 
@@ -88,7 +90,7 @@ The panel returns over the mounts.
 
 The lower corners of the outer bodywork are secured separately from the seat base. Electrical handover is missing. Do not energize.
 
-**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 [Stark video  03:58  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=238s)
 

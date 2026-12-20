@@ -1,8 +1,10 @@
 # MX Remove and Install Top Steering Bearing
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Wheel precedes caliper and hose bracket. No matching bearing preload or adjustment check can be established from the tool views. A top bolt listing is not a preload procedure.
+Match the starting assembly before refitting the brake and wheel. Check hose routing and brake operation.
+
+Check fitted version · Match both steering bearings, their separate seals and the top cover before disassembly.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -30,7 +32,7 @@ The front wheel comes out before the fork legs move down through the clamps. The
 
 The upper lock nut, lower clamp and top cap appear in the access sequence.
 
-**Unverified** — The steering stem requires independent support. The film does not establish the load path.
+**Unresolved specification** — The steering stem requires independent support. The film does not establish the load path.
 
 [Stark video  02:46  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=166s)
 
@@ -40,7 +42,7 @@ The upper lock nut, lower clamp and top cap appear in the access sequence.
 
 The bearing and seal are shown separately. The lower bearing seat appears in the next view. Stark specifies upper and lower bearings as a pair. This film covers only the upper bearing.
 
-**Unverified** — The film does not establish the correct seal orientation.
+**Unresolved specification** — The film does not establish the correct seal orientation.
 
 [Stark video  03:02  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=182s)
 
@@ -50,7 +52,7 @@ The bearing and seal are shown separately. The lower bearing seat appears in the
 
 Both clamps return around the steering head. The lock nut is distinct from the fork clamp fasteners.
 
-**Unverified** — No verified preload or adjustment check is shown. A cap setting cannot establish bearing preload.
+**Unresolved specification** — The cap setting cannot establish bearing preload. Stop if there is steering play. The MX manual (p.93) directs this to support.
 
 [Stark video  03:42  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=222s)
 
@@ -68,7 +70,9 @@ The recording returns the fork legs and dock before showing the bar position and
 
 The wheel appears installed before the caliper returns. The hose bracket follows later.
 
-**Unverified** — Wheel, caliper and hose guide refitting order remains unresolved.
+**Verified instruction · Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation.**
+
+**Unresolved specification** — Confirm the steering assembly is ready for fork refit. The caliper-only procedure assumes an installed disc.
 
 [Stark video  06:38  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=398s)
 

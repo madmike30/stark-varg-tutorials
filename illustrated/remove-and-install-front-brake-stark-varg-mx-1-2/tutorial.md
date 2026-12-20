@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Front Brake
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Clamp and hose guide specifications differ. Routing depends on the model.
+
+Check fitted version · Identify the lever clamp and fork hose bracket. The upper number plate uses a separate fixing.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -36,7 +38,7 @@ The lever clamp comes off the bar with the master cylinder upright and the hose 
 
 The replacement position leaves room for full lever movement.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  02:35](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=155s)
 
@@ -54,7 +56,7 @@ The disc fits between the pads as both mounting holes line up with the fork.
 
 The metal end of the guide captures the hose without crushing it.
 
-**Unverified** — The bracket screw settings conflict.
+**Unresolved specification** — The film and 02.011.01 match the STD-SC-0014 pair. The owner table differs. Verify the fitted bracket.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=248s)
 
@@ -64,7 +66,7 @@ The metal end of the guide captures the hose without crushing it.
 
 The hose returns to the guides as the lower tabs meet the fender slots.
 
-**Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision. Check brake application and release before riding.
+**Unresolved specification** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision. Check brake application and release before riding.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=pJ9P35kyWkI&t=288s)
 

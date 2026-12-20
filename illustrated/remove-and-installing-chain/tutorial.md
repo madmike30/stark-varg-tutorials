@@ -1,8 +1,10 @@
 # MX Remove and installing chain
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Chain model alone cannot establish clip versus rivet link or final rivet dimensions. Measurements are missing.
+The film omits final measurements. Match the chain, link type and tool before selecting a closure method.
+
+Check fitted version · Read the chain and joining link markings. Confirm rivet or clip type and the matching tool instructions.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,11 +14,9 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Locate the joining link](assets/screenshots/step_01.jpg)
 
-The connector plate distinguishes the joining link from the surrounding links. The chain wraps around the rear sprocket here.
+Identify the chain and joining link before work. A clip and a rivet require different methods. Stop if either part is unknown.
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not identify the exact chain and joining link. A clip and a rivet link need different closure methods.
 
 [Stark video  00:12  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=12s)
 
@@ -70,7 +70,7 @@ A riveting tool forms the two heads. Each finished pin needs a separate measurem
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film omits the measurements. A visual match cannot establish safe closure.
+**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
 
 [Stark video  01:02  /  Cropped frame](https://www.youtube.com/watch?v=zD5KW3tjKPg&t=62s)
 

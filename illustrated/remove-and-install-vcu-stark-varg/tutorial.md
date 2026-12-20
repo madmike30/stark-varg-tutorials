@@ -1,8 +1,10 @@
 # MX Remove and Install VCU
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The reassembly text says disconnect the controls immediately before the powered check. The film does not establish the missing control and isolation sequence.
+
+Check fitted version · Identify the installed VCU and wiring revision. Confirm the VIN pairing before replacement.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -14,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The seat and spoiler lift away together.
 
-**Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  00:28  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=28s)
 
@@ -44,7 +46,7 @@ Partial view. The full action is not visible.
 
 The side fixing is distinct from the upper bolt.
 
-**Unverified** — The battery reconnection sequence is missing.
+**Unresolved specification** — The reconnection sequence is incomplete. 04.025.01 says disconnect before the power check, unlike 04.028.01. Do not energize from this film.
 
 [Stark video  01:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=112s)
 
@@ -62,7 +64,7 @@ The four mounting positions are underneath the fender.
 
 The carbon panel fits separately beneath the outer assembly.
 
-**Unverified** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
 
 [Stark video  03:16  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=196s)
 
@@ -72,7 +74,9 @@ The carbon panel fits separately beneath the outer assembly.
 
 The panel sides and rear center mount are separate.
 
-**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate. The controls check contradicts the reconnection text.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+
+**Unresolved specification** — Electrical handover is unresolved. Do not power up from this footage.
 
 [Stark video  03:52  /  Cropped frame](https://www.youtube.com/watch?v=gTeNcdEYqp4&t=232s)
 

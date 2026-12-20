@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Throttle
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The holder may be a different joint from the clip in the owner table.
+
+Check fitted version · Identify the single lead holder at the upper clamp. EX clip listings do not confirm MX 1.2 fit.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -70,7 +72,7 @@ The holder fastens to the upper clamp above the routed wiring.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The manual clip entry may refer to a different joint.
+**Unresolved specification** — The manual clip entry may refer to a different joint.
 
 [Stark video  02:30](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=150s)
 
@@ -88,7 +90,7 @@ The protective cover clips over the connectors beneath the foam and phone.
 
 The hose sits in its guides and both tabs enter the lower slots.
 
-**Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
+**Unresolved specification** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
 
 [Stark video  03:05](https://www.youtube.com/watch?v=iWtOpqtUmMo&t=185s)
 

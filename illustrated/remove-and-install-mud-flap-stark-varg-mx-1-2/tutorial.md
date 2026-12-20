@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Mud Flap
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Mud flap screw settings conflict. Rear bodywork access is also unresolved.
+
+Check fitted version · Match the two STD-SC-0019 screws to the mud flap. Identify the seat center bolt separately.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -44,7 +46,7 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 The flap has a screw at each side.
 
-**Unverified** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
+**Unresolved specification** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
 
 [Stark video  03:09](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=189s)
 
@@ -54,7 +56,7 @@ The flap has a screw at each side.
 
 The assembled fender sits underneath the outer panels.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  04:52](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=292s)
 

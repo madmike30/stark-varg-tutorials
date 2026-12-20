@@ -1,8 +1,10 @@
 # MX Remove and Install Front Brake Assembly
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The master cylinder clamp specification conflicts with the component listing.
+Check the clamp revision and verify brake operation. Confirm the fitted hydraulic system before opening it.
+
+Check fitted version · Identify the master cylinder and hose manufacturer before selecting any brake fittings.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -38,7 +40,7 @@ The lever clamp comes away, leaving cylinder, hose and caliper connected as one 
 
 Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  01:04  /  Cropped frame](https://www.youtube.com/watch?v=HPDYJlpExLc&t=64s)
 
@@ -46,7 +48,9 @@ Both bolts hold the cylinder at the selected lever angle. Clearance matters thro
 
 ![Disc alignment](assets/screenshots/step_05.jpg)
 
-The disc runs between the pads as the caliper meets both fork mounting holes. Procedure 02.005.01 specifies clean bolts and medium-strength threadlocker on both front caliper mounting bolts only.
+The disc runs between the pads as the caliper meets both fork mounting holes.
+
+**Verified instruction · 02.005.01 specifies clean bolts and medium-strength threadlocker on the two front caliper mounting bolts only.**
 
 [Stark video  01:10  /  Cropped frame](https://www.youtube.com/watch?v=HPDYJlpExLc&t=70s)
 

@@ -1,8 +1,10 @@
 # EX How to remove and install the Foot Brake Sensor
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Foot brake switch is integrated in the hydraulic fitting. Seal stack, specific union setting, bleeding and validation are missing. Hand brake bolt values cannot be reused.
+
+Check fitted version · Identify the wired EX foot brake union before opening the circuit. A hand brake banjo is a different fitting.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Upper frame access](assets/screenshots/step_01.jpg)
 
-The side and underside mounts are clear and the upper frame is exposed.
-
-**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
+The outer mounts are clear. Distinguish the two plastic corners from the bottom beam before refitting.
 
 [Stark video  02:04](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=124s)
 
@@ -38,7 +38,7 @@ The wired fitting sits on the foot brake cylinder beside the shock. Opening the 
 
 The new wired fitting aligns with the master cylinder.
 
-**Unverified** — The sealing stack is unverified.
+**Unresolved specification** — The sealing stack is unverified.
 
 [Stark video  04:00](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=240s)
 
@@ -50,7 +50,7 @@ The wrench engages the wired fitting on the cylinder.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The setting is hidden. Hand brake specifications cannot establish this joint.
+**Unresolved specification** — The setting is hidden. Hand brake specifications cannot establish this joint.
 
 [Stark video  04:28](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=268s)
 
@@ -68,7 +68,7 @@ The lead returns along the frame to the plug beneath the upper rail.
 
 The bodywork covers the wiring route again.
 
-**Unverified** — The bleed procedure is missing. Verify braking and brake light response before use.
+**Unresolved specification** — The bleed procedure is missing. Verify braking and brake light response before use.
 
 [Stark video  05:43](https://www.youtube.com/watch?v=QTWNRv_P3KQ&t=343s)
 

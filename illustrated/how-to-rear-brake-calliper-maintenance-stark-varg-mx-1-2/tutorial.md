@@ -1,8 +1,10 @@
 # MX 1.2 How to Rear Brake Calliper Maintenance
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 No matched pin and rubber-bore lubricant or complete pad-retention procedure. EX guard, wheel and chain checks are separate.
+
+Check fitted version · Match the rear caliper, slide pins and rubber boots to the fitted brake assembly.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -44,7 +46,7 @@ The film distinguishes the bracket pins from the guide bores and rubber seals.
 
 The treated parts are the sliding surfaces. The disc and pads must stay clean.
 
-**Unverified** — The lubricant has not been matched to both the guide pins and rubber seals.
+**Unresolved specification** — The lubricant has not been matched to both the guide pins and rubber seals.
 
 [Stark video  02:54](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=174s)
 
@@ -62,7 +64,7 @@ The bracket slides along the guides. Binding here affects caliper movement.
 
 The caliper returns to the swingarm and the pads sit beneath their retainers.
 
-**Unverified** — The film does not establish the full pad retention sequence or final clip engagement.
+**Unresolved specification** — The film does not establish the full pad retention sequence or final clip engagement.
 
 [Stark video  04:35](https://www.youtube.com/watch?v=WPdC1iC7LbQ&t=275s)
 

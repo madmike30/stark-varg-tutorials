@@ -215,10 +215,12 @@ function photoFor(item, n, large=false) {
     if (large) frame.classList.toggle("magnify");
     else {
       const title = item.illustrated ? "Unverified · "+s.title : s.reference_view ? "Reference view only" : s.title;
-      const warning = s.uncertainty || s.body;
+      const warning = s.uncertainty ? "Unresolved specification · "+s.uncertainty : s.body;
       const notes = [];
       if (item.illustrated) {
         notes.push(el("p",warning,s.uncertainty ? "notice" : "source"));
+        if (s.uncertainty) notes.push(el("p",s.body,"source"));
+        if (s.verified_instruction) notes.push(el("strong","Verified instruction · "+s.verified_instruction,"source"));
         const crop = item.source_family === "MX" ? "Cropped frame" : "";
         const partial = s.reference_view ? "Action not fully visible" : "";
         if (crop || partial) notes.push(el("small",[crop,partial].filter(Boolean).join(" · ")));
@@ -305,7 +307,7 @@ function reader() {
   if (!step) {
     app.className="prep";
     view.className="";
-    view.append(box("detail",el("h1","Before you start"),el("p",active.illustrated?"Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.":g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Check your model and hardware against current Stark instructions.","notice"),...g.preparation.map(t=>el("p",t)),
+    view.append(box("detail",el("h1","Before you start"),el("p",active.illustrated?"Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.":g.draft?"Draft for review. Confirm the model and official procedure before service.":"Independent reference. Not physically tested. Match your model and hardware. Follow the Stark service or owner manual over the video.","notice"),...g.preparation.map(t=>el("p",t)),
       button("Start · "+n+" steps",()=>jump(1),"primary"),link("Stark video",active.video_url,"plain"),...(portable ? [] : [link("PDF",versionedPath(active,active.pdf_url),"plain")])));
     return;
   }
@@ -321,9 +323,10 @@ function reader() {
   },"plain");
   const status=box("progress",box("flex",el("strong",step+" / "+n+" · "+(s.section || "Procedure")),tick),box("line",progress));
   const detail=box("detail",el("h1",s.title));
-  if (s.uncertainty) detail.append(el("p","Unverified · "+s.uncertainty,"notice"));
+  if (s.uncertainty) detail.append(el("p","Unresolved specification · "+s.uncertainty,"notice"));
   if (s.reference_view) detail.append(el("p","Reference view · action not fully visible","notice"));
   if (s.body && s.body!==s.title+".") detail.append(el("p",s.body.replaceAll("**","")));
+  if (s.verified_instruction) detail.append(el("strong","Verified instruction · "+s.verified_instruction));
   if (s.torque_nm) detail.append(box("spec",el("span",s.component),el("strong",s.torque_nm+" Nm")),el("p",sourceText(s),"source"));
   const time=Math.floor(s.timestamp);
   const url=new URL(active.video_url);

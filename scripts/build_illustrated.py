@@ -6,7 +6,7 @@ import re
 import shutil
 
 ROOT = Path(__file__).resolve().parents[1]
-WARNING = "Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings."
+WARNING = "Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video."
 STOP = "Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work."
 
 
@@ -36,9 +36,11 @@ def records():
     from build_films import held_films
     from build_workshop import category
 
+    manual = load("scripts/manual_instructions.json")
     titles = held_films()
     content = load("scripts/illustrated.json")
-    if set(content) != set(titles):
+    versions = load("scripts/fitted_versions.json")
+    if set(content) != set(titles) or set(versions) != set(titles):
         raise ValueError("Illustrated guides and held procedures differ")
     for slug, stages in content.items():
         model, title, note = titles[slug]
@@ -46,21 +48,33 @@ def records():
         if m["status"] not in ("draft", "blocked") or model != m["source_family"]:
             raise ValueError(slug)
         steps = []
-        for index, heading, body, uncertainty in stages:
+        fit = versions[slug]
+        if not fit.strip():
+            raise ValueError(f"Missing fitted version at {slug}")
+        for stage in stages:
+            index, heading, body, uncertainty = stage[:4]
+            verified = stage[4] if len(stage) == 5 else ""
+            if len(stage) > 5 or (verified and not verified.strip()):
+                raise ValueError((slug, index))
             if not 1 <= index <= len(m["frames"]) or not heading or not body:
                 raise ValueError((slug, index))
             f = m["frames"][index-1]
-            if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", body + " " + uncertainty, re.I):
+            if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", " ".join((body, uncertainty, verified, fit)), re.I):
                 raise ValueError(f"Unsupported setting at {slug} {index}")
+            if verified.startswith("manual:"):
+                entry = manual[verified.split(":", 1)[1]]
+                if [slug, index] not in entry["targets"]:
+                    raise ValueError(f"Wrong manual target at {slug} {index}")
+                verified = entry["text"]
             if f.get("disputed") and not uncertainty:
                 raise ValueError(f"Missing local warning at {slug} {index}")
             steps.append(dict(timestamp=f["timestamp"], title=heading, body=body,
-                              uncertainty=uncertainty, section="Reference",
+                              uncertainty=uncertainty, verified_instruction=verified, section="Reference",
                               reference_view=bool(f.get("reference_view") or not f.get("body")
                                                   or index in PARTIAL_VIEWS.get(slug, ()))))
-        if not any(s["uncertainty"] for s in steps):
-            raise ValueError(f"Missing uncertainty at {slug}")
-        guide = dict(draft=True, limited=True, preparation=[note, STOP], checks=[STOP],
+        if not any(s["uncertainty"] or s["verified_instruction"] for s in steps):
+            raise ValueError(f"Missing source notes at {slug}")
+        guide = dict(draft=True, limited=True, preparation=[note, "Check fitted version · " + fit, STOP], checks=[STOP],
                      steps=steps, images=[f"step_{n+1:02}.jpg" for n in range(len(steps))])
         if model == "MX":
             guide["preparation"].append("Original MX images are cropped to exclude on-screen instructions.")
@@ -131,13 +145,20 @@ def publish(item, source_hash):
             raise ValueError(item["title"])
         text(697, title, 20, font="Helvetica-Bold")
         canvas.drawImage(str(images / name), 40, 378, width=515, height=290, preserveAspectRatio=True)
-        y = text(350, step["body"], 14)
+        y = 350
+        if n == 1:
+            y = text(y, g["preparation"][1], 12, "#334155", "Helvetica-Bold") - 6
+        y = text(y, step["body"], 14)
+        if step["verified_instruction"]:
+            instruction = "Verified instruction · " + step["verified_instruction"]
+            md.append("**" + instruction + "**")
+            y = text(y-5, instruction, 12, "#164836", "Helvetica-Bold")
         if step["reference_view"]:
             md.append("Partial view. The full action is not visible.")
             y = text(y-5, md[-1], 11, "#795311", "Helvetica-Bold")
         if step["uncertainty"]:
-            md.append("**Unverified** — " + step["uncertainty"])
-            y = text(y-13, "UNVERIFIED", 11, "#9D370E", "Helvetica-Bold")
+            md.append("**Unresolved specification** — " + step["uncertainty"])
+            y = text(y-10, "Unresolved specification", 11, "#9D370E", "Helvetica-Bold")
             y = text(y-4, step["uncertainty"], 13, "#762B0D")
         if y < 143:
             raise ValueError((item["slug"], n, y))

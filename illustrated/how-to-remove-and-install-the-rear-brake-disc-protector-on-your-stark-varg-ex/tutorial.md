@@ -1,8 +1,10 @@
 # EX How to remove and install the Rear Brake Disc Protector
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Guard replaces the caliper carrier. Hardware transfer and compound are visible. No verified pin, retainer or compound specification. Brake disc values do not apply.
+
+Check fitted version · Confirm the carrier is being replaced by the EX rear disc guard SEX1-SR-DG-01.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -34,7 +36,7 @@ The original carrier separates from the brake assembly. The protector replaces t
 
 Partial view. The full action is not visible.
 
-**Unverified** — The carrier hardware transfer sequence is incomplete.
+**Unresolved specification** — The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.
 
 [Stark video  02:12](https://www.youtube.com/watch?v=SSy8KthLilc&t=132s)
 
@@ -46,7 +48,7 @@ The film shows hardware moving to the replacement carrier and compound at the as
 
 Partial view. The full action is not visible.
 
-**Unverified** — Pin retention and compound selection are unverified. Disc bolt specifications do not apply.
+**Unresolved specification** — Pin retention and compound selection are unverified. Disc bolt specifications do not apply.
 
 [Stark video  02:56](https://www.youtube.com/watch?v=SSy8KthLilc&t=176s)
 

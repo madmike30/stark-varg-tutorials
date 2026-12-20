@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Pull Rod
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Rocker and rod hardware identified. Loaded tightening and support sequence still conflict.
+Check support and thread preparation at each pivot. Shock tightening applies only to the shock nuts.
+
+Check fitted version · Distinguish the forward pull rod pivot, rocker joint and lower shock shaft.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -22,7 +24,7 @@ With the shock clear, the shaft leaves the motor case end of the supported rod.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish how the pull rod is unloaded at the forward pivot.
+**Unresolved specification** — The film does not establish how the pull rod is unloaded at the forward pivot.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=169s)
 
@@ -42,7 +44,7 @@ The shafts and threaded ends are separate preparation areas.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The image cannot establish which surfaces receive grease or threadlocker.
+**Unresolved specification** — The image cannot establish which surfaces receive grease or threadlocker.
 
 [Stark video  03:32](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=212s)
 
@@ -66,9 +68,9 @@ The forward nut belongs to the motor case end. The rocker end remains a separate
 
 ![Rocker end check](assets/screenshots/step_07.jpg)
 
-The film returns to the nut beneath the swingarm after the shock shafts are installed.
+The view shows the rocker joint. The film omits the separate final shock check.
 
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
+**Verified instruction · Shock nuts only (08.058.01, steps 7–9). With both mounts installed, the bike rests on its own weight for final tightening, upper nut then lower.**
 
 [Stark video  06:26](https://www.youtube.com/watch?v=6JpfQIFO_rE&t=386s)
 

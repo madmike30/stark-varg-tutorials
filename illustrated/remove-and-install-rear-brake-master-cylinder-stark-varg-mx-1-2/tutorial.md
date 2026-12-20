@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Rear Brake Master Cylinder
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Banjo value is film-only. The matching foot circuit bleed and closure checks are missing.
+
+Check fitted version · Identify the rear foot cylinder and union. An EX sensor-equipped fitting differs.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -44,7 +46,7 @@ The two bracket bolts release the supported cylinder from its mounting face.
 
 The film shows compound on the mounting threads before the cylinder returns to the bracket.
 
-**Unverified** — STD-SC-0016 identifies a mounting pair. It does not confirm the threadlocker grade.
+**Unresolved specification** — STD-SC-0016 identifies a mounting pair. It does not confirm the threadlocker grade.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 
@@ -64,7 +66,7 @@ The hose eye sits beside the right plate at the foot brake cylinder.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection.
+**Unresolved specification** — The film alone gives the union setting. Verify the exact fitting, seal arrangement and final setting before reconnection.
 
 [Stark video  05:55](https://www.youtube.com/watch?v=_zuf6jAthuo&t=355s)
 
@@ -72,7 +74,7 @@ Partial view. The full action is not visible.
 
 ![Rear circuit identity](assets/screenshots/step_08.jpg)
 
-The caliper in view belongs to the rear wheel. The front brake caption is incorrect. Do not use it for the rear circuit.
+The rear wheel identifies the caliper. The front brake caption is incorrect. Do not use it for the rear circuit.
 
 [Stark video  07:05](https://www.youtube.com/watch?v=_zuf6jAthuo&t=425s)
 
@@ -84,7 +86,7 @@ The bleeder and its protective cap are separate parts.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The rear bleed method and bleeder closure are unverified. Check fluid level and pedal response before use.
+**Unresolved specification** — Shared rear hardware does not establish a foot brake bleed method or closure setting. Check fluid level and pedal response before use.
 
 [Stark video  08:44](https://www.youtube.com/watch?v=_zuf6jAthuo&t=524s)
 

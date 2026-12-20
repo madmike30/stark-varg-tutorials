@@ -1,8 +1,10 @@
 # EX How to remove and install the License Plate Holder
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Kit and standard mounts differ. Check regional equipment, front fixings and harness routing.
+
+Check fitted version · Identify the regional carrier and lighting loom. The EU bracket has a slider and the US/Canada bracket is one piece.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -50,9 +52,7 @@ The plugs pass through the opening as the carrier lowers away from the fender.
 
 ![Lead routing](assets/screenshots/step_06.jpg)
 
-Each lead passes through the fender opening, clear of the carrier mounting faces.
-
-**Unverified** — Match the regional harness and lighting kit before routing the leads. The film does not identify the market.
+Each lead passes through the fender opening, clear of the carrier mounting faces. Match the regional harness before routing either lead.
 
 [Stark video  04:10](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=250s)
 
@@ -82,7 +82,7 @@ The four M6x20 kit bolts sit under the fender. The two 6x18 screws belong at the
 
 Partial view. The full action is not visible.
 
-**Unverified** — The regional kit and retained front screw pair still need identification.
+**Unresolved specification** — The regional kit and retained front screw pair still need identification.
 
 [Stark video  06:27](https://www.youtube.com/watch?v=-GyfgsF6rUk&t=387s)
 
@@ -90,7 +90,9 @@ Partial view. The full action is not visible.
 
 ![Panel closure](assets/screenshots/step_10.jpg)
 
-The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
+The two lower plastic corners meet the upper frame plates.
+
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 Partial view. The full action is not visible.
 

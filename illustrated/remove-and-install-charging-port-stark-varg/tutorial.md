@@ -1,8 +1,10 @@
 # MX Remove and Install Charging Port
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The handling sequence for the separate charging port does not establish safe isolation.
+
+Check fitted version · Confirm the separate Gen 1 port with a black lid. The grey Gen 2 assembly uses different hardware.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,11 +14,11 @@ Original MX images are cropped to exclude on-screen instructions.
 
 ![Port access](assets/screenshots/step_01.jpg)
 
-The outer assembly lifts off to expose a separate charging port.
+The outer assembly lifts off to expose a separate charging port. Protective covers do not prove electrical isolation.
 
 Partial view. The full action is not visible.
 
-**Unverified** — Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unresolved specification** — Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  00:31  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=31s)
 
@@ -26,9 +28,11 @@ Partial view. The full action is not visible.
 
 The video distinguishes the power connection from the CAN connection.
 
+**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+
 Partial view. The full action is not visible.
 
-**Unverified** — The filmed disconnection order conflicts with the battery service sheet.
+**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 
 [Stark video  00:37  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=37s)
 
@@ -54,9 +58,11 @@ The port sits against its bracket with both mounting holes aligned.
 
 The covers and connectors appear again during reassembly.
 
+**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+
 Partial view. The full action is not visible.
 
-**Unverified** — Reconnection order conflicts with the service document.
+**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 
 [Stark video  01:58  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=118s)
 
@@ -66,7 +72,7 @@ Partial view. The full action is not visible.
 
 The side fixings sit below the rear center fixing. Final electrical checks are absent. Do not energize.
 
-**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=2auwe312ncs&t=136s)
 

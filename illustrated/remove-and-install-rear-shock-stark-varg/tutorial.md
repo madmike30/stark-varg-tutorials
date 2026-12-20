@@ -1,8 +1,10 @@
 # MX Remove and Install Rear Shock
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The loaded shock tightening order and support points are not demonstrated consistently.
+The shock sheet links the rear fender instruction to a rear spoiler document. Confirm access and support.
+
+Check fitted version · Identify the rear spoiler and lower fender separately before accessing the shock.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -26,7 +28,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not show how to support the wheel and subframe independently while unloading the shock.
+**Unresolved specification** — The film does not show how to support the wheel and subframe independently while unloading the shock.
 
 [Stark video  01:00  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=60s)
 
@@ -60,11 +62,11 @@ Wheel height changes the alignment of the rocker and lower shock eye. The lower 
 
 ![Final mount retention](assets/screenshots/step_06.jpg)
 
-The sheet distinguishes loaded final tightening from initial shaft installation. Both shock ends are involved.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
+
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
 
 [Stark video  01:55  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=115s)
 
@@ -76,7 +78,7 @@ The rear fender and outer panels have separate mounts. Wiring must stay clear of
 
 Partial view. The full action is not visible.
 
-**Unverified** — Confirm the original MX center bolt revision. The current replacement listing differs. Identify the plastic side pair separately in 01.007.01.
+**Unresolved specification** — Confirm the original MX center bolt revision. The current replacement listing differs. Identify the plastic side pair separately in 01.007.01.
 
 [Stark video  02:15  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=135s)
 

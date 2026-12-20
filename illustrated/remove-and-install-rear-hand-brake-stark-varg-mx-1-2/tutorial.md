@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Rear Hand Brake
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Clamp and bleed closure depend on hydraulic variant. Access uses disputed front plate hardware.
+
+Check fitted version · Confirm the rear hand cylinder and hose are a matched set. Never mix Formula and Brembo fittings.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer panels and carbon cover conceal the rear hose route.
 
-**Unverified** — Identify the plastic side pair in 01.007.01. The front plate sheet and STD-SC-0004 agree, but the owner table differs.
+**Unresolved specification** — Identify the plastic side pair in 01.007.01. The front plate sheet and STD-SC-0004 agree, but the owner table differs.
 
 [Stark video  01:59](https://www.youtube.com/watch?v=KCcWJrdij60&t=119s)
 
@@ -40,7 +42,7 @@ The replacement lever sits on the bar with clearance for its full stroke.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  07:01](https://www.youtube.com/watch?v=KCcWJrdij60&t=421s)
 
@@ -68,7 +70,9 @@ Partial view. The full action is not visible.
 
 The film shows a washer on either side of the hose eye.
 
-**Unverified** — The washer positions are visible, but the exact seal specification for this union is not confirmed.
+**Verified instruction · For the matching Brembo banjo, Stark lists two SMX1-BR-FW-05 copper washers per bolt. Never mix Formula and Brembo hose fittings.**
+
+**Unresolved specification** — Verify the seal stack and closure for the fitted brake. Do not mix Formula and Brembo parts.
 
 [Stark video  08:54](https://www.youtube.com/watch?v=KCcWJrdij60&t=534s)
 
@@ -80,7 +84,7 @@ The rear hand lever operates the circuit shown at the rear caliper.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The closing specification for this rear hand brake bleeder is unconfirmed.
+**Unresolved specification** — A shared bleeder does not establish the hand brake bleed method or closure setting. Check fluid level and lever response before use.
 
 [Stark video  10:56](https://www.youtube.com/watch?v=KCcWJrdij60&t=656s)
 

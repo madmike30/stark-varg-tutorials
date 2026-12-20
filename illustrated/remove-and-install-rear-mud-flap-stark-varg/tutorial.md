@@ -1,8 +1,10 @@
 # MX Remove and Install Rear Mud Flap
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The mud flap screw specification differs between the film and component sheet.
+
+Check fitted version · Match the two STD-SC-0019 screws to the rear mud flap before choosing a fastener specification.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -38,7 +40,7 @@ Both edges slide rearward in their tracks until the screw holes align.
 
 Each side has a screw aligning the flap with the fender.
 
-**Unverified** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
+**Unresolved specification** — The film and manual agree with the two STD-SC-0019 mud flap screws. The earlier sheet differs. Verify the screw revision.
 
 [Stark video  00:38  /  Cropped frame](https://www.youtube.com/watch?v=9CoUnXaVy3Q&t=38s)
 

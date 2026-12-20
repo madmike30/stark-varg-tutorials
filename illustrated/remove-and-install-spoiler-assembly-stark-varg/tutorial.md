@@ -1,8 +1,10 @@
 # MX Remove and Install Spoiler Assembly
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Confirm the rear center bolt revision. The two plastic side bolts have separate mounting points.
+
+Check fitted version · Identify the original rear center bolt and replacement history. Keep it separate from the side pair.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -68,7 +70,7 @@ Partial view. The full action is not visible.
 
 The seat bolt enters from underneath the rear fender.
 
-**Unverified** — Seat base settings disagree across sources. Confirm the exact bolt revision.
+**Unresolved specification** — Seat base settings disagree across sources. Confirm the exact bolt revision.
 
 [Stark video  00:54  /  Cropped frame](https://www.youtube.com/watch?v=VXPgR7LWs-s&t=54s)
 
@@ -76,7 +78,9 @@ The seat bolt enters from underneath the rear fender.
 
 ![Red panel mounts](assets/screenshots/step_08.jpg)
 
-The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
+The two lower plastic corners meet the upper frame plates.
+
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 Partial view. The full action is not visible.
 

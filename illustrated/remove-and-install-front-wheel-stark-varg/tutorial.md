@@ -1,8 +1,10 @@
 # MX Remove and Install Front Wheel
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The axle lock nut listing conflicts with the model-specific wheel documents.
+
+Check fitted version · Identify the original front axle and fitted retaining nut. A shared rear nut listing is insufficient.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -50,7 +52,7 @@ Partial view. The full action is not visible.
 
 The center fastener retains the axle independently of the fork clamp bolts.
 
-**Unverified** — The original MX front wheel procedure and manual agree. The shared front and rear nut listing SMX1-FW-S-03 differs. Confirm the fitted nut before tightening.
+**Unresolved specification** — The original MX front wheel procedure and manual agree. The shared front and rear nut listing SMX1-FW-S-03 differs. Confirm the fitted nut before tightening.
 
 [Stark video  01:08  /  Cropped frame](https://www.youtube.com/watch?v=dymHVOlRNpg&t=68s)
 

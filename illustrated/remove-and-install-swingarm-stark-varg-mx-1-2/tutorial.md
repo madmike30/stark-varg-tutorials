@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Swingarm
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Shaft identification and tightening under load remain uncertain.
+Confirm shaft identity, support and chain closure separately from the shock load check.
+
+Check fitted version · Distinguish the forward swingarm shaft, rocker insert and fitted chain joining link.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The film clears the outer bodywork and separates the chain before fender and wheel removal.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  02:19](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=139s)
 
@@ -22,7 +24,7 @@ The film clears the outer bodywork and separates the chain before fender and whe
 
 The rear wheel and shock come out before the spindle covers and rear caliper are removed.
 
-**Unverified** — Wheel support during shock removal differs between the film and written procedure.
+**Unresolved specification** — Wheel support during shock removal differs between the film and written procedure.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=257s)
 
@@ -42,17 +44,17 @@ The shaft clamp and cap are released before the main shaft is withdrawn and the 
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish how to support the arm once the forward shaft is clear.
+**Unresolved specification** — The film does not establish how to support the arm once the forward shaft is clear.
 
 [Stark video  06:38](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=398s)
 
-## 5. Forward pivot conflict
+## 5. Forward swingarm pivot
 
-![Forward pivot conflict](assets/screenshots/step_05.jpg)
+![Forward swingarm pivot](assets/screenshots/step_05.jpg)
 
 The shaft passes through the aligned swingarm. This forward pivot is distinct from the rocker spindle.
 
-**Unverified** — The forward shaft SMX1-SR-S-10 matches the manual. The film caption conflicts. Do not transfer the rocker shaft setting.
+**Verified instruction · MX 1.2 owner manual p.64. Tighten the forward swingarm shaft SMX1-SR-S-10 to 45 Nm. Excludes the rocker.**
 
 [Stark video  07:39](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=459s)
 
@@ -62,7 +64,7 @@ The shaft passes through the aligned swingarm. This forward pivot is distinct fr
 
 The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.
 
-**Unverified** — The exact insert and thread treatment remain unverified.
+**Unresolved specification** — The exact insert and thread treatment remain unverified.
 
 [Stark video  09:31](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=571s)
 
@@ -80,11 +82,11 @@ Partial view. The full action is not visible.
 
 ![Shock return](assets/screenshots/step_08.jpg)
 
-The shock mounts are aligned with their shafts before final retention. The fender follows.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
+
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
 
 [Stark video  13:29](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=809s)
 
@@ -94,7 +96,7 @@ Partial view. The full action is not visible.
 
 After the wheel and adjusters return, the chain runs around the sprockets and the link plate is pressed into place.
 
-**Unverified** — The film does not establish the joining link specification or demonstrate the final pin measurements.
+**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
 
 [Stark video  17:57](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=1077s)
 

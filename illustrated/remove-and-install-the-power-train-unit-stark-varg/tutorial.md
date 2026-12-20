@@ -1,8 +1,10 @@
 # MX Remove and Install the Power Train Unit
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Determine separate or integrated charge port and whether the job is a conversion. Isolation, compatibility and return-to-service checks are not established by the footage.
+Confirm high-voltage isolation, lifting points and the powertrain generation before any disassembly.
+
+Check fitted version · Identify the powertrain generation, harness bracket and installed cooling system before selecting a procedure.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -14,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The exposed chassis shows how much equipment surrounds the power unit.
 
-**Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  01:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=66s)
 
@@ -22,9 +24,7 @@ The exposed chassis shows how much equipment surrounds the power unit.
 
 ![Harness and VCU](assets/screenshots/step_02.jpg)
 
-The film identifies the VCU near the connector box and wiring.
-
-**Unverified** — The charging port and harness variants have not been identified.
+Identify the charging port and harness before work. Do not energize. The film cannot establish safe isolation.
 
 [Stark video  02:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=171s)
 
@@ -36,7 +36,7 @@ The battery mounts and support arrangement appear before the rear assembly is se
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish safe battery and chassis support points.
+**Unresolved specification** — The film does not establish safe battery and chassis support points.
 
 [Stark video  04:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=291s)
 
@@ -46,7 +46,7 @@ Partial view. The full action is not visible.
 
 The pivot belongs to the rear suspension assembly, separate from the frame side plate.
 
-**Unverified** — The footage cannot establish the safe unloading sequence.
+**Unresolved specification** — The footage cannot establish the safe unloading sequence.
 
 [Stark video  08:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=501s)
 
@@ -54,11 +54,11 @@ The pivot belongs to the rear suspension assembly, separate from the frame side 
 
 ![Frame separation](assets/screenshots/step_05.jpg)
 
-The frame is visible after the side plate hardware is removed.
+This image alone cannot establish a generation conversion. Confirm the powertrain and harness bracket before continuing.
+
+**Verified instruction · Both 07.001.01 and 07.001.08 separate the frame from a supported powertrain. Verify the lifting setup before separation.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — It is unclear whether this is a frame transfer or a power unit replacement.
 
 [Stark video  09:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=576s)
 
@@ -66,9 +66,9 @@ Partial view. The full action is not visible.
 
 ![Shock and hoses](assets/screenshots/step_06.jpg)
 
-The refit footage shows the shock beside the coolant hose route.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
 
-**Unverified** — The required suspension load during shock tightening is unverified.
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 [Stark video  12:06  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=726s)
 
@@ -78,7 +78,7 @@ The refit footage shows the shock beside the coolant hose route.
 
 The cover appears after the harness and its retaining brackets.
 
-**Unverified** — The cover fixing and electrical handover require separate verification.
+**Unresolved specification** — The cover fixing and electrical handover require separate verification.
 
 [Stark video  15:21  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=921s)
 
@@ -88,7 +88,7 @@ The cover appears after the harness and its retaining brackets.
 
 Coolant work follows the pump housing and flange views.
 
-**Unverified** — The applicable purge procedure is unresolved.
+**Unresolved specification** — Confirm the fitted cooling generation and safe electrical handover before any powered purge.
 
 [Stark video  16:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=996s)
 
@@ -98,7 +98,7 @@ Coolant work follows the pump housing and flange views.
 
 The body panel fixing is separate from the frame mounting hardware. Do not energize without verified electrical handover.
 
-**Unverified** — The film conflicts with the plastic side bolt entry in 01.007.01. Confirm I14583-080030-10 at the upper frame plate.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 [Stark video  17:36  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=1056s)
 

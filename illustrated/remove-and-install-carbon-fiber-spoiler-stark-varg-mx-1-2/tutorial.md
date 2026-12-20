@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Carbon Fiber Spoiler
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Frame and wiring attachment points have not been matched to the same specification.
+
+Check fitted version · Distinguish the carbon assembly mounts from the wiring screw and outer plastic panels.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -60,7 +62,7 @@ The black spacers accompany the bolts, with shorter bolts at the top. Bolt lengt
 
 The carbon panel attaches to the frame beneath the outer unit.
 
-**Unverified** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
+**Unresolved specification** — The frame and wiring fasteners have different roles. The frame setting remains disputed.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=BPgD2QsgliA&t=157s)
 
@@ -70,7 +72,7 @@ The carbon panel attaches to the frame beneath the outer unit.
 
 The seat and spoiler share the outer mounting points.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  03:02](https://www.youtube.com/watch?v=BPgD2QsgliA&t=182s)
 

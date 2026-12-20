@@ -1,0 +1,155 @@
+{
+  "panel": {
+    "text": "Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.",
+    "targets": [
+      [
+        "bleeding-the-cooling-system-stark-varg",
+        13
+      ],
+      [
+        "how-to-remove-and-install-the-license-plate-holder-on-your-stark-varg-ex",
+        13
+      ],
+      [
+        "how-to-remove-and-install-the-vcu-on-your-stark-varg-mx1-2",
+        25
+      ],
+      [
+        "remove-and-install-battery-stark-varg",
+        47
+      ],
+      [
+        "remove-and-install-charging-port-stark-varg",
+        31
+      ],
+      [
+        "remove-and-install-spoiler-assembly-stark-varg",
+        10
+      ],
+      [
+        "remove-and-install-spoiler-stark-varg-mx-1-2",
+        8
+      ],
+      [
+        "remove-and-install-subframe-stark-varg-mx-1-2",
+        37
+      ],
+      [
+        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
+        36
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        35
+      ],
+      [
+        "remove-and-install-the-power-train-unit-stark-varg",
+        49
+      ],
+      [
+        "remove-and-install-vcu-stark-varg",
+        39
+      ],
+      [
+        "remove-and-install-wiring-harness-stark-varg-mx-1-2",
+        39
+      ]
+    ]
+  },
+  "shock": {
+    "text": "Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
+        30
+      ],
+      [
+        "remove-and-install-rear-shock-stark-varg",
+        11
+      ],
+      [
+        "remove-and-install-rear-shock-stark-varg-mx-1-2",
+        11
+      ],
+      [
+        "remove-and-install-subframe-stark-varg-mx-1-2",
+        25
+      ],
+      [
+        "remove-and-install-swingarm-stark-varg-mx-1-2",
+        45
+      ],
+      [
+        "remove-and-install-the-power-train-unit-stark-varg",
+        33
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        29
+      ]
+    ]
+  },
+  "stand-bracket": {
+    "text": "Stand bracket only (05.038.01 p.5). Tighten both M8x20 mounting bolts to 20 Nm each.",
+    "targets": [
+      [
+        "remove-and-install-side-stand-stark-varg",
+        9
+      ]
+    ]
+  },
+  "stand-leg": {
+    "text": "Leg pivot only (05.038.01 p.6). Tighten the single M8x24 pivot bolt to 35 Nm.",
+    "targets": [
+      [
+        "remove-and-install-side-stand-stark-varg",
+        11
+      ]
+    ]
+  },
+  "pivot": {
+    "text": "MX 1.2 owner manual p.64. Tighten the forward swingarm shaft SMX1-SR-S-10 to 45 Nm. Excludes the rocker.",
+    "targets": [
+      [
+        "remove-and-install-swingarm-stark-varg-mx-1-2",
+        29
+      ]
+    ]
+  },
+  "update": {
+    "text": "Only for the magenta update prompt, hold + and - together for 5 seconds (MX p.71, MX 1.2 p.61, EX p.67). For other prompts follow the installed firmware instructions.",
+    "targets": [
+      [
+        "how-to-update-the-stark-varg-software",
+        2
+      ]
+    ]
+  },
+  "temporary": {
+    "text": "Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).",
+    "targets": [
+      [
+        "remove-and-install-front-wheel-stark-varg-mx-1-2",
+        13
+      ]
+    ]
+  },
+  "front": {
+    "text": "Original matching front axle lock only, tighten to 35 Nm (09.001.01 p.5).",
+    "targets": [
+      [
+        "remove-and-install-front-wheel-stark-varg-mx-1-2",
+        14
+      ]
+    ]
+  },
+  "final": {
+    "text": "Tighten all four clamp bolts, two per side, to 15 Nm each (09.001.01 p.5).",
+    "targets": [
+      [
+        "remove-and-install-front-wheel-stark-varg-mx-1-2",
+        18
+      ]
+    ]
+  }
+}

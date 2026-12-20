@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Front Wheel
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The temporary axle alignment sequence differs between the film and manual.
+Follow the front wheel procedure throughout. Match the axle lock hardware before starting.
+
+Check fitted version · Identify the fitted axle clamps. Distinguish the temporary alignment pass from final tightening.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -36,37 +38,39 @@ Partial view. The full action is not visible.
 
 ![Start the axle lock](assets/screenshots/step_04.jpg)
 
-The axle passes through the hub before the lock bolt is started. This stage precedes final retention.
+Hand-tighten the front axle lock until there is no play (09.001.01 p.5).
 
 [Stark video  01:30](https://www.youtube.com/watch?v=GLvPtIIWlus&t=90s)
 
-## 5. Temporary clamp conflict
+## 5. Temporary right clamp
 
-![Temporary clamp conflict](assets/screenshots/step_05.jpg)
+![Temporary right clamp](assets/screenshots/step_05.jpg)
 
-The film shows one outer bolt involved in preliminary restraint. The service sheet identifies both right bolts. Do not select a setting from this image.
+Use the written procedure throughout. The film shows a different restraint.
+
+**Verified instruction · Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).**
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film and sheet differ on bolt count and temporary setting. The four-bolt catalog entry describes final tightening only.
-
 [Stark video  01:45](https://www.youtube.com/watch?v=GLvPtIIWlus&t=105s)
 
-## 6. Axle retention
+## 6. Front axle retention
 
-![Axle retention](assets/screenshots/step_06.jpg)
+![Front axle retention](assets/screenshots/step_06.jpg)
 
-The lock fastener holds the axle while the temporary clamp is released.
+Confirm the original front lock before proceeding. Release the temporary right pair after securing the axle.
+
+**Verified instruction · Original matching front axle lock only, tighten to 35 Nm (09.001.01 p.5).**
+
+**Unresolved specification** — Stop if replacement hardware is fitted or uncertain. The shared front and rear nut listing differs from the front procedure.
 
 [Stark video  01:50](https://www.youtube.com/watch?v=GLvPtIIWlus&t=110s)
 
-## 7. Alignment conflict
+## 7. Align the front wheel
 
-![Alignment conflict](assets/screenshots/step_07.jpg)
+![Align the front wheel](assets/screenshots/step_07.jpg)
 
-The film uses suspension compression. The written procedure describes wheel rotation and brake application.
-
-**Unverified** — The film and written procedure specify different alignment methods.
+With the right clamp released, spin the wheel by hand a few times and apply the front brake (09.001.01 p.5).
 
 [Stark video  02:10](https://www.youtube.com/watch?v=GLvPtIIWlus&t=130s)
 
@@ -74,7 +78,9 @@ The film uses suspension compression. The written procedure describes wheel rota
 
 ![Final clamping](assets/screenshots/step_08.jpg)
 
-The right and left pairs are treated separately before the front brake check. Verify wheel alignment before final clamping, independently of the brake check.
+Check alignment before final tightening. Verify front brake operation before riding.
+
+**Verified instruction · Tighten all four clamp bolts, two per side, to 15 Nm each (09.001.01 p.5).**
 
 [Stark video  02:40](https://www.youtube.com/watch?v=GLvPtIIWlus&t=160s)
 

@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Handlebar
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Controls inherit unresolved clamp and holder specifications. EX cable and switch fitment differ.
+
+Check fitted version · Match both hand cylinders and the throttle lead holder. Check which clip attaches to the triple clamp.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -54,7 +56,7 @@ The bar sits centrally on the lower clamps with wiring clear of the four dock bo
 
 The clamp arrows face forward on the filmed controls.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  06:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=394s)
 
@@ -64,7 +66,7 @@ The clamp arrows face forward on the filmed controls.
 
 The lead follows the silicone guide back to the splitter and retaining strap.
 
-**Unverified** — The splitter holder has not been matched to the clip listed in the manual.
+**Unresolved specification** — The EX and SM clip listing does not verify the single MX 1.2 holder. Confirm its mounting point.
 
 [Stark video  07:24](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=444s)
 
@@ -82,7 +84,7 @@ The rubber guide seats in the center opening where the internal lead meets the c
 
 The lower tabs return to the fender with the hose in its guides. Check steering, throttle return and both brakes before use.
 
-**Unverified** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
+**Unresolved specification** — The single upper fixing in 01.006.01 matches the STD-SC-0004 front plate entry. The owner table differs. Confirm the revision.
 
 [Stark video  09:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=574s)
 

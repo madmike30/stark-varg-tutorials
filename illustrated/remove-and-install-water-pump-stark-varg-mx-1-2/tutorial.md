@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Water Pump
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Pump service requires subframe removal. Powered purging is unresolved.
+
+Check fitted version · Identify the pump and expansion tank. A return hose can also fit a flat-top radiator with a bleed nozzle.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the drain point](assets/screenshots/step_01.jpg)
 
-The outer bodywork and skid plate are already clear. The pan catches coolant below the pump circuit.
-
-**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting. Only open a cold, depressurized system.
+The outer bodywork and skid plate are already clear. The pan catches coolant below the pump circuit. Only open a cold, depressurized system. Identify the red panel pair separately from the drain plug.
 
 [Stark video  02:37](https://www.youtube.com/watch?v=aTduBP2kUcI&t=157s)
 
@@ -20,7 +20,9 @@ The outer bodywork and skid plate are already clear. The pan catches coolant bel
 
 ![Compare access routes](assets/screenshots/step_02.jpg)
 
-The film moves the rear fender away and exposes the pump area with the subframe still in place. Procedure 10.003.01 requires subframe removal first. Do not copy the in-place shortcut.
+The film shows access with the subframe in place. Never open a hot or pressurized system.
+
+**Verified instruction · 10.003.01 requires subframe removal first. Do not copy the in-place shortcut.**
 
 [Stark video  03:55](https://www.youtube.com/watch?v=aTduBP2kUcI&t=235s)
 
@@ -88,7 +90,7 @@ The film continues to pump operation, rechecking the level and restoring the cap
 
 Partial view. The full action is not visible.
 
-**Unverified** — Gen 2 pump activation and cap closure are unverified. Do not energize or ride based on the film. Check side bolts separately in 01.007.01.
+**Unresolved specification** — Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  10:11](https://www.youtube.com/watch?v=aTduBP2kUcI&t=611s)
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Workshop source priority
+- Follow matched Stark service and owner manuals over video captions. Distinguish verified instructions, hardware checks and unresolved specifications in 60 illustrated guides, their PDFs and Workshop. Retain 153 local warnings, down from 183. Keep the 38 reviewed guides and Torque Finder entries separate. Refresh saved offline guides.
+
 ## 2026-12-19 - Component and procedure matches
 - Update 45 illustrated Workshop guides and their PDFs. Resolve or consolidate 15 local notices and retain 183. Preserve mandatory stops, all images, 38 reviewed guides and Torque Finder. Refresh saved copies of changed guides.
 - Distinguish plastic from structural mounts, correct the front sprocket washer location, clarify brake hardware and preserve model-specific electrical limits. [Source matches](reviews/SOURCE-MATCHES.md).

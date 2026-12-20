@@ -1,8 +1,10 @@
 # MX Remove and Install Docking Station
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The lid and box may use different fasteners. Documents disagree on the joint.
+
+Check fitted version · Identify the original MX holder and its separate cover. The MX 1.2 dock cover is different.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -78,7 +80,7 @@ The cable passes through the triple clamp channel to the three labeled connectio
 
 The plugs sit in their slots beneath the lid.
 
-**Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
+**Unresolved specification** — The MX holder and lid are separate parts. The controls sheet and box table differ. Confirm the two lid screws before tightening.
 
 [Stark video  01:19  /  Cropped frame](https://www.youtube.com/watch?v=-VddwbLEZko&t=79s)
 

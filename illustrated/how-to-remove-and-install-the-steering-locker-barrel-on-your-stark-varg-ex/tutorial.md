@@ -1,8 +1,10 @@
 # EX How to remove and install the Steering Locker Barrel
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Owner page locates the lock only. Barrel mounting security, anti-rotation retention and release checks are missing.
+
+Check fitted version · Identify the EX lock barrel and housing. Confirm the retention design before disturbing the lock.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -34,7 +36,7 @@ The housing sits beneath the lower clamp.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The barrel retention and anti-rotation arrangement are not documented.
+**Unresolved specification** — The barrel retention and anti-rotation arrangement are not documented.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=FmNoajqid1w&t=108s)
 
@@ -56,7 +58,7 @@ The barrel housing has a separate fixing from the cover.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The housing fastener specification is unverified.
+**Unresolved specification** — The housing fastener specification is unverified.
 
 [Stark video  02:50](https://www.youtube.com/watch?v=FmNoajqid1w&t=170s)
 

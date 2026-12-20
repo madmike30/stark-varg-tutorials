@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install The Right Side Plate
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The caption names the opposite side. Beam and motor fasteners require separate identification.
+The caption names the wrong side. The case and bottom beam fasteners still require separate identification.
+
+Check fitted version · Identify the right plate by the motor cover and footpeg clevis. Distinguish case and beam fasteners.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -20,7 +22,7 @@ The side, center and front fixings hold the outer assembly above the rear fender
 
 With the fender clear, the film removes the shock before the foot peg is released.
 
-**Unverified** — The film does not establish how to unload the shock before removing its shafts.
+**Unresolved specification** — The film does not establish how to unload the shock before removing its shafts.
 
 [Stark video  02:49](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=169s)
 
@@ -28,11 +30,11 @@ With the fender clear, the film removes the shock before the foot peg is release
 
 ![Bottom beam location](assets/screenshots/step_03.jpg)
 
-The beam joint is visible below the peg area with the outer bodywork already removed.
+The caption says left. The motor cover and footpeg clevis identify the right side. The chain is on the far side.
+
+**Verified instruction · Identify the right plate SMX1-F-A-02 by the right motor cover. Keep the beam fastener separate from the plastic panel bolts.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The caption names the opposite side. Confirm the joint from the fitted hardware.
 
 [Stark video  03:28](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=208s)
 
@@ -42,7 +44,7 @@ Partial view. The full action is not visible.
 
 The right plate separates after the outer and inner case fasteners are released.
 
-**Unverified** — The load path through the frame and swingarm while the plate is off remains unverified.
+**Unresolved specification** — The load path through the frame and swingarm while the plate is off remains unverified.
 
 [Stark video  04:50](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=290s)
 
@@ -52,7 +54,7 @@ The right plate separates after the outer and inner case fasteners are released.
 
 The right plate aligns against the case after the insert is prepared.
 
-**Unverified** — The film does not clearly separate the greased surfaces from the threads receiving locking compound.
+**Unresolved specification** — The film does not clearly separate the greased surfaces from the threads receiving locking compound.
 
 [Stark video  05:08](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=308s)
 
@@ -62,7 +64,7 @@ The right plate aligns against the case after the insert is prepared.
 
 The inner case bolt is distinct from the lower beam joint.
 
-**Unverified** — The top and bottom plate settings do not identify the inner case fastener.
+**Unresolved specification** — The top and bottom plate settings do not identify the inner case fastener.
 
 [Stark video  05:31](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=331s)
 
@@ -72,7 +74,7 @@ The inner case bolt is distinct from the lower beam joint.
 
 The lower bolt joins the plate to the beam below the motor mounting point.
 
-**Unverified** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
+**Unresolved specification** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
 
 [Stark video  05:45](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=345s)
 
@@ -82,7 +84,7 @@ The lower bolt joins the plate to the beam below the motor mounting point.
 
 The outer case fastener sits apart from the inner bolt and lower beam.
 
-**Unverified** — The plate table does not identify the outer motor case bolt setting.
+**Unresolved specification** — The plate table does not identify the outer motor case bolt setting.
 
 [Stark video  07:04](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=424s)
 
@@ -90,11 +92,11 @@ The outer case fastener sits apart from the inner bolt and lower beam.
 
 ![Shock mount retention](assets/screenshots/step_09.jpg)
 
-The foot peg and rear shock return before the fender. The shock has separate upper and lower shafts.
+The film does not establish the final load on both shock nuts. Do not infer it from the stand.
+
+**Verified instruction · Shock nuts only (08.058.01 p.4). With both mounts installed and the bike resting on its own weight, tighten the upper nut then the lower nut to 40 Nm each.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — The film does not demonstrate the loaded tightening sequence required by the service sheet.
 
 [Stark video  09:28](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=568s)
 
@@ -102,9 +104,11 @@ Partial view. The full action is not visible.
 
 ![Outer side fasteners](assets/screenshots/step_10.jpg)
 
-The last side fasteners pass through the outer bodywork, well above the exposed lower beam joint.
+The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  12:34](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=754s)
 

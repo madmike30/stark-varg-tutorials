@@ -1,8 +1,10 @@
 # MX 1.2 How To Bleed The Cooling System
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The cap setting and powered pump sequence lack a matching service procedure.
+
+Check fitted version · Identify the Gen 2 pump and radiator tank. A return hose alone does not rule out a converted flat-top radiator.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.
 
-**Unverified** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the separate red side pair against 01.007.01, step 3.2. Never open a hot or pressurized system.
+**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit. Never open a hot or pressurized system.
 
 [Stark video  01:12](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=72s)
 
@@ -56,7 +58,7 @@ The old washer is replaced before the drain plug goes back in. The seat must be 
 
 Coolant enters at the radiator opening. Slow filling gives trapped air a path out.
 
-**Unverified** — The film and written procedure differ on when the skid plate returns.
+**Verified instruction · Procedure 10.002.04, pages 4–5, puts the skid plate back at the end of draining, before refill. Do not follow the edited order.**
 
 [Stark video  04:41](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=281s)
 
@@ -68,7 +70,7 @@ The film moves from filling to powered circulation. Fluid movement alone cannot 
 
 Partial view. The full action is not visible.
 
-**Unverified** — Powered pump activation is unverified. Stop before energizing the bike.
+**Unresolved specification** — Powered pump activation is unverified. Stop before energizing the bike.
 
 [Stark video  05:05](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=305s)
 
@@ -84,11 +86,11 @@ The final level check is made with the system cold. A falling level or trapped a
 
 ![Identify the cap and closeout](assets/screenshots/step_09.jpg)
 
-The cap closes the radiator opening. The remaining footage returns the skid plate and bodywork. Verify sealing and circulation before use.
+The film shows the skid plate returning late. Verify sealing and circulation before use.
 
 Partial view. The full action is not visible.
 
-**Unverified** — MX 1.2 uses Gen 2 cooling. The original MX procedure does not verify this cap setting. Confirm the fitted radiator and cap.
+**Unresolved specification** — MX 1.2 uses Gen 2 cooling. The original MX procedure does not verify this cap setting. Confirm the fitted radiator and cap.
 
 [Stark video  05:24](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=324s)
 

@@ -1,8 +1,10 @@
 # MX Remove and Install Control Switch
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Switch fastener settings conflict. Connector lid identification is unresolved.
+
+Check fitted version · Match the original MX switch and connector lid. MX 1.2 and EX switches differ.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -60,7 +62,7 @@ The buttons face the rider beside the left grip, with the power button inboard.
 
 The switch has a separate clamp bolt.
 
-**Unverified** — The owner table and film conflict with the service sheet.
+**Unresolved specification** — The owner table and film conflict with the service sheet.
 
 [Stark video  00:48  /  Cropped frame](https://www.youtube.com/watch?v=2n49aoU9KEk&t=48s)
 
@@ -78,7 +80,7 @@ The lead follows the channel to the plug, which latches into its slot.
 
 The connectors sit in slots under the clipped lid.
 
-**Unverified** — The lid and box mounting bolts may differ. Their settings remain unresolved.
+**Unresolved specification** — The MX holder and lid are separate parts. The controls sheet and box table differ. Confirm the two lid screws before tightening.
 
 [Stark video  01:03  /  Cropped frame](https://www.youtube.com/watch?v=2n49aoU9KEk&t=63s)
 
@@ -86,7 +88,9 @@ The connectors sit in slots under the clipped lid.
 
 ![Steering clearance](assets/screenshots/step_09.jpg)
 
-The lead needs slack throughout steering travel. The film skips refitting the switch lead strap. Verify the strap, the brake hose in the plate guides and free steering throughout travel.
+The film skips the strap refit. The lead needs slack throughout steering travel.
+
+**Verified instruction · Check the switch lead strap, brake hose in the plate guides and free steering throughout travel (06.010.01 and 01.006.01).**
 
 Partial view. The full action is not visible.
 

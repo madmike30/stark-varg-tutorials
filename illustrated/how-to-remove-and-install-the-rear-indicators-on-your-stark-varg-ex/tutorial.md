@@ -1,8 +1,10 @@
 # EX How to remove and install the Rear Indicators
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The indicator screw listing covers another model. EX fitment remains unconfirmed.
+The SM screw listing cannot establish EX indicator torque. Match the market-specific stalks.
+
+Check fitted version · Match the indicator stalks to the market. EU and US/Canada equipment differ.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +12,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Rear harness](assets/screenshots/step_01.jpg)
 
-The rear connectors and carrier are exposed before the indicator is separated. Confirm carrier hardware separately.
-
-**Unverified** — Match the EU or US indicator stalk and its wiring to the fitted carrier before transfer.
+The rear connectors and carrier are exposed before the indicator is separated. Confirm carrier hardware separately. Check the market-specific stalks and cable routing.
 
 [Stark video  03:20](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=200s)
 
@@ -60,7 +60,7 @@ The bushing belongs with the indicator assembly.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting.
+**Unresolved specification** — The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting.
 
 [Stark video  07:25](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=445s)
 
@@ -77,6 +77,8 @@ The wires return to their guides with slack at each stalk.
 ![Carrier return](assets/screenshots/step_08.jpg)
 
 The carrier supports both indicators after the leads are routed. Carrier retention and independent left and right indicator operation require separate checks.
+
+**Verified instruction · With EX external homologation indicators connected, the integrated indicators switch off automatically. Check both sides of the fitted set (SEX1-RE-L-87 or -88).**
 
 [Stark video  11:41](https://www.youtube.com/watch?v=dm2rDAD4Esc&t=701s)
 

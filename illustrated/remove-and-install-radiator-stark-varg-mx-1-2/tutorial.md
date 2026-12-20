@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Radiator
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Radiator service requires subframe removal. Powered bleeding needs verification.
+
+Check fitted version · Confirm Gen 2 cooling and hose routing. Check for the return pipe to the expansion tank.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,7 +12,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Identify the access route](assets/screenshots/step_01.jpg)
 
-The seat and spoiler assembly comes away before the lower covers. Note the radiator position relative to the subframe. Procedure 10.010.01 requires subframe removal first. Do not use the filmed shortcut. Never open a hot or pressurized system.
+The film shows access with the subframe in place. Never open a hot or pressurized system.
+
+**Verified instruction · 10.010.01 requires subframe removal first. Do not copy the in-place shortcut.**
 
 [Stark video  01:13](https://www.youtube.com/watch?v=NoN5L__G2m8&t=73s)
 
@@ -52,11 +56,11 @@ The film moves the hose clamps back and frees the pump strap before the main hos
 
 ![Review radiator clearance](assets/screenshots/step_06.jpg)
 
-The mounting bolts release the radiator. Its path passes close to the harness and the frame.
+With the subframe removed, check support and hose clearance. Never force the radiator past the harness.
+
+**Verified instruction · 10.010.01 places the cooling assembly on the detached subframe before the subframe goes back on the bike.**
 
 Partial view. The full action is not visible.
-
-**Unverified** — With the subframe removed, confirm support and hose clearance. Never force the radiator past the harness.
 
 [Stark video  06:10](https://www.youtube.com/watch?v=NoN5L__G2m8&t=370s)
 
@@ -94,7 +98,7 @@ The remaining work includes circulation, a cold level check, sealing and refitti
 
 Partial view. The full action is not visible.
 
-**Unverified** — Gen 2 pump activation and cap closure are unverified. Do not energize or ride based on the film. Check side bolts separately in 01.007.01.
+**Unresolved specification** — Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.
 
 [Stark video  12:37](https://www.youtube.com/watch?v=NoN5L__G2m8&t=757s)
 

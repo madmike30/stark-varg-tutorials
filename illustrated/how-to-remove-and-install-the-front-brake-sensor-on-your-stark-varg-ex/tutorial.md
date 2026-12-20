@@ -1,8 +1,10 @@
 # EX How to remove and install the Front Brake Sensor
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The switch screw is partly hidden. The listing does not confirm the filmed attachment.
+
+Check fitted version · Match EX front switch SEX1-BR-FW-80 and the fitted guard. The SM switch has a different part number.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -28,7 +30,7 @@ The guard moves clear of the brake lever and exposes the control area.
 
 A plug separates from the connector group below the bar. The EX front switch is SEX1-BR-FW-80. The SM switch is a different part.
 
-**Unverified** — The socket identity and pin assignment are unclear.
+**Unresolved specification** — The socket identity and pin assignment are unclear.
 
 [Stark video  01:05](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=65s)
 
@@ -40,7 +42,7 @@ The camera looks toward the switch beside the lever housing. The EX front switch
 
 Partial view. The full action is not visible.
 
-**Unverified** — The fixing is partly hidden. The SM screw listing does not verify EX hardware.
+**Unresolved specification** — The fixing is partly hidden. The SM screw listing does not verify EX hardware.
 
 [Stark video  01:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=108s)
 
@@ -58,7 +60,7 @@ The lead returns through the upper clamp area and is retained beside the lever.
 
 The tool engages the fastener underneath the guard.
 
-**Unverified** — Confirm the fitted guard. STD-SC-0003 is the lower master cylinder screw, separate from the clamp pair and top pivot.
+**Unresolved specification** — Confirm the fitted guard. STD-SC-0003 is the lower master cylinder screw, separate from the clamp pair and top pivot.
 
 [Stark video  03:32](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=212s)
 
@@ -68,7 +70,7 @@ The tool engages the fastener underneath the guard.
 
 The shell returns to the front bracket with its upper fixing behind the light.
 
-**Unverified** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
+**Unresolved specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  04:48](https://www.youtube.com/watch?v=9rKa7Zdby4A&t=288s)
 

@@ -1,8 +1,10 @@
 # MX Remove and Install Swingarm - Stark Future
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Pivot and suspension support, chain joining and guard attachment remain unresolved.
+
+Check fitted version · Check the pivot clamp revision, fitted chain guard and joining link before separation.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -14,7 +16,7 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The mud flap and chain protector are cleared separately to expose the linkage area.
 
-**Unverified** — Confirm the guard version. The STD-SC-0019 mud flap pair and chain protector use different attachments. The mud flap sheet conflicts with the manual.
+**Unresolved specification** — Confirm the guard version. The STD-SC-0019 mud flap pair and chain protector use different attachments. The mud flap sheet conflicts with the manual.
 
 [Stark video  01:54  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=114s)
 
@@ -24,7 +26,7 @@ The mud flap and chain protector are cleared separately to expose the linkage ar
 
 The supported swingarm separates from the pull rod at the linkage pivots. Each shaft has a matching nut.
 
-**Unverified** — The film does not establish how to unload the linkage and support the arm independently of the pivot.
+**Unresolved specification** — The film does not establish how to unload the linkage and support the arm independently of the pivot.
 
 [Stark video  02:18  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=138s)
 
@@ -50,7 +52,7 @@ The spacers and seals remain in their original positions as the pivot axle passe
 
 The main axle is secured before the separate clamp bolt is addressed.
 
-**Unverified** — The original pivot clamp setting conflicts with the current replacement screw listing.
+**Unresolved specification** — The original pivot clamp setting conflicts with the current replacement screw listing.
 
 [Stark video  03:12  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=192s)
 
@@ -80,7 +82,7 @@ The final chain check concerns the joining link after wheel installation.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish the joining link specification or demonstrate the final pin measurements.
+**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
 
 [Stark video  05:36  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=336s)
 

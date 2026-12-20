@@ -1,8 +1,10 @@
 # MX Remove and Install right Side Plate
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Side plate access requires load support, fastener identification, thread preparation and shock refit checks.
+
+Check fitted version · Identify the original right plate, motor case mounts and lower beam bolt locations.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -24,7 +26,7 @@ Partial view. The full action is not visible.
 
 The lower bolt sits apart from the two higher fasteners. The plate carries structural loads.
 
-**Unverified** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
+**Unresolved specification** — The film does not establish how to support the swingarm and frame independently while the structural plate is free.
 
 [Stark video  01:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=103s)
 
@@ -42,7 +44,7 @@ The plate comes free after the upper pair is released. Keep track of each mounti
 
 The replacement aligns against the mounting faces before the top bolt is secured.
 
-**Unverified** — The replacement plate bolt preparation is not established for every mount.
+**Unresolved specification** — The replacement plate bolt preparation is not established for every mount.
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=136s)
 
@@ -52,7 +54,7 @@ The replacement aligns against the mounting faces before the top bolt is secured
 
 The film shows a distinct middle fixing between the upper mount and beam.
 
-**Unverified** — The owner table names only upper and lower positions. Neither identifies this bolt.
+**Unresolved specification** — The owner table names only upper and lower positions. Neither identifies this bolt.
 
 [Stark video  02:38  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=158s)
 
@@ -62,7 +64,7 @@ The film shows a distinct middle fixing between the upper mount and beam.
 
 The bottom fixing joins the plate to the beam below the middle mount.
 
-**Unverified** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
+**Unresolved specification** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
 
 [Stark video  02:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=163s)
 

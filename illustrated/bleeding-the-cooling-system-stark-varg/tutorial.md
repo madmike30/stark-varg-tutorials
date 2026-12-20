@@ -1,8 +1,10 @@
 # MX Bleeding the Cooling System
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Requires disputed MX spoiler access. The original four-screw pump and powered purge also require verified neutral and closed-throttle checks.
+
+Check fitted version · Identify the original four-screw pump and flat-top radiator. An integrated expansion tank indicates different hardware.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -34,7 +36,7 @@ The pump housing sits below the hoses. This close-up does not show the full flan
 
 Partial view. The full action is not visible.
 
-**Unverified** — The flange gap is documented in 10.003.05 for the original four-screw pump only. Confirm the fitted pump and safe purge conditions before any powered check.
+**Unresolved specification** — 10.003.05 covers the original four-screw pump only. Confirm the pump, radiator and safe purge conditions before any powered check.
 
 [Stark video  00:50  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=50s)
 
@@ -64,7 +66,7 @@ The pump area is checked for escaping coolant before the panels return.
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish a safe powered leak test. Do not energize the bike based on this footage.
+**Unresolved specification** — The film does not establish a safe powered leak test. Do not energize the bike based on this footage.
 
 [Stark video  01:37  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=97s)
 
@@ -74,9 +76,9 @@ Partial view. The full action is not visible.
 
 The seat and spoiler sit over the cooling system.
 
-Partial view. The full action is not visible.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
-**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting.
+Partial view. The full action is not visible.
 
 [Stark video  01:47  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=107s)
 

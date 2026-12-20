@@ -1,8 +1,10 @@
 # EX How to remove and install the Hand Rear Brake Sensor
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Rear switch requires EX/SM Brembo equipment. Retaining screw identification, clamp discrepancy and stop-light validation prevent a complete procedure.
+
+Check fitted version · Confirm the Brembo hand cylinder accepts EX switch SEX1-BR-RWH-80. MX cylinders are excluded.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -12,7 +14,7 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 With the handguard and dock surround clear, the mask stays tethered by its wiring.
 
-**Unverified** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
+**Unresolved specification** — The lamp screws do not establish the mask fixing. Verify the mask hardware and test the brake light after assembly.
 
 [Stark video  01:10](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=70s)
 
@@ -48,7 +50,7 @@ The lead meets the socket group under the bar. Rear switch SEX1-BR-RWH-80 fits t
 
 Partial view. The full action is not visible.
 
-**Unverified** — The socket and pin assignment are unverified.
+**Unresolved specification** — The socket and pin assignment are unverified.
 
 [Stark video  02:57](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=177s)
 
@@ -58,7 +60,7 @@ Partial view. The full action is not visible.
 
 The wire sits outside the clamp faces as the control returns to the grip.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  03:14](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=194s)
 
@@ -68,7 +70,7 @@ The wire sits outside the clamp faces as the control returns to the grip.
 
 The lead lies beneath the lever pivot at the switch mount.
 
-**Unverified** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
+**Unresolved specification** — Confirm the EX switch screw and setting. An SM-only screw listing cannot verify this attachment.
 
 [Stark video  03:18](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=198s)
 

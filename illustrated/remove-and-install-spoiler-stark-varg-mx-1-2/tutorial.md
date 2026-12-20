@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Spoiler
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The rear seat base fixing has conflicting specifications across documents.
+
+Check fitted version · Match STD-SC-0007 at the center and I14583-080030-10 at the two lower plastic corners.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -66,7 +68,7 @@ Partial view. The full action is not visible.
 
 The rear center bolt passes through the underside of the fender.
 
-**Unverified** — The MX 1.2 table, film and STD-SC-0007 agree on the center bolt. The earlier sheet differs. Confirm the fitted revision.
+**Unresolved specification** — The MX 1.2 table, film and STD-SC-0007 agree on the center bolt. The earlier sheet differs. Confirm the fitted revision.
 
 [Stark video  02:30](https://www.youtube.com/watch?v=PepXYSDov4Y&t=150s)
 
@@ -74,7 +76,9 @@ The rear center bolt passes through the underside of the fender.
 
 ![Panel fixings](assets/screenshots/step_08.jpg)
 
-The two lower plastic corners attach to the upper frame plates. The matched side bolts are I14583-080030-10, distinct from the structural bottom beam. See 01.007.01, step 3.2.
+The two lower plastic corners meet the upper frame plates.
+
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
 
 Partial view. The full action is not visible.
 

@@ -1,8 +1,10 @@
 # MX 1.2 Remove and Install Wiring Harness
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 High-voltage isolation order conflicts with the battery procedure. CAN timing is unresolved.
+
+Check fitted version · Match the loom label, connectors and charging module. Catalog tags alone do not establish fit.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -10,9 +12,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Isolation boundary](assets/screenshots/step_01.jpg)
 
-The outer spoiler covers the battery and wiring access area.
+The outer spoiler covers the battery and wiring access area. Protective covers do not prove electrical isolation.
 
-**Unverified** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
+**Unresolved specification** — The film does not establish safe isolation. High-voltage work requires a qualified technician and the matching Stark procedure.
 
 [Stark video  01:20](https://www.youtube.com/watch?v=SW23dNSCWpA&t=80s)
 
@@ -30,7 +32,9 @@ The fan and pump branches run near the subframe retainer.
 
 The inverter CAN branch is distinct from the battery branch.
 
-**Unverified** — The film and service sheet disagree on the isolation order.
+**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+
+**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 
 [Stark video  03:03](https://www.youtube.com/watch?v=SW23dNSCWpA&t=183s)
 
@@ -48,7 +52,7 @@ The loom runs forward through the frame and front holders. A brake hose may shar
 
 The replacement runs rearward from the front connector area.
 
-**Unverified** — Harness descriptions and model fitment disagree. The loom and charging module need an exact match.
+**Unresolved specification** — SEX1-WH-81 and SMX1-WH-80 descriptions conflict with their fitment tags. Match the actual connector layout, loom label and charging module.
 
 [Stark video  05:14](https://www.youtube.com/watch?v=SW23dNSCWpA&t=314s)
 
@@ -58,7 +62,7 @@ The replacement runs rearward from the front connector area.
 
 The loom sits in channels beneath the holder, clear of the mounting faces.
 
-**Unverified** — The clip positions for this harness variant remain unconfirmed.
+**Unresolved specification** — The clip positions for this harness variant remain unconfirmed.
 
 [Stark video  06:40](https://www.youtube.com/watch?v=SW23dNSCWpA&t=400s)
 
@@ -68,7 +72,9 @@ The loom sits in channels beneath the holder, clear of the mounting faces.
 
 The battery CAN latch is a separate check from frame retention.
 
-**Unverified** — The reconnection sequence is not verified.
+**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+
+**Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 
 [Stark video  08:40](https://www.youtube.com/watch?v=SW23dNSCWpA&t=520s)
 
@@ -76,9 +82,11 @@ The battery CAN latch is a separate check from frame retention.
 
 ![Bodywork refit](assets/screenshots/step_08.jpg)
 
-The outer panels cover the loom after the holders are restored.
+The red plastic corners close over the wiring. Keep the loom clear.
 
-**Unverified** — Match the plastic corners to I14583-080030-10 in 01.007.01, step 3.2. Do not use the bottom beam setting. Commissioning is outside this guide.
+**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
+
+**Unresolved specification** — Electrical handover is unverified. Do not energize from this film.
 
 [Stark video  11:18](https://www.youtube.com/watch?v=SW23dNSCWpA&t=678s)
 

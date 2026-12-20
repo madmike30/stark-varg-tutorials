@@ -1,8 +1,10 @@
 # MX Remove and Install Pull Rod
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 Chain protector torque is video-only. No verified matching chain closure and linkage load sequence.
+
+Check fitted version · Identify the upper protector and the fitted chain joining link. Confirm its manufacturer and closure type.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -30,7 +32,7 @@ The joining link is separated so the chain can clear the linkage. Identify the c
 
 With the protector loosened, the two retaining nuts come off the supported rod before the pivot bolts are withdrawn.
 
-**Unverified** — The film does not establish how the linkage is unloaded before the shafts are withdrawn.
+**Unresolved specification** — The film does not establish how the linkage is unloaded before the shafts are withdrawn.
 
 [Stark video  01:16  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=76s)
 
@@ -54,9 +56,9 @@ Both pivot bolts are installed before the film returns to the two pull rod nuts.
 
 ![Chain protector](assets/screenshots/step_06.jpg)
 
-The protector fixing is separate from the pull rod nuts.
+The protector fixing is separate from the pull rod nuts. Check that the upper guard matches the bike. A chain slider is a different part.
 
-**Unverified** — The film identifies a protector setting, but its applicability to the fitted protector is unconfirmed.
+**Unresolved specification** — The film identifies a protector setting, but its applicability to the fitted protector is unconfirmed.
 
 [Stark video  02:09  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=129s)
 
@@ -68,7 +70,7 @@ After the chain is routed and the plate pressed on, the recording shows pin form
 
 Partial view. The full action is not visible.
 
-**Unverified** — The film does not establish the joining link specification or demonstrate the final pin measurements.
+**Unresolved specification** — Stop until the link and tool are matched. Stark and RK give different limits. Never combine ranges. Measure both pins on a riveted link before use.
 
 [Stark video  02:30  /  Cropped frame](https://www.youtube.com/watch?v=yNa4CXP0EMk&t=150s)
 

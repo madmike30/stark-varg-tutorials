@@ -1,8 +1,10 @@
 # MX Remove and Install Handlebar
 
-Unverified guide. Use for visual reference only. Do not rely on the film or its captions for service settings.
+Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
 The controls depend on an unresolved master cylinder clamp specification.
+
+Check fitted version · Confirm the original MX switch, brake controls and clearances before repositioning them.
 
 Stop at unresolved stages. Confirm the exact hardware and the complete procedure with current Stark documentation before work.
 
@@ -64,7 +66,7 @@ The markings on the dock identify the order for its four bolts. The sequence app
 
 The switch buttons face the rider, with the power button inboard of the grip.
 
-**Unverified** — Switch mounting specifications conflict.
+**Unresolved specification** — Switch mounting specifications conflict.
 
 [Stark video  01:49  /  Cropped frame](https://www.youtube.com/watch?v=hMoE3P0_q7E&t=109s)
 
@@ -74,7 +76,7 @@ The switch buttons face the rider, with the power button inboard of the grip.
 
 The lever position leaves room for travel past the controls.
 
-**Unverified** — The manual and service sheet agree on the clamp bolts. The SMX1-BR-FW-07 listing differs. Confirm the fitted clamp before tightening.
+**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  02:05  /  Cropped frame](https://www.youtube.com/watch?v=hMoE3P0_q7E&t=125s)
 
