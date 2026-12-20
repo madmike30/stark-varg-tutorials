@@ -12,9 +12,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Locate the filler](assets/screenshots/step_01.jpg)
 
-The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. Never open a hot or pressurized system. The seat and spoiler lift away for radiator access.
 
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit. Never open a hot or pressurized system.
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 [Stark video  01:12](https://www.youtube.com/watch?v=iItNWwhdmEQ&t=72s)
 

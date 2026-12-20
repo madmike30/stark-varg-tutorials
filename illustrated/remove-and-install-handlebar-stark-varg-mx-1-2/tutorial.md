@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Controls inherit unresolved clamp and holder specifications. EX cable and switch fitment differ.
+Check clamp and throttle holder separately. EX cable and switch fitment differ.
 
 Check fitted version · Match both hand cylinders and the throttle lead holder. Check which clip attaches to the triple clamp.
 
@@ -54,9 +54,9 @@ The bar sits centrally on the lower clamps with wiring clear of the four dock bo
 
 ![Lever mounting](assets/screenshots/step_06.jpg)
 
-The clamp arrows face forward on the filmed controls.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The clamp arrows face forward on the filmed controls.
 
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 [Stark video  06:34](https://www.youtube.com/watch?v=BDqmEHqy_vQ&t=394s)
 

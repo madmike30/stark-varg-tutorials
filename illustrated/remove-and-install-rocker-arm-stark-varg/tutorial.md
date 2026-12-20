@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Protector mounting and reverse lock nut identification remain unresolved.
+Confirm the reverse nut and any replacement insert. Check the protector mounting separately.
 
 Check fitted version · Match the reverse nut, threaded insert, protector and chain joining link to the original assembly.
 
@@ -56,9 +56,9 @@ The rocker returns to its mounting position before the shaft is reinserted.
 
 ![Reverse-thread retainer](assets/screenshots/step_06.jpg)
 
-The recording distinguishes the reverse lock nut from the main shaft.
+Check fitted version · Confirm the original reverse lock nut. Stop for a replacement insert. The recording distinguishes the reverse lock nut from the main shaft.
 
-**Unresolved specification** — The replacement insert listing and original lock nut specification differ.
+**Verified instruction · Stock MX rocker reverse lock nut only, 5 Nm (MX p.73). Excludes shaft and main lock nut.**
 
 [Stark video  02:16  /  Cropped frame](https://www.youtube.com/watch?v=SCClqTIzyI0&t=136s)
 

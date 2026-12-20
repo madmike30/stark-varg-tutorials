@@ -68,11 +68,9 @@ The recording returns the fork legs and dock before showing the bar position and
 
 ![Wheel and caliper](assets/screenshots/step_07.jpg)
 
-The wheel appears installed before the caliper returns. The hose bracket follows later.
+Verify steering adjustment before refitting the front end. Ignore the reversed film order. A caliper-only job assumes an installed disc.
 
-**Verified instruction · Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation.**
-
-**Unresolved specification** — Confirm the steering assembly is ready for fork refit. The caliper-only procedure assumes an installed disc.
+**Verified instruction · 08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function.**
 
 [Stark video  06:38  /  Cropped frame](https://www.youtube.com/watch?v=uc9hPByhKIA&t=398s)
 

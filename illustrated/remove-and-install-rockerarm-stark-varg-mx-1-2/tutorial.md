@@ -40,6 +40,8 @@ The upper spindle is withdrawn before the rocker moves free of the frame.
 
 The linkage comes together around the connecting shaft and spacers.
 
+**Verified instruction · The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here.**
+
 **Unresolved specification** — Grease and threadlocker placement cannot be inferred from appearance.
 
 [Stark video  04:36](https://www.youtube.com/watch?v=0FoKLSbUFF4&t=276s)

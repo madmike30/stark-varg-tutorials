@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Rear switch requires EX/SM Brembo equipment. Retaining screw identification, clamp discrepancy and stop-light validation prevent a complete procedure.
+Match the rear switch and hand cylinder. Verify switch retention, lever travel and stop light operation.
 
 Check fitted version · Confirm the Brembo hand cylinder accepts EX switch SEX1-BR-RWH-80. MX cylinders are excluded.
 
@@ -58,9 +58,9 @@ Partial view. The full action is not visible.
 
 ![Clamp alignment](assets/screenshots/step_06.jpg)
 
-The wire sits outside the clamp faces as the control returns to the grip.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The wire sits outside the clamp faces as the control returns to the grip.
 
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 [Stark video  03:14](https://www.youtube.com/watch?v=37Nlq-xu0bg&t=194s)
 

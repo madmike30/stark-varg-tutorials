@@ -96,6 +96,8 @@ Partial view. The full action is not visible.
 
 The remaining work includes circulation, a cold level check, sealing and refitting the covers.
 
+**Verified instruction · The bleed reference in 10.002.04 p.6 leads to 10.003.05 for the original four-screw MX pump only. Do not transfer it to Gen 2.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.

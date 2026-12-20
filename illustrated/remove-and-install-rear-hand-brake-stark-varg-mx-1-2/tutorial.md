@@ -38,11 +38,11 @@ The hose eye separates from the rear hand master cylinder. Seal selection depend
 
 ![Control mounting](assets/screenshots/step_04.jpg)
 
-The replacement lever sits on the bar with clearance for its full stroke.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The replacement lever sits on the bar with clearance for its full stroke.
+
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 Partial view. The full action is not visible.
-
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
 
 [Stark video  07:01](https://www.youtube.com/watch?v=KCcWJrdij60&t=421s)
 

@@ -68,9 +68,9 @@ Partial view. The full action is not visible.
 
 ![Rear fixing](assets/screenshots/step_07.jpg)
 
-The seat bolt enters from underneath the rear fender.
+Check fitted version · Stop for a replacement or unknown center bolt. The seat bolt enters from underneath the rear fender.
 
-**Unresolved specification** — Seat base settings disagree across sources. Confirm the exact bolt revision.
+**Verified instruction · Original MX rear center bolt only, 8 Nm on refit (MX p.74 and 01.007.01 p.4). Excludes plastic side screws.**
 
 [Stark video  00:54  /  Cropped frame](https://www.youtube.com/watch?v=VXPgR7LWs-s&t=54s)
 

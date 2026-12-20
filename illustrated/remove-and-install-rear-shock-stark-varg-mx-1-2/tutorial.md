@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Confirm the required access and support before disturbing the shock. The film and linked documents differ.
+The shock procedure names the rear fender but links to the spoiler. Confirm the fender hardware and suspension support before work.
 
 Check fitted version · Identify the rear fender and rear spoiler independently. The linked access sheet covers original MX.
 
@@ -14,9 +14,11 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 The film opens at the linkage. The lower fender is still attached to the raised subframe when the shock comes out.
 
+**Verified instruction · 08.058.01 pp.3-4 calls for rear fender removal and refit. The link to 01.011.01 covers the detached spoiler instead.**
+
 Partial view. The full action is not visible.
 
-**Unresolved specification** — Stop before releasing the mounts. 08.058.01 names the fender but links to the rear spoiler (01.011.01). Verify the access route and support for this bike.
+**Unresolved specification** — Stop before mount release. Verify MX 1.2 fender hardware and support. Do not copy the film with the fender attached.
 
 [Stark video  01:28](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=88s)
 
@@ -28,7 +30,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film does not show how to support the wheel and subframe independently while unloading the shock.
+**Unresolved specification** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
 
 [Stark video  02:03](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=123s)
 
@@ -74,11 +76,11 @@ Partial view. The full action is not visible.
 
 ![Bodywork closure](assets/screenshots/step_07.jpg)
 
-The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.
+
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 Partial view. The full action is not visible.
-
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
 
 [Stark video  04:27](https://www.youtube.com/watch?v=xsRjWXCPaLc&t=267s)
 

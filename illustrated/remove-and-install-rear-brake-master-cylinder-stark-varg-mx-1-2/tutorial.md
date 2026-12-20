@@ -44,9 +44,11 @@ The two bracket bolts release the supported cylinder from its mounting face.
 
 ![Mount preparation](assets/screenshots/step_05.jpg)
 
-The film shows compound on the mounting threads before the cylinder returns to the bracket.
+Check fitted version · Confirm the cylinder-to-bracket pair, not the bracket-to-plate screws. The film shows compound on the mounting threads before the cylinder returns to the bracket.
 
-**Unresolved specification** — STD-SC-0016 identifies a mounting pair. It does not confirm the threadlocker grade.
+**Verified instruction · 02.027.01 p.4. Once thread preparation is confirmed, tighten both cylinder mounting bolts to 10 Nm each. The pedal link bolt is also 10 Nm. Excludes the hose union.**
+
+**Unresolved specification** — Verify thread preparation before tightening. The service procedure does not identify the compound shown in the film.
 
 [Stark video  04:08](https://www.youtube.com/watch?v=_zuf6jAthuo&t=248s)
 

@@ -40,6 +40,8 @@ The film shows the module clear of its center and side mounts. Electrical isolat
 
 The two side screws differ from the center fastener.
 
+**Verified instruction · 04.025.01 p.3 identifies the VCU by VIN. Do not interchange units between bikes.**
+
 **Unresolved specification** — The film and MX 1.2 table favor the side pair over the center entry. The service sheet differs. V1 hardware does not confirm a rubber-mounted carrier.
 
 [Stark video  03:43](https://www.youtube.com/watch?v=QmTcjvOdRrY&t=223s)

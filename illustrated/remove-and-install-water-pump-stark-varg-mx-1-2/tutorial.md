@@ -88,6 +88,8 @@ A replacement drain seal precedes the refill through the radiator. The next stag
 
 The film continues to pump operation, rechecking the level and restoring the cap and covers.
 
+**Verified instruction · The bleed reference in 10.002.04 p.6 leads to 10.003.05 for the original four-screw MX pump only. Do not transfer it to Gen 2.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.

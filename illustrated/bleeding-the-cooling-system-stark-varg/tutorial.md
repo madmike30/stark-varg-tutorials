@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-Requires disputed MX spoiler access. The original four-screw pump and powered purge also require verified neutral and closed-throttle checks.
+Use the original pump procedure only. Confirm neutral and a closed throttle before a powered purge.
 
 Check fitted version · Identify the original four-screw pump and flat-top radiator. An integrated expansion tank indicates different hardware.
 
@@ -32,11 +32,11 @@ The filler cap sits at the top of the radiator. Never open a hot or pressurized 
 
 ![Pump area](assets/screenshots/step_03.jpg)
 
-The pump housing sits below the hoses. This close-up does not show the full flange or the fastener positions.
+Check fitted version · Original four-screw MX pump only. Stop for an expansion tank or uncertain conversion. The flange is partly hidden.
+
+**Verified instruction · Follow 10.003.05 pp.3-5 in full. Leave the flange screws engaged. Verify safe purge conditions before any powered operation.**
 
 Partial view. The full action is not visible.
-
-**Unresolved specification** — 10.003.05 covers the original four-screw pump only. Confirm the pump, radiator and safe purge conditions before any powered check.
 
 [Stark video  00:50  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=50s)
 
@@ -45,6 +45,8 @@ Partial view. The full action is not visible.
 ![Flange seating](assets/screenshots/step_04.jpg)
 
 The flange returns flush against the housing.
+
+**Verified instruction · Original MX four-screw pump only (10.003.05 p.4). With the flange held against its housing, tighten all four screws to 1.3 Nm each.**
 
 [Stark video  01:04  /  Cropped frame](https://www.youtube.com/watch?v=dZMHxFu8dU4&t=64s)
 
@@ -63,6 +65,8 @@ Partial view. The full action is not visible.
 ![Leak inspection](assets/screenshots/step_06.jpg)
 
 The pump area is checked for escaping coolant before the panels return.
+
+**Verified instruction · 10.003.05 pp.4-5 requires circulation, coolant level, closure and leak checks on the original MX system.**
 
 Partial view. The full action is not visible.
 

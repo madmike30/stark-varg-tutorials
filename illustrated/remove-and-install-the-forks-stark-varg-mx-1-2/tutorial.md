@@ -64,7 +64,7 @@ Partial view. The full action is not visible.
 
 The lower pair has its own marking. Compare the heights of both legs before the wheel and brake return.
 
-**Verified instruction · Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation.**
+**Verified instruction · 08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function.**
 
 Partial view. The full action is not visible.
 

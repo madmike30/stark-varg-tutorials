@@ -12,9 +12,9 @@ Stop at unresolved stages. Confirm the exact hardware and the complete procedure
 
 ![Chain and panel clearance](assets/screenshots/step_01.jpg)
 
-The film clears the outer bodywork and separates the chain before fender and wheel removal.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. The film clears the outer bodywork and separates the chain before fender and wheel removal.
 
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 [Stark video  02:19](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=139s)
 
@@ -24,7 +24,7 @@ The film clears the outer bodywork and separates the chain before fender and whe
 
 The rear wheel and shock come out before the spindle covers and rear caliper are removed.
 
-**Unresolved specification** — Wheel support during shock removal differs between the film and written procedure.
+**Unresolved specification** — Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel.
 
 [Stark video  04:17](https://www.youtube.com/watch?v=Cf8d7EqnRig&t=257s)
 
@@ -62,7 +62,9 @@ The shaft passes through the aligned swingarm. This forward pivot is distinct fr
 
 ![Rocker retention](assets/screenshots/step_06.jpg)
 
-The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.
+Check fitted version · Identify the original reverse lock nut before refit. The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.
+
+**Verified instruction · Stock MX 1.2 rocker reverse lock nut only, 20 Nm (MX 1.2 p.63). Excludes inserts and shaft lids.**
 
 **Unresolved specification** — The exact insert and thread treatment remain unverified.
 

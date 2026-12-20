@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The axle lock nut listing conflicts with the model-specific wheel documents.
+Identify the original front lock before tightening. Stop if the fitted nut is a shared replacement.
 
 Check fitted version · Identify the original front axle and fitted retaining nut. A shared rear nut listing is insufficient.
 
@@ -40,7 +40,9 @@ With the hub lined up between the fork legs, the axle enters from the right. The
 
 ![Temporary restraint](assets/screenshots/step_04.jpg)
 
-The right fork clamp holds the axle during lock fastener installation. This is a temporary stage. The preliminary clamp setting differs from final tightening.
+For the original front assembly, hand-tighten the lock until play is gone. Keep temporary restraint separate from final clamping.
+
+**Verified instruction · Temporarily tighten both right clamp bolts to 5 Nm each (09.001.01 p.5).**
 
 Partial view. The full action is not visible.
 
@@ -50,9 +52,9 @@ Partial view. The full action is not visible.
 
 ![Axle lock fastener](assets/screenshots/step_05.jpg)
 
-The center fastener retains the axle independently of the fork clamp bolts.
+Check fitted version · Stop for a shared replacement nut SMX1-FW-S-03 or uncertain fit. The center fastener retains the axle independently of the fork clamp bolts.
 
-**Unresolved specification** — The original MX front wheel procedure and manual agree. The shared front and rear nut listing SMX1-FW-S-03 differs. Confirm the fitted nut before tightening.
+**Verified instruction · Stock MX front axle lock only, 35 Nm (MX p.58, 09.001.01 p.5). Release the temporary right pair before alignment.**
 
 [Stark video  01:08  /  Cropped frame](https://www.youtube.com/watch?v=dymHVOlRNpg&t=68s)
 
@@ -60,7 +62,7 @@ The center fastener retains the axle independently of the fork clamp bolts.
 
 ![Settle the wheel](assets/screenshots/step_06.jpg)
 
-After the temporary restraint is released, the film shows wheel rotation and brake application before final clamping.
+With the right pair released, spin the wheel by hand a few times and apply the front brake (09.001.01 p.5).
 
 Partial view. The full action is not visible.
 
@@ -71,6 +73,8 @@ Partial view. The full action is not visible.
 ![Final clamp pairs](assets/screenshots/step_07.jpg)
 
 Both bolts on each fork end appear in the final clamping stage. Final clamping requires verified axle retention and alignment.
+
+**Verified instruction · Tighten all four clamp bolts, two per side, to 15 Nm each (09.001.01 p.5).**
 
 Partial view. The full action is not visible.
 

@@ -16,6 +16,8 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The outer assembly lifts off to expose a separate charging port. Protective covers do not prove electrical isolation.
 
+**Verified instruction · Use 04.001.01 pp.3-5 for the original separate MX port. The integrated port has a different harness.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.
@@ -28,7 +30,7 @@ Partial view. The full action is not visible.
 
 The video distinguishes the power connection from the CAN connection.
 
-**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+**Verified instruction · Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter.**
 
 Partial view. The full action is not visible.
 
@@ -58,7 +60,7 @@ The port sits against its bracket with both mounting holes aligned.
 
 The covers and connectors appear again during reassembly.
 
-**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+**Verified instruction · Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter.**
 
 Partial view. The full action is not visible.
 

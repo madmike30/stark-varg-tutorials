@@ -80,6 +80,8 @@ Partial view. The full action is not visible.
 
 The four M6x20 kit bolts sit under the fender. The two 6x18 screws belong at the rear tip. Keep the retained front pair separate.
 
+**Verified instruction · The Stark catalog identifies STD-SC-0040 as the two rear-tip screws only. Keep the front pair and under-fender bolts separate.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — The regional kit and retained front screw pair still need identification.

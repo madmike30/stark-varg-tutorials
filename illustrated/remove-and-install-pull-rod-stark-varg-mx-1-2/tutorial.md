@@ -42,6 +42,8 @@ The rod lifts clear of its mounts. The orientation of the rod and spacers matter
 
 The shafts and threaded ends are separate preparation areas.
 
+**Verified instruction · The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — The image cannot establish which surfaces receive grease or threadlocker.

@@ -61,12 +61,16 @@ def records():
             f = m["frames"][index-1]
             if re.search(r"\b\d+(?:\.\d+)?\s*(?:N[ .·]?m|mm|seconds?|°C)\b", " ".join((body, uncertainty, verified, fit)), re.I):
                 raise ValueError(f"Unsupported setting at {slug} {index}")
-            if verified.startswith("manual:"):
+            matched = verified.startswith("manual:")
+            if matched:
                 entry = manual[verified.split(":", 1)[1]]
                 if [slug, index] not in entry["targets"]:
                     raise ValueError(f"Wrong manual target at {slug} {index}")
                 verified = entry["text"]
-            if f.get("disputed") and not uncertainty:
+            # Preserve the raw dispute. Only a frame-bound manual match with a
+            # local hardware check can replace its unresolved warning.
+            scoped = matched and body.startswith("Check fitted version · ")
+            if f.get("disputed") and not (uncertainty or scoped):
                 raise ValueError(f"Missing local warning at {slug} {index}")
             steps.append(dict(timestamp=f["timestamp"], title=heading, body=body,
                               uncertainty=uncertainty, verified_instruction=verified, section="Reference",

@@ -70,9 +70,9 @@ The carbon panel attaches to the frame beneath the outer unit.
 
 ![Outer panel return](assets/screenshots/step_08.jpg)
 
-The seat and spoiler share the outer mounting points.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. The seat and spoiler share the outer mounting points.
 
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 [Stark video  03:02](https://www.youtube.com/watch?v=BPgD2QsgliA&t=182s)
 

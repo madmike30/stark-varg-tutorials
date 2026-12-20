@@ -34,6 +34,8 @@ Partial view. The full action is not visible.
 
 The original carrier separates from the brake assembly. The protector replaces that carrier.
 
+**Verified instruction · 02.024.01 p.4 fits the assembled caliper before the rear wheel. That procedure does not cover transfer to the guard carrier.**
+
 Partial view. The full action is not visible.
 
 **Unresolved specification** — The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.

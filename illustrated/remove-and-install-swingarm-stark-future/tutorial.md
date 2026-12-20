@@ -50,9 +50,9 @@ The spacers and seals remain in their original positions as the pivot axle passe
 
 ![Separate the clamp setting](assets/screenshots/step_05.jpg)
 
-The main axle is secured before the separate clamp bolt is addressed.
+Check fitted version · Stop for a replacement clamp bolt or unknown revision. The main axle is secured before the separate clamp bolt is addressed.
 
-**Unresolved specification** — The original pivot clamp setting conflicts with the current replacement screw listing.
+**Verified instruction · Stock MX swingarm clamp bolt only, 35 Nm (MX p.74). The pivot shaft is separate.**
 
 [Stark video  03:12  /  Cropped frame](https://www.youtube.com/watch?v=CerLvHreJ-Q&t=192s)
 

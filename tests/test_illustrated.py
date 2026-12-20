@@ -32,7 +32,7 @@ class IllustratedTests(unittest.TestCase):
                     text = " ".join(page.extract_text().split())
                     self.assertIn("UNVERIFIED VISUAL GUIDE", text)
                     self.assertEqual("Unresolved specification" in text, bool(step["uncertainty"]))
-                    self.assertEqual("Check fitted version" in text, n == 0)
+                    self.assertEqual("Check fitted version" in text, n == 0 or step["body"].startswith("Check fitted version · "))
                     if n == 0:
                         self.assertIn(fit, text)
                     verified = step["verified_instruction"]
@@ -47,3 +47,25 @@ class IllustratedTests(unittest.TestCase):
                         self.assertIn(" ".join(step[key].split()), text)
                     link = page["/Annots"][0].get_object()["/A"]["/URI"]
                     self.assertEqual(link, item["video_url"] + "&t=" + str(int(step["timestamp"])) + "s")
+
+    def test_scoped_manual_targets(self):
+        def load(name):
+            return json.loads((ROOT / name).read_text(encoding="utf8"))
+
+        stages = load("scripts/illustrated.json")
+        manual = load("scripts/manual_instructions.json")
+        assigned = {key: [] for key in manual}
+        for slug, steps in stages.items():
+            frames = load(f"reviews/{slug}/manifest.json")["frames"]
+            for index, _, body, warning, *extra in steps:
+                key = extra[0][7:] if extra and extra[0].startswith("manual:") else None
+                if key:
+                    assigned[key].append([slug, index])
+                if frames[index - 1].get("disputed") and not warning:
+                    self.assertTrue(key and body.startswith("Check fitted version · "), (slug, index))
+                    self.assertIn("Stop", body)
+        for key, targets in assigned.items():
+            self.assertCountEqual(targets, manual[key]["targets"], key)
+        self.assertEqual(len(assigned["hand-clamp"]), 8)
+        self.assertEqual(len(assigned["mx-seat"]), 2)
+        self.assertEqual(len(assigned["mx12-seat"] + assigned["mx12-seat-panel"]), 9)

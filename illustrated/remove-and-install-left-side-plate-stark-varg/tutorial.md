@@ -50,9 +50,9 @@ The upper bolt seats the plate at the top of the assembly. Its position distingu
 
 ![Lower beam fixing](assets/screenshots/step_05.jpg)
 
-The lower fastener joins the plate to the bottom beam.
+Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The lower fastener joins the plate to the bottom beam.
 
-**Unresolved specification** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
+**Verified instruction · Stock MX lower side plate bolt only, 40 Nm (MX p.74). Excludes motor case, upper plate and red plastic screws.**
 
 [Stark video  02:08  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=128s)
 
@@ -60,9 +60,9 @@ The lower fastener joins the plate to the bottom beam.
 
 ![Pivot clamp closure](assets/screenshots/step_06.jpg)
 
-The final clamp bolt grips the pivot axle separately from the plate mounts.
+Check fitted version · Stop for a replacement clamp bolt or unknown revision. The final clamp bolt grips the pivot axle separately from the plate mounts.
 
-**Unresolved specification** — The original pivot clamp setting conflicts with the current replacement screw listing.
+**Verified instruction · Stock MX swingarm clamp bolt only, 35 Nm (MX p.74). The pivot shaft is separate.**
 
 [Stark video  02:13  /  Cropped frame](https://www.youtube.com/watch?v=rAgHqT-u0PM&t=133s)
 

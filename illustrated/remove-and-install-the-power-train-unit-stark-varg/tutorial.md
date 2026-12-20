@@ -26,6 +26,8 @@ The exposed chassis shows how much equipment surrounds the power unit.
 
 Identify the charging port and harness before work. Do not energize. The film cannot establish safe isolation.
 
+**Verified instruction · Match the separate port to 04.001.01 and battery interface to 07.005.01. Do not infer inverter isolation from connector order.**
+
 [Stark video  02:51  /  Cropped frame](https://www.youtube.com/watch?v=wKgq2c-WlFs&t=171s)
 
 ## 3. Support arrangement
@@ -87,6 +89,8 @@ The cover appears after the harness and its retaining brackets.
 ![Cooling circuit](assets/screenshots/step_08.jpg)
 
 Coolant work follows the pump housing and flange views.
+
+**Verified instruction · 10.003.05 applies to the original four-screw MX pump only. An integrated return tank requires the matching cooling procedure.**
 
 **Unresolved specification** — Confirm the fitted cooling generation and safe electrical handover before any powered purge.
 

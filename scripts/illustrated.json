@@ -15,14 +15,16 @@
     [
       4,
       "Pump area",
-      "The pump housing sits below the hoses. This close-up does not show the full flange or the fastener positions.",
-      "10.003.05 covers the original four-screw pump only. Confirm the pump, radiator and safe purge conditions before any powered check."
+      "Check fitted version · Original four-screw MX pump only. Stop for an expansion tank or uncertain conversion. The flange is partly hidden.",
+      "",
+      "Follow 10.003.05 pp.3-5 in full. Leave the flange screws engaged. Verify safe purge conditions before any powered operation."
     ],
     [
       7,
       "Flange seating",
       "The flange returns flush against the housing.",
-      ""
+      "",
+      "manual:mx-pump"
     ],
     [
       9,
@@ -34,7 +36,8 @@
       12,
       "Leak inspection",
       "The pump area is checked for escaping coolant before the panels return.",
-      "The film does not establish a safe powered leak test. Do not energize the bike based on this footage."
+      "The film does not establish a safe powered leak test. Do not energize the bike based on this footage.",
+      "10.003.05 pp.4-5 requires circulation, coolant level, closure and leak checks on the original MX system."
     ],
     [
       13,
@@ -48,8 +51,9 @@
     [
       1,
       "Locate the filler",
-      "The outer seat and spoiler assembly lifts away to expose the radiator. The return hose helps identify the cooling layout.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit. Never open a hot or pressurized system."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. Never open a hot or pressurized system. The seat and spoiler lift away for radiator access.",
+      "",
+      "manual:mx12-seat"
     ],
     [
       2,
@@ -273,8 +277,9 @@
     [
       17,
       "Clamp alignment",
-      "The wire sits outside the clamp faces as the control returns to the grip.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The wire sits outside the clamp faces as the control returns to the grip.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       18,
@@ -342,7 +347,8 @@
       10,
       "Kit hardware",
       "The four M6x20 kit bolts sit under the fender. The two 6x18 screws belong at the rear tip. Keep the retained front pair separate.",
-      "The regional kit and retained front screw pair still need identification."
+      "The regional kit and retained front screw pair still need identification.",
+      "The Stark catalog identifies STD-SC-0040 as the two rear-tip screws only. Keep the front pair and under-fender bolts separate."
     ],
     [
       13,
@@ -369,7 +375,8 @@
       5,
       "Carrier separation",
       "The original carrier separates from the brake assembly. The protector replaces that carrier.",
-      "The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation."
+      "The EX guard replaces the carrier. Confirm the hardware transfer and pin retention before separation.",
+      "02.024.01 p.4 fits the assembled caliper before the rear wheel. That procedure does not cover transfer to the guard carrier."
     ],
     [
       7,
@@ -425,7 +432,8 @@
       6,
       "Bushing",
       "The bushing belongs with the indicator assembly.",
-      "The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting."
+      "The SM-only BN20146-040006-28 listing does not establish the EX indicator screw or its setting.",
+      "The Stark parts catalog lists two STD-BU-0026 bushings for the EX rear indicators. The mounting screw is separate."
     ],
     [
       7,
@@ -502,7 +510,8 @@
       14,
       "Side screws",
       "The two side screws differ from the center fastener.",
-      "The film and MX 1.2 table favor the side pair over the center entry. The service sheet differs. V1 hardware does not confirm a rubber-mounted carrier."
+      "The film and MX 1.2 table favor the side pair over the center entry. The service sheet differs. V1 hardware does not confirm a rubber-mounted carrier.",
+      "04.025.01 p.3 identifies the VCU by VIN. Do not interchange units between bikes."
     ],
     [
       17,
@@ -568,13 +577,14 @@
       22,
       "Battery shafts",
       "The lower and upper shafts are separate from the front mounting bolts.",
-      "The load support points for shaft removal are not established."
+      "Stop before release. Confirm independent support and how the upper shaft clears. 07.005.01 pp.4-5 describes withdrawing only the lower shaft before lifting."
     ],
     [
       28,
       "Battery support",
       "The chassis lifts away while the battery remains on the stand. Stop before lifting. The film omits skid plate transfer and the full lift setup required by 07.005.01.",
-      ""
+      "",
+      "07.005.01 pp.5-6 requires at least two people for handling. Keep the battery steady on the stand. Never lift alone."
     ],
     [
       31,
@@ -649,8 +659,9 @@
     [
       8,
       "Outer panel return",
-      "The seat and spoiler share the outer mounting points.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. The seat and spoiler share the outer mounting points.",
+      "",
+      "manual:mx12-seat"
     ]
   ],
   "remove-and-install-charging-port-stark-varg": [
@@ -658,14 +669,15 @@
       8,
       "Port access",
       "The outer assembly lifts off to expose a separate charging port. Protective covers do not prove electrical isolation.",
-      "Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure."
+      "Separate port only. Isolation is unverified. High-voltage work requires a qualified technician and the matching Stark procedure.",
+      "Use 04.001.01 pp.3-5 for the original separate MX port. The integrated port has a different harness."
     ],
     [
       10,
       "Protected connections",
       "The video distinguishes the power connection from the CAN connection.",
       "Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.",
-      "Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch."
+      "Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter."
     ],
     [
       18,
@@ -684,7 +696,7 @@
       "Connector handover",
       "The covers and connectors appear again during reassembly.",
       "Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.",
-      "Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch."
+      "Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter."
     ],
     [
       31,
@@ -917,7 +929,7 @@
       "Second clamp pair",
       "The upper pair has its own marking. Compare the heights of both legs before the wheel and brake return.",
       "",
-      "Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation."
+      "08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function."
     ]
   ],
   "remove-and-install-front-brake-assembly-stark-varg": [
@@ -942,8 +954,9 @@
     [
       11,
       "Lever clamp",
-      "Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       13,
@@ -1045,8 +1058,9 @@
     [
       8,
       "Bridge fastening",
-      "The two bridge bolts secure the cylinder to the bar.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The two bridge bolts secure the cylinder to the bar.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       9,
@@ -1090,8 +1104,9 @@
     [
       6,
       "Lever clamp",
-      "The replacement position leaves room for full lever movement.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The replacement position leaves room for full lever movement.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       8,
@@ -1210,26 +1225,29 @@
     [
       10,
       "Temporary restraint",
-      "The right fork clamp holds the axle during lock fastener installation. This is a temporary stage. The preliminary clamp setting differs from final tightening.",
-      ""
+      "For the original front assembly, hand-tighten the lock until play is gone. Keep temporary restraint separate from final clamping.",
+      "",
+      "manual:temporary"
     ],
     [
       11,
       "Axle lock fastener",
-      "The center fastener retains the axle independently of the fork clamp bolts.",
-      "The original MX front wheel procedure and manual agree. The shared front and rear nut listing SMX1-FW-S-03 differs. Confirm the fitted nut before tightening."
+      "Check fitted version · Stop for a shared replacement nut SMX1-FW-S-03 or uncertain fit. The center fastener retains the axle independently of the fork clamp bolts.",
+      "",
+      "manual:front-mx"
     ],
     [
       13,
       "Settle the wheel",
-      "After the temporary restraint is released, the film shows wheel rotation and brake application before final clamping.",
+      "With the right pair released, spin the wheel by hand a few times and apply the front brake (09.001.01 p.5).",
       ""
     ],
     [
       14,
       "Final clamp pairs",
       "Both bolts on each fork end appear in the final clamping stage. Final clamping requires verified axle retention and alignment.",
-      ""
+      "",
+      "manual:final"
     ],
     [
       15,
@@ -1307,8 +1325,9 @@
     [
       5,
       "Lever position",
-      "The lever angle sets the clearance to adjacent controls.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The lever angle sets the clearance to adjacent controls.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       6,
@@ -1363,8 +1382,9 @@
     [
       11,
       "Lever clearance",
-      "The lever position leaves room for travel past the controls.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The lever position leaves room for travel past the controls.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       13,
@@ -1407,8 +1427,9 @@
     [
       12,
       "Lever mounting",
-      "The clamp arrows face forward on the filmed controls.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The clamp arrows face forward on the filmed controls.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       14,
@@ -1457,14 +1478,16 @@
     [
       6,
       "Lower beam fixing",
-      "The lower fastener joins the plate to the bottom beam.",
-      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+      "Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The lower fastener joins the plate to the bottom beam.",
+      "",
+      "manual:mx-lower"
     ],
     [
       7,
       "Pivot clamp closure",
-      "The final clamp bolt grips the pivot axle separately from the plate mounts.",
-      "The original pivot clamp setting conflicts with the current replacement screw listing."
+      "Check fitted version · Stop for a replacement clamp bolt or unknown revision. The final clamp bolt grips the pivot axle separately from the plate mounts.",
+      "",
+      "manual:mx-clamp"
     ]
   ],
   "remove-and-install-left-side-plate-stark-varg-mx-1-2": [
@@ -1502,13 +1525,14 @@
       20,
       "Inner motor fixing",
       "The inner case bolt is distinct from the lower beam joint.",
-      "The top and bottom plate settings do not identify the inner case fastener."
+      "Confirm the inner case bolt before tightening. The MX 1.2 catalog separates frame-to-motor bolts SMX1-F-A-06 from beam bolts I14580-100035-08."
     ],
     [
       22,
       "Beam attachment",
-      "The lower bolt joins the plate to the beam below the motor mounting point.",
-      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+      "Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The lower bolt joins the plate to the beam below the motor mounting point.",
+      "",
+      "manual:mx12-lower"
     ],
     [
       23,
@@ -1526,9 +1550,9 @@
     [
       36,
       "Outer side fasteners",
-      "The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.",
-      "manual:panel"
+      "Check fitted version · Confirm the center bolt and both red plastic corners. The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
+      "",
+      "manual:mx12-seat-panel"
     ]
   ],
   "remove-and-install-mud-flap-stark-varg-mx-1-2": [
@@ -1565,8 +1589,9 @@
     [
       6,
       "Fender return",
-      "The assembled fender sits underneath the outer panels.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. The assembled fender sits underneath the outer panels.",
+      "",
+      "manual:mx12-seat"
     ]
   ],
   "remove-and-install-pull-rod-stark-varg": [
@@ -1642,7 +1667,8 @@
       7,
       "Pivot preparation",
       "The shafts and threaded ends are separate preparation areas.",
-      "The image cannot establish which surfaces receive grease or threadlocker."
+      "The image cannot establish which surfaces receive grease or threadlocker.",
+      "The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here."
     ],
     [
       8,
@@ -1725,7 +1751,8 @@
       34,
       "Stop at the purge stage",
       "The remaining work includes circulation, a cold level check, sealing and refitting the covers.",
-      "Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film."
+      "Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.",
+      "The bleed reference in 10.002.04 p.6 leads to 10.003.05 for the original four-screw MX pump only. Do not transfer it to Gen 2."
     ]
   ],
   "remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2": [
@@ -1756,8 +1783,9 @@
     [
       7,
       "Mount preparation",
-      "The film shows compound on the mounting threads before the cylinder returns to the bracket.",
-      "STD-SC-0016 identifies a mounting pair. It does not confirm the threadlocker grade."
+      "Check fitted version · Confirm the cylinder-to-bracket pair, not the bracket-to-plate screws. The film shows compound on the mounting threads before the cylinder returns to the bracket.",
+      "Verify thread preparation before tightening. The service procedure does not identify the compound shown in the film.",
+      "manual:foot-mount"
     ],
     [
       9,
@@ -1806,8 +1834,9 @@
     [
       9,
       "Control mounting",
-      "The replacement lever sits on the bar with clearance for its full stroke.",
-      "The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp."
+      "Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The replacement lever sits on the bar with clearance for its full stroke.",
+      "",
+      "manual:hand-clamp"
     ],
     [
       10,
@@ -1872,13 +1901,14 @@
       2,
       "Rear fender access",
       "The lower fender and its wiring occupy the access path beneath the rear bodywork.",
-      ""
+      "",
+      "08.058.01 pp.3-4 calls for rear fender removal and refit. The link to 01.011.01 covers the detached spoiler instead."
     ],
     [
       3,
       "Unload the mounts",
       "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
-      "The film does not show how to support the wheel and subframe independently while unloading the shock."
+      "Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
     ],
     [
       6,
@@ -1908,8 +1938,9 @@
     [
       13,
       "Bodywork closure",
-      "The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
-      "Confirm the original MX center bolt revision. The current replacement listing differs. Identify the plastic side pair separately in 01.007.01."
+      "Check fitted version · Stop for a replacement or unknown center bolt. The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
+      "",
+      "manual:mx-seat"
     ]
   ],
   "remove-and-install-rear-shock-stark-varg-mx-1-2": [
@@ -1917,13 +1948,14 @@
       2,
       "Lower mount access",
       "The film opens at the linkage. The lower fender is still attached to the raised subframe when the shock comes out.",
-      "Stop before releasing the mounts. 08.058.01 names the fender but links to the rear spoiler (01.011.01). Verify the access route and support for this bike."
+      "Stop before mount release. Verify MX 1.2 fender hardware and support. Do not copy the film with the fender attached.",
+      "08.058.01 pp.3-4 calls for rear fender removal and refit. The link to 01.011.01 covers the detached spoiler instead."
     ],
     [
       3,
       "Unload the mounts",
       "The rear wheel position affects the load on both shock shafts. The nuts and shafts are dealt with separately.",
-      "The film does not show how to support the wheel and subframe independently while unloading the shock."
+      "Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only."
     ],
     [
       6,
@@ -1953,8 +1985,9 @@
     [
       13,
       "Bodywork closure",
-      "The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.",
+      "",
+      "manual:mx12-seat"
     ]
   ],
   "remove-and-install-right-side-plate-stark-varg": [
@@ -1991,8 +2024,9 @@
     [
       9,
       "Bottom beam bolt",
-      "The bottom fixing joins the plate to the beam below the middle mount.",
-      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+      "Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The bottom fixing joins the plate to the beam below the middle mount.",
+      "",
+      "manual:mx-lower"
     ],
     [
       11,
@@ -2035,8 +2069,9 @@
     [
       30,
       "Reverse-thread retainer",
-      "The recording distinguishes the reverse lock nut from the main shaft.",
-      "The replacement insert listing and original lock nut specification differ."
+      "Check fitted version · Confirm the original reverse lock nut. Stop for a replacement insert. The recording distinguishes the reverse lock nut from the main shaft.",
+      "",
+      "manual:mx-reverse"
     ],
     [
       35,
@@ -2080,7 +2115,8 @@
       9,
       "Rocker and pull rod",
       "The linkage comes together around the connecting shaft and spacers.",
-      "Grease and threadlocker placement cannot be inferred from appearance."
+      "Grease and threadlocker placement cannot be inferred from appearance.",
+      "The owner schedule calls for linkage bearing lubrication. Grease on shock bolts in 08.058.01 p.4 does not establish thread treatment here."
     ],
     [
       11,
@@ -2188,8 +2224,9 @@
     [
       9,
       "Rear fixing",
-      "The seat bolt enters from underneath the rear fender.",
-      "Seat base settings disagree across sources. Confirm the exact bolt revision."
+      "Check fitted version · Stop for a replacement or unknown center bolt. The seat bolt enters from underneath the rear fender.",
+      "",
+      "manual:mx-seat"
     ],
     [
       10,
@@ -2245,8 +2282,9 @@
     [
       7,
       "Seat base fixing",
-      "The rear center bolt passes through the underside of the fender.",
-      "The MX 1.2 table, film and STD-SC-0007 agree on the center bolt. The earlier sheet differs. Confirm the fitted revision."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear center bolt passes through the underside of the fender.",
+      "",
+      "manual:mx12-seat"
     ],
     [
       8,
@@ -2305,14 +2343,14 @@
       33,
       "Rear fender mounts",
       "The refit footage returns to the assembled rear fender.",
-      "The film shows four bolts and the fender listing names six. Identify the upper pair. The central seat screw is separate."
+      "01.010.01 pp.3-4 shows four outer and two inner positions on original MX. Confirm the upper pair on MX 1.2. Exclude the seat screw."
     ],
     [
       37,
       "Outer assembly",
-      "The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.",
-      "manual:panel"
+      "Check fitted version · Confirm the center bolt and both red plastic corners. The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
+      "",
+      "manual:mx12-seat-panel"
     ]
   ],
   "remove-and-install-swingarm-stark-future": [
@@ -2343,8 +2381,9 @@
     [
       9,
       "Separate the clamp setting",
-      "The main axle is secured before the separate clamp bolt is addressed.",
-      "The original pivot clamp setting conflicts with the current replacement screw listing."
+      "Check fitted version · Stop for a replacement clamp bolt or unknown revision. The main axle is secured before the separate clamp bolt is addressed.",
+      "",
+      "manual:mx-clamp"
     ],
     [
       11,
@@ -2369,14 +2408,15 @@
     [
       6,
       "Chain and panel clearance",
-      "The film clears the outer bodywork and separates the chain before fender and wheel removal.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit."
+      "Check fitted version · Match the stock MX 1.2 center bolt before refit. The film clears the outer bodywork and separates the chain before fender and wheel removal.",
+      "",
+      "manual:mx12-seat"
     ],
     [
       16,
       "Rear suspension clearance",
       "The rear wheel and shock come out before the spindle covers and rear caliper are removed.",
-      "Wheel support during shock removal differs between the film and written procedure."
+      "Confirm independent support before removal. Moving the wheel for shock alignment in 08.058.01 p.4 assumes a fitted wheel."
     ],
     [
       21,
@@ -2400,8 +2440,9 @@
     [
       35,
       "Rocker retention",
-      "The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.",
-      "The exact insert and thread treatment remain unverified."
+      "Check fitted version · Identify the original reverse lock nut before refit. The rocker spindle and reverse-thread fixing return after the main pivot and its clamp.",
+      "The exact insert and thread treatment remain unverified.",
+      "manual:mx12-reverse"
     ],
     [
       40,
@@ -2471,7 +2512,7 @@
       "Second clamp pair",
       "The lower pair has its own marking. Compare the heights of both legs before the wheel and brake return.",
       "",
-      "Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation."
+      "08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function."
     ]
   ],
   "remove-and-install-the-power-train-unit-stark-varg": [
@@ -2485,7 +2526,8 @@
       9,
       "Harness and VCU",
       "Identify the charging port and harness before work. Do not energize. The film cannot establish safe isolation.",
-      ""
+      "",
+      "Match the separate port to 04.001.01 and battery interface to 07.005.01. Do not infer inverter isolation from connector order."
     ],
     [
       14,
@@ -2523,7 +2565,8 @@
       45,
       "Cooling circuit",
       "Coolant work follows the pump housing and flange views.",
-      "Confirm the fitted cooling generation and safe electrical handover before any powered purge."
+      "Confirm the fitted cooling generation and safe electrical handover before any powered purge.",
+      "10.003.05 applies to the original four-screw MX pump only. An integrated return tank requires the matching cooling procedure."
     ],
     [
       49,
@@ -2569,13 +2612,14 @@
       19,
       "Inner motor fixing",
       "The inner case bolt is distinct from the lower beam joint.",
-      "The top and bottom plate settings do not identify the inner case fastener."
+      "Confirm the inner case bolt before tightening. The MX 1.2 catalog separates frame-to-motor bolts SMX1-F-A-06 from beam bolts I14580-100035-08."
     ],
     [
       20,
       "Beam attachment",
-      "The lower bolt joins the plate to the beam below the motor mounting point.",
-      "The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length."
+      "Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The lower bolt joins the plate to the beam below the motor mounting point.",
+      "",
+      "manual:mx12-lower"
     ],
     [
       21,
@@ -2593,9 +2637,9 @@
     [
       35,
       "Outer side fasteners",
-      "The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
-      "The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.",
-      "manual:panel"
+      "Check fitted version · Confirm the center bolt and both red plastic corners. The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.",
+      "",
+      "manual:mx12-seat-panel"
     ]
   ],
   "remove-and-install-throttle-stark-varg": [
@@ -2762,9 +2806,9 @@
     [
       41,
       "Wheel and caliper",
-      "The wheel appears installed before the caliper returns. The hose bracket follows later.",
-      "Confirm the steering assembly is ready for fork refit. The caliper-only procedure assumes an installed disc.",
-      "Starting with bare forks (08.022.01 p.6), refit the caliper, hose bracket, then front wheel. Check hose clearance and brake operation."
+      "Verify steering adjustment before refitting the front end. Ignore the reversed film order. A caliper-only job assumes an installed disc.",
+      "",
+      "08.022.01 pp.5-6. When refitting the left leg, install the caliper and hose bracket before the wheel. Skip those two operations for right-only work. Check hose clearance and brake function."
     ],
     [
       49,
@@ -2878,7 +2922,8 @@
       31,
       "Stop before powered circulation",
       "The film continues to pump operation, rechecking the level and restoring the cap and covers.",
-      "Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film."
+      "Gen 2 pump activation and cap closure remain unverified. Do not energize or ride based on the film.",
+      "The bleed reference in 10.002.04 p.6 leads to 10.003.05 for the original four-screw MX pump only. Do not transfer it to Gen 2."
     ]
   ],
   "remove-and-install-wiring-harness-stark-varg-mx-1-2": [
@@ -2899,7 +2944,7 @@
       "CAN connections",
       "The inverter CAN branch is distinct from the battery branch.",
       "Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.",
-      "Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch."
+      "Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter."
     ],
     [
       18,
@@ -2911,7 +2956,7 @@
       22,
       "Replacement loom",
       "The replacement runs rearward from the front connector area.",
-      "SEX1-WH-81 and SMX1-WH-80 descriptions conflict with their fitment tags. Match the actual connector layout, loom label and charging module."
+      "The MX 1.2 diagram lists SEX1-WH-81. SMX1-WH-80 also mentions MX 1.2. Match the fitted label, connectors, charging module and clips."
     ],
     [
       28,
@@ -2924,7 +2969,7 @@
       "Battery interface",
       "The battery CAN latch is a separate check from frame retention.",
       "Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.",
-      "Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch."
+      "Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter."
     ],
     [
       39,

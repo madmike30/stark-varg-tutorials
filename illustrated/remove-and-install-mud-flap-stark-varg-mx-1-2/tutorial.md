@@ -54,9 +54,9 @@ The flap has a screw at each side.
 
 ![Fender return](assets/screenshots/step_06.jpg)
 
-The assembled fender sits underneath the outer panels.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. The assembled fender sits underneath the outer panels.
 
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 [Stark video  04:52](https://www.youtube.com/watch?v=Xw7sG88qKC8&t=292s)
 

@@ -64,7 +64,7 @@ The right plate aligns against the case after the insert is prepared.
 
 The inner case bolt is distinct from the lower beam joint.
 
-**Unresolved specification** — The top and bottom plate settings do not identify the inner case fastener.
+**Unresolved specification** — Confirm the inner case bolt before tightening. The MX 1.2 catalog separates frame-to-motor bolts SMX1-F-A-06 from beam bolts I14580-100035-08.
 
 [Stark video  05:31](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=331s)
 
@@ -72,9 +72,9 @@ The inner case bolt is distinct from the lower beam joint.
 
 ![Beam attachment](assets/screenshots/step_07.jpg)
 
-The lower bolt joins the plate to the beam below the motor mounting point.
+Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The lower bolt joins the plate to the beam below the motor mounting point.
 
-**Unresolved specification** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
+**Verified instruction · Stock MX 1.2 lower side plate bolt only, 30 Nm (MX 1.2 p.64). Excludes motor case, upper plate and red plastic screws.**
 
 [Stark video  05:45](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=345s)
 
@@ -104,11 +104,9 @@ Partial view. The full action is not visible.
 
 ![Outer side fasteners](assets/screenshots/step_10.jpg)
 
-The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
+Check fitted version · Confirm the center bolt and both red plastic corners. The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
-
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007, 10 Nm. Red plastic side screws I14583-080030-10, 20 Nm each (MX 1.2 p.64, 01.007.01 p.4). Excludes the beam.**
 
 [Stark video  12:34](https://www.youtube.com/watch?v=YB6k0gPqjXY&t=754s)
 

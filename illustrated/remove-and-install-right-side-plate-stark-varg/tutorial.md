@@ -62,9 +62,9 @@ The film shows a distinct middle fixing between the upper mount and beam.
 
 ![Bottom beam bolt](assets/screenshots/step_06.jpg)
 
-The bottom fixing joins the plate to the beam below the middle mount.
+Check fitted version · Stop for replacement I14580-100035-08 or uncertain hardware. The bottom fixing joins the plate to the beam below the middle mount.
 
-**Unresolved specification** — The replacement beam bolt listing conflicts with the model table. Match the actual joint and bolt length.
+**Verified instruction · Stock MX lower side plate bolt only, 40 Nm (MX p.74). Excludes motor case, upper plate and red plastic screws.**
 
 [Stark video  02:43  /  Cropped frame](https://www.youtube.com/watch?v=30UH5FZOhwA&t=163s)
 

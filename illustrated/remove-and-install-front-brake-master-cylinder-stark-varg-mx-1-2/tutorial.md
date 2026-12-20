@@ -44,9 +44,9 @@ The adjustment screw passes close to the throttle housing during lever travel.
 
 ![Bridge fastening](assets/screenshots/step_05.jpg)
 
-The two bridge bolts secure the cylinder to the bar.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The two bridge bolts secure the cylinder to the bar.
 
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 [Stark video  03:16](https://www.youtube.com/watch?v=BZ6Wk-h8_fA&t=196s)
 

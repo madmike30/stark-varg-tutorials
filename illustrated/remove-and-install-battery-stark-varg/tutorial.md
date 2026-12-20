@@ -38,7 +38,7 @@ The lower and upper shafts are separate from the front mounting bolts.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The load support points for shaft removal are not established.
+**Unresolved specification** — Stop before release. Confirm independent support and how the upper shaft clears. 07.005.01 pp.4-5 describes withdrawing only the lower shaft before lifting.
 
 [Stark video  02:06  /  Cropped frame](https://www.youtube.com/watch?v=WtnSutMhIqE&t=126s)
 
@@ -47,6 +47,8 @@ Partial view. The full action is not visible.
 ![Battery support](assets/screenshots/step_04.jpg)
 
 The chassis lifts away while the battery remains on the stand. Stop before lifting. The film omits skid plate transfer and the full lift setup required by 07.005.01.
+
+**Verified instruction · 07.005.01 pp.5-6 requires at least two people for handling. Keep the battery steady on the stand. Never lift alone.**
 
 Partial view. The full action is not visible.
 

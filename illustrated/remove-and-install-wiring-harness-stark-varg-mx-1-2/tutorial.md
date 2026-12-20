@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-High-voltage isolation order conflicts with the battery procedure. CAN timing is unresolved.
+Qualified service only. Verify loom fitment and isolation before work. Battery and inverter branches differ.
 
 Check fitted version · Match the loom label, connectors and charging module. Catalog tags alone do not establish fit.
 
@@ -32,7 +32,7 @@ The fan and pump branches run near the subframe retainer.
 
 The inverter CAN branch is distinct from the battery branch.
 
-**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+**Verified instruction · Qualified service only. Battery disconnection order in 07.005.01 p.4 is CAN before power. Follow all isolation and cover steps. Excludes the inverter.**
 
 **Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 
@@ -52,7 +52,7 @@ The loom runs forward through the frame and front holders. A brake hose may shar
 
 The replacement runs rearward from the front connector area.
 
-**Unresolved specification** — SEX1-WH-81 and SMX1-WH-80 descriptions conflict with their fitment tags. Match the actual connector layout, loom label and charging module.
+**Unresolved specification** — The MX 1.2 diagram lists SEX1-WH-81. SMX1-WH-80 also mentions MX 1.2. Match the fitted label, connectors, charging module and clips.
 
 [Stark video  05:14](https://www.youtube.com/watch?v=SW23dNSCWpA&t=314s)
 
@@ -72,7 +72,7 @@ The loom sits in channels beneath the holder, clear of the mounting faces.
 
 The battery CAN latch is a separate check from frame retention.
 
-**Verified instruction · Use 07.005.01 pp.4 and 7 for the matching battery interface. Never transfer this sequence to the inverter branch.**
+**Verified instruction · Qualified service only. Battery reconnection order in 07.005.01 p.7 is power before CAN. Follow the complete protection sequence. Excludes the inverter.**
 
 **Unresolved specification** — Qualified service only. The footage cannot establish isolation or safe handover. Do not power up from this film.
 

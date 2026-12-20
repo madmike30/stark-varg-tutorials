@@ -31,18 +31,6 @@
         8
       ],
       [
-        "remove-and-install-subframe-stark-varg-mx-1-2",
-        37
-      ],
-      [
-        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
-        36
-      ],
-      [
-        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
-        35
-      ],
-      [
         "remove-and-install-the-power-train-unit-stark-varg",
         49
       ],
@@ -131,6 +119,10 @@
       [
         "remove-and-install-front-wheel-stark-varg-mx-1-2",
         13
+      ],
+      [
+        "remove-and-install-front-wheel-stark-varg",
+        10
       ]
     ]
   },
@@ -149,6 +141,190 @@
       [
         "remove-and-install-front-wheel-stark-varg-mx-1-2",
         18
+      ],
+      [
+        "remove-and-install-front-wheel-stark-varg",
+        14
+      ]
+    ]
+  },
+  "mx-seat": {
+    "text": "Original MX rear center bolt only, 8 Nm on refit (MX p.74 and 01.007.01 p.4). Excludes plastic side screws.",
+    "targets": [
+      [
+        "remove-and-install-rear-shock-stark-varg",
+        13
+      ],
+      [
+        "remove-and-install-spoiler-assembly-stark-varg",
+        9
+      ]
+    ]
+  },
+  "mx12-seat": {
+    "text": "Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.",
+    "targets": [
+      [
+        "how-to-bleed-the-cooling-system-stark-varg-mx-1-2",
+        1
+      ],
+      [
+        "remove-and-install-carbon-fiber-spoiler-stark-varg-mx-1-2",
+        8
+      ],
+      [
+        "remove-and-install-mud-flap-stark-varg-mx-1-2",
+        6
+      ],
+      [
+        "remove-and-install-rear-shock-stark-varg-mx-1-2",
+        13
+      ],
+      [
+        "remove-and-install-spoiler-stark-varg-mx-1-2",
+        7
+      ],
+      [
+        "remove-and-install-swingarm-stark-varg-mx-1-2",
+        6
+      ]
+    ]
+  },
+  "mx12-seat-panel": {
+    "text": "Stock MX 1.2 rear center STD-SC-0007, 10 Nm. Red plastic side screws I14583-080030-10, 20 Nm each (MX 1.2 p.64, 01.007.01 p.4). Excludes the beam.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
+        36
+      ],
+      [
+        "remove-and-install-subframe-stark-varg-mx-1-2",
+        37
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        35
+      ]
+    ]
+  },
+  "hand-clamp": {
+    "text": "Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.",
+    "targets": [
+      [
+        "how-to-remove-and-install-the-hand-rear-brake-sensor-on-your-stark-varg-ex",
+        17
+      ],
+      [
+        "remove-and-install-front-brake-assembly-stark-varg",
+        11
+      ],
+      [
+        "remove-and-install-front-brake-master-cylinder-stark-varg-mx-1-2",
+        8
+      ],
+      [
+        "remove-and-install-front-brake-stark-varg-mx-1-2",
+        6
+      ],
+      [
+        "remove-and-install-hand-brake-master-cylinder-stark-varg",
+        5
+      ],
+      [
+        "remove-and-install-handlebar-stark-varg",
+        11
+      ],
+      [
+        "remove-and-install-handlebar-stark-varg-mx-1-2",
+        12
+      ],
+      [
+        "remove-and-install-rear-hand-brake-stark-varg-mx-1-2",
+        9
+      ]
+    ]
+  },
+  "front-mx": {
+    "text": "Stock MX front axle lock only, 35 Nm (MX p.58, 09.001.01 p.5). Release the temporary right pair before alignment.",
+    "targets": [
+      [
+        "remove-and-install-front-wheel-stark-varg",
+        11
+      ]
+    ]
+  },
+  "mx-lower": {
+    "text": "Stock MX lower side plate bolt only, 40 Nm (MX p.74). Excludes motor case, upper plate and red plastic screws.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg",
+        6
+      ],
+      [
+        "remove-and-install-right-side-plate-stark-varg",
+        9
+      ]
+    ]
+  },
+  "mx12-lower": {
+    "text": "Stock MX 1.2 lower side plate bolt only, 30 Nm (MX 1.2 p.64). Excludes motor case, upper plate and red plastic screws.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg-mx-1-2",
+        22
+      ],
+      [
+        "remove-and-install-the-right-side-plate-stark-varg-mx-1-2",
+        20
+      ]
+    ]
+  },
+  "mx-clamp": {
+    "text": "Stock MX swingarm clamp bolt only, 35 Nm (MX p.74). The pivot shaft is separate.",
+    "targets": [
+      [
+        "remove-and-install-left-side-plate-stark-varg",
+        7
+      ],
+      [
+        "remove-and-install-swingarm-stark-future",
+        9
+      ]
+    ]
+  },
+  "mx-reverse": {
+    "text": "Stock MX rocker reverse lock nut only, 5 Nm (MX p.73). Excludes shaft and main lock nut.",
+    "targets": [
+      [
+        "remove-and-install-rocker-arm-stark-varg",
+        30
+      ]
+    ]
+  },
+  "mx12-reverse": {
+    "text": "Stock MX 1.2 rocker reverse lock nut only, 20 Nm (MX 1.2 p.63). Excludes inserts and shaft lids.",
+    "targets": [
+      [
+        "remove-and-install-swingarm-stark-varg-mx-1-2",
+        35
+      ]
+    ]
+  },
+  "mx-pump": {
+    "text": "Original MX four-screw pump only (10.003.05 p.4). With the flange held against its housing, tighten all four screws to 1.3 Nm each.",
+    "targets": [
+      [
+        "bleeding-the-cooling-system-stark-varg",
+        7
+      ]
+    ]
+  },
+  "foot-mount": {
+    "text": "02.027.01 p.4. Once thread preparation is confirmed, tighten both cylinder mounting bolts to 10 Nm each. The pedal link bolt is also 10 Nm. Excludes the hose union.",
+    "targets": [
+      [
+        "remove-and-install-rear-brake-master-cylinder-stark-varg-mx-1-2",
+        7
       ]
     ]
   }

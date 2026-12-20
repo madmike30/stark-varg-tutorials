@@ -38,9 +38,9 @@ The lever clamp comes away, leaving cylinder, hose and caliper connected as one 
 
 ![Lever clamp](assets/screenshots/step_04.jpg)
 
-Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. Both bolts hold the cylinder at the selected lever angle. Clearance matters throughout the lever stroke.
 
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 [Stark video  01:04  /  Cropped frame](https://www.youtube.com/watch?v=HPDYJlpExLc&t=64s)
 

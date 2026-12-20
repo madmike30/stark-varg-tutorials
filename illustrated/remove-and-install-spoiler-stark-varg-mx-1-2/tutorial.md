@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The rear seat base fixing has conflicting specifications across documents.
+Confirm the center bolt and distinguish the red plastic pair from structural fasteners.
 
 Check fitted version · Match STD-SC-0007 at the center and I14583-080030-10 at the two lower plastic corners.
 
@@ -66,9 +66,9 @@ Partial view. The full action is not visible.
 
 ![Seat base fixing](assets/screenshots/step_07.jpg)
 
-The rear center bolt passes through the underside of the fender.
+Check fitted version · Match the stock MX 1.2 center bolt before refit. The rear center bolt passes through the underside of the fender.
 
-**Unresolved specification** — The MX 1.2 table, film and STD-SC-0007 agree on the center bolt. The earlier sheet differs. Confirm the fitted revision.
+**Verified instruction · Rear center bolt only, 10 Nm on refit (MX 1.2 p.64, STD-SC-0007). Excludes plastic side screws.**
 
 [Stark video  02:30](https://www.youtube.com/watch?v=PepXYSDov4Y&t=150s)
 

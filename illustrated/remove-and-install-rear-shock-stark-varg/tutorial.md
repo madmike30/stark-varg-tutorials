@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The shock sheet links the rear fender instruction to a rear spoiler document. Confirm access and support.
+The shock procedure names the rear fender but links to the spoiler. Confirm the fender hardware and suspension support before work.
 
 Check fitted version · Identify the rear spoiler and lower fender separately before accessing the shock.
 
@@ -16,6 +16,8 @@ Original MX images are cropped to exclude on-screen instructions.
 
 The lower fender and its wiring occupy the access path beneath the rear bodywork.
 
+**Verified instruction · 08.058.01 pp.3-4 calls for rear fender removal and refit. The link to 01.011.01 covers the detached spoiler instead.**
+
 Partial view. The full action is not visible.
 
 [Stark video  00:48  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=48s)
@@ -28,7 +30,7 @@ The rear wheel position affects the load on both shock shafts. The nuts and shaf
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film does not show how to support the wheel and subframe independently while unloading the shock.
+**Unresolved specification** — Confirm independent support before releasing the shock. Subframe slots in 08.058.01 p.3 describe the state after removal only.
 
 [Stark video  01:00  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=60s)
 
@@ -74,11 +76,11 @@ Partial view. The full action is not visible.
 
 ![Bodywork closure](assets/screenshots/step_07.jpg)
 
-The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.
+Check fitted version · Stop for a replacement or unknown center bolt. The rear fender and outer panels have separate mounts. Wiring must stay clear of the mating faces.
+
+**Verified instruction · Original MX rear center bolt only, 8 Nm on refit (MX p.74 and 01.007.01 p.4). Excludes plastic side screws.**
 
 Partial view. The full action is not visible.
-
-**Unresolved specification** — Confirm the original MX center bolt revision. The current replacement listing differs. Identify the plastic side pair separately in 01.007.01.
 
 [Stark video  02:15  /  Cropped frame](https://www.youtube.com/watch?v=s-pQVWsXvz0&t=135s)
 

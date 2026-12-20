@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-20 - Original hardware checks
+- Apply 11 scoped decisions and refine partial evidence across 41 illustrated guides and PDFs. Show hardware checks at the relevant step, including zoom. Preserve 124 unresolved notices, all raw disputes and the separation from Torque Finder. Refresh offline copies. No physical testing.
+
 ## 2026-12-20 - Workshop source priority
 - Follow matched Stark service and owner manuals over video captions. Distinguish verified instructions, hardware checks and unresolved specifications in 60 illustrated guides, their PDFs and Workshop. Retain 153 local warnings, down from 183. Keep the 38 reviewed guides and Torque Finder entries separate. Refresh saved offline guides.
 

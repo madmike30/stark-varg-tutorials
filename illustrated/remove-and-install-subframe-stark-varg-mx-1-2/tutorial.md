@@ -86,7 +86,7 @@ The refit footage returns to the assembled rear fender.
 
 Partial view. The full action is not visible.
 
-**Unresolved specification** — The film shows four bolts and the fender listing names six. Identify the upper pair. The central seat screw is separate.
+**Unresolved specification** — 01.010.01 pp.3-4 shows four outer and two inner positions on original MX. Confirm the upper pair on MX 1.2. Exclude the seat screw.
 
 [Stark video  11:20](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=680s)
 
@@ -94,11 +94,9 @@ Partial view. The full action is not visible.
 
 ![Outer assembly](assets/screenshots/step_09.jpg)
 
-The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
+Check fitted version · Confirm the center bolt and both red plastic corners. The seat center bolt and red panel corners have separate mounts. Keep wiring clear of the joint.
 
-**Verified instruction · Red plastic lower corners only (01.007.01 p.4). Match both M8 side screws I14583-080030-10 before tightening to 20 Nm each. Excludes the beam and center bolt.**
-
-**Unresolved specification** — The MX 1.2 table and STD-SC-0007 agree on the center bolt. The older sheet differs. Confirm the revision before refit.
+**Verified instruction · Stock MX 1.2 rear center STD-SC-0007, 10 Nm. Red plastic side screws I14583-080030-10, 20 Nm each (MX 1.2 p.64, 01.007.01 p.4). Excludes the beam.**
 
 [Stark video  13:24](https://www.youtube.com/watch?v=BqxuHpaQHlE&t=804s)
 

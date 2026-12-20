@@ -2,7 +2,7 @@
 
 Unverified guide. Use for visual reference only. Follow the matching Stark service or owner manual over the video.
 
-The clamp setting remains disputed. Hydraulic closure needs separate verification.
+Identify the hand cylinder clamp and verify hydraulic closure separately.
 
 Check fitted version · Check the master cylinder brand. Formula and Brembo hydraulic parts are not interchangeable.
 
@@ -30,9 +30,9 @@ The clamp halves meet around the bar as both bolts enter by hand.
 
 ![Lever position](assets/screenshots/step_03.jpg)
 
-The lever angle sets the clearance to adjacent controls.
+Check fitted version · Stop for an unknown or replacement clamp, including SMX1-BR-FW-07. The lever angle sets the clearance to adjacent controls.
 
-**Unresolved specification** — The clamp pair in 02.009.01 differs from the parts listing. Do not substitute a single-bolt lever adjustment. Confirm the fitted clamp.
+**Verified instruction · Stock hand master cylinder only (02.009.01 p.5). Final clamp pair, 6 Nm each. Check full lever travel and brake function. Excludes single-bolt positioning.**
 
 [Stark video  00:31  /  Cropped frame](https://www.youtube.com/watch?v=RATa3ZFhgU8&t=31s)
 
